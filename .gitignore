@@ -2,6 +2,9 @@ __pycache__/
 *.pyc
 .DS_Store
 
+# 편별 작업물은 로컬·Notion에서 관리하고 공용 제작 도구만 버전 관리
+/episodes/
+
 # 영상·음성 원본은 용량이 커서 제외 (경로·SHA256은 문서/JSON에 기록)
 *.mp4
 *.mov

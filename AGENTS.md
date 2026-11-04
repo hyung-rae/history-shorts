@@ -11,6 +11,7 @@
 - 사실·연구 추정·편집 해석·설화를 구분하고 대본 주장에 claim ID를 연결한다.
 - 사용자 대본 스타일은 docs/production/사용자_대본_스타일.md를 따른다. 사용자가 “이걸로 반영”한 직접 수정본은 문구·중복·말투를 임의로 윤문하지 않는다. 새 제안·검수 의견은 원문과 분리한다.
 - episodes/<ID>/manifest.json은 preproduction v2 계약을 사용한다. 예상 시간은 외부 제작 참고이며 프레임·음성 실측을 인계의 필수 조건으로 요구하지 않는다.
+- episodes/는 로컬 편별 작업 폴더이며 Git 추적에서 제외한다. 파일을 삭제하거나 강제 추가하지 않는다. 다른 worktree에서는 필요한 편의 작업물을 별도로 준비한다.
 - python3 scripts/quality_gate.py validate <manifest> --stage draft로 구조, --stage handoff로 실제 이미지·프롬프트·검수·인계 자료를 확인한다.
 - 기획 중에는 workflow_stage=planning과 --stage planning을 사용한다. 최종본 반영은 --stage returned로 회수 여부를, 업로드완료는 --stage final로 검수 파일 지문·근거·게시 정보를 확인한다. SH-2는 기존 종료 기록 예외다.
 - 환경 간 인계는 docs/협업과_Git.md와 편의 WORK_STATE.md에 기록한다. 동일 파일 병행 수정은 별도 worktree에서 수행하고 Notion 쓰기는 한 담당이 취합한다.

@@ -18,3 +18,9 @@ deliveries/
 # 에이전트 런타임 상태·개인 설정
 .omc/
 .claude/settings.local.json
+
+# 기준 이미지 라이브러리는 목록(index.json·README)만 추적하고 이미지는 로컬 전용
+/library/refs/**/*.png
+/library/refs/**/*.jpg
+/library/refs/**/*.jpeg
+/library/refs/**/*.webp

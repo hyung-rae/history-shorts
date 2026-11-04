@@ -76,6 +76,8 @@ def fingerprint(manifest, root=ROOT):
     for ref in m['reference_assets']:
         if ref.get('path'):
             files['ref:'+ref['id']] = digest(inside(root,ref['path']))
+        elif ref.get('kind')=='text':
+            files['ref:'+ref['id']] = hashlib.sha256(str(ref.get('description','')).encode()).hexdigest()
     for cut in m['cuts']:
         for shot in cut['shots']:
             for key in ['image_prompt','motion_prompt','image']:
@@ -192,6 +194,8 @@ def validate(manifest,stage='draft',root=ROOT):
         check(abs(size[0]/size[1]-9/16)<0.01,'세로 9:16 출력 필요')
         check(size[0]>=720 and size[1]>=1280,'인계 이미지 최소 규격 미달')
         claims = load(inside(root,m['files']['claims']))
+        # 사용자 권한으로 생략(waived)한 검수 역할. 항목별 waived는 해당 역할이 생략됐을 때만 인정한다.
+        waived = {k for k,v in load(inside(root,m['review_file'])).items() if isinstance(v,dict) and v.get('status')=='waived'} if stage=='handoff' else set()
         source_ids = [s['id'] for s in claims['sources']]
         ids = [c['id'] for c in claims['claims']]
         check(len(source_ids)==len(set(source_ids)),'중복 source ID')
@@ -204,15 +208,20 @@ def validate(manifest,stage='draft',root=ROOT):
             if claim['classification']!='editorial':
                 check(bool(claim.get('source_ids')),'주장 출처 누락: '+claim['id'])
             if stage=='handoff':
-                check(claim.get('review_status')=='pass','사료 검수 미완료: '+claim['id'])
+                check(claim.get('review_status')=='pass' or (claim.get('review_status')=='waived' and 'history' in waived),'사료 검수 미완료: '+claim['id'])
         refs = m['reference_assets']
         ref_ids = [r['id'] for r in refs]
         check((bool(refs) or stage=='planning') and len(ref_ids)==len(set(ref_ids)),'참조 자산 누락/중복')
         for ref in refs:
-            if not ref.get('path'):
+            if ref.get('kind')=='text':
+                # 1회용 대상은 이미지 없이 프롬프트 묘사로 고정한다.
+                check(bool(str(ref.get('description','')).strip()) and not ref.get('path'),'글 참조 묘사 누락/경로 혼용: '+ref['id'])
+            elif not ref.get('path'):
                 (errors if stage=='handoff' else warnings).append('기준 이미지 미확정: '+ref['id'])
             else:
                 check(inside(root,ref['path']).is_file(),'참조 파일 없음: '+ref['id'])
+                if ref['path'].startswith('library/') and inside(root,ref['path']).is_file():
+                    check(ref.get('sha256')==digest(inside(root,ref['path'])),'라이브러리 참조 해시 고정 누락/불일치: '+ref['id'])
                 if stage=='handoff':
                     check(ref.get('status')=='pass','기준 이미지 미승인: '+ref['id'])
         cut_ids,shot_ids,image_paths = [],[],[]
@@ -239,7 +248,7 @@ def validate(manifest,stage='draft',root=ROOT):
                     if stage=='handoff' and p.is_file():
                         check(tuple(image_size(p))==tuple(size),'이미지 크기 불일치: '+sid)
                         check(digest(p)==shot.get('image_sha256'),'이미지 해시 불일치: '+sid)
-                        check(shot.get('review_status')=='pass','이미지 미검수: '+sid)
+                        check(shot.get('review_status')=='pass' or (shot.get('review_status')=='waived' and 'image' in waived),'이미지 미검수: '+sid)
                 else:
                     (errors if stage=='handoff' else warnings).append('이미지 미생성: '+sid)
         check(cut_ids==m['expected_cut_ids'] and len(cut_ids)==len(set(cut_ids)),'컷 순서/중복 오류')
@@ -253,7 +262,8 @@ def validate(manifest,stage='draft',root=ROOT):
             review=load(inside(root,m['review_file']))
             for role in ['history','image','consistency','handoff']:
                 r=review.get(role,{})
-                check(r.get('status')=='pass','검수 미통과: '+role)
+                # 사용자 권한 생략(waived)도 결정자·근거·지문을 남긴다.
+                check(r.get('status') in ('pass','waived'),'검수 미통과: '+role)
                 check(r.get('fingerprint')==fp,'검수 후 자료 변경/지문 누락: '+role)
                 check(bool(r.get('reviewer')) and bool(r.get('reviewed_at')) and bool(r.get('evidence')),'검수 증거 누락: '+role)
         else:

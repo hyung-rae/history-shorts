@@ -111,6 +111,37 @@ class PreproductionTests(unittest.TestCase):
     def test_images_complete_without_mp4_or_audio(self):
         self.complete_fixture();self.assertEqual(self.report('handoff')['errors'],[])
 
+    def test_text_reference_needs_description_not_image(self):
+        self.complete_fixture()
+        self.m['reference_assets'].append({'id':'MAID','kind':'text','description':'elderly maid in faded cotton'})
+        self.m['cuts'][0]['shots'][0]['reference_ids'].append('MAID')
+        self.save();fp=fingerprint(self.path,self.root)
+        self.write('qa/review.json',{r:{'status':'pass','fingerprint':fp,'reviewer':'TEST FIXTURE ONLY','reviewed_at':'2026-11-04','evidence':['unit test only']} for r in ['history','image','consistency','handoff']})
+        self.assertEqual(self.report('handoff')['errors'],[])
+        p=build(self.path,self.root)
+        self.assertIn('MAID',(p/'assets.json').read_text());self.assertFalse((p/'references/MAID.png').exists())
+        self.m['reference_assets'][-1]['description']=''
+        self.assertTrue(any('글 참조' in e for e in self.report()['errors']))
+
+    def test_library_reference_must_pin_sha(self):
+        lib=self.root/'library/refs/j15';lib.mkdir(parents=True);png(lib/'LIB-A_v01.png')
+        self.m['reference_assets']=[{'id':'REF','path':'library/refs/j15/LIB-A_v01.png','library_id':'LIB-A','status':'pass'}]
+        self.assertTrue(any('라이브러리 참조 해시' in e for e in self.report()['errors']))
+        self.m['reference_assets'][0]['sha256']=digest(lib/'LIB-A_v01.png')
+        self.assertEqual(self.report()['errors'],[])
+
+    def test_user_can_waive_review_roles(self):
+        self.complete_fixture();rev=json.loads((self.ep/'qa/review.json').read_text())
+        self.m['cuts'][0]['shots'][0]['review_status']='waived'
+        self.assertTrue(any('이미지 미검수' in e for e in self.report('handoff')['errors']))  # 역할 생략 없이 항목만 waived는 불가
+        rev['image'].update(status='waived',reviewer='사용자',evidence=['사용자 결정: 이미지 검수 생략'])
+        rev['consistency'].update(status='waived',reviewer='사용자',evidence=['사용자 결정: 일관성 검수 생략'])
+        fp=fingerprint(self.path,self.root)
+        for r in rev.values(): r['fingerprint']=fp
+        self.write('qa/review.json',rev);self.assertEqual(self.report('handoff')['errors'],[])
+        rev['image']['evidence']=[];self.write('qa/review.json',rev)
+        self.assertTrue(any('검수 증거 누락: image' in e for e in self.report('handoff')['errors']))
+
     def test_changed_motion_invalidates_review(self):
         self.complete_fixture();(self.ep/'prompts/E1_1a_v01_motion.txt').write_text('changed')
         self.assertTrue(any('검수 후 자료 변경' in e for e in self.report('handoff')['errors']))

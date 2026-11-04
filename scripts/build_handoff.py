@@ -36,6 +36,8 @@ def build(manifest,root=ROOT):
                 assets.append({'cut_id':cut['id'],'shot_id':shot['id'],'narration':cut['narration'],'estimated_duration_seconds':shot.get('estimated_duration_seconds'),'files':paths,'image_sha256':digest(inside(root,shot['image'])),'dimensions':image_size(inside(root,shot['image']))})
         references=[]
         for ref in m['reference_assets']:
+            if ref.get('kind')=='text':
+                references.append({'id':ref['id'],'kind':'text','description':ref['description']});continue
             source=inside(root,ref['path']);dest=target/'references'/(ref['id']+source.suffix.lower())
             shutil.copy2(source,dest);references.append({'id':ref['id'],'path':str(dest.relative_to(target)),'sha256':digest(source)})
         shutil.copy2(inside(root,m['review_file']),target/'qa/review.json')

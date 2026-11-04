@@ -1,16 +1,60 @@
 {
   "hooks": {
     "SessionStart": [
-      {"matcher": "startup|resume|clear|compact", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"", "timeout": 10}]}
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"",
+            "timeout": 10
+          }
+        ]
+      }
     ],
     "PostToolUse": [
-      {"matcher": "Bash|Edit|Write|MultiEdit", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"", "timeout": 10}]}
+      {
+        "matcher": "Bash|Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"",
+            "timeout": 10
+          }
+        ]
+      }
     ],
     "PreToolUse": [
-      {"matcher": "mcp__.*[Nn]otion.*update[-_]page", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"", "timeout": 15, "statusMessage": "이미지 인계 조건 확인"}]}
+      {
+        "matcher": "^mcp__.*[Nn]otion.*update[-_]page$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"",
+            "timeout": 15,
+            "statusMessage": "제작 상태 전이 확인"
+          }
+        ]
+      }
     ],
     "Stop": [
-      {"hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"", "timeout": 10}]}
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"",
+            "timeout": 10
+          }
+        ]
+      }
     ]
-  }
+  },
+  "permissions": {
+    "deny": [
+      "mcp__claude_ai_Notion"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "history-notion"
+  ]
 }

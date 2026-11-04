@@ -12,7 +12,10 @@
 - 사용자 대본 스타일은 docs/production/사용자_대본_스타일.md를 따른다. 사용자가 “이걸로 반영”한 직접 수정본은 문구·중복·말투를 임의로 윤문하지 않는다. 새 제안·검수 의견은 원문과 분리한다.
 - episodes/<ID>/manifest.json은 preproduction v2 계약을 사용한다. 예상 시간은 외부 제작 참고이며 프레임·음성 실측을 인계의 필수 조건으로 요구하지 않는다.
 - python3 scripts/quality_gate.py validate <manifest> --stage draft로 구조, --stage handoff로 실제 이미지·프롬프트·검수·인계 자료를 확인한다.
+- 기획 중에는 workflow_stage=planning과 --stage planning을 사용한다. 최종본 반영은 --stage returned로 회수 여부를, 업로드완료는 --stage final로 검수 파일 지문·근거·게시 정보를 확인한다. SH-2는 기존 종료 기록 예외다.
+- 환경 간 인계는 docs/협업과_Git.md와 편의 WORK_STATE.md에 기록한다. 동일 파일 병행 수정은 별도 worktree에서 수행하고 Notion 쓰기는 한 담당이 취합한다.
 - 검수는 실제 이미지를 보고 기록한다. 자동 크기 검사·지문 발급만으로 얼굴·고증·일관성이 통과했다고 하지 않는다.
+- Notion은 이 프로젝트 전용 연결만 쓴다. Claude Code는 .mcp.json의 history-notion(전역 claude.ai Notion은 .claude/settings.json에서 차단), Codex는 현재 연결된 Notion 앱. 다른 워크스페이스 연결로 쓰지 않는다.
 - Notion의 제작상태/제작역할이 새 운영 원본이다. 기존 상태·역할·영상 속성은 참고 기록으로 보존하고 완료 전이에 사용하지 않는다.
 - 인계완료는 선택 이미지·영상화 프롬프트·대본·장면표·안내·검수 기록이 갖춰진 상태다. 영상 파일·업로드 URL은 요구하지 않는다.
 - 필요하면 독립 조사·이미지 검수 역할을 분리한다. 최종 manifest·Notion 쓰기는 주 조율자가 취합한다.

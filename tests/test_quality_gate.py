@@ -10,6 +10,9 @@ import zipfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from quality_gate import validate,fingerprint,digest
+from prepare_final import prepare as prepare_final, save as save_final
+from notion_final_guard import check_final, LEGACY_COMPLETED_PAGES
+from history_hook import handle
 from notion_handoff_guard import check_handoff,payload_hash
 from prepare_handoff import prepare
 from build_handoff import build
@@ -61,6 +64,23 @@ class PreproductionTests(unittest.TestCase):
 
     def event(self):
         return {'tool_name':'mcp__codex_apps__notion_notion_update_page','tool_input':{'page_id':'abc123','properties':{'제작상태':'인계완료','인계패키지':'https://example.org/package'}}}
+
+    def final_record(self,status='업로드완료',approve=True):
+        (self.ep/'script-final.txt').write_text('사용자가 확정한 최종 대본\n새 문장')
+        rec=prepare_final(self.path,'episodes/E1/script-final.txt',status,
+                          '최종 제목','https://youtube.com/shorts/test','2026-11-04',self.root)
+        if approve:
+            rec['claims_rechecked']=True
+            rec['final_review'].update(status='pass',reviewer='TEST FIXTURE ONLY',
+                                       reviewed_at='2026-11-04',evidence=['fixture only'])
+        self.write('completion-record.json',rec)
+        return rec
+
+    def final_event(self,rec,tool='mcp__codex_apps__notion_notion_update_page'):
+        return {'hook_event_name':'PreToolUse','tool_name':tool,'tool_input':{
+            'command':'update_properties','page_id':'abc123','properties':{
+                '제작상태':rec['status'],'게시제목':rec.get('title'),
+                '업로드URL':rec.get('youtube_url'),'date:완료일:start':rec.get('date')}}}
 
     def test_draft_passes_with_pending_image_warnings(self):
         r=self.report();self.assertEqual(r['errors'],[]);self.assertTrue(any('이미지 미생성' in w for w in r['warnings']))
@@ -151,12 +171,101 @@ class PreproductionTests(unittest.TestCase):
 
     def test_final_requires_returned_script_and_record(self):
         self.assertTrue(self.report('final')['errors'])
-        (self.ep/'script-final.txt').write_text('최종 대본')
-        rec={'project_id':'E1','status':'업로드완료','date':'2026-11-04','final_script':'episodes/E1/script-final.txt','script_changes':[],'claims_rechecked':True,'title':'t'}
-        self.write('completion-record.json',rec)
-        self.assertIn('업로드 제목·URL·날짜 누락',self.report('final')['errors'])
+        rec=self.final_record();rec.pop('youtube_url');self.write('completion-record.json',rec)
+        self.assertIn('유효한 YouTube 영상 URL 필요',self.report('final')['errors'])
         rec['youtube_url']='https://youtube.com/shorts/x';self.write('completion-record.json',rec)
         self.assertEqual(self.report('final')['errors'],[])
+
+    def test_final_script_change_invalidates_approval(self):
+        self.final_record();self.assertEqual(self.report('final')['errors'],[])
+        (self.ep/'script-final.txt').write_text('검수 이후 추가한 역사 주장')
+        self.assertTrue(self.report('final')['errors'])
+
+    def test_claims_change_invalidates_final_approval(self):
+        self.final_record();self.claims['claims'][0]['review_status']='pending';self.write('claims.json',self.claims)
+        self.assertTrue(self.report('final')['errors'])
+
+    def test_handoff_script_change_invalidates_final_approval(self):
+        self.final_record();(self.ep/'script.md').write_text('변경된 인계본')
+        self.assertTrue(self.report('final')['errors'])
+
+    def test_final_diff_and_version_must_match_inputs(self):
+        rec=self.final_record();rec['script_changes']=[];self.write('completion-record.json',rec)
+        self.assertIn('인계 대본 대비 변경 기록 불일치',self.report('final')['errors'])
+        self.final_record();self.m['version']='draft-02'
+        self.assertTrue(self.report('final')['errors'])
+
+    def test_returned_accepts_pending_review_but_final_does_not(self):
+        rec=self.final_record(status='최종본 반영',approve=False)
+        self.assertEqual(self.report('returned')['errors'],[])
+        self.assertTrue(self.report('final')['errors'])
+        self.assertIsNone(check_final(self.final_event(rec),self.root))
+
+    def test_final_requires_reviewer_and_evidence(self):
+        rec=self.final_record();rec['final_review']['evidence']=[];self.write('completion-record.json',rec)
+        self.assertIn('최종 검수 근거 누락',self.report('final')['errors'])
+
+    def test_final_rejects_pending_claim_even_with_signed_record(self):
+        self.claims['claims'][0]['review_status']='pending';self.write('claims.json',self.claims)
+        self.final_record()
+        self.assertIn('최종 주장 검수 미완료: C1',self.report('final')['errors'])
+
+    def test_final_script_must_not_overwrite_handoff_script(self):
+        with self.assertRaises(ValueError):
+            prepare_final(self.path,'episodes/E1/script.md',root=self.root)
+
+    def test_refresh_final_record_archives_old_and_resets_approval(self):
+        self.final_record()
+        rec=prepare_final(self.path,'episodes/E1/script-final.txt',root=self.root)
+        with self.assertRaises(ValueError):save_final(self.path,rec)
+        save_final(self.path,rec,refresh=True)
+        archived=list((self.ep/'qa').glob('completion-record-before-*.json'))
+        self.assertEqual(len(archived),1)
+        self.assertTrue(json.loads(archived[0].read_text())['claims_rechecked'])
+        self.assertFalse(json.loads((self.ep/'completion-record.json').read_text())['claims_rechecked'])
+
+    def test_final_guard_handles_both_runtimes_and_exact_metadata(self):
+        rec=self.final_record()
+        for tool in ['mcp__codex_apps__notion_notion_update_page','mcp__claude_ai_Notion__notion-update-page']:
+            e=self.final_event(rec,tool)
+            self.assertIsNone(check_final(e,self.root))
+            self.assertEqual(handle(e,self.root),{})
+            e['tool_input']['properties']['게시제목']='다른 제목'
+            self.assertIsNotNone(check_final(e,self.root))
+        (self.ep/'script-final.txt').write_text('승인 이후 변경')
+        out=handle(self.final_event(rec),self.root)
+        self.assertEqual(out['hookSpecificOutput']['permissionDecision'],'deny')
+
+    def test_final_guard_denies_missing_record_and_state_mismatch(self):
+        e=self.event();e['hook_event_name']='PreToolUse';e['tool_input']['properties']={'제작상태':'업로드완료'}
+        self.assertIsNotNone(check_final(e,self.root))
+        self.final_record(status='최종본 반영',approve=False)
+        self.assertIsNotNone(check_final(e,self.root))
+
+    def test_final_guard_denies_malformed_record(self):
+        rec=self.final_record();e=self.final_event(rec)
+        self.write('completion-record.json',[])
+        self.assertEqual(handle(e,self.root)['hookSpecificOutput']['permissionDecision'],'deny')
+
+    def test_legacy_exception_is_specific_to_original_page(self):
+        self.m['episode_id']='SH-2';self.m['notion_page_id']=LEGACY_COMPLETED_PAGES['SH-2'];self.save()
+        self.write('completion-record.json',{'project_id':'SH-2','status':'업로드완료'})
+        e=self.event();e['tool_input']={'page_id':LEGACY_COMPLETED_PAGES['SH-2'],'properties':{'제작상태':'업로드완료'}}
+        self.assertIsNone(check_final(e,self.root))
+        self.m['notion_page_id']='other-page';self.save();e['tool_input']['page_id']='other-page'
+        self.assertIsNotNone(check_final(e,self.root))
+
+    def test_planning_is_valid_immediately_but_not_a_handoff(self):
+        ep=create('E2','기획 시작',self.root);path=ep/'manifest.json'
+        self.assertEqual(validate(path,'planning',self.root)['errors'],[])
+        self.assertTrue(validate(path,'draft',self.root)['errors'])
+        self.assertTrue(validate(path,'handoff',self.root)['errors'])
+        out=handle({'hook_event_name':'SessionStart'},self.root)
+        self.assertIn('E2: pass [planning]',out['hookSpecificOutput']['additionalContext'])
+
+    def test_planning_still_rejects_missing_required_file(self):
+        ep=create('E2','기획 시작',self.root);(ep/'claims.json').unlink()
+        self.assertTrue(validate(ep/'manifest.json','planning',self.root)['errors'])
 
     def test_hook_json_contract(self):
         hook=Path(__file__).resolve().parents[1]/'scripts/history_hook.py'

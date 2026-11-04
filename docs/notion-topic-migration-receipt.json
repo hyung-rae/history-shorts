@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-04",
+  "project": {
+    "episode_id": "SH-32",
+    "page_id": "40eaeb6ca5a981a9b22ffb2a8598ab4c",
+    "status": "자료 수집",
+    "brief_version": "v0.1"
+  },
+  "topics": {
+    "database_id": "b3a27fa14d2942e7868ece3c2b13dd34",
+    "data_source_id": "1d584083-7b3c-4af2-b5b9-be355b6a067c",
+    "count": 4,
+    "selected": "40eaeb6ca5a981ad9c97c01d0a172fff",
+    "remaining_review_count": 3,
+    "verified": [
+      {
+        "id": "40eaeb6ca5a981029a6cf91ca1979e7d",
+        "body_preserved": true,
+        "has_evidence": true,
+        "relation_ok": true
+      },
+      {
+        "id": "40eaeb6ca5a981ad9c97c01d0a172fff",
+        "body_preserved": true,
+        "has_evidence": true,
+        "relation_ok": true
+      },
+      {
+        "id": "40eaeb6ca5a9819ca5baff67d79601bc",
+        "body_preserved": true,
+        "has_evidence": true,
+        "relation_ok": true
+      },
+      {
+        "id": "40eaeb6ca5a981d5a8e5d984913a1878",
+        "body_preserved": true,
+        "has_evidence": true,
+        "relation_ok": true
+      }
+    ]
+  },
+  "source_page": {
+    "id": "40eaeb6ca5a981d2931af8f188be2ca4",
+    "disposition": "이관 원본으로 이름 변경·본문 접기 보존",
+    "trash_action": "자동 승인 검토 거절로 미실행"
+  }
+}

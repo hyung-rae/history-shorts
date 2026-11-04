@@ -22,8 +22,11 @@ def create(episode_id,title,root=ROOT):
     write('project-settings.json',{'guide_version':policy['version'],'project_id':episode_id,'title':title,'reference_status':'pending'})
     write('storyboard.csv','cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds\n')
     write('HANDOFF.md','# '+title+' 외부 인계\n\n기획 단계이며 이미지와 인계 자료가 미완성입니다.\n')
+    write('WORK_STATE.md','# '+episode_id+' 작업 인계\n\n- 현재 작업자: 미지정\n- 기준 커밋: 작업 시작 시 기록\n- 최근 작업: 기획 폴더 생성\n- 다음 작업: 기획과 사료 조사\n- Notion 갱신 담당: 미지정\n\n공통 절차: docs/협업과_Git.md\n')
     write('qa/review.json',{r:{'status':'pending','fingerprint':None,'reviewer':None,'reviewed_at':None,'evidence':[]} for r in ['history','image','consistency','handoff']})
     write('manifest.json',{'schema_version':2,'scope':'images-and-external-handoff','episode_id':episode_id,'version':'draft-01','guide_version':policy['version'],'deliverable_size':[1080,1920],'expected_cut_ids':[],'files':{'script':prefix+'script.md','claims':prefix+'claims.json','project_settings':prefix+'project-settings.json','channel_guide':policy['path'],'storyboard':prefix+'storyboard.csv','handoff_readme':prefix+'HANDOFF.md'},'reference_assets':[],'cuts':[],'review_file':prefix+'qa/review.json','notion_page_id':None})
+    m=json.loads((ep/'manifest.json').read_text());m['workflow_stage']='planning'
+    write('manifest.json',m)
     return ep
 
 

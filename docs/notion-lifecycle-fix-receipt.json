@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-04",
+  "data_source_id": "1064fba1-7b6f-4542-bede-d29337b7cf56",
+  "status_added": {
+    "name": "최종본 반영",
+    "group": "in_progress",
+    "existing_options_preserved": 11
+  },
+  "formula_updated": "최종본 반영 → 최종본 회수",
+  "new_view": "view://40eaeb6c-a5a9-81be-b6ae-000c87174052",
+  "guide_page": "https://app.notion.com/p/40eaeb6ca5a9818fb005dcd5beff2a07",
+  "verified": {
+    "status_exists": true,
+    "home_board_grouping_preserved": "group",
+    "now_view": "최종본 반영을 포함하고 인계완료·업로드완료는 제외"
+  },
+  "project_states_unchanged": {
+    "SH2": "업로드완료",
+    "SH32": "자료 수집"
+  },
+  "live_hook_dispatch_verified": false
+}

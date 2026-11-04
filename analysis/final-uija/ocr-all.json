@@ -1,0 +1,758 @@
+[
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-001.jpg",
+    "height" : 0.03125,
+    "text" : "의자왕 하면, 삼천 궁녀부터 떠오르죠.",
+    "width" : 0.68888888888888899,
+    "x" : 0.15555556416666647,
+    "y_top" : 0.25937500000000002
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-002.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "의자왕 하면, 삼천 궁녀부터 떠오르죠.",
+    "width" : 0.68888888888888888,
+    "x" : 0.15555555277777777,
+    "y_top" : 0.25937500042968753
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-003.jpg",
+    "height" : 0.03125,
+    "text" : "정말 궁녀들만 챙기고 나라는 팽개쳤을까요?",
+    "width" : 0.81111111111111112,
+    "x" : 0.094444437685185303,
+    "y_top" : 0.25937500015625004
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-004.jpg",
+    "height" : 0.03125,
+    "text" : "정말 궁녀들만 챙기고 나라는 팽개쳤을까요?",
+    "width" : 0.81111111111111112,
+    "x" : 0.094444437685185303,
+    "y_top" : 0.25937500015625004
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-005.jpg",
+    "height" : 0.03125,
+    "text" : "정말 궁녀들만 챙기고 나라는 팽개쳤을까요?",
+    "width" : 0.81111111111111112,
+    "x" : 0.094444437685185303,
+    "y_top" : 0.25937500015625004
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-006.jpg",
+    "height" : 0.03125,
+    "text" : "아니면 우리가 반쪽만 아는 진실이 있는 걸까요?",
+    "width" : 0.87777777777777777,
+    "x" : 0.061111119888888746,
+    "y_top" : 0.25937499981250001
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-007.jpg",
+    "height" : 0.03125,
+    "text" : "아니면 우리가 반쪽만 아는 진실이 있는 걸까요?",
+    "width" : 0.87222222222222223,
+    "x" : 0.061111104880952401,
+    "y_top" : 0.25937500013392856
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-008.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "왕위에 오르기 전, 그는 효자로 이름이 났습니다.",
+    "width" : 0.87777777777777777,
+    "x" : 0.061111119888888746,
+    "y_top" : 0.25624999996874998
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-009.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "왕위에 오르기 전, 그는 효자로 이름이 났습니다.",
+    "width" : 0.87777777777777788,
+    "x" : 0.061111122083333115,
+    "y_top" : 0.25624999996093756
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-010.jpg",
+    "height" : 0.03125,
+    "text" : "오죽하면 효자 중의 효자'라고 불렸을까요.",
+    "width" : 0.78333333333333344,
+    "x" : 0.1055555633888887,
+    "y_top" : 0.25937500000000002
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-011.jpg",
+    "height" : 0.03125,
+    "text" : "오죽하면 '효자 중의 효자'라고 불렸을까요.",
+    "width" : 0.78333333333333344,
+    "x" : 0.1055555633888887,
+    "y_top" : 0.25937499993749991
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-012.jpg",
+    "height" : 0.03125,
+    "text" : "그런 그가 왕위에 오른 건, 아버지 무왕이 세상을 떠난",
+    "width" : 0.96666666666666656,
+    "x" : 0.01111109902777806,
+    "y_top" : 0.246874999921875
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-012.jpg",
+    "height" : 0.028124999999999956,
+    "text" : "뒤였습니다.",
+    "width" : 0.22222222222222227,
+    "x" : 0.38333333492063487,
+    "y_top" : 0.27499999984375001
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-013.jpg",
+    "height" : 0.03125,
+    "text" : "1그런 그가 왕위에 오른 건, 아버지 무왕이 세상을 떠난",
+    "width" : 0.98333333333333328,
+    "x" : -9.83333316008207e-09,
+    "y_top" : 0.24687500018749997
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-013.jpg",
+    "height" : 0.03125,
+    "text" : "뒤였습니다.",
+    "width" : 0.23888888888888887,
+    "x" : 0.38333333572222222,
+    "y_top" : 0.27499999993749991
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-014.jpg",
+    "height" : 0.03125,
+    "text" : "당시에는 이미 중년이었을 것으로 보입니다.",
+    "width" : 0.7944444444444444,
+    "x" : 0.10000000662037031,
+    "y_top" : 0.25937499984375001
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-015.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "당시에는 이미 중년이었을 것으로 보입니다.",
+    "width" : 0.82777777777777795,
+    "x" : 0.07777778618055535,
+    "y_top" : 0.25937500042968753
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-017.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "642년, 왕이 된 뒤 초반",
+    "width" : 0.43888888888888883,
+    "x" : 0.28333333772222208,
+    "y_top" : 0.25937499996875002
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-018.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "집권한 의자왕은 영토를 넓히며 전투에서",
+    "width" : 0.74444444444444446,
+    "x" : 0.12777778309523802,
+    "y_top" : 0.24374999979910716
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-018.jpg",
+    "height" : 0.03125,
+    "text" : "승승장구했고",
+    "width" : 0.27222222222222225,
+    "x" : 0.36666666938888881,
+    "y_top" : 0.27500000000000002
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-019.jpg",
+    "height" : 0.037499999999999978,
+    "text" : "집권한 의자왕은 영토를 넓히며 전투에서",
+    "width" : 0.75,
+    "x" : 0.12777778016666666,
+    "y_top" : 0.24062499962500006
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-019.jpg",
+    "height" : 0.031991028785705589,
+    "text" : "승승장구했고,",
+    "width" : 0.26693799760606551,
+    "x" : 0.36653100386360127,
+    "y_top" : 0.2746294855997331
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-020.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "짐권한 의자왕은 영토를 넓히며 전투에서",
+    "width" : 0.73888888888888893,
+    "x" : 0.12777778239583329,
+    "y_top" : 0.24374999982421874
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-020.jpg",
+    "height" : 0.029180896282196001,
+    "text" : "승승장구했고",
+    "width" : 0.25591619279649519,
+    "x" : 0.3664863501774705,
+    "y_top" : 0.27447205173750266
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-021.jpg",
+    "height" : 0.03125,
+    "text" : "신라를 압박해 백제의 판도를 키웠습니다.",
+    "width" : 0.76111111111111118,
+    "x" : 0.12222222983333321,
+    "y_top" : 0.25937500000000002
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-022.jpg",
+    "height" : 0.03125,
+    "text" : "신라를 압박해 백제의 판도를 키웠습니다.",
+    "width" : 0.76111111111111107,
+    "x" : 0.12222222856481468,
+    "y_top" : 0.25937499994791668
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-023.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "백제를 다시 세우려 한 왕이죠",
+    "width" : 0.53888888888888886,
+    "x" : 0.22222222649999993,
+    "y_top" : 0.25937500034375005
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-024.jpg",
+    "height" : 0.03125,
+    "text" : "백제를 다시 세우려 한 왕이죠",
+    "width" : 0.56111111111111112,
+    "x" : 0.2222222278333332,
+    "y_top" : 0.26249999993750006
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-025.jpg",
+    "height" : 0.031887412071228027,
+    "text" : "안정이온 뒤",
+    "width" : 0.2557995054456923,
+    "x" : 0.372100249405941,
+    "y_top" : 0.25905629385490603
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-026.jpg",
+    "height" : 0.03125,
+    "text" : "전장보다 궁 안이 더 붐비기 시작합니다.",
+    "width" : 0.73333333333333317,
+    "x" : 0.13333333857142857,
+    "y_top" : 0.25937499991071422
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-027.jpg",
+    "height" : 0.03125,
+    "text" : "전장보다 궁 안이 더 붐버기 시작합니다.",
+    "width" : 0.73333333333333339,
+    "x" : 0.1333333280952381,
+    "y_top" : 0.2593750001785714
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-028.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "말년으로 갈수록 술과 연회에 빠져 정사를 소홀히",
+    "width" : 0.90555555555555556,
+    "x" : 0.038888889236111071,
+    "y_top" : 0.24374999957031251
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-028.jpg",
+    "height" : 0.03125,
+    "text" : "하기 시작했습니다.",
+    "width" : 0.37222222222222218,
+    "x" : 0.31111110979166673,
+    "y_top" : 0.275000000390625
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-029.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "말년으로 갈수록 술과 연회에 빠져 정사를 소홀히",
+    "width" : 0.89444444444444438,
+    "x" : 0.04999999105555572,
+    "y_top" : 0.24375000003125002
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-029.jpg",
+    "height" : 0.03125,
+    "text" : "하기 시작했습니다.",
+    "width" : 0.3833333333333333,
+    "x" : 0.31111111494444432,
+    "y_top" : 0.27500000000000002
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-030.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "말년으로 갈수록 술과 연회에 빠져 정사를 소홀히",
+    "width" : 0.89444444444444438,
+    "x" : 0.050000007453703588,
+    "y_top" : 0.24374999986979173
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-030.jpg",
+    "height" : 0.03125,
+    "text" : "하기 시작했습니다.",
+    "width" : 0.3833333333333333,
+    "x" : 0.31111111494444432,
+    "y_top" : 0.27500000000000002
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-031.jpg",
+    "height" : 0.03125,
+    "text" : "초심을 잃은 거죠.",
+    "width" : 0.33333333333333326,
+    "x" : 0.33333333611111104,
+    "y_top" : 0.25937499994791668
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-032.jpg",
+    "height" : 0.03125,
+    "text" : "잘 나가던 기세가, 안에서부터 금이 가기 시작합니다.",
+    "width" : 0.96111111111111103,
+    "x" : 0.02222223183333322,
+    "y_top" : 0.25937499993749991
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-033.jpg",
+    "height" : 0.03125,
+    "text" : "잘 나가던 기세가, 안에서부터 금이 가기 시작합니다.",
+    "width" : 0.96111111111111103,
+    "x" : 0.02222223183333322,
+    "y_top" : 0.25937499993749991
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-034.jpg",
+    "height" : 0.03125,
+    "text" : "그리고 멸망이 찾아옵니다",
+    "width" : 0.50555555555555554,
+    "x" : 0.24444444949999991,
+    "y_top" : 0.25937500000000002
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-035.jpg",
+    "height" : 0.03125,
+    "text" : "그리고 멸망이 찾아옵니다",
+    "width" : 0.50555555555555554,
+    "x" : 0.24444444949999991,
+    "y_top" : 0.25937500000000002
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-036.jpg",
+    "height" : 0.037500000000000089,
+    "text" : "660년, 신라와 당이 손을 잡자 산비가 함락되고,",
+    "width" : 0.87222222222222223,
+    "x" : 0.066666663819444555,
+    "y_top" : 0.24374999953124998
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-036.jpg",
+    "height" : 0.03125,
+    "text" : "의자왕은 항복합니다.",
+    "width" : 0.41666666666666674,
+    "x" : 0.29444444861111108,
+    "y_top" : 0.27500000000000002
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-037.jpg",
+    "height" : 0.037500000000000089,
+    "text" : "660년, 신라와 당이 손을 잡자 사비가 함락되고,",
+    "width" : 0.87777777777777766,
+    "x" : 0.061111110694444512,
+    "y_top" : 0.24374999953124998
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-037.jpg",
+    "height" : 0.03125,
+    "text" : "의자왕은 항복합니다.",
+    "width" : 0.41666666666666669,
+    "x" : 0.29444444965277766,
+    "y_top" : 0.27500000000000002
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-038.jpg",
+    "height" : 0.037500000000000089,
+    "text" : "660년, 신라와 당이 손을 잡자 사비가 함락되고,",
+    "width" : 0.87777777777777766,
+    "x" : 0.061111110694444512,
+    "y_top" : 0.24374999953124998
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-038.jpg",
+    "height" : 0.03125,
+    "text" : "의자왕은 항복합니다.",
+    "width" : 0.41111111111111109,
+    "x" : 0.29444444033333339,
+    "y_top" : 0.27500000012500003
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-039.jpg",
+    "height" : 0.03125,
+    "text" : "660년, 신라와 당이 손을 잡자 사비가 함락되고,",
+    "width" : 0.87777777777777788,
+    "x" : 0.061111122083333115,
+    "y_top" : 0.24687499999999996
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-039.jpg",
+    "height" : 0.03125,
+    "text" : "의자왕은 항복합니다.",
+    "width" : 0.41111111111111115,
+    "x" : 0.29444444124999997,
+    "y_top" : 0.275000000390625
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-040.jpg",
+    "height" : 0.03125,
+    "text" : "이후 당으로 붙잡혀 가서, 병으로 생을 마감합니다.",
+    "width" : 0.91666666666666663,
+    "x" : 0.03888888616666672,
+    "y_top" : 0.2593749996875
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-041.jpg",
+    "height" : 0.03125,
+    "text" : "이후 당으로 붙잡혀 가서, 병으로 생을 마감합니다.",
+    "width" : 0.90555555555555556,
+    "x" : 0.038888879833333494,
+    "y_top" : 0.25937500012500003
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-042.jpg",
+    "height" : 0.03125,
+    "text" : "웅녀만 챙기고 나라를 팽개친 왕이냐고요?",
+    "width" : 0.77222222222222225,
+    "x" : 0.11111110895833336,
+    "y_top" : 0.26250000039062504
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-043.jpg",
+    "height" : 0.03125,
+    "text" : "궁녀만 챙기고 나라를 팽개진 왕이냐고요?",
+    "width" : 0.77222222222222214,
+    "x" : 0.11111110559523812,
+    "y_top" : 0.2593750001785714
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-044.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "기록만 보면, 그건 전부가 아닙니다.",
+    "width" : 0.65555555555555545,
+    "x" : 0.17222222055555558,
+    "y_top" : 0.25937500034375005
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-045.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "기록만 보면, 그건 전부가 아닙니다.",
+    "width" : 0.65000000000000002,
+    "x" : 0.17222223034722203,
+    "y_top" : 0.25937499988281254
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-046.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "효심으로 기다렸고, 초반엔 이겨 가며 영토를 넓힌",
+    "width" : 0.91111111111111109,
+    "x" : 0.03888887750000028,
+    "y_top" : 0.24374999996093749
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-046.jpg",
+    "height" : 0.03125,
+    "text" : "시기가 있었습니다.",
+    "width" : 0.37777777777777782,
+    "x" : 0.31111111380952378,
+    "y_top" : 0.27499999991071422
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-047.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "효심으로 기다렸고, 초반엔 이겨 가며 영토를 넓힌",
+    "width" : 0.91111111111111109,
+    "x" : 0.03888887750000028,
+    "y_top" : 0.24374999996093749
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-047.jpg",
+    "height" : 0.028124999999999956,
+    "text" : "시기가 있었습니다.",
+    "width" : 0.37222222222222218,
+    "x" : 0.31111110645833345,
+    "y_top" : 0.2750000001171875
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-048.jpg",
+    "height" : 0.034374999999999933,
+    "text" : "효심으로 기다렸고, 초반엔 이겨 가며 영토를 넓힌",
+    "width" : 0.91111111111111109,
+    "x" : 0.038888879777777968,
+    "y_top" : 0.24375000015625004
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-048.jpg",
+    "height" : 0.03125,
+    "text" : "시기가 있었습니다.",
+    "width" : 0.37777777777777771,
+    "x" : 0.31111111488888882,
+    "y_top" : 0.27499999993749991
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-049.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "다만 그 초심을 지키지 못한 채 기울었고, 나라는",
+    "width" : 0.87777777777777777,
+    "x" : 0.061111105625000071,
+    "y_top" : 0.24375000009765624
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-049.jpg",
+    "height" : 0.028124999999999956,
+    "text" : "무너졌습니다.",
+    "width" : 0.27222222222222225,
+    "x" : 0.36111111337962964,
+    "y_top" : 0.27499999992187507
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-050.jpg",
+    "height" : 0.037499999999999978,
+    "text" : "다만 그 초심을 지키지 못한 채 기울었고,나라는",
+    "width" : 0.87777777777777777,
+    "x" : 0.061111116597222154,
+    "y_top" : 0.24062499984374996
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-050.jpg",
+    "height" : 0.028537178039550803,
+    "text" : "무너졌습니다.",
+    "width" : 0.27235586378309468,
+    "x" : 0.36104429305303681,
+    "y_top" : 0.27479391095309746
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-051.jpg",
+    "height" : 0.037499999999999978,
+    "text" : "다만 그 초심을 지키지 못한 채 기울었고,나라는",
+    "width" : 0.87777777777777766,
+    "x" : 0.06111111738095229,
+    "y_top" : 0.2406249998214286
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-051.jpg",
+    "height" : 0.03347603976726532,
+    "text" : "무너졌습니다.",
+    "width" : 0.27300220065646702,
+    "x" : 0.36072112364002623,
+    "y_top" : 0.27388698049273308
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-052.jpg",
+    "height" : 0.037499999999999978,
+    "text" : "삼천 궁녀로만 남은 왕",
+    "width" : 0.43333333333333324,
+    "x" : 0.28333333023809526,
+    "y_top" : 0.25312500017857142
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-053.jpg",
+    "height" : 0.037499999999999978,
+    "text" : "삼천 궁녀로만 남은 왕.",
+    "width" : 0.42777777777777781,
+    "x" : 0.28333333270833339,
+    "y_top" : 0.25312499953125001
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-054.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "그 앞에 가려져 있던 효심과 초반의 승리까지 같이",
+    "width" : 0.90555555555555556,
+    "x" : 0.044444442055555554,
+    "y_top" : 0.24374999965624999
+  },
+  {
+    "confidence" : 0.30000001192092896,
+    "file" : "analysis\/final-uija\/frames\/sample-054.jpg",
+    "height" : 0.028124999999999956,
+    "text" : "봐야.",
+    "width" : 0.10555555555555557,
+    "x" : 0.44444444365740737,
+    "y_top" : 0.27499999976562506
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-055.jpg",
+    "height" : 0.037499999999999978,
+    "text" : "그 앞에 가려져 있던 효심과 초반의 승리까지 같이",
+    "width" : 0.92222222222222228,
+    "x" : 0.033333324111111298,
+    "y_top" : 0.24062500012499999
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-055.jpg",
+    "height" : 0.03125,
+    "text" : "봐야.",
+    "width" : 0.10555555555555551,
+    "x" : 0.44444444548611117,
+    "y_top" : 0.275000000390625
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-056.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "그 앞에 가려져 있던 효심과 초반의 승리까지 같이",
+    "width" : 0.91666666666666663,
+    "x" : 0.038888881250000097,
+    "y_top" : 0.24375000002604164
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-056.jpg",
+    "height" : 0.028403887152671836,
+    "text" : "봐야,",
+    "width" : 0.10578950246175128,
+    "x" : 0.44432747231110298,
+    "y_top" : 0.27486055638809193
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-057.jpg",
+    "height" : 0.037499999999999978,
+    "text" : "늦게 쓴 왕관'이 제대로 보입니다",
+    "width" : 0.65000000000000013,
+    "x" : 0.16666666016666681,
+    "y_top" : 0.25312500012499994
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-058.jpg",
+    "height" : 0.040624999999999911,
+    "text" : "늦게쓴 왕관 이 제대로 보입니다.",
+    "width" : 0.63888888888888884,
+    "x" : 0.17222222161111109,
+    "y_top" : 0.24999999959375008
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-059.jpg",
+    "height" : 0.03125,
+    "text" : "훌륭했지만 소심을 잃고 망한 왕",
+    "width" : 0.58333333333333337,
+    "x" : 0.20555555087962965,
+    "y_top" : 0.25937499973958333
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-060.jpg",
+    "height" : 0.03125,
+    "text" : "훌륭했지만 초심을 잃고 망한 왕",
+    "width" : 0.58333333333333326,
+    "x" : 0.20555555972222223,
+    "y_top" : 0.25937499986607149
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-061.jpg",
+    "height" : 0.034375000000000044,
+    "text" : "그의 빛과 그림자를,이제는 함께 기억해야 하지",
+    "width" : 0.86111111111111116,
+    "x" : 0.066666675277777587,
+    "y_top" : 0.24374999984375001
+  },
+  {
+    "confidence" : 1,
+    "file" : "analysis\/final-uija\/frames\/sample-061.jpg",
+    "height" : 0.029761567711830139,
+    "text" : "않을까요?",
+    "width" : 0.20624381171332462,
+    "x" : 0.39410031808163271,
+    "y_top" : 0.27418171602755126
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-062.jpg",
+    "height" : 0.037499999999999978,
+    "text" : "그의 빛과 그림자를,이제는 함께 기억해야 하지",
+    "width" : 0.8666666666666667,
+    "x" : 0.066666672083333212,
+    "y_top" : 0.24062499984374996
+  },
+  {
+    "confidence" : 0.5,
+    "file" : "analysis\/final-uija\/frames\/sample-062.jpg",
+    "height" : 0.028124999999999956,
+    "text" : "않올까요?",
+    "width" : 0.19999999999999996,
+    "x" : 0.394444443015873,
+    "y_top" : 0.27500000015625004
+  }
+]

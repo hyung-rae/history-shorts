@@ -1,0 +1,58 @@
+{
+  "guide_version": "channel-v1.0",
+  "project_id": "SH-2",
+  "era": "7세기 백제, circa 641–660 CE",
+  "palette_arc": [
+    "cool mystery",
+    "warm amber",
+    "clear daylight",
+    "muted amber",
+    "blue-gray",
+    "soft warm return"
+  ],
+  "continuity": "인물 골격·수염·복식·왕관을 승인 이미지에서 반복 참조",
+  "reference_status": "pending",
+  "references": [
+    {
+      "id": "UJ-MID",
+      "path": null,
+      "status": "pending"
+    },
+    {
+      "id": "UJ-OLD",
+      "path": null,
+      "status": "pending"
+    },
+    {
+      "id": "CROWN-A",
+      "path": null,
+      "status": "pending"
+    },
+    {
+      "id": "CROWN-A-DAMAGED",
+      "path": null,
+      "status": "pending"
+    },
+    {
+      "id": "COSTUME-COURT",
+      "path": null,
+      "status": "pending"
+    },
+    {
+      "id": "COSTUME-FIELD",
+      "path": null,
+      "status": "pending"
+    },
+    {
+      "id": "PALACE",
+      "path": null,
+      "status": "pending"
+    },
+    {
+      "id": "FORTRESS",
+      "path": null,
+      "status": "pending"
+    }
+  ],
+  "notes": "가이드의 시각 정책은 준비됨. 실제 기준 이미지는 생성/승인 전."
+}

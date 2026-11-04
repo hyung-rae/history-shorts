@@ -1,0 +1,30 @@
+{
+  "history": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "visual": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "technical": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "final": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

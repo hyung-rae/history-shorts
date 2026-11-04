@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-04",
+  "reference": "https://app.notion.com/p/40eaeb6ca5a98021920afda6288f508e",
+  "data_source": "collection://1064fba1-7b6f-4542-bede-d29337b7cf56",
+  "changes": "기존 DB와 홈 연결 보드를 상태 옵션별 그룹·빈 열 표시·간결한 카드 속성으로 정리. 참고 DB·프로젝트 레코드 미변경.",
+  "views": [
+    {
+      "url": "view://40daeb6c-a5a9-8188-9e5d-000cf0f845c6",
+      "groupedByStatus": true,
+      "emptyColumnsVisible": true,
+      "visibleProperties": [
+        "이름",
+        "제작역할",
+        "다음작업",
+        "마감일"
+      ]
+    },
+    {
+      "url": "view://40eaeb6c-a5a9-81b2-babb-000c1adb5c28",
+      "groupedByStatus": true,
+      "emptyColumnsVisible": true,
+      "visibleProperties": [
+        "이름",
+        "제작역할",
+        "다음작업",
+        "마감일"
+      ]
+    }
+  ]
+}

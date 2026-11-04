@@ -1,0 +1,30 @@
+{
+  "project_id": "SH-2",
+  "asset_type": "upload-thumbnail",
+  "version": "v01",
+  "scope": "upload-packaging-only",
+  "title": "의자왕 하면 삼천 궁녀? 그게 전부일까요",
+  "reference": "analysis/final-uija/frames/sample-055.jpg",
+  "reference_time_seconds": 90,
+  "source": "episodes/SH-2/images/SH-2_thumbnail_v01_source.png",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "selected": "episodes/SH-2/images/SH-2_thumbnail_v01_1080x1920.jpg",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "bytes": 655949,
+  "sha256": "bb44ead8c2f5de48019b21b486a61942d52fe9f501aa62cf0e2c8e27ce0568b4",
+  "generator": "built-in imagegen",
+  "prompt_file": "SH-2_thumbnail_v01_prompt.txt",
+  "review": {
+    "text": "의자왕 / 삼천 궁녀가 / 전부일까? 직접 확인",
+    "composition": "얼굴과 관이 프레임 안에 있고 문구는 얼굴 아래 위치",
+    "historical_accuracy": "기존 영상의 시각 재구성을 참조했으며 얼굴·관 고증 승인을 뜻하지 않음",
+    "reference_consistency": "얼굴·수염·금관·자주색 복식의 시각 모티프 참조. 원본 프레임과 동일 인물·관의 정밀 일치 보증 없음",
+    "youtube_preview": "미확인"
+  }
+}

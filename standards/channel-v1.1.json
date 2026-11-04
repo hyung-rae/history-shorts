@@ -1,0 +1,52 @@
+{
+  "version": "channel-v1.1",
+  "scope": "images-and-external-handoff",
+  "style": "grounded cinematic photorealistic CGI",
+  "aspect_ratio": "9:16",
+  "recommended_output": [
+    1080,
+    1920
+  ],
+  "minimum_output": [
+    720,
+    1280
+  ],
+  "no_generated_text": true,
+  "project_variations": [
+    "era",
+    "characters",
+    "age-stages",
+    "costumes",
+    "props",
+    "architecture",
+    "palette-arc"
+  ],
+  "consistency_required": [
+    "identity",
+    "costume",
+    "prop-geometry",
+    "light-direction",
+    "image-dimensions",
+    "render-style"
+  ],
+  "reference_note": "의자왕-v1은 시각 문법 참고. 시대 고증과 인물 기준 승인본은 아님.",
+  "approved_reference": {
+    "name": "의자왕-늦게_쓴_왕관 최종본",
+    "sha256": "83662bdeee74311acd6a197defb1bfbb8cae8ef49b264d9848f1a988b31fb396",
+    "evidence": "analysis/final-uija/최종본_분석.md",
+    "scope": "overall visual and narrative feel; not historical certification of each asset"
+  },
+  "subtitle_planning_band": {
+    "top_fraction": 0.22,
+    "bottom_fraction": 0.33,
+    "note": "외부 편집용 여백 권장. 이미지 원본은 무문자."
+  },
+  "pacing": "long visual paragraphs with restrained camera movement; narration may bridge image boundaries",
+  "ending": "title payoff and reflective closing; subscription CTA optional",
+  "optional_effects": [
+    "symbolic question mark",
+    "split-screen recap",
+    "reflection montage"
+  ],
+  "avoid_auto_copying": "prop levitation, identity drift or unsupported historical details are not automatic channel requirements"
+}

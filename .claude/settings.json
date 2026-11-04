@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {"matcher": "startup|resume|clear|compact", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"", "timeout": 10}]}
+    ],
+    "PostToolUse": [
+      {"matcher": "Bash|Edit|Write|MultiEdit", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"", "timeout": 10}]}
+    ],
+    "PreToolUse": [
+      {"matcher": "mcp__.*[Nn]otion.*update[-_]page", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"", "timeout": 15, "statusMessage": "이미지 인계 조건 확인"}]}
+    ],
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/history_hook.py\"", "timeout": 10}]}
+    ]
+  }
+}

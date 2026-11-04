@@ -1,0 +1,53 @@
+{
+  "description": "이미지·외부 인계 전용 제작 검사",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|compact|fork",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 '/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/scripts/history_hook.py'",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^(Bash|apply_patch|Edit|Write)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 '/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/scripts/history_hook.py'",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.*notion.*update_page$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 '/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/scripts/history_hook.py'",
+            "timeout": 15,
+            "statusMessage": "이미지 인계 조건 확인"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 '/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/scripts/history_hook.py'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

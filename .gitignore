@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 영상·음성 원본은 용량이 커서 제외 (경로·SHA256은 문서/JSON에 기록)
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.mp3
+
+# 재생성 가능한 인계 패키지 (scripts/build_handoff.py 출력)
+deliveries/
+
+# 에이전트 런타임 상태·개인 설정
+.omc/
+.claude/settings.local.json

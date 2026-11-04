@@ -1,0 +1,91 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://db.history.go.kr/item/compareViewer.do?levelId=sg_028_0020_0010",
+      "locator": "삼국사기 권28 백제본기 의자왕 즉위 기사·번역·주석"
+    },
+    {
+      "id": "S2",
+      "url": "https://encykorea.aks.ac.kr/Article/E0043357",
+      "locator": "의자왕, 생애/활동사항: 출생 연령 추정·641 즉위·660 이송/사망"
+    },
+    {
+      "id": "S3",
+      "url": "https://db.history.go.kr/item/compareViewer.do?levelId=sg_005_0020_0300",
+      "locator": "삼국사기 신라본기 선덕왕 11년 642년 7월 기사"
+    },
+    {
+      "id": "S4",
+      "url": "https://db.history.go.kr/id/sg_028r_0020_0060",
+      "locator": "삼국사기 백제본기 의자왕 2년 642년 8월 윤충 기사"
+    },
+    {
+      "id": "S5",
+      "url": "https://db.history.go.kr/item/compareViewer.do?levelId=sg_028r_0020_0260",
+      "locator": "삼국사기 백제본기 의자왕 16년 656년 3월 기사와 주석"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "효성·우애의 인물평, 632 태자 책봉, 641 무왕 사후 계승",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S1"
+      ],
+      "review_status": "pending",
+      "note": "이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님."
+    },
+    {
+      "id": "C2",
+      "statement": "즉위 당시 중년이었을 것으로 추정",
+      "classification": "scholarly_inference",
+      "source_ids": [
+        "S2"
+      ],
+      "review_status": "pending",
+      "note": "이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님."
+    },
+    {
+      "id": "C3",
+      "statement": "642년 7월 신라 40여 성 함락",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S3"
+      ],
+      "review_status": "pending",
+      "note": "이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님."
+    },
+    {
+      "id": "C4",
+      "statement": "642년 8월 윤충의 대야성 함락",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S4"
+      ],
+      "review_status": "pending",
+      "note": "이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님."
+    },
+    {
+      "id": "C5",
+      "statement": "말년 향락·성충 투옥 비판을 전하는 사료 기록",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S5"
+      ],
+      "review_status": "pending",
+      "note": "이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님."
+    },
+    {
+      "id": "C6",
+      "statement": "660년 나당 침공·항복·당 이송·같은 해 사망의 개요",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S2"
+      ],
+      "review_status": "pending",
+      "note": "이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님."
+    }
+  ]
+}

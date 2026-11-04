@@ -1,0 +1,44 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/hyung-rae/Downloads/의자왕-v1.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.103
+  Duration: 00:01:48.32, start: 0.000000, bitrate: 4280 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920, 4278 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc61.19.101 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+[Parsed_showinfo_1 @ 0x15198fa60] config in time_base: 1/12800, frame_rate: 25/1
+[Parsed_showinfo_1 @ 0x15198fa60] config out time_base: 0/0, frame_rate: 0/0
+[Parsed_showinfo_1 @ 0x15198fa60] n:   0 pts: 141312 pts_time:11.04   duration:    512 duration_time:0.04    fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:2C3DBCAE plane_checksum:[4C5BB4A0 E24C25E8 89D4E217] mean:[65 110 146] stdev:[42.9 14.5 10.7]
+[Parsed_showinfo_1 @ 0x15198fa60] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.100
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 1080x1920, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.100 wrapped_avframe
+      handler_name    : VideoHandler
+[Parsed_showinfo_1 @ 0x15198fa60] n:   1 pts: 321024 pts_time:25.08   duration:    512 duration_time:0.04    fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:0721D977 plane_checksum:[58B19D10 368DE631 67A15627] mean:[115 129 127] stdev:[56.0 13.2 11.7]
+[Parsed_showinfo_1 @ 0x15198fa60] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 0x15198fa60] n:   2 pts: 513536 pts_time:40.12   duration:    512 duration_time:0.04    fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:953E98CF plane_checksum:[98E20C9E 1BF0F27C 4BAB99A6] mean:[57 119 136] stdev:[33.9 8.6 6.9]
+[Parsed_showinfo_1 @ 0x15198fa60] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 0x15198fa60] n:   3 pts: 616448 pts_time:48.16   duration:    512 duration_time:0.04    fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:273E1493 plane_checksum:[C2DEE675 6D2B7A3C 0960B3C4] mean:[41 126 129] stdev:[20.1 2.0 1.8]
+[Parsed_showinfo_1 @ 0x15198fa60] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+frame=    4 fps=0.0 q=-0.0 size=N/A time=00:00:48.20 bitrate=N/A speed=95.6x elapsed=0:00:00.50    [Parsed_showinfo_1 @ 0x15198fa60] n:   4 pts: 744960 pts_time:58.2    duration:    512 duration_time:0.04    fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:0 type:I checksum:7AAF92D6 plane_checksum:[1D235E91 4B17EFA3 FF3F4493] mean:[80 133 124] stdev:[49.2 3.1 3.1]
+[Parsed_showinfo_1 @ 0x15198fa60] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 0x15198fa60] n:   5 pts: 924672 pts_time:72.24   duration:    512 duration_time:0.04    fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:14496CDD plane_checksum:[7B9F434D 2F8022A7 C91D06E9] mean:[95 121 133] stdev:[47.2 7.7 5.8]
+[Parsed_showinfo_1 @ 0x15198fa60] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 0x15198fa60] n:   6 pts:1040384 pts_time:81.28   duration:    512 duration_time:0.04    fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:2232EAC2 plane_checksum:[714CB2DA 44C2FC2F 140C3BAA] mean:[77 121 134] stdev:[41.9 11.5 10.0]
+[Parsed_showinfo_1 @ 0x15198fa60] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[Parsed_showinfo_1 @ 0x15198fa60] n:   7 pts:1181696 pts_time:92.32   duration:    512 duration_time:0.04    fmt:yuv420p cl:left sar:0/1 s:1080x1920 i:P iskey:1 type:I checksum:9733D5A7 plane_checksum:[EDEE4577 7E5470CC 2E191F64] mean:[65 118 137] stdev:[32.6 7.8 5.8]
+[Parsed_showinfo_1 @ 0x15198fa60] color_range:tv color_space:bt709 color_primaries:bt709 color_trc:bt709
+[out#0/null @ 0x150704d60] video:3KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    8 fps=0.0 q=-0.0 Lsize=N/A time=00:01:32.36 bitrate=N/A speed=95.7x elapsed=0:00:00.96    

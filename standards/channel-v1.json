@@ -1,0 +1,33 @@
+{
+  "version": "channel-v1.0",
+  "scope": "images-and-external-handoff",
+  "style": "grounded cinematic photorealistic CGI",
+  "aspect_ratio": "9:16",
+  "recommended_output": [
+    1080,
+    1920
+  ],
+  "minimum_output": [
+    720,
+    1280
+  ],
+  "no_generated_text": true,
+  "project_variations": [
+    "era",
+    "characters",
+    "age-stages",
+    "costumes",
+    "props",
+    "architecture",
+    "palette-arc"
+  ],
+  "consistency_required": [
+    "identity",
+    "costume",
+    "prop-geometry",
+    "light-direction",
+    "image-dimensions",
+    "render-style"
+  ],
+  "reference_note": "의자왕-v1은 시각 문법 참고. 시대 고증과 인물 기준 승인본은 아님."
+}

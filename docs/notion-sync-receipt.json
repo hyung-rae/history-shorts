@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-04",
+  "scope": "역사 쇼츠 프로젝트 개선",
+  "database_url": "https://app.notion.com/p/e0d4a57c70b14812a2d1e5b2dcce66f6",
+  "data_source_id": "1064fba1-7b6f-4542-bede-d29337b7cf56",
+  "pages": {
+    "operations": "https://app.notion.com/p/40eaeb6ca5a981b89b1fc2ebe485f306",
+    "prompts": "https://app.notion.com/p/40eaeb6ca5a981b8b3a0e6f89504d3af",
+    "script": "https://app.notion.com/p/40eaeb6ca5a9812da2f1fa8d326e194d",
+    "qa": "https://app.notion.com/p/40eaeb6ca5a9817c88cfdb6991ba670d"
+  },
+  "views": {
+    "board": "40daeb6c-a5a9-8188-9e5d-000cf0f845c6",
+    "qa": "40eaeb6c-a5a9-81bb-adab-000c6bf974a0",
+    "versions": "40eaeb6c-a5a9-81a9-a8a9-000c1fdb54f3"
+  },
+  "changes": {
+    "schema_added": 14,
+    "original_stage_options_preserved": true,
+    "layout_updated": true,
+    "original_page_content_preserved": true,
+    "images_attached": 2,
+    "active_episode_status": "대본 검수",
+    "script_version": "v3-draft",
+    "reviewed_video_version": "v1",
+    "v2_file_verified": false
+  },
+  "verification": {
+    "four_new_pages_read_back": true,
+    "episode_properties_read_back": true,
+    "qa_view_filters_read_back": true,
+    "formula_created": true,
+    "formula_value_readback": "connector returned formulaResult URI; direct fetch unsupported",
+    "active_rows_returned": 1,
+    "other_records": "세종은 현재 deleted 응답이므로 복원·갱신하지 않음",
+    "tests_passed": 14,
+    "skills_validated": 6,
+    "hooks": "installed; direct JSON event tests passed; first trust required; live dispatch unverified"
+  },
+  "home_organization": {
+    "date": "2026-11-04",
+    "home_url": "https://app.notion.com/p/40daeb6ca5a98105ad7bc6ef39a6e4a7",
+    "home_live_views": {
+      "status": "40eaeb6c-a5a9-81b2-babb-000c1adb5c28",
+      "next_actions": "40eaeb6c-a5a9-8111-a5bc-000c0b1e8d61"
+    },
+    "database_views": {
+      "all_status": "40daeb6c-a5a9-8188-9e5d-000cf0f845c6",
+      "working": "40eaeb6c-a5a9-81a5-a9c7-000c435f31b1",
+      "review_wait": "40eaeb6c-a5a9-819e-9eb6-000c6bf61674",
+      "needs_fix": "40eaeb6c-a5a9-81bb-adab-000c6bf974a0",
+      "versions": "40eaeb6c-a5a9-81a9-a8a9-000c1fdb54f3",
+      "released_paused": "40eaeb6c-a5a9-8180-b6b4-000c71c93a7c"
+    },
+    "active_operational_rows": 1,
+    "verified_view_memberships": {
+      "review_wait": 1,
+      "home_next_actions": 1,
+      "working": 0,
+      "released_paused": 0
+    },
+    "prior_narrative": "preserved in collapsed toggle",
+    "original_database_and_child_pages": "preserved",
+    "summary": "dated snapshot; linked tables and boards reflect DB updates"
+  },
+  "current_scope": "images-and-external-handoff",
+  "preproduction_migration": {
+    "date": "2026-11-04",
+    "guide_version": "channel-v1.0 / preproduction-v2.0",
+    "hub": "https://app.notion.com/p/40eaeb6ca5a981b89b1fc2ebe485f306",
+    "guides": {
+      "research": "40eaeb6ca5a98155a5e0cd40ae2d52b7",
+      "style": "40eaeb6ca5a9812abb11ff7301d1ac04",
+      "prompts": "40eaeb6ca5a9814d9e7de3155f0ffc18",
+      "qa": "40eaeb6ca5a981e49351eee629b32c34",
+      "template": "40eaeb6ca5a98147b4c2e59702904c49"
+    },
+    "project_assets": "https://app.notion.com/p/40eaeb6ca5a981dabd77cee81767ec22",
+    "reference_archive": "https://app.notion.com/p/40eaeb6ca5a981a988c0e4cf19fbd824",
+    "status_source": "제작상태",
+    "role_source": "제작역할",
+    "legacy_status": "preserved; hidden in active views",
+    "legacy_option_removal": "auto-review rejected removal; additive replacement used instead",
+    "guides_read_back": true,
+    "project_page_read_back": true,
+    "all_views_migrated": true,
+    "active_rows_migrated": 1,
+    "archived_rows_returned": 0,
+    "image_plan": 15,
+    "images_generated": 0,
+    "paired_prompt_files": 30,
+    "tests_passed": 18,
+    "skills_validated": 7,
+    "hooks": "definition updated, direct event tests passed; trust/live dispatch unverified"
+  },
+  "final_video_reference": {
+    "date": "2026-11-04",
+    "sha256": "83662bdeee74311acd6a197defb1bfbb8cae8ef49b264d9848f1a988b31fb396",
+    "analysis_url": "https://app.notion.com/p/40eaeb6ca5a981608d7bcd2e8563ccf7",
+    "future_guide_version": "channel-v1.1",
+    "existing_project_pin_unchanged": true,
+    "measurements": {
+      "duration_seconds": 104.166667,
+      "fps": 30,
+      "size": [
+        1080,
+        1920
+      ],
+      "decoded_frames": 3125,
+      "sample_frames": 63,
+      "detail_frames": 30,
+      "audio_lufs": -17.55
+    },
+    "audio_scope": "stream and level measurements only; no direct timbre/music listening judgment",
+    "caption_difference": "user confirmed missed update; keep v5 wording",
+    "tests_passed": 19
+  }
+}

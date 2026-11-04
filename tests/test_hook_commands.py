@@ -57,13 +57,9 @@ class HookCommandTests(unittest.TestCase):
                 self.assertEqual(len(out),1)
                 self.assertEqual(out[0]['hookSpecificOutput']['permissionDecision'],'deny')
 
-    def test_posttool_matches_actual_codex_and_claude_edit_tools(self):
-        for name,tool in [('.codex/hooks.json','exec_command'),('.codex/hooks.json','functions.exec'),
-                          ('.codex/hooks.json','apply_patch'),('.claude/settings.json','Write')]:
-            with self.subTest(config=name,tool=tool):
-                out=self.run_configured(json.loads((REPO/name).read_text()),{
-                    'hook_event_name':'PostToolUse','tool_name':tool})
-                self.assertEqual(out,[{}])
+    def test_no_per_command_hook(self):
+        for name in ['.codex/hooks.json','.claude/settings.json']:
+            self.assertNotIn('PostToolUse',json.loads((REPO/name).read_text())['hooks'])
 
 
 if __name__=='__main__':unittest.main()

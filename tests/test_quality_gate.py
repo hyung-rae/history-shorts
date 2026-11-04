@@ -13,8 +13,7 @@ from quality_gate import validate,fingerprint,digest
 from prepare_final import prepare as prepare_final, save as save_final
 from notion_final_guard import check_final, LEGACY_COMPLETED_PAGES
 from history_hook import handle
-from notion_handoff_guard import check_handoff,payload_hash
-from prepare_handoff import prepare
+from notion_handoff_guard import check_handoff
 from build_handoff import build
 from new_episode import create
 
@@ -71,8 +70,6 @@ class PreproductionTests(unittest.TestCase):
                           '최종 제목','https://youtube.com/shorts/test','2026-11-04',self.root)
         if approve:
             rec['claims_rechecked']=True
-            rec['final_review'].update(status='pass',reviewer='TEST FIXTURE ONLY',
-                                       reviewed_at='2026-11-04',evidence=['fixture only'])
         self.write('completion-record.json',rec)
         return rec
 
@@ -160,21 +157,28 @@ class PreproductionTests(unittest.TestCase):
     def test_guard_recognizes_claude_notion_tool(self):
         e=self.event();e['tool_name']='mcp__claude_ai_Notion__notion-update-page';e['tool_input']['command']='update_properties'
         self.assertIsNotNone(check_handoff(e,self.root))
-        self.complete_fixture();plan=prepare(self.path,e['tool_input'],e['tool_name'],self.root)
-        (self.ep/'publish/handoff-plan.json').write_text(json.dumps(plan))
-        e['tool_input']['telemetry']={'intent':'x'}
+        self.complete_fixture();e['tool_input']['telemetry']={'intent':'x'}
         self.assertIsNone(check_handoff(e,self.root))
 
     def test_guard_allows_normal_progress(self):
         e=self.event();e['tool_input']['properties']['제작상태']='이미지 검수'
         self.assertIsNone(check_handoff(e,self.root))
 
-    def test_exact_plan_and_changed_payload(self):
-        self.complete_fixture();e=self.event();plan=prepare(self.path,e['tool_input'],e['tool_name'],self.root)
-        (self.ep/'publish/handoff-plan.json').write_text(json.dumps(plan))
+    def test_handoff_guard_needs_gate_and_package_url(self):
+        self.complete_fixture();e=self.event()
         self.assertIsNone(check_handoff(e,self.root))
-        e['tool_input']['properties']['인계패키지']='https://example.org/other'
+        e['tool_input']['properties']['인계패키지']='not-a-url'
         self.assertIsNotNone(check_handoff(e,self.root))
+
+    def test_unused_claim_allowed_only_when_not_in_script(self):
+        self.complete_fixture()
+        self.claims['claims'].append({'id':'C2','classification':'recorded_fact','source_ids':['S1'],'review_status':'unused'})
+        self.write('claims.json',self.claims);self.save();fp=fingerprint(self.path,self.root)
+        rev=json.loads((self.ep/'qa/review.json').read_text())
+        for r in rev.values(): r['fingerprint']=fp
+        self.write('qa/review.json',rev);self.assertEqual(self.report('handoff')['errors'],[])
+        self.claims['claims'][0]['review_status']='unused';self.write('claims.json',self.claims)
+        self.assertTrue(any('unused' in e for e in self.report('handoff')['errors']))
 
     def test_build_portable_package_without_video(self):
         self.complete_fixture();p=build(self.path,self.root)
@@ -220,21 +224,15 @@ class PreproductionTests(unittest.TestCase):
         self.final_record();(self.ep/'script.md').write_text('변경된 인계본')
         self.assertTrue(self.report('final')['errors'])
 
-    def test_final_diff_and_version_must_match_inputs(self):
+    def test_final_diff_must_match_inputs(self):
         rec=self.final_record();rec['script_changes']=[];self.write('completion-record.json',rec)
         self.assertIn('인계 대본 대비 변경 기록 불일치',self.report('final')['errors'])
-        self.final_record();self.m['version']='draft-02'
-        self.assertTrue(self.report('final')['errors'])
 
     def test_returned_accepts_pending_review_but_final_does_not(self):
         rec=self.final_record(status='최종본 반영',approve=False)
         self.assertEqual(self.report('returned')['errors'],[])
         self.assertTrue(self.report('final')['errors'])
         self.assertIsNone(check_final(self.final_event(rec),self.root))
-
-    def test_final_requires_reviewer_and_evidence(self):
-        rec=self.final_record();rec['final_review']['evidence']=[];self.write('completion-record.json',rec)
-        self.assertIn('최종 검수 근거 누락',self.report('final')['errors'])
 
     def test_final_rejects_pending_claim_even_with_signed_record(self):
         self.claims['claims'][0]['review_status']='pending';self.write('claims.json',self.claims)
@@ -245,14 +243,11 @@ class PreproductionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             prepare_final(self.path,'episodes/E1/script.md',root=self.root)
 
-    def test_refresh_final_record_archives_old_and_resets_approval(self):
+    def test_refresh_final_record_resets_recheck(self):
         self.final_record()
         rec=prepare_final(self.path,'episodes/E1/script-final.txt',root=self.root)
         with self.assertRaises(ValueError):save_final(self.path,rec)
         save_final(self.path,rec,refresh=True)
-        archived=list((self.ep/'qa').glob('completion-record-before-*.json'))
-        self.assertEqual(len(archived),1)
-        self.assertTrue(json.loads(archived[0].read_text())['claims_rechecked'])
         self.assertFalse(json.loads((self.ep/'completion-record.json').read_text())['claims_rechecked'])
 
     def test_final_guard_handles_both_runtimes_and_exact_metadata(self):

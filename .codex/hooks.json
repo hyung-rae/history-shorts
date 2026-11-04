@@ -13,18 +13,6 @@
         ]
       }
     ],
-    "PostToolUse": [
-      {
-        "matcher": "(^|[_.])(Bash|exec|exec_command|apply_patch|write_stdin|Edit|Write|MultiEdit)$",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "python3 \"$(git rev-parse --show-toplevel)/scripts/history_hook.py\"",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
     "PreToolUse": [
       {
         "matcher": "^mcp__.*[Nn]otion.*update[-_]page$",

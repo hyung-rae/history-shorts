@@ -17,9 +17,9 @@
 |---|---|
 | 기획·사료 조사 | --stage planning. 컷·기준 이미지가 비어 있어도 허용, 필수 파일과 입력 구조는 확인 |
 | 대본·장면표 작성 후 | workflow_stage를 draft로 바꾸고 --stage draft |
-| 이미지 인계 직전 | --stage handoff + prepare_handoff.py의 정확한 게시 계획 |
-| 최종 대본 회수 시작 | prepare_final.py + --stage returned. 검수 승인 전에도 최종본 반영 상태로 작업 |
-| 업로드완료 기록 | --stage final. 검수 대상 파일 지문·변경 기록·사료·검수자·근거·게시 정보 확인 |
+| 이미지 인계 직전 | --stage handoff (+ https 인계 자료 URL) |
+| 최종 대본 회수 시작 | prepare_final.py + --stage returned |
+| 업로드완료 기록 | --stage final. 변경 기록 일치·바뀐 문장 사료 재확인·게시 정보 확인 |
 
 실제 주장 검수는 사람이거나 에이전트가 출처를 읽고 수행한다. 해시 계산과 검사 통과가 역사적 진실을 자동 보증하지는 않는다.
 
@@ -27,7 +27,7 @@
 
 - Codex 명령은 세션 작업 폴더에서 Git 루트를 찾아 실행한다. 다른 경로에 복제하거나 worktree를 만들어도 개인 절대 경로를 사용하지 않는다.
 - Claude Code는 CLAUDE_PROJECT_DIR로 같은 scripts/history_hook.py를 실행한다. 프로젝트 전용 history-notion MCP 연결을 사용한다.
-- 테스트는 한글·공백을 포함한 다른 경로의 임시 저장소와 하위 폴더에서 설정의 명령을 실제 실행한다. 두 도구명에 대한 미검수 업로드 거절도 확인한다.
+- 테스트는 한글·공백을 포함한 다른 경로의 임시 저장소와 하위 폴더에서 설정의 명령을 실제 실행한다. 두 도구명에 대한 미검수 업로드 거절도 확인한다. 명령마다 도는 PostToolUse 훅은 두지 않는다.
 - 이 검사는 앱이 훅을 자동으로 읽는지 확인하는 것과 다르다. 변경된 정의는 각 환경의 /hooks에서 검토한다. 기존 신뢰 설정을 임의로 바꾸지 않는다. Claude 규칙 로드는 /context all 또는 /memory로 확인한다.
 
 Codex 실행 위치 근거: https://developers.openai.com/de-DE/docs/hooks

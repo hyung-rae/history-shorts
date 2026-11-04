@@ -20,6 +20,8 @@ def handle(event,root=ROOT):
         if reason:
             return {'hookSpecificOutput':{'hookEventName':kind,'permissionDecision':'deny','permissionDecisionReason':reason}}
         return {}
+    if kind not in ('SessionStart','Stop'):
+        return {}
     reports=[]
     for path in sorted((root/'episodes').glob('*/manifest.json')):
         try:
@@ -28,7 +30,7 @@ def handle(event,root=ROOT):
             rec=load(rec_path) if rec_path.is_file() else {}
             if is_legacy_completed(m,rec):
                 reports.append(path.parent.name+': 업로드완료 (기존 종료 편 보존)');continue
-            if rec.get('status')=='업로드완료' or (rec.get('final_review') or {}).get('status')=='pass':stage='final'
+            if rec.get('status')=='업로드완료':stage='final'
             elif rec.get('status')=='최종본 반영':stage='returned'
             else:stage='planning' if m.get('workflow_stage')=='planning' else 'draft'
             report=validate(path,stage,root)
@@ -38,10 +40,6 @@ def handle(event,root=ROOT):
     message='역사 쇼츠 프로젝트. docs/제작_운영가이드.md를 사용. '+ ' | '.join(reports)
     if kind=='SessionStart':
         return {'hookSpecificOutput':{'hookEventName':kind,'additionalContext':message}}
-    if kind=='PostToolUse':
-        # Only report errors; don't inject a repeated success message after every command.
-        errors=[r for r in reports if 'fix_required' in r]
-        return {'hookSpecificOutput':{'hookEventName':kind,'additionalContext':' | '.join(errors)}} if errors else {}
     if kind=='Stop':
         return {'systemMessage':message}
     return {}

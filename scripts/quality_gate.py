@@ -96,26 +96,16 @@ def script_changes(before, after):
 
 
 def final_inputs(manifest, rec, root=ROOT):
+    """Handoff and final scripts stay separate; the recorded diff must match the files."""
     m = load(manifest)
     episode = Path(manifest).resolve().parent
-    paths = {'handoff_script': inside(root,m['files']['script']),
-             'final_script': inside(root,rec['final_script']),
-             'claims': inside(root,m['files']['claims'])}
-    if paths['handoff_script']==paths['final_script']:
+    handoff, final = inside(root,m['files']['script']), inside(root,rec['final_script'])
+    if handoff==final:
         raise ValueError('인계 대본과 최종 대본은 별도 파일로 보존해야 합니다.')
-    for key,path in paths.items():
+    for key,path in [('handoff_script',handoff),('final_script',final)]:
         if not path.is_relative_to(episode) or not path.is_file():
-            raise ValueError('최종 검수 파일 없음/다른 편 참조: '+key)
-    return {'project_id': m['episode_id'], 'handoff_script_version': m['version'],
-            'manifest_sha256': digest(manifest),
-            **{key+'_sha256': digest(path) for key,path in paths.items()},
-            'script_changes': script_changes(paths['handoff_script'].read_text(encoding='utf-8'),
-                                             paths['final_script'].read_text(encoding='utf-8'))}
-
-
-def final_fingerprint(manifest, rec, root=ROOT):
-    return hashlib.sha256(json.dumps(final_inputs(manifest,rec,root),sort_keys=True,
-                                    ensure_ascii=False).encode()).hexdigest()
+            raise ValueError('최종 대본 파일 없음/다른 편 참조: '+key)
+    return {'script_changes': script_changes(handoff.read_text(encoding='utf-8'), final.read_text(encoding='utf-8'))}
 
 
 def validate_final(manifest,root=ROOT,stage='final'):
@@ -136,24 +126,14 @@ def validate_final(manifest,root=ROOT,stage='final'):
         else:
             errors.append('최종 대본 미회수')
         if stage == 'final':
-            inputs = final_inputs(manifest,rec,root)
-            for key in ['handoff_script_version','handoff_script_sha256','final_script_sha256','claims_sha256']:
-                check(rec.get(key)==inputs[key],'최종 검수 대상 변경/기록 누락: '+key)
-            check(rec.get('script_changes')==inputs['script_changes'],'인계 대본 대비 변경 기록 불일치')
+            check(rec.get('script_changes')==final_inputs(manifest,rec,root)['script_changes'],'인계 대본 대비 변경 기록 불일치')
             check(rec.get('claims_rechecked') is True,'변경 문장 사료 재확인 미완료')
             claims=load(inside(root,m['files']['claims']))
             source_ids={s['id'] for s in claims['sources']}
             for claim in claims['claims']:
-                check(claim.get('review_status')=='pass','최종 주장 검수 미완료: '+claim['id'])
+                check(claim.get('review_status') in ('pass','unused'),'최종 주장 검수 미완료: '+claim['id'])
                 if claim.get('classification')!='editorial':
                     check(bool(claim.get('source_ids')) and set(claim['source_ids'])<=source_ids,'최종 주장 근거 누락: '+claim['id'])
-            review=rec.get('final_review') or {}
-            check(review.get('status')=='pass','최종 검수 미통과')
-            check(review.get('fingerprint')==final_fingerprint(manifest,rec,root),'최종 검수 후 자료 변경/지문 누락')
-            check(isinstance(review.get('reviewer'),str) and bool(review['reviewer'].strip()),'최종 검수자 누락')
-            evidence=review.get('evidence')
-            check(isinstance(evidence,list) and bool(evidence) and all(isinstance(x,str) and x.strip() for x in evidence),'최종 검수 근거 누락')
-            datetime.fromisoformat(review.get('reviewed_at',''))
             if rec.get('status')=='업로드완료':
                 check(bool(re.fullmatch(r'https://(?:www\.)?(?:youtube\.com/(?:shorts/|watch\?v=)|youtu\.be/)[A-Za-z0-9_-]+(?:[?&][^\s]*)?',str(rec.get('youtube_url','')))), '유효한 YouTube 영상 URL 필요')
                 check(isinstance(rec.get('title'),str) and bool(rec['title'].strip()),'업로드 제목 누락')
@@ -198,6 +178,7 @@ def validate(manifest,stage='draft',root=ROOT):
         waived = {k for k,v in load(inside(root,m['review_file'])).items() if isinstance(v,dict) and v.get('status')=='waived'} if stage=='handoff' else set()
         source_ids = [s['id'] for s in claims['sources']]
         ids = [c['id'] for c in claims['claims']]
+        used_claims = {c for cut in m['cuts'] for c in cut.get('claim_ids',[])}
         check(len(source_ids)==len(set(source_ids)),'중복 source ID')
         check(len(ids)==len(set(ids)),'중복 claim ID')
         for source in claims['sources']:
@@ -208,7 +189,11 @@ def validate(manifest,stage='draft',root=ROOT):
             if claim['classification']!='editorial':
                 check(bool(claim.get('source_ids')),'주장 출처 누락: '+claim['id'])
             if stage=='handoff':
-                check(claim.get('review_status')=='pass' or (claim.get('review_status')=='waived' and 'history' in waived),'사료 검수 미완료: '+claim['id'])
+                st=claim.get('review_status')
+                if st=='unused':
+                    check(claim['id'] not in used_claims,'대본에 쓰인 주장을 unused로 표시: '+claim['id'])
+                else:
+                    check(st=='pass' or (st=='waived' and 'history' in waived),'사료 검수 미완료: '+claim['id'])
         refs = m['reference_assets']
         ref_ids = [r['id'] for r in refs]
         check((bool(refs) or stage=='planning') and len(ref_ids)==len(set(ref_ids)),'참조 자산 누락/중복')

@@ -24,9 +24,14 @@
    - 승인되면 각 숏의 `review_status`를 pass로 둔다.
    - `qa/review.json`의 image·consistency 역할을 pass로 둔다. reviewer는 ‘<점검한 환경> 점검 + 사용자 승인’, evidence에는 점검표 경로와 승인 문구를 적는다.
    - 지문은 4단계에서 채운다.
+9. **라이브러리 승격(선택)**: 같은 시대·인물을 다시 다룰 계획이 있을 때만 한다. 계획이 없으면 후보를 고르지 않고 ‘승격 없음’만 적는다.
+   - 승인 ② 때 사용자에게 재사용 계획을 묻고, 있으면 해당 기준 이미지(시대 복식·장소·반복 인물)의 승격 여부를 함께 확인받는다.
+   - 승인된 항목은 [library/refs/README](../../library/refs/README.md) 절차대로 복사하고 `index.json`에 항목을 추가한다. 이 편 manifest 참조에는 `library_id`를 적고 `path`를 library 경로로 바꾼다(같은 파일이라 sha256은 그대로).
+   - `WORK_STATE.md`에 승격한 ID 목록이나 ‘승격 없음’을 적는다.
 
 완료 조건 → 4단계:
 - 사용자 승인 ②
+- 라이브러리 승격 여부 기록
 - 점검표
 - review.json image·consistency가 pass 또는 waived
 - `--stage draft` 통과

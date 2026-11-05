@@ -11,4 +11,4 @@ Codex(이미지 생성 도구)에서 실제 생성 요청일 때만 실행한다
 - 썸네일: 장면과 같은 회차에 1장. 구도·문구·파일은 docs/production/stage2_프롬프트.md ‘썸네일’.
 - 파일: 편 전용 images/와 편ID_숏ID_버전. 원본·선택본·실패본 구분. 프롬프트 전문은 _prompt.txt 한 곳, 로그에는 경로·해시만.
 - manifest에 image·image_sha256·참조 path를 채운다. 장면 이미지를 기준 이미지로 거꾸로 등록하지 않는다.
-- 승인+검수 통과 기준 이미지는 library/refs/README.md 절차로 승격한다.
+- 승인+검수 통과 기준 이미지는 재사용 계획이 있을 때만 stage3 9번(라이브러리 승격, 선택)에서 library/refs/README.md 절차로 승격한다.

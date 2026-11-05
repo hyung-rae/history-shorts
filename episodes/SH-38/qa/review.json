@@ -2,12 +2,12 @@
   "history": {
     "status": "pass",
     "fingerprint": null,
-    "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리) + v1.8 바뀐 문장 재대조 Claude Code(조율자)",
+    "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
     "reviewed_at": "2026-11-05",
     "evidence": [
       "episodes/SH-38/qa/history-review-v1.7.md",
       "실록 기사 10건 재열람 대조, 대본 연결 claim 10개 pass(주의 EC06·MC01·MC02), unused 3개(EC02·EC07·MC03)",
-      "v1.8: 원숭이 단락 4줄·마지막 질문 변경 → 검수 기록의 원문 司僕寺之請, 非衣也, 請給鹿皮以被之耳, 卿誤聽矣 / 外國所獻 과 대조",
+      "v1.9 사용자 결정(2026-11-05): 원숭이 단락을 v1.7 문구로 유지 — 성종의 녹비 정정 생략, '궁에서 기르던' 근거 없음. 인계 안내에 남길 것",
       "지문은 4단계 인계 때 채운다(stage4_인계.md)"
     ]
   },

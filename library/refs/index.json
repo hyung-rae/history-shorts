@@ -191,6 +191,28 @@
         "SH-33 v02(내부 구도 수정본)을 승격"
       ],
       "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-HWANG",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-HWANG_v01.png",
+      "sha256": "6caa0dc388c2e9803e3a38fd7d4bfdc868549afcea2643bbc1fab55e099f839f",
+      "kind": "person",
+      "subject": "황희 70세 전후(1432~1440) + 50세 전후·80대 후반 변형, SH-37 공유",
+      "era": "1409–1451 (50세 전후·70세·80대 후반)",
+      "source_episode": "SH-36",
+      "source_path": "episodes/SH-36/images/refs/SH-36_REF-HWANG_v01.png",
+      "prompt": "episodes/SH-36/images/sources/SH-36_REF-HWANG_v01_submitted.txt",
+      "basis": "인물·나이=기록(1363년생), 얼굴=재구성(후대 이모 초상은 이번에 열람하지 않음), 복식=15세기 전반 관원 단령·사모 재구성(흉배 1454 이전 없음)",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-05",
+      "qa": "episodes/SH-36/qa/reference-review-v01.md",
+      "known_limits": [
+        "얼굴·관복 색·궤장 형태는 재구성",
+        "3/4 얼굴 확대 사모 상단 일부 잘림, 정면 전신에서 관 전체 확인",
+        "SH-37은 50세 삽입 얼굴을 기준으로 연령 변형"
+      ],
+      "status": "active"
     }
   ]
 }

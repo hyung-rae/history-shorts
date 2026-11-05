@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-36/images/SH-36_5-1b_v02.png
+Starting frame: Late-80s Hwang is at viewer left in three-quarter back view, leaning on a staff at viewer right of his body, near the centre of the image. He faces the open gate beyond at viewer right. The path is clear of furniture and bundles.
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: He takes one small slow supported step toward the gate; robe moves minimally and the staff remains grounded during support.
+Camera: Locked camera.
+End state: He is one short step nearer the gate, still moving away from the camera. No armrest, chair, bundle or new people appear.
+Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-36",
-  "version": "draft-01",
+  "version": "images-v01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -30,9 +30,12 @@
       "subject": "황희 70세 전후(1432~1440) + 50세 전후·80대 후반 변형, SH-37 공유",
       "basis": "인물·나이=기록(1363년생), 얼굴=재구성(후대 이모 초상은 이번에 열람하지 않음), 복식=15세기 전반 관원 단령·사모 재구성(흉배 1454 이전 없음)",
       "description": "Joseon chief state councillor Hwang Hui at about 70 (1432), tall lean frame with a slight forward stoop, long calm narrow-oval face, high forehead and cheekbones, patient thoughtful deep-set eyes under heavy grey brows, long thin grey beard and moustache streaked with white, deep laugh lines. Formal: muted dark madder-red round-collared official robe (danryeong) with narrow sleeves, clearly duller than a king's bright crimson, no rank badge, black gauze samo hat with small rounded side wings, dark belt with small gold-toned plaques. At home: plain undyed light ramie long robe (jikryeong) tied with a thin cord, black horsehair headband (manggeon) over a neat white topknot. Around-50 variant (1410s): same face, black moustache and medium beard with first streaks of grey, fewer wrinkles, upright. Late-80s variant (1449-1451): same face and bone structure, thinner and more stooped, sparse fully white beard, deeper wrinkles, slightly clouded eyes, leaning on a plain wooden walking staff.",
-      "path": null,
+      "path": "library/refs/joseon-15c/LIB-J15-HWANG_v01.png",
       "kind": "image",
-      "status": "pending"
+      "status": "pass",
+      "sha256": "6caa0dc388c2e9803e3a38fd7d4bfdc868549afcea2643bbc1fab55e099f839f",
+      "approval_note": "2026-11-05 사용자 “응 이걸로하자” — HWANG 기준 v01 승인 ① 및 SH-37 공유용 library 승격 진행",
+      "library_id": "LIB-J15-HWANG"
     },
     {
       "id": "SEJONG",
@@ -131,7 +134,10 @@
             "MEMORIAL"
           ],
           "estimated_duration_seconds": 8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_1-1a_v01.png",
+          "image_sha256": "2202c0568e7b664484614452c464d1e66a900639d043a60c8e5ffe9ef450ff53",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         },
         {
           "id": "1-1b",
@@ -144,7 +150,10 @@
             "RUNNER"
           ],
           "estimated_duration_seconds": 10,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_1-1b_v01.png",
+          "image_sha256": "24ed13877ced6089a4d1bc3bf732948754fc957297b85f918c9c459dff66fbfe",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         }
       ]
     },
@@ -170,7 +179,10 @@
             "GORYEO"
           ],
           "estimated_duration_seconds": 10,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_2-1a_v01.png",
+          "image_sha256": "8d640e1f59e3e64108220fbebc42127632ebccc115659d89cbbdf16ac315721b",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         },
         {
           "id": "2-1b",
@@ -181,7 +193,10 @@
             "NAMWON"
           ],
           "estimated_duration_seconds": 7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_2-1b_v01.png",
+          "image_sha256": "d7894c72118ddde2fdb7c7e8fcd31456c12542fba72f520b907d9d49ea19db7f",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         }
       ]
     },
@@ -205,7 +220,10 @@
             "MEMORIAL"
           ],
           "estimated_duration_seconds": 9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_3-1a_v01.png",
+          "image_sha256": "77cc919fe1a0b84a011222ceb407f3e4219513baad7f2e2cc8980970a70d1f47",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         },
         {
           "id": "3-1b",
@@ -217,7 +235,10 @@
             "MEMORIAL"
           ],
           "estimated_duration_seconds": 13,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_3-1b_v01.png",
+          "image_sha256": "1125e385b0ef104828f21481e73ac0c65af06d18e72abcf01d697a1d386f90cd",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         }
       ]
     },
@@ -241,7 +262,10 @@
             "OFFICE"
           ],
           "estimated_duration_seconds": 13,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_4-1a_v01.png",
+          "image_sha256": "8e9e52124bafffeb68abf355a9a7c933f2d66b0eeccdfb3bb2cf9134986b7744",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         },
         {
           "id": "4-1b",
@@ -254,7 +278,10 @@
             "RUNNER"
           ],
           "estimated_duration_seconds": 10,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_4-1b_v01.png",
+          "image_sha256": "bfc3427989c66e25ff02f8e076b21d77f0f5dbd4dd2824b39c3262c01f1f697c",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         }
       ]
     },
@@ -279,19 +306,25 @@
             "GIFT"
           ],
           "estimated_duration_seconds": 7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_5-1a_v01.png",
+          "image_sha256": "e1666a90478fa51f486c3ae4ba6d0a231e1661281de4f866668da0880dd80588",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         },
         {
           "id": "5-1b",
-          "image_prompt": "episodes/SH-36/prompts/SH-36_5-1b_v01_image.txt",
-          "motion_prompt": "episodes/SH-36/prompts/SH-36_5-1b_v01_motion.txt",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_5-1b_v02_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_5-1b_v02_motion.txt",
           "reference_ids": [
             "HWANG",
             "GATE",
             "GIFT"
           ],
           "estimated_duration_seconds": 8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_5-1b_v02.png",
+          "image_sha256": "cf4878641e04b1030256bf0af462246a157d9017875eccb63ba61847d6fa5783",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         }
       ]
     },
@@ -314,7 +347,10 @@
             "RUNNER"
           ],
           "estimated_duration_seconds": 8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_6-1a_v01.png",
+          "image_sha256": "31846dd8f0ce55b5010f7e4b6ecf14e6ebcb4a7cfdcc386c99ff5be748954522",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         },
         {
           "id": "6-1b",
@@ -326,7 +362,10 @@
             "MEMORIAL"
           ],
           "estimated_duration_seconds": 12,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_6-1b_v01.png",
+          "image_sha256": "68686c28dd298971536fe04049b52f5a10db8f2132561317711d933f5f48add2",
+          "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님."
         }
       ]
     }

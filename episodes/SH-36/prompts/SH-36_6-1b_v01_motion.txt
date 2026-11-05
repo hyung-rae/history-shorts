@@ -1,8 +1,9 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Starting frame: Empty study; memorial stack on the desk at viewer left, cushion and armrest at centre, staff against the wall at viewer right.
-Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: Dawn light slowly brightens and moves across the floor onto the stack; faint dust in the light.
-Camera: Very slow push-in toward the memorial stack.
-End state: Room brighter, stack lit, still no people.
+Selected image: episodes/SH-36/images/SH-36_6-1b_v01.png
+Starting frame: Empty study: the tied memorial stack is on the low desk at lower centre-right. Cushion and curved armrest sit on the floor at mid-right; staff leans behind them slightly left of centre. The sunlit lattice doors are at viewer left. No people are present.
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: Dawn light brightens subtly through the left doors; all paper, furniture and the staff remain still.
+Camera: Very slow shallow push-in toward the memorial stack, retaining the armrest and staff.
+End state: Same empty room, slightly brighter stack. No people, silhouette, body, deathbed or apparition appears.
 Approximate length for external editing: about 12 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

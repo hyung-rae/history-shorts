@@ -1,8 +1,9 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Starting frame: Hwang leans on the armrest at viewer right, the runner at the doorway at viewer left.
-Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The runner sets the bundle down; Hwang lowers his document a little and his shoulders drop in a quiet sigh.
-Camera: Slow lateral move from the bundle to Hwang.
-End state: Hwang looking at the bundle, document lowered.
+Selected image: episodes/SH-36/images/SH-36_4-1b_v01.png
+Starting frame: Hwang reclines at viewer left on the low armrest, document raised in his right hand at viewer left of his chest; his left forearm rests beside the upright staff. The runner bows at the right doorway. A tied blue-grey document bundle is already on the floor at lower viewer right.
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: The runner completes a small bow while Hwang lowers the document just a little and glances toward the bundle. Do not set down the bundle again.
+Camera: Very slow push-in toward Hwang and the bundle without crossing the left-right axis.
+End state: Document slightly lower; bundle, staff and armrest stay fixed.
 Approximate length for external editing: about 10 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

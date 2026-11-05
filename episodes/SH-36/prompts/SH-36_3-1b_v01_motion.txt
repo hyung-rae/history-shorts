@@ -1,8 +1,9 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Starting frame: Sejong centred, memorial in his right hand at viewer left, left palm opening at viewer right, stack on the desk in front.
-Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: He finishes the open-palm gesture and tilts his head slightly; a faint flicker of distant lightning brightens the lattice doors once.
-Camera: Slow push-in from the stack toward Sejong.
-End state: Palm open, head tilted, amused look held; stack unchanged.
+Selected image: episodes/SH-36/images/SH-36_3-1b_v01.png
+Starting frame: Sejong is centred behind the tall stack; his right hand holds the open memorial at viewer left and his left palm is already raised at viewer right. Cool daylight enters through the left lattice opening.
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: Sejong tilts his head slightly while holding the open-palm gesture. Once only, a faint natural distant lightning flash briefly brightens the outside of the left opening, then returns to the existing cool daylight.
+Camera: Locked camera to preserve the paper edge and both hands safely inside frame.
+End state: Same amused expression and palm gesture; paper stack unchanged. No luminous lines, lightning bolts indoors, candles, night transition or repeated flashes.
 Approximate length for external editing: about 13 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

@@ -35,7 +35,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 나이가 아흔에 가깝다는 사직서도, 거절.",SH-36_5-1a_v01.png,episodes/SH-36/prompts/SH-36_5-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_5-1a_v01_motion.txt,7
 5-1,5-1b,"그해 가을, 마침내 허락이 떨어집니다.
 일흔의 그 사직서로부터, 17년이 지난 뒤였습니다.
-영의정 자리에만, 18년이었습니다.",SH-36_5-1b_v01.png,episodes/SH-36/prompts/SH-36_5-1b_v01_image.txt,episodes/SH-36/prompts/SH-36_5-1b_v01_motion.txt,8
+영의정 자리에만, 18년이었습니다.",SH-36_5-1b_v02.png,episodes/SH-36/prompts/SH-36_5-1b_v02_image.txt,episodes/SH-36/prompts/SH-36_5-1b_v02_motion.txt,8
 6-1,6-1a,"그럼 이제는 쉬었을까요?
 세종이 세상을 떠난 뒤에도,
 다음 왕 문종은 나랏일이 생기면 황희의 집으로 사람을 보냈습니다.",SH-36_6-1a_v01.png,episodes/SH-36/prompts/SH-36_6-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_6-1a_v01_motion.txt,8

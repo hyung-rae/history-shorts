@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Hwang Hui's sarangbang study at dawn, 1452 CE (15th century), early spring. Korea.
+No people in this frame; all described elements are text-directed period reconstructions.
+Reference notes: HOME: Hwang Hui's modest Hanyang house: a tiled-roof sarangbang study with paper lattice doors opening onto a small swept courtyard and a narrow wooden veranda (maru), low writing desk, inkstone, a few thread-bound book bundles, plain folding screen; frugal, no luxury. GIFT: Royal gift for an elderly minister: a plain polished wooden walking staff with a subtly carved top, and a low wooden armrest (anseok) - a curved backrest-armrest for sitting on the floor, dark lacquered wood with a faded silk cushion. MEMORIAL: Resignation memorials: long sheets of thick mulberry paper folded accordion-style in plain paper wrappers, some tied with thin cord; returned ones form a neat stack; all writing only abstract unreadable brush strokes.
+Create ONE still starting frame: An empty room with no people: an empty floor cushion with the lacquered armrest beside it, the wooden walking staff leaning against the wall, and on the low desk the tall neat stack of returned resignation memorials tied with cord.
+Composition: Foreground: the memorial stack on the desk. Midground: empty cushion and armrest. Background: the staff against the wall and paper lattice doors.
+Lighting and palette: Pale gold dawn light through lattice doors; quiet, warm and wistful.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; no rank badges (heungbae) on any robe.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Prop continuity lock: use a straight warm-brown walking staff with a small rounded knob and subtle carved ring below the knob; use a low dark-lacquer floor armrest with curved back rail, two short side supports and a faded beige silk pad. Same modest shapes throughout this episode. No modern furniture.

@@ -1,34 +1,55 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "1f2d76b0a7ab5ed15607516a97fd4233f16a9eaaecc94ce27fcf83915cc8b6c1",
+    "fingerprint": "54aa7a6afc3c025b96c11a2f02da862135e2609fa589e69a80cb2f5f71b1b998",
     "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
     "reviewed_at": "2026-11-05",
     "evidence": [
       "episodes/SH-36/qa/history-review-v1.2.md",
       "출처 36개 재열람, 대본 연결 claim 25개 원문 대조 pass(주의 8: C10·C18·C20·C25·C27·C33·C35·C36), 수정필요 0",
-      "C35 text 오기(안건)는 검수 뒤 주 조율자가 claims.json text만 정정. 대본 문장은 안건을 말하지 않아 판정 영향 없음"
+      "C35 text 오기(안건)는 검수 뒤 주 조율자가 claims.json text만 정정. 대본 문장은 안건을 말하지 않아 판정 영향 없음",
+      "지문 갱신 2026-11-05 Claude Code(4단계 인계): 검수 뒤 바뀐 입력은 manifest·storyboard·project-settings·프롬프트·이미지·HANDOFF.md뿐이고 script.md·claims.json은 b9facc6 이후 불변(git diff 확인). 이전 지문 1f2d76b0a7ab → daed42cc9126. 사료 판단은 다시 하지 않았다.",
+      "지문 갱신 2026-11-05 Claude Code: manifest version draft-01 → images-v01(패키지 이름 SH-35와 통일)만 바뀜. daed42cc9126 → 54aa7a6afc3c. 판단 변경 없음."
     ]
   },
   "image": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "54aa7a6afc3c025b96c11a2f02da862135e2609fa589e69a80cb2f5f71b1b998",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-05T18:13:34+09:00",
+    "evidence": [
+      "episodes/SH-36/qa/image-review-v01.md",
+      "episodes/SH-36/images/SH-36_scene-overview_v01.jpg",
+      "episodes/SH-36/images/SH-36_thumbnail_v01_asset.json",
+      "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님.",
+      "지문 갱신 2026-11-05 Claude Code(4단계 인계): 승인 ② 뒤 바뀐 것은 HANDOFF.md 인계본 작성뿐(이미지·프롬프트·manifest 불변). 이전 지문 3e6c0261a753 → daed42cc9126. 판단은 다시 하지 않았다.",
+      "지문 갱신 2026-11-05 Claude Code: manifest version draft-01 → images-v01(패키지 이름 SH-35와 통일)만 바뀜. daed42cc9126 → 54aa7a6afc3c. 판단 변경 없음."
+    ]
   },
   "consistency": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "54aa7a6afc3c025b96c11a2f02da862135e2609fa589e69a80cb2f5f71b1b998",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-05T18:13:34+09:00",
+    "evidence": [
+      "episodes/SH-36/qa/image-review-v01.md",
+      "episodes/SH-36/images/SH-36_scene-overview_v01.jpg",
+      "episodes/SH-36/images/SH-36_thumbnail_v01_asset.json",
+      "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님.",
+      "지문 갱신 2026-11-05 Claude Code(4단계 인계): 승인 ② 뒤 바뀐 것은 HANDOFF.md 인계본 작성뿐(이미지·프롬프트·manifest 불변). 이전 지문 3e6c0261a753 → daed42cc9126. 판단은 다시 하지 않았다.",
+      "지문 갱신 2026-11-05 Claude Code: manifest version draft-01 → images-v01(패키지 이름 SH-35와 통일)만 바뀜. daed42cc9126 → 54aa7a6afc3c. 판단 변경 없음."
+    ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "54aa7a6afc3c025b96c11a2f02da862135e2609fa589e69a80cb2f5f71b1b998",
+    "reviewer": "Claude Code(4단계 작업자)",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "담당자 점검: 장면 모아 보기 v01과 썸네일 1080x1920을 직접 열어 12장 순서·소품 연속(지팡이·안석·사직서 더미)·썸네일 철자(황희 / 일흔에 낸 사직서 / 왜 안 받아줘?) 확인",
+      "publish/youtube-upload_v01.md 작성·사실 표현 점검(C10 소환 주체 주의 포함), HANDOFF.md 미확인 범위(재구성 고증·연령 표현·C36 하한값·제3자 이미지 검수 없음) 확인",
+      "패키지 대상: manifest 선택본 12장(5-1b v02)과 짝 motion 12개, 생성 뒤 deliveries 폴더 목록 대조",
+      "지문 갱신 2026-11-05 Claude Code: manifest version draft-01 → images-v01(패키지 이름 SH-35와 통일)만 바뀜. daed42cc9126 → 54aa7a6afc3c. 판단 변경 없음."
+    ]
   }
 }

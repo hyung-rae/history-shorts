@@ -2,7 +2,7 @@
   "guide_version": "channel-v1.1",
   "project_id": "SH-36",
   "title": "황희 — 사직서를 내도 내도 안 받아준 세종",
-  "reference_status": "pending (HWANG 생성·승인 ① 대기, SEJONG=library LIB-J15-SEJONG v01 재사용)",
+  "reference_status": "HWANG v01 사용자 승인 ① 완료(2026-11-05), LIB-J15-HWANG 승격; SEJONG LIB-J15-SEJONG v01 재사용",
   "era": "고려 우왕~공양왕(1376~1390), 조선 태종 18년(1418)~문종 2년(1452), 중심은 세종 14~31년(1432~1449)",
   "places": [
     "세종대 편전(1432~1449)",
@@ -14,11 +14,11 @@
   ],
   "notion_page_id": "40faeb6ca5a981a7ae9afd56da9fbb14",
   "script_version": "v1.2 확정(script.md)",
-  "image_set_version": "v01 프롬프트 초안(장면 12장, 미생성 · 17장안은 history/prompts-v01-17shots)",
+  "image_set_version": "장면 v01 11장 + 5-1b v02 1장 / 썸네일 v01, 2026-11-05 사용자 승인 ② 확정",
   "palette_arc": [
     "따뜻한 늦봄 낮, 가벼운 웃음(1432)",
     "차가운 회녹·회청의 과거(고려 1389, 남원 1421)",
-    "옅은 겨울 햇빛 → 촛불과 겨울밤 푸른빛(1432~1438)",
+    "옅은 겨울 햇빛 → 폭풍 전 차가운 낮빛(1432~1438, 실제 이미지 기준)",
     "밝은 초여름 실내, 생활 코미디(1439~1440)",
     "건조한 여름 황토빛 → 늦가을 금빛(1449)",
     "여름 오후 → 새벽 금빛, 사람 없는 방(1451~1452)"

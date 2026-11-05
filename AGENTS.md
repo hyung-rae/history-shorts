@@ -4,10 +4,23 @@
 
 ## 위치
 
-- 운영 색인·상태·명령: docs/제작_운영가이드.md. 단계 세부: docs/production/stage1~5·common_*. 공통 시각값: standards/current.json이 지정한 버전.
-- 편별 작업: episodes/<ID>/ (텍스트는 Git 추적, 생성 이미지는 Git 제외·로컬 전용. 삭제 금지, 이미지 강제 추가 금지). manifest는 preproduction v2 계약.
-- 재사용 자산: library/refs(승인 기준 이미지, 이미지까지 Git 추적), library/eras(시대별 고증). 새 편은 여기서 먼저 찾는다.
-- 스킬 원본 .agents/skills(.claude/skills는 링크), 훅은 scripts/history_hook.py를 .codex/hooks.json·.claude/settings.json이 호출. 한쪽만 고치지 않는다.
+| 폴더 | 역할 | Git |
+|---|---|---|
+| README.md | 채널 소개(공개 가능 범위만, Notion·내부 링크 없음) | 추적 |
+| docs/ | 제작_운영가이드.md(색인·상태·명령), production/(단계 stage1~5·공통 common_*), 협업과_Git.md, notion-home.md(Notion 홈 본문), archive/(지난 이관 영수증·운영 검토) | 추적 |
+| episodes/<ID>/ | 편별 작업. manifest(preproduction v2 계약)가 가리키는 현행 파일은 편 폴더 바로 아래, 옛 버전은 history/ | 텍스트만 추적, 생성 이미지는 로컬 전용 |
+| library/ | refs(승인 기준 이미지, 이미지까지 추적)·eras(시대별 고증). 새 편은 여기서 먼저 찾는다 | 추적 |
+| standards/ | 채널 시각 기준. current.json이 지정한 버전이 현행 | 추적 |
+| branding/channel/ | 채널 프로필·배너·워터마크·채널 소개. upload/ 업로드본, source/ 원본. 편 제작 자산이 아니다 | 추적 |
+| research/topics/ | 제작 전 주제 후보 | 추적 |
+| scripts/ · tests/ | 검사(quality_gate)·편 생성·인계 패키지·최종본 회수·Notion 가드·훅, 그 테스트 | 추적 |
+| .agents/skills/ | 스킬 원본(.claude/skills는 링크) | 추적 |
+| .claude/ · .codex/ · .mcp.json | 환경별 훅·권한·Notion 연결 설정 | 추적 |
+| deliveries/ | build_handoff.py 출력 인계 패키지 폴더(zip은 사용자가 직접). 외부 제작이 끝난 편만, 사용자가 지우라고 할 때 지우고 기록한다(stage5_게시) | 제외 |
+| .omc/ | OMC 실행 상태. 저장소 루트에만 둔다 | 제외 |
+
+- 편 폴더: 삭제 금지, 이미지 강제 추가 금지. 옛 버전을 history/로 옮길 때 manifest가 가리키는 파일은 옮기지 않는다.
+- 훅은 scripts/history_hook.py를 .codex/hooks.json·.claude/settings.json이 호출한다. 한쪽만 고치지 않는다.
 
 ## 역할
 
@@ -31,6 +44,7 @@
 
 ## 검수·인계
 
+- 검수 지문(quality_gate fingerprint)에는 manifest, manifest files가 가리키는 대본·claims·설정·채널 기준(standards)·장면표·HANDOFF.md, 기준 이미지, 컷 프롬프트·이미지가 들어간다. 검수 뒤 이 파일을 한 글자라도 고치면 그 편의 handoff 검사가 깨지고, standards는 그 버전을 쓰는 모든 편이 깨진다. 그러므로 경로 정리 같은 사소한 수정도 피하고 필요하면 재검수한다.
 - 검수는 실제 자료를 보고 기록한다. 자동 크기·지문 검사만으로 얼굴·고증·일관성이 통과했다고 하지 않는다.
 - 사용자는 어떤 검수든 권한으로 생략(waived)할 수 있다. 결정자·근거를 기록하고 인계 안내에 미확인 범위로 남긴다. 에이전트가 임의로 생략하지 않는다.
 - 비용이 큰 단계(전수 열람·재조사·재생성 반복)는 가벼운 방식을 먼저 쓴다. 독립 조사·검수 분리는 필요할 때만 하고, 최종 manifest·Notion 쓰기는 주 조율자 한 명이 취합한다.
@@ -40,6 +54,6 @@
 ## Notion·협업
 
 - 이 프로젝트 전용 연결만 쓴다(연결은 환경별 설정): Claude Code는 .mcp.json의 history-notion(전역 claude.ai Notion 차단), Codex는 현재 연결된 Notion 앱, 그 밖의 에이전트는 이 워크스페이스에 연결된 Notion MCP.
-- Notion은 상태판이다. 제작상태가 운영 원본이고 이정표에서만 갱신한다. DB 속성은 운영에 쓰는 15개만 둔다(목록 docs/production/common_양식.md). 2026-11-05에 지운 예전 속성 값은 analysis/archive/notion-legacy-properties-2026-11-05.json.
+- Notion은 상태판이다. 제작상태가 운영 원본이고 이정표에서만 갱신한다. DB 속성은 운영에 쓰는 15개만 둔다(목록 docs/production/common_양식.md). 2026-11-05에 지운 예전 속성 값은 Git c825875의 analysis/archive/notion-legacy-properties-2026-11-05.json(폴더는 삭제됨).
 - 커밋은 사용자가 변경을 확인하고 진행을 말한 뒤에만 한다. 작업이 끝나면 변경 파일·요지를 보고하고 커밋하지 않은 채 멈춘다. 커밋은 브랜치 없이 main에 하고, 푸시는 요청할 때만 한다.
 - 환경 간 인계는 docs/협업과_Git.md와 편의 WORK_STATE.md에 기록한다. 동일 파일 병행 수정은 별도 worktree에서 한다.

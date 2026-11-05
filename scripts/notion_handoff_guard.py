@@ -21,6 +21,6 @@ def check_handoff(event,root=ROOT):
         if normalized(m.get('notion_page_id',''))!=normalized(payload.get('page_id','')):continue
         r=validate(path,'handoff',root)
         if r['errors']:return '이미지 인계 검사 미통과: '+'; '.join(r['errors'][:3])
-        package=root/'deliveries'/(m['episode_id']+'_'+m['version']+'_'+fingerprint(path,root)[:12]+'.zip')
-        if not package.is_file():return '인계 패키지 없음: scripts/build_handoff.py로 '+package.name+' 생성 필요'
+        package=root/'deliveries'/(m['episode_id']+'_'+m['version']+'_'+fingerprint(path,root)[:12])
+        if not (package/'README.md').is_file():return '인계 패키지 없음: scripts/build_handoff.py로 '+package.name+' 생성 필요'
     return None

@@ -12,7 +12,7 @@
 
 ## 로컬 편 폴더
 
-script(확정 대본) · claims.json · project-settings.json · storyboard.csv(장면표 원본) · prompts/ · images/ · qa/ · publish/(업로드 정보) · HANDOFF.md · WORK_STATE.md. 장면표 열은 아래와 같다.
+script.md(현행 대본, manifest files.script) · history/(옛 대본·장면표·manifest 버전) · claims.json · project-settings.json · storyboard.csv(장면표 원본) · prompts/ · images/ · qa/ · publish/(업로드 정보) · HANDOFF.md · WORK_STATE.md. 장면표 열은 아래와 같다.
 
 | 컷/숏 ID | 내레이션 | 이미지 의도 | 시대·장소 | 참조 ID | 이미지 파일 | 이미지 프롬프트 | 영상화 프롬프트 | 예상 길이 | 검수 |
 |---|---|---|---|---|---|---|---|---|---|

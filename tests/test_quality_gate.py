@@ -6,7 +6,6 @@ import sys
 import tempfile
 import unittest
 import zlib
-import zipfile
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from quality_gate import validate,fingerprint,digest
@@ -171,7 +170,7 @@ class PreproductionTests(unittest.TestCase):
         self.assertIsNone(check_handoff(e,self.root))
 
     def test_handoff_guard_needs_local_package_not_url(self):
-        self.complete_fixture();e=self.event();e['tool_input']['properties']['인계패키지']='deliveries/E1.zip'
+        self.complete_fixture();e=self.event();e['tool_input']['properties']['인계패키지']='deliveries/E1'
         build(self.path,self.root);self.assertIsNone(check_handoff(e,self.root))
         self.m['cuts'][0]['shots'][0]['estimated_duration_seconds']=6;self.save()  # 패키지 이후 자료 변경
         self.assertIsNotNone(check_handoff(e,self.root))
@@ -190,9 +189,9 @@ class PreproductionTests(unittest.TestCase):
         self.complete_fixture()
         (self.ep/'images/E1_thumbnail_v01_1080x1920.jpg').write_bytes(b'old');(self.ep/'images/E1_thumbnail_v02_1080x1920.jpg').write_bytes(b'new')
         p=build(self.path,self.root)
-        with zipfile.ZipFile(str(p)+'.zip') as z:
-            names=sorted(n.split('/',1)[1] for n in z.namelist())
-        # 패키지는 README와 숏별 이미지+모션 쌍뿐이다.
+        names=sorted(str(f.relative_to(p)) for f in p.rglob('*') if f.is_file())
+        # 패키지는 README와 숏별 이미지+모션 쌍뿐이고 zip은 만들지 않는다.
+        self.assertFalse(Path(str(p)+'.zip').exists())
         self.assertEqual(names,['README.md','shots/01_1a/E1_1a_v01.png','shots/01_1a/E1_1a_v01_motion.txt'])
         readme=(p/'README.md').read_text();self.assertIn('| 01_1a | 1 | 5 | 검증 문장 |',readme)
         self.assertIn('episodes/E1/images/E1_thumbnail_v02_1080x1920.jpg',readme);self.assertIn('episodes/E1/publish/youtube-upload_v01.md',readme)

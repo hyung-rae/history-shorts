@@ -3,7 +3,6 @@ import argparse
 import json
 import re
 import shutil
-import zipfile
 from pathlib import Path
 from quality_gate import ROOT,fingerprint,inside,load,validate
 
@@ -33,11 +32,10 @@ def build(manifest,root=ROOT):
         raise ValueError('인계 검사 미통과: '+'; '.join(report['errors'][:4]))
     m=load(manifest);fp=fingerprint(manifest,root)
     target=root/'deliveries'/(m['episode_id']+'_'+m['version']+'_'+fp[:12])
-    zip_path=Path(str(target)+'.zip')
-    if target.exists() or zip_path.exists():
+    # zip은 사용자가 필요할 때 직접 만든다(저장소 용량). 여기서는 폴더만 만든다.
+    if target.exists():
         raise ValueError('동일 버전 패키지가 이미 존재합니다. 파일을 덮어쓰지 않습니다.')
     target.mkdir(parents=True)
-    zip_created=False
     try:
         # 영상 툴에 필요한 이미지+모션 쌍만 넣는다. 검수·추적 기록의 원본은 episodes/<ID>/에 있다.
         shots=[]
@@ -53,15 +51,8 @@ def build(manifest,root=ROOT):
         upload=latest(episode.glob('publish/youtube-upload_v*.md'))
         thumb=latest(episode.glob('images/'+m['episode_id']+'_thumbnail_v*_1080x1920.jpg'))
         (target/'README.md').write_text(readme(m,shots,rel(upload),rel(thumb)))
-        z=zipfile.ZipFile(zip_path,'x',zipfile.ZIP_DEFLATED)
-        zip_created=True
-        with z:
-            for p in sorted(target.rglob('*')):
-                if p.is_file():z.write(p,str(p.relative_to(target.parent)))
     except Exception:
         shutil.rmtree(target)
-        if zip_created:
-            zip_path.unlink(missing_ok=True)
         raise
     return target
 

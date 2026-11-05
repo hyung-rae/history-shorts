@@ -33,7 +33,7 @@
   "approved_reference": {
     "name": "의자왕-늦게_쓴_왕관 최종본",
     "sha256": "83662bdeee74311acd6a197defb1bfbb8cae8ef49b264d9848f1a988b31fb396",
-    "evidence": "analysis/final-uija/최종본_분석.md",
+    "evidence": "git c825875:analysis/final-uija/최종본_분석.md (deleted from working tree)",
     "scope": "overall visual and narrative feel; not historical certification of each asset"
   },
   "subtitle_planning_band": {

@@ -4,7 +4,7 @@
   "version": "v01",
   "scope": "upload-packaging-only",
   "title": "의자왕 하면 삼천 궁녀? 그게 전부일까요",
-  "reference": "analysis/final-uija/frames/sample-055.jpg",
+  "reference": "git c825875:analysis/final-uija/frames/sample-055.jpg (deleted from working tree)",
   "reference_time_seconds": 90,
   "source": "episodes/SH-2/images/SH-2_thumbnail_v01_source.png",
   "source_dimensions": [

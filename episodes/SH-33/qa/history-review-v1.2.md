@@ -1,7 +1,7 @@
 # SH-33 독립 사료 검수 · 대본 v1.2
 
 - 검수일: 2026-11-04 · 검수자: 독립 사료 검수 에이전트(최초 조사자와 분리) · 취합: Claude Code
-- 대상: script-v1-draft.md v1.2(사용자 확정), claims.json C01~C28
+- 대상: script-v1-draft.md v1.2(현 script.md)(사용자 확정), claims.json C01~C28
 - 방법: 실록 25개 기사와 한국민족문화대백과 2개 항목의 국역·원문 직접 대조. S24 논문은 미열람(연결 claim 없음)
 - 결과: 차단 0. claim 28건 pass. 출처 표기 수정 2건 반영(S06 대표 URL → kda_11107021_005, C26에 S13 추가)
 

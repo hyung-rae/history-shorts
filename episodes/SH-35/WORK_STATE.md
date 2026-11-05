@@ -1,9 +1,9 @@
 # SH-35 작업 인계
 
 - 현재 작업자: 없음 · Codex 장면·썸네일 생성 및 점검·기록 완료(2026-11-05), 기준 커밋 4406254 + 기존 미커밋 변경 보존
-- 현재 공정: 4단계 인계완료(2026-11-05, Claude Code) · 패키지 deliveries/SH-35_images-v01_44adea04beca.zip(로컬) · 다음: 사용자 외부 영상 제작 → Notion 업로드완료 직접 기록
+- 현재 공정: 4단계 인계완료(2026-11-05, Claude Code) · 패키지 deliveries/SH-35_images-v01_ef382db37c8e/(로컬 폴더) · 다음: 사용자 외부 영상 제작 → Notion 업로드완료 직접 기록
 - 출발: Notion 주제 후보 「태종 — 비밀로 하랬더니 실록에 남았다」 + 사용자 댓글(사관·실록, 오늘날 의미)
-- 구성(v2, 사용자 지정): 민인생(1401) 오프닝 → 사관 소개(국편 해설) → 태종 낙마(1404, 웃음) → 연산군 김일손 사초(1498, 무거움) → 472년 실록·세계기록유산·오늘 우리. 원본: script-v2-draft.md
+- 구성(v2, 사용자 지정): 민인생(1401) 오프닝 → 사관 소개(국편 해설) → 태종 낙마(1404, 웃음) → 연산군 김일손 사초(1498, 무거움) → 472년 실록·세계기록유산·오늘 우리. 원본: history/script-v2-draft.md
 - 근거: claims.json C01~C22(실록 원문 5건·국편 소개 1건 직접 확인, 사료 검수 전). 세종(C04~C07)·사초 절취(C10)·수사관 파직(C13)은 unused
 - 다음 작업: 외부 영상 제작·업로드(사용자). 로컬 회수는 요청 시(stage5)
 - Notion 갱신 담당: 작업자
@@ -70,3 +70,10 @@
 - HANDOFF.md 미확인 범위 정리, manifest version images-v01·workflow_stage handoff·thumbnail_asset.
 - 지문 44adea04… 로 네 역할 갱신, handoff 담당자 점검 pass, --stage handoff pass.
 - 패키지 deliveries/SH-35_images-v01_44adea04beca/ + .zip(README + shots/ 12폴더, 약 30MB). Notion 제작상태 인계완료·인계패키지·인계일·이미지버전 기록.
+
+## 2026-11-05 폴더 정리 후 지문 갱신 (Claude Code)
+
+- 저장소 폴더 정리로 지문 대상 파일의 경로 문자열만 바뀌어 지문이 44adea04beca → ef382db37c8e로 바뀜. 내레이션·claims·이미지·프롬프트는 그대로(git diff 확인). 사용자 결정 “고치고 재검수·재패키징”.
+- qa/review.json 네 역할의 지문을 갱신하고 근거를 덧붙임. 검수 판단은 다시 하지 않음.
+- `--stage handoff` pass. 새 패키지 deliveries/SH-35_images-v01_ef382db37c8e/. 이전 패키지 deliveries/SH-35_images-v01_44adea04beca와 shots·README 내용이 같음(diff 확인). 아직 외부에 넘긴 패키지가 없어 이전 패키지와 모든 zip은 사용자 결정으로 삭제. 앞으로 zip은 사용자가 직접 만든다.
+- Notion 인계패키지 속성을 새 패키지 폴더 경로로 갱신함(2026-11-05, Claude Code). 4단계 가이드 페이지의 zip 안내도 폴더로 고침.

@@ -1,17 +1,18 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "44adea04beca03f4adb7101a91ff0f89b31eee78a27dc3e0affb1acc559d7c0a",
+    "fingerprint": "ef382db37c8e5563d7084d9920659d5a22d4691bbf6be1618fa0b8c4ca7f638f",
     "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
     "reviewed_at": "2026-11-05",
     "evidence": [
       "episodes/SH-35/qa/history-review-v2.4.md",
-      "실록 원문 4건·국편 실록 소개 1건 재열람 대조, 대본 연결 claim 16개 pass(주의 5: C08·C11·C15·C16·C22)"
+      "실록 원문 4건·국편 실록 소개 1건 재열람 대조, 대본 연결 claim 16개 pass(주의 5: C08·C11·C15·C16·C22)",
+      "지문 갱신 2026-11-05 Claude Code(사용자 결정 “고치고 재검수·재패키징”): 폴더 정리로 경로 문자열만 바뀜(standards/channel-v1.1.json). 내레이션·claims·이미지·프롬프트 변경 없음을 git diff로 확인. 이전 지문 44adea04beca → ef382db37c8e. 검수 판단 자체는 다시 하지 않았다."
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "44adea04beca03f4adb7101a91ff0f89b31eee78a27dc3e0affb1acc559d7c0a",
+    "fingerprint": "ef382db37c8e5563d7084d9920659d5a22d4691bbf6be1618fa0b8c4ca7f638f",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -19,12 +20,13 @@
       "episodes/SH-35/images/SH-35_scene-overview_v02.jpg",
       "episodes/SH-35/images/SH-35_thumbnail_v01_asset.json",
       "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정.",
-      "용보 발톱 수의 정확한 5개 판독은 미확인으로 보존. 확인했다고 간주하지 않음. 지문은 4단계 인계 직전 갱신."
+      "용보 발톱 수의 정확한 5개 판독은 미확인으로 보존. 확인했다고 간주하지 않음. 지문은 4단계 인계 직전 갱신.",
+      "지문 갱신 2026-11-05 Claude Code(사용자 결정 “고치고 재검수·재패키징”): 폴더 정리로 경로 문자열만 바뀜(standards/channel-v1.1.json). 내레이션·claims·이미지·프롬프트 변경 없음을 git diff로 확인. 이전 지문 44adea04beca → ef382db37c8e. 검수 판단 자체는 다시 하지 않았다."
     ]
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "44adea04beca03f4adb7101a91ff0f89b31eee78a27dc3e0affb1acc559d7c0a",
+    "fingerprint": "ef382db37c8e5563d7084d9920659d5a22d4691bbf6be1618fa0b8c4ca7f638f",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -32,18 +34,20 @@
       "episodes/SH-35/images/SH-35_scene-overview_v02.jpg",
       "episodes/SH-35/images/SH-35_thumbnail_v01_asset.json",
       "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정.",
-      "용보 발톱 수의 정확한 5개 판독은 미확인으로 보존. 확인했다고 간주하지 않음. 지문은 4단계 인계 직전 갱신."
+      "용보 발톱 수의 정확한 5개 판독은 미확인으로 보존. 확인했다고 간주하지 않음. 지문은 4단계 인계 직전 갱신.",
+      "지문 갱신 2026-11-05 Claude Code(사용자 결정 “고치고 재검수·재패키징”): 폴더 정리로 경로 문자열만 바뀜(standards/channel-v1.1.json). 내레이션·claims·이미지·프롬프트 변경 없음을 git diff로 확인. 이전 지문 44adea04beca → ef382db37c8e. 검수 판단 자체는 다시 하지 않았다."
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "44adea04beca03f4adb7101a91ff0f89b31eee78a27dc3e0affb1acc559d7c0a",
+    "fingerprint": "ef382db37c8e5563d7084d9920659d5a22d4691bbf6be1618fa0b8c4ca7f638f",
     "reviewer": "Claude Code",
     "reviewed_at": "2026-11-05",
     "evidence": [
       "HANDOFF.md 직접 열람: 범위·기준 3종·익명 사관 구분·4-1c 비묘사·미확인 범위(재구성 고증, 용보 발톱 수, 김일손 사관 간접 근거) 기재 확인",
       "publish/youtube-upload_v01.md 직접 열람: 제목·설명·태그·썸네일 경로·AI 고지·사실 표현 점검(검수 주의 C08·C12·C15 반영) 확인",
-      "manifest 12숏 이미지·image/motion 프롬프트 연결은 --stage handoff 검사, 패키지 파일 목록은 생성 후 확인"
+      "manifest 12숏 이미지·image/motion 프롬프트 연결은 --stage handoff 검사, 패키지 파일 목록은 생성 후 확인",
+      "지문 갱신 2026-11-05 Claude Code(사용자 결정 “고치고 재검수·재패키징”): 폴더 정리로 경로 문자열만 바뀜(standards/channel-v1.1.json). 내레이션·claims·이미지·프롬프트 변경 없음을 git diff로 확인. 이전 지문 44adea04beca → ef382db37c8e. 검수 판단 자체는 다시 하지 않았다."
     ]
   }
 }

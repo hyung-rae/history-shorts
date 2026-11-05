@@ -80,3 +80,10 @@
 - `--stage handoff` pass. 패키지 deliveries/SH-32_images-v01_58e7f5f2773e/ 및 .zip(16숏 이미지+모션, README 확인).
 - Notion: 제작상태=인계완료, 인계패키지·인계일·이미지버전·다음작업 갱신, 차단사유 비움. 커밋 안 함.
 - 다음: 사용자 외부 영상 제작·업로드 → 최종본 회수(docs/production/stage5_게시.md).
+
+## 2026-11-05 폴더 정리 후 지문 갱신 (Claude Code)
+
+- 저장소 폴더 정리로 지문 대상 파일의 경로 문자열만 바뀌어 지문이 58e7f5f2773e → cc27d1f9d633로 바뀜. 내레이션·claims·이미지·프롬프트는 그대로(git diff 확인). 사용자 결정 “고치고 재검수·재패키징”.
+- qa/review.json 네 역할의 지문을 갱신하고 근거를 덧붙임. 검수 판단은 다시 하지 않음.
+- `--stage handoff` pass. 새 패키지 deliveries/SH-32_images-v01_cc27d1f9d633/. 이전 패키지 deliveries/SH-32_images-v01_58e7f5f2773e와 shots·README 내용이 같음(diff 확인). 아직 외부에 넘긴 패키지가 없어 이전 패키지와 모든 zip은 사용자 결정으로 삭제. 앞으로 zip은 사용자가 직접 만든다.
+- Notion 인계패키지 속성을 새 패키지 폴더 경로로 갱신함(2026-11-05, Claude Code). 4단계 가이드 페이지의 zip 안내도 폴더로 고침.

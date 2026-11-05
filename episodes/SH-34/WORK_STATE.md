@@ -1,7 +1,7 @@
 # SH-34 작업 상태 · 의자왕 이미지 재제작
 
 - 현재 작업자: 없음 · 인계완료(2026-11-05, Claude Code) · 다음: 사용자 외부 영상 제작 → 최종 내레이션 회수(stage5)
-- 현재 공정: images-v01 인계 · 장면 17장·기준 4종·썸네일 v02 사용자 최종 승인, 패키지 deliveries/SH-34_images-v01_31abb3fa27c3.zip(로컬)
+- 현재 공정: images-v01 인계 · 장면 17장·기준 4종·썸네일 v02 사용자 최종 승인, 패키지 deliveries/SH-34_images-v01_44cf24d71310/(로컬 폴더)
 - 원본 편: SH-2(업로드완료, 종료 기록 보존·수정 금지). 이 편은 이미지와 썸네일만 다시 만든다(사용자 결정 2026-11-05).
 - 대본: script-final.txt = 업로드 최종본(자막 OCR 표본을 v5와 대조해 오탈자만 정리). 문구는 고치지 않는다. 22행은 사용자 확인으로 “효심으로 이름을 알렸고”(2026-11-05).
 - 시각 고증: library/eras/baekje-7c.md(2026-11-05 첫 정리). 원문 직접 열람은 일부뿐이라 [2차]·[재구성] 비중이 크다.
@@ -64,3 +64,10 @@
 - 업로드 정보 publish/youtube-upload_v01.md(SH-2 문안 재사용, 썸네일 경로만 변경).
 - 지문 31abb3fa… 로 네 역할 갱신, handoff 담당자 점검 pass, --stage handoff pass.
 - 패키지 deliveries/SH-34_images-v01_31abb3fa27c3/ + .zip(README + shots/ 17폴더만. 같은 날 패키지 축소 규칙으로 재생성, 지문 동일). Notion 제작상태 인계완료·인계패키지·인계일 기록.
+
+## 2026-11-05 폴더 정리 후 지문 갱신 (Claude Code)
+
+- 저장소 폴더 정리로 지문 대상 파일의 경로 문자열만 바뀌어 지문이 31abb3fa27c3 → 44cf24d71310로 바뀜. 내레이션·claims·이미지·프롬프트는 그대로(git diff 확인). 사용자 결정 “고치고 재검수·재패키징”.
+- qa/review.json 네 역할의 지문을 갱신하고 근거를 덧붙임. 검수 판단은 다시 하지 않음.
+- `--stage handoff` pass. 새 패키지 deliveries/SH-34_images-v01_44cf24d71310/. 이전 패키지 deliveries/SH-34_images-v01_31abb3fa27c3와 shots·README 내용이 같음(diff 확인). 아직 외부에 넘긴 패키지가 없어 이전 패키지와 모든 zip은 사용자 결정으로 삭제. 앞으로 zip은 사용자가 직접 만든다.
+- Notion 인계패키지 속성을 새 패키지 폴더 경로로 갱신함(2026-11-05, Claude Code). 4단계 가이드 페이지의 zip 안내도 폴더로 고침.

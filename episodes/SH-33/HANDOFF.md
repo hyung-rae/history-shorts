@@ -38,7 +38,7 @@
 
 추가 선택본: images/SH-33_5-2b_v01.png(1080×1920). 원본: images/sources/SH-33_5-2b_v01_native.png(941×1672). built-in image_gen 1회, 기존 SONG·YEONGEUNG 및 5-2a 참조. 새 기준 이미지 없음. 프롬프트 전문: prompts/SH-33_5-2b_v01_image.txt 및 _motion.txt. 생성 로그에는 경로·해시 기록.
 
-manifest.draft-03.json·storyboard.v1.3-13shots.csv·기존 모션 원문을 보존했다. 5-1a·5-1b 제외 유지, 원본 삭제 없음. 전체 보기 images/SH-33_scene-overview_v03.jpg는 현행 14장이고 이전 v01·v02도 보존했다. 위 13장·미승인·미생성 제안은 추가 제작 전 이력이다.
+history/manifest.draft-03.json·history/storyboard.v1.3-13shots.csv·기존 모션 원문을 보존했다. 5-1a·5-1b 제외 유지, 원본 삭제 없음. 전체 보기 images/SH-33_scene-overview_v03.jpg는 현행 14장이고 이전 v01·v02도 보존했다. 위 13장·미승인·미생성 제안은 추가 제작 전 이력이다.
 
 추가 장면과 전체 보기를 직접 열었다. 근거: qa/image-review-5-2b-v01.json. 생성자 자체 검토이며 image/history/handoff 전체 검수는 pending이다. 기존 15장 일관성 검수 생략을 새 5-2b에 자동 확대하지 않았다. 썸네일은 별도 문구 확인·제작 대기이며 이번 단일 장면 추가 승인 범위에 포함하지 않았다. 정식 인계완료가 아니다. 초안 구조 검사: qa/draft-validation-v1.3-14shots.json.
 

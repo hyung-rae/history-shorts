@@ -1,8 +1,8 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (SILLOK), architecture and light direction.
-Primary motion: Rain keeps falling; the spilled ink slowly spreads a little on the paper.
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Empty desk has inkstone at lower left, fallen brush and spilled black ink across paper at lower center-right; empty cushion beyond; rain outside.
+Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: Rain continues falling in the courtyard; keep spilled ink, brush, books and empty cushion fixed.
 Camera: Locked camera.
-End state: Same empty desk, ink spread slightly wider.
-Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+End state: Same empty place with persistent rain; no person, body, blood or execution appears.
+Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

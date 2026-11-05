@@ -1,0 +1,18 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a palace office at dawn, Joseon period. Joseon dynasty, Korea.
+No reference images attached; all elements are text-directed period reconstructions.
+Reference notes: SAGWAN: Anonymous Joseon court historian in a plain dark green round-collared robe without rank badge and a black samo hat, writing with a slim brush at a low desk with inkstone and paper; face small, turned away or out of focus; clearly not the same person as Min In-saeng.
+Create ONE still starting frame: Close shot of a different young historian's hand lifting a brush from an inkstone above a fresh blank sheet; a single drop of ink hangs from the tip.
+Composition: Foreground: inkstone and brush tip. Midground: the hand and dark green sleeve. Background: soft dawn light through lattice paper.
+Lighting and palette: First warm dawn light turning cool shadows gold.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Attached images are character reference sheets only. Render ONE cinematic scene, no collage or duplicate reference-sheet figures. Match the same faces, costume construction and hat silhouettes.
+
+Text-only historical reconstruction references:
+SAGWAN: Anonymous Joseon court historian in a plain dark green round-collared robe without rank badge and a black samo hat, writing with a slim brush at a low desk with inkstone and paper; face small, turned away or out of focus; clearly not the same person as Min In-saeng.
+OUTPUT: one portrait 9:16 scene, ideally 1080x1920. Upper 25% low-detail calm subtitle space, keep faces/hat/hands below it with generous edge margins. No text or labels; documents may have only abstract unreadable ink marks. No modern elements except in shot 5-1c. Fully clothed historical storytelling.

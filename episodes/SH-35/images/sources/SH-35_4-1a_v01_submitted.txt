@@ -1,0 +1,19 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Joseon palace throne hall at night, 1498 CE, late 15th century. Joseon dynasty, Korea.
+Attach approved reference images (in order): YEONSAN. Lock their identities, costume construction and material style. Other described elements are text-directed period reconstructions, not attached images.
+Reference notes: YEONSAN: Joseon king Yeonsangun aged about 22 in 1498, lean, pale complexion, sharp narrow eyes, thin moustache, cold restless expression; deep crimson round-collared royal robe with gold five-clawed dragon roundels on chest and shoulders, black winged ikseongwan cap, jade-plaque belt. HALL-1498: Dim Joseon palace throne hall at night: red pillars, a five-peaks folding screen behind a raised throne, tall candle stands, officials in round-collared robes kneeling low on the stone floor.
+Create ONE still starting frame: YEONSAN sits forward on the raised throne, one hand extended in command; several officials kneel low on the stone floor before him, heads bowed in protest.
+Composition: Foreground: backs of kneeling officials. Midground: steps up to the throne. Background: the king against the five-peaks screen.
+Lighting and palette: Cold dim night palette, harsh candlelight from the sides, deep shadows.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Attached images are character reference sheets only. Render ONE cinematic scene, no collage or duplicate reference-sheet figures. Match the same faces, costume construction and hat silhouettes.
+Attached image 1: YEONSAN — Joseon king Yeonsangun aged about 22 in 1498, lean, pale complexion, sharp narrow eyes, thin moustache, cold restless expression; deep crimson round-collared royal robe with gold five-clawed dragon roundels on chest and shoulders, black winged ikseongwan cap, jade-plaque belt.
+Text-only historical reconstruction references:
+HALL-1498: Dim Joseon palace throne hall at night: red pillars, a five-peaks folding screen behind a raised throne, tall candle stands, officials in round-collared robes kneeling low on the stone floor.
+OUTPUT: one portrait 9:16 scene, ideally 1080x1920. Upper 25% low-detail calm subtitle space, keep faces/hat/hands below it with generous edge margins. No text or labels; documents may have only abstract unreadable ink marks. No modern elements except in shot 5-1c. Fully clothed historical storytelling.
+Yeonsan is only 22: lean youthful face and very thin moustache, no older full beard. Same approved red robe, upright-wing ikseongwan, jade belt. Embroidered circular chest/shoulder badges each show a single five-clawed dragon. Keep his entire hat well below upper blank quarter, stern command gesture natural and restrained.

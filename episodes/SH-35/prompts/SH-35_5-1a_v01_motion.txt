@@ -1,8 +1,8 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (SAGWAN), architecture and light direction.
-Primary motion: The hand lowers the brush and begins one first stroke.
-Camera: Locked close-up, very slow push-in.
-End state: First abstract stroke on the paper, hand still holding the brush.
-Approximate length for external editing: about 9 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Close-up hand and green sleeve enter from viewer right; brush tip with one ink drop hangs above the inkstone at lower left; blank paper lower right; anonymous writer blurred at back left.
+Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: One ink drop falls straight from the existing brush tip into the inkstone, making a tiny ripple; the hand remains steady.
+Camera: Very slow push-in to the brush tip and inkstone.
+End state: Brush remains held above the inkstone, blank paper unchanged, no new face or text.
+Approximate length for external editing: about 9 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

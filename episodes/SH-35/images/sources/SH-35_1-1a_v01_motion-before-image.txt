@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (MININ, HALL-1401), architecture and light direction.
+Primary motion: Wind lifts the hem of his robe slightly; he keeps his gaze fixed upward, a slow breath.
+Camera: Slow push-in toward his face.
+End state: Same pose, tighter framing on his steady eyes.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

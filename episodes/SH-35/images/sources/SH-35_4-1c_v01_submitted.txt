@@ -1,0 +1,18 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a palace office veranda in heavy rain at dusk, 1498 CE. Joseon dynasty, Korea.
+No reference images attached; all elements are text-directed period reconstructions.
+Reference notes: SILLOK: Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.
+Create ONE still starting frame: An empty historian's low desk under the eaves: a brush lies fallen, ink spilled across blank paper, the cushion empty; rain falls in sheets beyond the eaves.
+Composition: Foreground: spilled ink and fallen brush. Midground: empty desk and cushion. Background: grey rain over a courtyard wall.
+Lighting and palette: Blue-grey overcast, desaturated, no people, no blood.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Attached images are character reference sheets only. Render ONE cinematic scene, no collage or duplicate reference-sheet figures. Match the same faces, costume construction and hat silhouettes.
+
+Text-only historical reconstruction references:
+SILLOK: Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.
+OUTPUT: one portrait 9:16 scene, ideally 1080x1920. Upper 25% low-detail calm subtitle space, keep faces/hat/hands below it with generous edge margins. No text or labels; documents may have only abstract unreadable ink marks. No modern elements except in shot 5-1c. Fully clothed historical storytelling.

@@ -1,0 +1,19 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a present-day quiet reading room, 21st century. Joseon dynasty, Korea.
+No reference images attached; all elements are text-directed period reconstructions.
+Reference notes: MODERN: Present-day quiet reading room or museum: a visitor's hands in plain modern sleeves gently turning a page of a thread-bound Joseon annal volume on a cloth-covered table; soft neutral light; no screens, no logos. SILLOK: Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.
+Create ONE still starting frame: Close shot of a visitor's hands in plain modern sleeves resting on an open thread-bound Joseon annal volume, about to turn a page.
+Composition: Foreground: the open page with abstract strokes. Midground: the hands. Background: softly blurred modern room.
+Lighting and palette: Soft neutral light with a single warm beam on the page.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Attached images are character reference sheets only. Render ONE cinematic scene, no collage or duplicate reference-sheet figures. Match the same faces, costume construction and hat silhouettes.
+
+Text-only historical reconstruction references:
+MODERN: Present-day quiet reading room or museum: a visitor's hands in plain modern sleeves gently turning a page of a thread-bound Joseon annal volume on a cloth-covered table; soft neutral light; no screens, no logos.
+SILLOK: Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.
+OUTPUT: one portrait 9:16 scene, ideally 1080x1920. Upper 25% low-detail calm subtitle space, keep faces/hat/hands below it with generous edge margins. No text or labels; documents may have only abstract unreadable ink marks. No modern elements except in shot 5-1c. Fully clothed historical storytelling.

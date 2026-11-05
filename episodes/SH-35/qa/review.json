@@ -1,34 +1,49 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": null,
+    "fingerprint": "44adea04beca03f4adb7101a91ff0f89b31eee78a27dc3e0affb1acc559d7c0a",
     "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
     "reviewed_at": "2026-11-05",
     "evidence": [
       "episodes/SH-35/qa/history-review-v2.4.md",
-      "실록 원문 4건·국편 실록 소개 1건 재열람 대조, 대본 연결 claim 16개 pass(주의 5: C08·C11·C15·C16·C22)",
-      "fingerprint는 handoff 직전 최종 입력 기준으로 갱신"
+      "실록 원문 4건·국편 실록 소개 1건 재열람 대조, 대본 연결 claim 16개 pass(주의 5: C08·C11·C15·C16·C22)"
     ]
   },
   "image": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "44adea04beca03f4adb7101a91ff0f89b31eee78a27dc3e0affb1acc559d7c0a",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-35/qa/image-review-v01.md",
+      "episodes/SH-35/images/SH-35_scene-overview_v02.jpg",
+      "episodes/SH-35/images/SH-35_thumbnail_v01_asset.json",
+      "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정.",
+      "용보 발톱 수의 정확한 5개 판독은 미확인으로 보존. 확인했다고 간주하지 않음. 지문은 4단계 인계 직전 갱신."
+    ]
   },
   "consistency": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "44adea04beca03f4adb7101a91ff0f89b31eee78a27dc3e0affb1acc559d7c0a",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-35/qa/image-review-v01.md",
+      "episodes/SH-35/images/SH-35_scene-overview_v02.jpg",
+      "episodes/SH-35/images/SH-35_thumbnail_v01_asset.json",
+      "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정.",
+      "용보 발톱 수의 정확한 5개 판독은 미확인으로 보존. 확인했다고 간주하지 않음. 지문은 4단계 인계 직전 갱신."
+    ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "44adea04beca03f4adb7101a91ff0f89b31eee78a27dc3e0affb1acc559d7c0a",
+    "reviewer": "Claude Code",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "HANDOFF.md 직접 열람: 범위·기준 3종·익명 사관 구분·4-1c 비묘사·미확인 범위(재구성 고증, 용보 발톱 수, 김일손 사관 간접 근거) 기재 확인",
+      "publish/youtube-upload_v01.md 직접 열람: 제목·설명·태그·썸네일 경로·AI 고지·사실 표현 점검(검수 주의 C08·C12·C15 반영) 확인",
+      "manifest 12숏 이미지·image/motion 프롬프트 연결은 --stage handoff 검사, 패키지 파일 목록은 생성 후 확인"
+    ]
   }
 }

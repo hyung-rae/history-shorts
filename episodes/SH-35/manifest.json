@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-35",
-  "version": "draft-01",
+  "version": "images-v01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -29,27 +29,33 @@
       "subject": "태종(이방원) 30대 중후반(1401~1404)",
       "basis": "인물=기록, 얼굴=재구성(어진 없음), 복식=세종대 기준 연속 재구성",
       "description": "Joseon king Taejong (Yi Bang-won) in his mid-to-late 30s, robust build, square jaw, dark short moustache and short full beard, alert intense eyes with a trace of dry humour. At court: deep crimson round-collared royal robe with narrow sleeves and small gold dragon roundels on chest and shoulders, black winged ikseongwan cap, jade-plaque belt. When hunting: dark red cheollik riding robe with a pleated lower skirt, leather belt with quiver, black moderate-brim hunting hat tied under the chin, leather boots.",
-      "path": null,
+      "path": "episodes/SH-35/images/refs/SH-35_REF-TAEJONG_v01.png",
       "kind": "image",
-      "status": "pending"
+      "status": "pass",
+      "sha256": "2a486bcaac0be6230ec60b410e700c0cafd312302f58e9b5efe1bbaa716687be",
+      "approval_note": "2026-11-05 사용자 “승인할게” — 기준 이미지 모아 보기 v01의 TAEJONG·MININ·YEONSAN 3종 승인 ①"
     },
     {
       "id": "MININ",
       "subject": "사관 민인생(1401)",
       "basis": "인물·직책=기록(태종실록 1.4.29), 나이·얼굴=재구성, 관복 색=재구성",
       "description": "Joseon junior court historian (sagwan) Min In-saeng in his late 20s, slender upright posture, narrow calm face, very light moustache, steady unwavering gaze, faint ink stains on the fingertips; plain dark green round-collared official robe (danryeong) with no rank badge, black gauze official hat (samo) with small side wings, thin black belt; holds a slim brush and a folded sheaf of blank paper.",
-      "path": null,
+      "path": "episodes/SH-35/images/refs/SH-35_REF-MININ_v01.png",
       "kind": "image",
-      "status": "pending"
+      "status": "pass",
+      "sha256": "a7e1fc2b5bb1ba4723064c1e5f614ba389072becc72827e62e3d7b6eaab6ddab",
+      "approval_note": "2026-11-05 사용자 “승인할게” — 기준 이미지 모아 보기 v01의 TAEJONG·MININ·YEONSAN 3종 승인 ①"
     },
     {
       "id": "YEONSAN",
       "subject": "연산군 22세(1498)",
       "basis": "인물=기록, 얼굴=재구성(어진 없음), 복식=1444 이후 곤룡포 제도",
       "description": "Joseon king Yeonsangun aged about 22 in 1498, lean, pale complexion, sharp narrow eyes, thin moustache, cold restless expression; deep crimson round-collared royal robe with gold five-clawed dragon roundels on chest and shoulders, black winged ikseongwan cap, jade-plaque belt.",
-      "path": null,
+      "path": "episodes/SH-35/images/refs/SH-35_REF-YEONSAN_v01.png",
       "kind": "image",
-      "status": "pending"
+      "status": "pass",
+      "sha256": "3bdc921ff5936f43ffc17cdca73c3ac2a33e50c21052527d08a8e1177c96e037",
+      "approval_note": "2026-11-05 사용자 “승인할게” — 기준 이미지 모아 보기 v01의 TAEJONG·MININ·YEONSAN 3종 승인 ①"
     },
     {
       "id": "SAGWAN",
@@ -118,9 +124,10 @@
             "HALL-1401"
           ],
           "estimated_duration_seconds": 6,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_1-1a_v01.png",
+          "image_sha256": "c2b1ff4aeb6eadb681dd91bf1cdd577f74ab757c2c04e1166d9b716c5464846b",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         },
         {
           "id": "1-1b",
@@ -132,9 +139,10 @@
             "HALL-1401"
           ],
           "estimated_duration_seconds": 7,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_1-1b_v01.png",
+          "image_sha256": "8a7789fcab2348309a4422e62032bddc7f0744d878cbc95cdf8dea889e0ef8bb",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         }
       ]
     },
@@ -157,9 +165,10 @@
             "SILLOK"
           ],
           "estimated_duration_seconds": 13,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_2-1a_v01.png",
+          "image_sha256": "a855ad3c76ce012df3b6f748b48606229039b21d1cd9a19b0b6b494d2ab2886d",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         }
       ]
     },
@@ -181,9 +190,10 @@
             "HUNT-1404"
           ],
           "estimated_duration_seconds": 6,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_3-1a_v01.png",
+          "image_sha256": "8653f47d8d40b55f416f44ccdfa514ed6352fa91e7abe03fae3d9b38b4a876fc",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         },
         {
           "id": "3-1b",
@@ -195,9 +205,10 @@
             "SAGWAN"
           ],
           "estimated_duration_seconds": 10,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_3-1b_v01.png",
+          "image_sha256": "7e58b01cc693de3c357f4ee50237c36eb6621f54c35a8639e28c344a216a4894",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         }
       ]
     },
@@ -220,23 +231,25 @@
             "HALL-1498"
           ],
           "estimated_duration_seconds": 9,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_4-1a_v01.png",
+          "image_sha256": "70be45c05397941ff7539726da191360fa7a754cecd44b4ce0b33ce6d40e8024",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         },
         {
           "id": "4-1b",
-          "image_prompt": "episodes/SH-35/prompts/SH-35_4-1b_v01_image.txt",
-          "motion_prompt": "episodes/SH-35/prompts/SH-35_4-1b_v01_motion.txt",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_4-1b_v02_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_4-1b_v02_motion.txt",
           "reference_ids": [
             "YEONSAN",
             "HALL-1498",
             "SILLOK"
           ],
           "estimated_duration_seconds": 6,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_4-1b_v02.png",
+          "image_sha256": "fe183c3ae03899b324fa07e5a966a41e5228a52b8b4a549e3ae115eb1df5918d",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         },
         {
           "id": "4-1c",
@@ -246,9 +259,10 @@
             "SILLOK"
           ],
           "estimated_duration_seconds": 8,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_4-1c_v01.png",
+          "image_sha256": "2d90b834216cdb212363404a20a213d65c176ca56687db11c5a9bf2f7873027f",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         }
       ]
     },
@@ -273,9 +287,10 @@
             "SAGWAN"
           ],
           "estimated_duration_seconds": 9,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_5-1a_v01.png",
+          "image_sha256": "2a5efcb72466be610d08531e3a3162f6f1c48a22334df7b397d8ac0773469463",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         },
         {
           "id": "5-1b",
@@ -286,9 +301,10 @@
             "SILLOK"
           ],
           "estimated_duration_seconds": 8,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_5-1b_v01.png",
+          "image_sha256": "2f7979de5e39c2b33422e47920d2598dfd2d8ded6558c50cc4ae5c12d11e7d27",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         },
         {
           "id": "5-1c",
@@ -299,9 +315,10 @@
             "SILLOK"
           ],
           "estimated_duration_seconds": 7,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_5-1c_v01.png",
+          "image_sha256": "53a46c55ffacb22496719a0ccfdffb0cf922ba9ca7bdaca8abab682533abf63f",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         },
         {
           "id": "5-1d",
@@ -312,14 +329,16 @@
             "HALL-1401"
           ],
           "estimated_duration_seconds": 6,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-35/images/SH-35_5-1d_v01.png",
+          "image_sha256": "e21e38284d74d31682d63519c57e9c0203b77cf2d8ebfc047271985785a6804f",
+          "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
         }
       ]
     }
   ],
   "review_file": "episodes/SH-35/qa/review.json",
   "notion_page_id": "40faeb6ca5a98142a51fd20fca5cffd8",
-  "workflow_stage": "draft"
+  "workflow_stage": "handoff",
+  "thumbnail_asset": "episodes/SH-35/images/SH-35_thumbnail_v01_asset.json"
 }

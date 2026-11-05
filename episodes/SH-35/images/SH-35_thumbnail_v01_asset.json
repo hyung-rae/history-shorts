@@ -1,0 +1,39 @@
+{
+  "episode_id": "SH-35",
+  "version": "v01",
+  "tool": "built-in image_gen",
+  "text": {
+    "person": "민인생",
+    "line1": "위에 하늘이",
+    "line2": "있습니다"
+  },
+  "wording_approval": "2026-11-05 사용자 B: 민인생 / 위에 하늘이 / 있습니다",
+  "reference_ids": [
+    "MININ"
+  ],
+  "reference_paths": [
+    "episodes/SH-35/images/refs/SH-35_REF-MININ_v01.png"
+  ],
+  "reference_sha256": "a7e1fc2b5bb1ba4723064c1e5f614ba389072becc72827e62e3d7b6eaab6ddab",
+  "prompt_path": "episodes/SH-35/images/SH-35_thumbnail_v01_prompt.txt",
+  "prompt_sha256": "f0efd1585c71d8ce21ce4b0c0d86ea8ba372635d705fce3c7e76f5c9ca833ba3",
+  "source": "episodes/SH-35/images/SH-35_thumbnail_v01_source.png",
+  "source_sha256": "1dde2b8e483060bcd987af014d046610556162eeea34bb8906a8d416f3fc11a7",
+  "native_size": [
+    941,
+    1672
+  ],
+  "selected": "episodes/SH-35/images/SH-35_thumbnail_v01_1080x1920.jpg",
+  "selected_sha256": "0e205ed1ec7e197936c7c27149a8f9e0ce4c31328b55f339085e6b3f40313790",
+  "export_size": [
+    1080,
+    1920
+  ],
+  "export": "center fit LANCZOS; negligible edge crop; native enlarged; source retained",
+  "reviewer": "Codex",
+  "visual_check": "실제 출력 열람: 민인생 / 위에 하늘이 / 있습니다 철자 확인, 2줄 색 구분·모자 전체·얼굴·하단 여백 확인",
+  "review_status": "pass",
+  "historical_approval": "썸네일 가독성 점검은 고증 승인과 별개. 얼굴·복식의 기존 재구성 한계 유지.",
+  "generated_at": "2026-11-05T15:41:27+09:00",
+  "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+}

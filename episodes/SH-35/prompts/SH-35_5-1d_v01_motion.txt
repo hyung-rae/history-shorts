@@ -1,8 +1,8 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (MININ, HALL-1401), architecture and light direction.
-Primary motion: A light breeze moves his sleeves; he lifts his gaze slightly higher.
-Camera: Slow push-in.
-End state: Same pose, slightly closer, eyes on the sky.
-Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Min stands at center-left holding brush in his right hand and folded paper in his left; low roofline behind and pale gold sky above.
+Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: His gaze lifts only slightly higher while a light breeze gently stirs the sleeve edges.
+Camera: Very slow push-in with the full samo hat and upper calm sky retained.
+End state: Same hopeful pose and identity, props in the same hands, no scene change.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

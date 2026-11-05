@@ -25,7 +25,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 사관 김일손의 사초를 가져오라 명합니다.
 신하들이 말렸지만, 왕은 물러서지 않았습니다.",SH-35_4-1a_v01.png,episodes/SH-35/prompts/SH-35_4-1a_v01_image.txt,episodes/SH-35/prompts/SH-35_4-1a_v01_motion.txt,9
 4-1,4-1b,"문제가 된 건, 사초에 실린 김종직의 글.
-앞선 임금을 헐뜯었다는 이유로,",SH-35_4-1b_v01.png,episodes/SH-35/prompts/SH-35_4-1b_v01_image.txt,episodes/SH-35/prompts/SH-35_4-1b_v01_motion.txt,6
+앞선 임금을 헐뜯었다는 이유로,",SH-35_4-1b_v02.png,episodes/SH-35/prompts/SH-35_4-1b_v02_image.txt,episodes/SH-35/prompts/SH-35_4-1b_v02_motion.txt,6
 4-1,4-1c,"김종직은 무덤까지 파헤쳐졌고,
 그 글을 옮겨 적은 김일손은 목숨을 잃었습니다.
 기록한 사람이, 기록 때문에 죽은 겁니다.",SH-35_4-1c_v01.png,episodes/SH-35/prompts/SH-35_4-1c_v01_image.txt,episodes/SH-35/prompts/SH-35_4-1c_v01_motion.txt,8

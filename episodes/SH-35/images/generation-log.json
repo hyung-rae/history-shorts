@@ -1,0 +1,507 @@
+[
+  {
+    "reference_id": "TAEJONG",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/refs/SH-35_REF-TAEJONG_v01.png",
+    "image_sha256": "2a486bcaac0be6230ec60b410e700c0cafd312302f58e9b5efe1bbaa716687be",
+    "native_size": [
+      1053,
+      1494
+    ],
+    "export": "native unchanged; no upscale or crop",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_REF-TAEJONG_v01_submitted.txt",
+    "prompt_sha256": "d7d51b358b720b2a244292ad4fcf82746ac417215cb637b5cb966fe6086a9c1d",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_reference-sheet_v01.txt",
+    "generated_at": "2026-11-05T15:25:58+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aa60-1df6-7492-9b1d-421f21cd7d02/exec-d8a69adc-4db5-41ce-88b4-4b1f6cf386e0.png",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “승인할게” — 기준 이미지 모아 보기 v01의 TAEJONG·MININ·YEONSAN 3종 승인 ①"
+  },
+  {
+    "reference_id": "MININ",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/refs/SH-35_REF-MININ_v01.png",
+    "image_sha256": "a7e1fc2b5bb1ba4723064c1e5f614ba389072becc72827e62e3d7b6eaab6ddab",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export": "native unchanged; no upscale or crop",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_REF-MININ_v01_submitted.txt",
+    "prompt_sha256": "d34fc6b14a68ff9da8602fa528930836e7513681baf0436e33ae6817bcec2223",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_reference-sheet_v01.txt",
+    "generated_at": "2026-11-05T15:25:58+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aa60-1df6-7492-9b1d-421f21cd7d02/exec-df5b404f-73ec-491c-a772-c8161fb3e6b8.png",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “승인할게” — 기준 이미지 모아 보기 v01의 TAEJONG·MININ·YEONSAN 3종 승인 ①"
+  },
+  {
+    "reference_id": "YEONSAN",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/refs/SH-35_REF-YEONSAN_v01.png",
+    "image_sha256": "3bdc921ff5936f43ffc17cdca73c3ac2a33e50c21052527d08a8e1177c96e037",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export": "native unchanged; no upscale or crop",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_REF-YEONSAN_v01_submitted.txt",
+    "prompt_sha256": "2ffb14670f27175a8466f88635512e0090701fb48b615170cbedd137f6014fdd",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_reference-sheet_v01.txt",
+    "generated_at": "2026-11-05T15:25:58+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aa60-1df6-7492-9b1d-421f21cd7d02/exec-26bbf927-a679-428f-900c-8b57046d3c6d.png",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “승인할게” — 기준 이미지 모아 보기 v01의 TAEJONG·MININ·YEONSAN 3종 승인 ①"
+  },
+  {
+    "shot_id": "1-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_1-1a_v01.png",
+    "image_sha256": "c2b1ff4aeb6eadb681dd91bf1cdd577f74ab757c2c04e1166d9b716c5464846b",
+    "native_path": "episodes/SH-35/images/sources/SH-35_1-1a_v01_native.png",
+    "native_sha256": "b93351ddb1c0d0ee53e2b82b631571db3df1cc5dea5aa94e17e5897a97d6e30a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_1-1a_v01_submitted.txt",
+    "prompt_sha256": "48bdd5a184182f19d736e733857d37d849a84f147604e70d61b3a15e6192c0db",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_1-1a_v01_image.txt",
+    "attached_reference_ids": [
+      "MININ"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-MININ_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "HALL-1401"
+    ],
+    "generated_at": "2026-11-05T15:38:21+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "1-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_1-1b_v01.png",
+    "image_sha256": "8a7789fcab2348309a4422e62032bddc7f0744d878cbc95cdf8dea889e0ef8bb",
+    "native_path": "episodes/SH-35/images/sources/SH-35_1-1b_v01_native.png",
+    "native_sha256": "5bce0e22908b825b1ffcf44d257e36ac90e9d5c4c2aa1ce3ecad0718157e085e",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_1-1b_v01_submitted.txt",
+    "prompt_sha256": "a1b7dc235a38e7e853a88fada5f85e4f00d49b91bb080cbec6ee5aafb007daff",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_1-1b_v01_image.txt",
+    "attached_reference_ids": [
+      "TAEJONG",
+      "MININ"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-TAEJONG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-MININ_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "HALL-1401"
+    ],
+    "generated_at": "2026-11-05T15:38:21+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "2-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_2-1a_v01.png",
+    "image_sha256": "a855ad3c76ce012df3b6f748b48606229039b21d1cd9a19b0b6b494d2ab2886d",
+    "native_path": "episodes/SH-35/images/sources/SH-35_2-1a_v01_native.png",
+    "native_sha256": "094e2308067184bdb7474f8511cdea4904694872974e54a060b6f359e5f05a1a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_2-1a_v01_submitted.txt",
+    "prompt_sha256": "c2d5e8c2d187d3392d9c30d1682d5dbdda0844102b8d9b750a51ba36e83017dc",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_2-1a_v01_image.txt",
+    "attached_reference_ids": [],
+    "attached_reference_paths": [],
+    "text_only_reference_ids": [
+      "SAGWAN",
+      "HALL-1401",
+      "SILLOK"
+    ],
+    "generated_at": "2026-11-05T15:38:22+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "3-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_3-1a_v01.png",
+    "image_sha256": "8653f47d8d40b55f416f44ccdfa514ed6352fa91e7abe03fae3d9b38b4a876fc",
+    "native_path": "episodes/SH-35/images/sources/SH-35_3-1a_v01_native.png",
+    "native_sha256": "40b16a2f64b1a345120700592bbcb4751dc42f98b5dc3b02afea21d05f916165",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_3-1a_v01_submitted.txt",
+    "prompt_sha256": "ddba322ec5862d866513e9ee69b9fd708946e3f4200c744337ae8d17e8837f43",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_3-1a_v01_image.txt",
+    "attached_reference_ids": [
+      "TAEJONG"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-TAEJONG_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "HUNT-1404"
+    ],
+    "generated_at": "2026-11-05T15:38:22+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "3-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_3-1b_v01.png",
+    "image_sha256": "7e58b01cc693de3c357f4ee50237c36eb6621f54c35a8639e28c344a216a4894",
+    "native_path": "episodes/SH-35/images/sources/SH-35_3-1b_v01_native.png",
+    "native_sha256": "48fbdab697087d0077289b740652cdee34619aa40b3413c0bd17a1ecac923ddd",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_3-1b_v01_submitted.txt",
+    "prompt_sha256": "a29df09ced4260c9002dd2991dc3a08abc03ac281f49451a109867e7e72b8b46",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_3-1b_v01_image.txt",
+    "attached_reference_ids": [
+      "TAEJONG"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-TAEJONG_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "HUNT-1404",
+      "SAGWAN"
+    ],
+    "generated_at": "2026-11-05T15:38:22+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "4-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_4-1a_v01.png",
+    "image_sha256": "70be45c05397941ff7539726da191360fa7a754cecd44b4ce0b33ce6d40e8024",
+    "native_path": "episodes/SH-35/images/sources/SH-35_4-1a_v01_native.png",
+    "native_sha256": "039ac36bb6fcac104a1bd4381350fae75adcf6902bcf8ffcd5c1c31a7caac2f8",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_4-1a_v01_submitted.txt",
+    "prompt_sha256": "80d47032efe2efc2f99d64f12b74912d7f8f24ab0101746d4f265af35f72d024",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_4-1a_v01_image.txt",
+    "attached_reference_ids": [
+      "YEONSAN"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-YEONSAN_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "HALL-1498"
+    ],
+    "generated_at": "2026-11-05T15:38:22+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "4-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_4-1b_v01.png",
+    "image_sha256": "aeed6f780360ddaaf5d726997734c4045f83124d96d0af67071513d3a7cc717a",
+    "native_path": "episodes/SH-35/images/sources/SH-35_4-1b_v01_native.png",
+    "native_sha256": "acef86081419718d174dccfb8020414f440390c5d266bdc8bf1572fa5c9c4c17",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_4-1b_v01_submitted.txt",
+    "prompt_sha256": "66b58604f93ee68660736d6ec0ebde56f9ed9e82ab2c9a5e564b40ee04a484d5",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_4-1b_v01_image.txt",
+    "attached_reference_ids": [
+      "YEONSAN"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-YEONSAN_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "HALL-1498",
+      "SILLOK"
+    ],
+    "generated_at": "2026-11-05T15:38:22+09:00",
+    "review_status": "pending",
+    "status": "superseded",
+    "reason": "Subtitle room corrected once in v02; v01 retained."
+  },
+  {
+    "shot_id": "4-1c",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_4-1c_v01.png",
+    "image_sha256": "2d90b834216cdb212363404a20a213d65c176ca56687db11c5a9bf2f7873027f",
+    "native_path": "episodes/SH-35/images/sources/SH-35_4-1c_v01_native.png",
+    "native_sha256": "357d0ccfa3e48957dc3748bfc2af0035908e97f433c8c90d1518c1ec2c221a3c",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_4-1c_v01_submitted.txt",
+    "prompt_sha256": "71d5d074e1807bfd73885522783153c41819033f8a179551b89611c876d1d604",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_4-1c_v01_image.txt",
+    "attached_reference_ids": [],
+    "attached_reference_paths": [],
+    "text_only_reference_ids": [
+      "SILLOK"
+    ],
+    "generated_at": "2026-11-05T15:38:22+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "5-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1a_v01.png",
+    "image_sha256": "2a5efcb72466be610d08531e3a3162f6f1c48a22334df7b397d8ac0773469463",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1a_v01_native.png",
+    "native_sha256": "bc5a15d9010bd770c9ad68b2e772c64ff0b65485c8ac215939f9bcce26bad57e",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1a_v01_submitted.txt",
+    "prompt_sha256": "20a1ea8ed2559a917e3455a6c18864f79392c3094a9b05df00e2f87b68d7fdc7",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_5-1a_v01_image.txt",
+    "attached_reference_ids": [],
+    "attached_reference_paths": [],
+    "text_only_reference_ids": [
+      "SAGWAN"
+    ],
+    "generated_at": "2026-11-05T15:38:23+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "5-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1b_v01.png",
+    "image_sha256": "2f7979de5e39c2b33422e47920d2598dfd2d8ded6558c50cc4ae5c12d11e7d27",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1b_v01_native.png",
+    "native_sha256": "eb453fe032aee695cb77fd95e6a3fd3e2637da4c440c8bae33bab15b09b1258c",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1b_v01_submitted.txt",
+    "prompt_sha256": "f325684310f40b17602ad84336eaef51ed28ea86f3b832d5feebd7dc320781f6",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_5-1b_v01_image.txt",
+    "attached_reference_ids": [],
+    "attached_reference_paths": [],
+    "text_only_reference_ids": [
+      "SAGO",
+      "SILLOK"
+    ],
+    "generated_at": "2026-11-05T15:38:23+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "5-1c",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1c_v01.png",
+    "image_sha256": "53a46c55ffacb22496719a0ccfdffb0cf922ba9ca7bdaca8abab682533abf63f",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1c_v01_native.png",
+    "native_sha256": "b5bb9a1750fe517d689c546a1d694aaf5d8f0ffbb2da6e1a12062b25eb7bbef6",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1c_v01_submitted.txt",
+    "prompt_sha256": "ec305cf147e4e1b8921dd944301e7a3151e6f60d6e670bd19d2e89dc1d021489",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_5-1c_v01_image.txt",
+    "attached_reference_ids": [],
+    "attached_reference_paths": [],
+    "text_only_reference_ids": [
+      "MODERN",
+      "SILLOK"
+    ],
+    "generated_at": "2026-11-05T15:38:23+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "5-1d",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1d_v01.png",
+    "image_sha256": "e21e38284d74d31682d63519c57e9c0203b77cf2d8ebfc047271985785a6804f",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1d_v01_native.png",
+    "native_sha256": "3cfffb630c1ef41946d70a58eb54f78807b19ab053b9cea7298cff350ba277b7",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit with LANCZOS; negligible edge crop; original retained; native image enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1d_v01_submitted.txt",
+    "prompt_sha256": "71f885298896efc496ec3274d72278e06bcfc29d7026e086961577d4890cbf8a",
+    "authored_prompt_path": "episodes/SH-35/prompts/SH-35_5-1d_v01_image.txt",
+    "attached_reference_ids": [
+      "MININ"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-MININ_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "HALL-1401"
+    ],
+    "generated_at": "2026-11-05T15:38:23+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "4-1b",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_4-1b_v02.png",
+    "image_sha256": "fe183c3ae03899b324fa07e5a966a41e5228a52b8b4a549e3ae115eb1df5918d",
+    "native_path": "episodes/SH-35/images/sources/SH-35_4-1b_v02_native.png",
+    "native_sha256": "ebd43061ccab13f67cffbbca69835c67738e8df68cd78510844e378fea7b35cc",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/prompts/SH-35_4-1b_v02_image.txt",
+    "prompt_sha256": "95964a8baffa0f3eddc6bfe842a4ead362b77329068c8e0336d3b009b4c8c6fa",
+    "attached_reference_ids": [
+      "YEONSAN"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-YEONSAN_v01.png"
+    ],
+    "supporting_scene_path": "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/sources/SH-35_4-1b_v01_native.png",
+    "text_only_reference_ids": [
+      "HALL-1498",
+      "SILLOK"
+    ],
+    "generated_at": "2026-11-05T15:41:27+09:00",
+    "review_status": "pass",
+    "status": "selected",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "asset_type": "thumbnail",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_thumbnail_v01_1080x1920.jpg",
+    "image_sha256": "0e205ed1ec7e197936c7c27149a8f9e0ce4c31328b55f339085e6b3f40313790",
+    "source": "episodes/SH-35/images/SH-35_thumbnail_v01_source.png",
+    "source_sha256": "1dde2b8e483060bcd987af014d046610556162eeea34bb8906a8d416f3fc11a7",
+    "prompt_path": "episodes/SH-35/images/SH-35_thumbnail_v01_prompt.txt",
+    "prompt_sha256": "f0efd1585c71d8ce21ce4b0c0d86ea8ba372635d705fce3c7e76f5c9ca833ba3",
+    "metadata_path": "episodes/SH-35/images/SH-35_thumbnail_v01_asset.json",
+    "attached_reference_ids": [
+      "MININ"
+    ],
+    "review_status": "pass",
+    "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  }
+]

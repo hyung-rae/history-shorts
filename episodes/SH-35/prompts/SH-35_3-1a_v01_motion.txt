@@ -1,8 +1,8 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (TAEJONG, HUNT-1404), architecture and light direction.
-Primary motion: The horse stumbles forward onto its knees and the king tips forward; no crash shown, no injury.
-Camera: Short follow pan with the horse.
-End state: Horse down on its front knees, king sliding toward the ground; deer already gone.
-Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Taejong wears his hunting outfit and holds a drawn bow; horse front legs already bend near the ground, deer at lower left.
+Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: Horse weight shifts only slightly forward in the existing stumble while Taejong braces; do not complete a fall or release the arrow.
+Camera: Very short restrained follow pan to viewer left without losing the rider or horse.
+End state: Rider remains mounted, horse front legs still bent, no ground impact or injury. Cut away before any full fall.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

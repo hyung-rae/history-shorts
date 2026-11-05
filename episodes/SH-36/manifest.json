@@ -1,0 +1,337 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-36",
+  "version": "draft-01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    1080,
+    1920
+  ],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1",
+    "5-1",
+    "6-1"
+  ],
+  "files": {
+    "script": "episodes/SH-36/script.md",
+    "claims": "episodes/SH-36/claims.json",
+    "project_settings": "episodes/SH-36/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-36/storyboard.csv",
+    "handoff_readme": "episodes/SH-36/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "HWANG",
+      "subject": "황희 70세 전후(1432~1440) + 50세 전후·80대 후반 변형, SH-37 공유",
+      "basis": "인물·나이=기록(1363년생), 얼굴=재구성(후대 이모 초상은 이번에 열람하지 않음), 복식=15세기 전반 관원 단령·사모 재구성(흉배 1454 이전 없음)",
+      "description": "Joseon chief state councillor Hwang Hui at about 70 (1432), tall lean frame with a slight forward stoop, long calm narrow-oval face, high forehead and cheekbones, patient thoughtful deep-set eyes under heavy grey brows, long thin grey beard and moustache streaked with white, deep laugh lines. Formal: muted dark madder-red round-collared official robe (danryeong) with narrow sleeves, clearly duller than a king's bright crimson, no rank badge, black gauze samo hat with small rounded side wings, dark belt with small gold-toned plaques. At home: plain undyed light ramie long robe (jikryeong) tied with a thin cord, black horsehair headband (manggeon) over a neat white topknot. Around-50 variant (1410s): same face, black moustache and medium beard with first streaks of grey, fewer wrinkles, upright. Late-80s variant (1449-1451): same face and bone structure, thinner and more stooped, sparse fully white beard, deeper wrinkles, slightly clouded eyes, leaning on a plain wooden walking staff.",
+      "path": null,
+      "kind": "image",
+      "status": "pending"
+    },
+    {
+      "id": "SEJONG",
+      "subject": "세종 40~50대 (1430~40년대)",
+      "library_id": "LIB-J15-SEJONG",
+      "basis": "복식=[확인] 대홍 곤룡포·익선관(1444 정복화), 체형=[2차] 비중, 얼굴=[재구성]",
+      "description": "Joseon king Sejong in his late 30s to early 50s (1432-1449), heavy-set broad frame, full face, neatly trimmed black moustache and chin beard with a few grey strands, calm scholarly gaze; deep crimson narrow-sleeved round-collared royal robe with round gold-embroidered dragon roundels on chest, back and shoulders, black two-tiered ikseongwan cap with two upturned rear wings, jade belt.",
+      "path": "library/refs/joseon-15c/LIB-J15-SEJONG_v01.png",
+      "kind": "image",
+      "status": "pass",
+      "sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d",
+      "approval_note": "library 승인본 재사용(SH-33, 2026-11-04 사용자 승인)"
+    },
+    {
+      "id": "HALL",
+      "subject": "세종대 편전 내부(1432~1449)",
+      "description": "Modest 15th-century Joseon council hall interior: red-brown pillars, paper lattice doors, a raised wooden dais with a plain folding screen and a low lacquered desk, restrained dancheong, polished wooden floor; smaller and plainer than present-day Gyeongbokgung.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "HOME",
+      "subject": "황희의 한양 집·사랑방",
+      "description": "Hwang Hui's modest Hanyang house: a tiled-roof sarangbang study with paper lattice doors opening onto a small swept courtyard and a narrow wooden veranda (maru), low writing desk, inkstone, a few thread-bound book bundles, plain folding screen; frugal, no luxury.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "GIFT",
+      "subject": "궤장(지팡이·안석)",
+      "description": "Royal gift for an elderly minister: a plain polished wooden walking staff with a subtly carved top, and a low wooden armrest (anseok) - a curved backrest-armrest for sitting on the floor, dark lacquered wood with a faded silk cushion.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "MEMORIAL",
+      "subject": "사직 상소(접은 전)",
+      "description": "Resignation memorials: long sheets of thick mulberry paper folded accordion-style in plain paper wrappers, some tied with thin cord; returned ones form a neat stack; all writing only abstract unreadable brush strokes.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "GORYEO",
+      "subject": "고려 말 개경 성균관(1389~1390)",
+      "description": "Late-Goryeo capital Gaegyeong, 1389-1390: courtyard of the national academy (Seonggyungwan) with a large old ginkgo tree in green leaf, grey-tiled timber halls, worn stone paving; muted and slightly hazy.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "NAMWON",
+      "subject": "남원 유배지(1418~1422)",
+      "description": "Exile residence in Namwon, Jeolla province, 1418-1422: a small thatched-roof farmhouse with a mud-and-stone wall and a brushwood gate, a dirt road between rice paddies, low misty mountains beyond.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "RUNNER",
+      "subject": "궁에서 온 하급 관원(일반)",
+      "description": "Junior palace official or runner: young man in a dark green round-collared robe without rank badge and black samo, carrying a cloth-wrapped bundle of state documents; face small or turned away.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "OFFICE",
+      "subject": "의정부 청사 방",
+      "description": "State Council (Uijeongbu) office room: plain timber room with paper lattice windows, low tables, document bundles on wooden shelves; a simple lacquered meal tray with a small bowl of rice, soup and two side dishes.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "GATE",
+      "subject": "궁궐 문(1449 가을)",
+      "description": "Early-Joseon palace gate seen from inside: a modest two-storey timber gate with grey tiles and restrained dancheong, stone threshold, a few red-gold autumn trees along the wall; smaller and plainer than present-day Gyeongbokgung.",
+      "path": null,
+      "kind": "text"
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "일흔 살 정승이 사직서를 냈습니다.\n늙으면 물러나는 게, 나라의 법이라면서요.\n왕의 답장.\n“경은 아직, 여든 아흔도 안 되지 않았소.”\n닷새 뒤엔 선물까지 보냅니다.\n지팡이와, 기대앉는 안석이었습니다.\n힘을 다해 계속 도우라는 말과 함께요.\n이 정승의 이름은 황희입니다.\n왕은, 세종이구요.",
+      "claim_ids": [
+        "C15",
+        "C17",
+        "C18"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "SEJONG",
+            "HALL",
+            "MEMORIAL"
+          ],
+          "estimated_duration_seconds": 8,
+          "review_status": "pending"
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "HOME",
+            "GIFT",
+            "RUNNER"
+          ],
+          "estimated_duration_seconds": 10,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "그런데 황희는, 원래 고려 사람이었습니다.\n열네 살에 첫 벼슬을 받고,\n고려의 과거에도 붙었죠.\n조선이 세워지기 16년 전부터 관리였던 셈입니다.\n태종 때는 세자 문제로 왕과 어긋나\n남원까지 쫓겨났지만,\n4년 뒤, 세종 때 다시 조정으로 불려 옵니다.",
+      "claim_ids": [
+        "C01",
+        "C03",
+        "C04",
+        "C07",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "GORYEO"
+          ],
+          "estimated_duration_seconds": 10,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1b",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_2-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "NAMWON"
+          ],
+          "estimated_duration_seconds": 7,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "그리고 시작된, 사직서 행진.\n겨울인데 날이 따뜻해 물이 얼지 않습니다.\n나라에 이변이 생겼으니 물러나겠습니다. 세종은 거절합니다.\n늙고 쇠약해졌습니다. 세종의 답은,\n본인한테야 좋은 계획이겠지. 그럼 나는 누굴 믿으라고?\n귀가 잘 안 들립니다. 거절.\n겨울에 천둥이 치자 또 사직서를 냅니다.\n그건 내 탓이니, 그만두려 하지 마시오.",
+      "claim_ids": [
+        "C19",
+        "C20",
+        "C21",
+        "C24"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "HOME",
+            "MEMORIAL"
+          ],
+          "estimated_duration_seconds": 9,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "SEJONG",
+            "HALL",
+            "MEMORIAL"
+          ],
+          "estimated_duration_seconds": 13,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "일흔일곱, 황희는 이런 시까지 지어 보냅니다.\n“하는 일 없이 밥만 축내니, 얼마나 뻔뻔한 얼굴인가.”\n세종이 신하에게 묻습니다. 정말 정신이 흐려진 거냐.\n귀는 어둡지만, 정신은 멀쩡하다는 대답이 돌아옵니다.\n그러자 세종이 내놓은 해결책은, 재택근무였습니다.\n몇 년 뒤엔 아침 조회도, 한 달에 두 번만 나오게 해 줍니다.\n일은 줄여 줘도, 놓아주지는 않은 거죠.",
+      "claim_ids": [
+        "C25",
+        "C26",
+        "C27",
+        "C29",
+        "C31"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "OFFICE"
+          ],
+          "estimated_duration_seconds": 13,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "HOME",
+            "GIFT",
+            "RUNNER"
+          ],
+          "estimated_duration_seconds": 10,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "일흔 넘어서 낸 사직서만, 열 번이 넘습니다.\n그리고 여든일곱.\n나이가 아흔에 가깝다는 사직서도, 거절.\n그해 가을, 마침내 허락이 떨어집니다.\n일흔의 그 사직서로부터, 17년이 지난 뒤였습니다.\n영의정 자리에만, 18년이었습니다.",
+      "claim_ids": [
+        "C32",
+        "C33",
+        "C34",
+        "C36"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "HALL",
+            "MEMORIAL",
+            "GIFT"
+          ],
+          "estimated_duration_seconds": 7,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "GATE",
+            "GIFT"
+          ],
+          "estimated_duration_seconds": 8,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "narration": "그럼 이제는 쉬었을까요?\n세종이 세상을 떠난 뒤에도,\n다음 왕 문종은 나랏일이 생기면 황희의 집으로 사람을 보냈습니다.\n그리고 1452년, 아흔의 나이로 눈을 감습니다.\n일흔에 그만두겠다던 신하를,\n나라는 아흔까지 놓아주지 않았습니다.\n일 잘하는 사람에게 은퇴란, 원래 이렇게 어려운 걸까요?",
+      "claim_ids": [
+        "C02",
+        "C35"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_6-1a_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "HOME",
+            "GIFT",
+            "RUNNER"
+          ],
+          "estimated_duration_seconds": 8,
+          "review_status": "pending"
+        },
+        {
+          "id": "6-1b",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_6-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_6-1b_v01_motion.txt",
+          "reference_ids": [
+            "HOME",
+            "GIFT",
+            "MEMORIAL"
+          ],
+          "estimated_duration_seconds": 12,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-36/qa/review.json",
+  "notion_page_id": "40faeb6ca5a981a7ae9afd56da9fbb14",
+  "workflow_stage": "draft"
+}

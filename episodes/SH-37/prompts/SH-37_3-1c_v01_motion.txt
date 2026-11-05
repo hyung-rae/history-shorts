@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame (planned; adjust to the actual image after generation): Low-angle view of the tower facade framed by trees.
+Preserve the face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: Clouds drift slowly; leaves move slightly.
+Camera: Slow tilt up the facade.
+End state: Upper facade and sky in frame; tower stays straight and stable.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

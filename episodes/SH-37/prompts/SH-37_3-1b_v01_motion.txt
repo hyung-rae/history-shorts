@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame (planned; adjust to the actual image after generation): Official's right hand hovering over the examination stack, three object groups in the foreground.
+Preserve the face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The official's hand moves from the examination stack to the sealed letter.
+Camera: Locked camera with a very slight push-in.
+End state: His hand rests on the sealed letter; objects stay in place.
+Approximate length for external editing: about 9 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

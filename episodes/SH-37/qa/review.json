@@ -1,0 +1,34 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": null,
+    "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-37/qa/history-review-v1.2.md",
+      "실록 임명 기사 6건·태종 5년 관제 기사·백과사전·우리역사넷·국가유산청·서울시 자료 재열람 대조, 대본 연결 claim 19개 pass(주의 3: YC02·YC21·YC23), 나머지 24개 unused",
+      "지문은 4단계 인계 때 채운다(stage4_인계.md)"
+    ]
+  },
+  "image": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "consistency": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

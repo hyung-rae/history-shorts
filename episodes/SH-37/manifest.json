@@ -1,0 +1,250 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-37",
+  "version": "prompts-v01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    1080,
+    1920
+  ],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1",
+    "5-1"
+  ],
+  "files": {
+    "script": "episodes/SH-37/script.md",
+    "claims": "episodes/SH-37/claims.json",
+    "project_settings": "episodes/SH-37/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-37/storyboard.csv",
+    "handoff_readme": "episodes/SH-37/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "HWANG",
+      "kind": "image",
+      "path": null,
+      "status": "pending",
+      "library_id": "LIB-J15-HWANG",
+      "reuse_note": "SH-36 HWANG 기준(50세 전후 얼굴 삽입 포함) 승인·library 승격 후 library/refs/joseon-15c/LIB-J15-HWANG_v01.png를 path·sha256으로 고정. SH-37은 별도 기준 이미지를 만들지 않고 이 파일을 첨부해 장면·썸네일에서 50세 전후로 그린다",
+      "subject": "황희 47~54세(1409~1416, 육조 판서 시절) — SH-36 HWANG 공유",
+      "basis": "인물·판서 이력=기록(태종실록), 나이=기록(1363년생), 얼굴=재구성(초상 진위 미확인), 관복 색·띠=재구성, 흉배 없음=[확인] 1454 이전",
+      "description": "Joseon official Hwang Hui at about 47 to 54 years old (1409-1416, the years he served as minister of each of the Six Ministries): lean but sturdy build, long calm oval face, high forehead, patient thoughtful eyes with slight crow's feet, neat black moustache and medium-length beard with first streaks of grey; muted dark red round-collared danryeong official robe with narrow sleeves (deep madder red, clearly duller than a king's bright crimson) and NO rank badge, black gauze samo hat with small rounded side wings, dark belt with small gold-toned plaques; holds a folded document."
+    },
+    {
+      "id": "STREET-15C",
+      "kind": "text",
+      "path": null,
+      "subject": "15세기 초 육조거리",
+      "description": "Early 15th-century Hanyang main avenue in front of the Gyeongbokgung main gate: a very wide packed-earth avenue running south from a stone-based gate with a single wooden pavilion roof, Bugaksan mountain behind; along both sides long continuous single-storey tile-roofed corridor buildings (haengnang) with plain timber posts and whitewashed walls, broken at intervals by modest roofed office gates that open into government compounds with tiled halls and courtyards; grey roof tiles, minimal muted dancheong; no present-day restored gate copy, no modern objects."
+    },
+    {
+      "id": "OFFICIALS-15C",
+      "kind": "text",
+      "path": null,
+      "subject": "이름 없는 조선 초 관원·서리·하인",
+      "description": "Anonymous early Joseon officials and clerks: senior officials in muted dark red round-collared danryeong robes, junior officials and clerks in dark green or blue-grey danryeong, all with black gauze samo hats with small side wings and thin belts, no rank badges; servants, porters and soldiers in plain undyed hemp jeogori and baji, soldiers with simple padded coats and spears; faces small, turned away or out of focus; none of them is Hwang Hui."
+    },
+    {
+      "id": "YEJO-DESK",
+      "kind": "text",
+      "path": null,
+      "subject": "예조 집무실 책상(의례·외교·과거)",
+      "description": "Interior of an early Joseon Ministry of Rites office hall: a low dark wooden desk holding three groups of objects side by side - a bronze ritual vessel with a folded ritual protocol, a diplomatic letter sealed in a cloth wrapper beside a plain lacquered document box, and a neat stack of blank civil-examination answer sheets; paper lattice windows, wooden floor; all writing only abstract unreadable brush strokes."
+    },
+    {
+      "id": "MODERN-GWANGHWAMUN",
+      "kind": "text",
+      "path": null,
+      "subject": "오늘날 광화문광장·세종대로·정부서울청사",
+      "description": "Present-day Gwanghwamun Square and Sejong-daero, Seoul: a wide stone-paved plaza and boulevard running south from the restored Gwanghwamun gate with Bugaksan mountain behind; on the west side (left when looking north toward the gate) the tall pale rectangular modernist office tower of the Government Complex Seoul with a dense regular window grid; street trees, a few buses and cars; ALL signage, building names, logos, flags and readable text omitted."
+    },
+    {
+      "id": "CIVIL-SERVANT",
+      "kind": "text",
+      "path": null,
+      "subject": "오늘날 이름 없는 공무원",
+      "description": "Anonymous present-day Korean civil servant in a plain dark suit or coat with a plain lanyard ID card showing no readable text, carrying a bag or a paper coffee cup without logo; seen from behind, in silhouette or in soft focus, never an identifiable face; ordinary and unglamorous."
+    },
+    {
+      "id": "OFFICE-NIGHT",
+      "kind": "text",
+      "path": null,
+      "subject": "오늘날 정부 청사 사무실 밤",
+      "description": "Present-day government office at night: plain desks, monitors showing only a soft abstract glow with no readable content, stacked documents with unreadable text, a warm desk lamp; tall window looking onto the lit boulevard and the illuminated gate in the distance."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "매일 아침, 광화문 앞.\n수많은 공무원이 이 거리로 출근합니다.\n그런데 600년 전에도,\n이 길로 출근하던 사람들이 있었습니다.\n누구였을까요?",
+      "claim_ids": [
+        "YC18",
+        "YC20"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "MODERN-GWANGHWAMUN",
+            "CIVIL-SERVANT"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending"
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "STREET-15C",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 6,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "조선의 장관들입니다.\n광화문 앞 넓은 길 양쪽으로,\n나랏일을 하는 관청이 줄지어 서 있었죠.\n그 가운데 여섯 곳.\n이걸 육조라고 불렀습니다.",
+      "claim_ids": [
+        "YC12",
+        "YC18",
+        "YC19",
+        "YC01"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "STREET-15C",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 8,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "이조는 사람을 뽑고,\n호조는 나라 살림을,\n병조는 군사를,\n형조는 법과 재판을,\n공조는 건물과 공사를 맡았습니다.\n그런데 예조.\n나라 제사에, 외국 사신 맞이에,\n학교와 과거 시험까지.\n지금으로 치면 외교부, 교육부, 문화 쪽 일까지\n한 곳에서 다 한 셈입니다.\n그 예조가 있던 자리 일대.\n지금은 정부서울청사가 서 있습니다.",
+      "claim_ids": [
+        "YC02",
+        "YC06",
+        "YC07",
+        "YC03",
+        "YC04",
+        "YC21",
+        "YC23"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "STREET-15C",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 8,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "YEJO-DESK",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 9,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1c",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_3-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_3-1c_v01_motion.txt",
+          "reference_ids": [
+            "MODERN-GWANGHWAMUN"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "이 여섯 곳의 장관을 판서라고 했는데요.\n여섯 곳 판서를 모두 지낸 사람이 있습니다.\n형조, 병조, 예조, 이조, 호조, 공조.\n칠 년 사이에 여섯 곳을 다 거친 사람.\n황희입니다.",
+      "claim_ids": [
+        "YC12",
+        "HC01",
+        "HC02",
+        "HC03",
+        "HC04",
+        "HC05",
+        "HC06",
+        "HC07"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "STREET-15C",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 12,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "다시, 지금의 광화문.\n육조라는 이름은 이제 없습니다.\n그 일들은 여러 부처가 나눠 맡고 있죠.\n하지만 600년 전 판서들이 걷던 그 길로,\n오늘도 누군가 나랏일을 하러 출근합니다.\n그리고 밤이 깊어도,\n이 거리의 불은 쉽게 꺼지지 않습니다.\n보이지 않는 곳에서 나랏일에 애쓰는 분들께,\n오늘도, 수고 많으셨습니다.",
+      "claim_ids": [
+        "YC20",
+        "YC21"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "MODERN-GWANGHWAMUN",
+            "CIVIL-SERVANT"
+          ],
+          "estimated_duration_seconds": 12,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "OFFICE-NIGHT",
+            "CIVIL-SERVANT",
+            "MODERN-GWANGHWAMUN"
+          ],
+          "estimated_duration_seconds": 11,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-37/qa/review.json",
+  "notion_page_id": "40faeb6ca5a98189ace1f121dd8d8d10",
+  "workflow_stage": "draft",
+  "thumbnail_prompt": "episodes/SH-37/images/SH-37_thumbnail_v01_prompt.txt"
+}

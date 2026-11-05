@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame (planned; adjust to the actual image after generation): Person seen from behind reading under the lamp, night window view beyond.
+Preserve the face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The person slowly turns one page and leans back slightly; a car's lights pass far below outside.
+Camera: Slow pull-back.
+End state: The whole desk and window view in frame, lamp and window lights glowing steadily.
+Approximate length for external editing: about 11 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

@@ -10,7 +10,7 @@ description: 생성할 이미지의 시작 장면과 외부 플랫폼에서 영�
 - 프롬프트 뒤 `--stage draft` → 숏별 장면 구성 표를 사용자에게 보여 OK → WORK_STATE.md `## Codex 요청` 절(stage2_프롬프트 양식).
 
 본문 양식은 docs/production/stage2_프롬프트.md, 참조 규칙은 common_시각기준.md.
-- 참조는 library/refs·library/eras를 먼저 찾는다. 2개 이상 장면에 반복되거나 신원이 중요한 대상만 이미지 참조, 1회용은 `kind: text` 글 참조.
+- 참조는 library/refs·library/eras를 먼저 찾는다. 이미지 참조 대상은 common_시각기준(2개 이상 장면의 인물만), 나머지는 `kind: text` 글 참조.
 - 이미지 본문은 한 장의 정지 시작 상태(장소 1·동작 1). 시간 변화·변신·여러 사건을 넣지 않는다.
 - 영상화 본문은 그 이미지의 주요 동작 1·카메라 1·끝 상태·보존 조건.
 - 파일명은 편ID_숏ID_버전(_image.txt/_motion.txt)으로 이미지와 맞춘다.

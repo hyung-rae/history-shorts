@@ -1,6 +1,6 @@
 # 3단계 · 이미지
 
-담당: Codex(생성·점검), 사용자(승인 2번). 생성 세부는 history-image-assets 스킬과 [common_시각기준](common_시각기준.md).
+담당: Codex(이미지 생성, 고정), 작업자(점검표·영상화 프롬프트 보정·기록, 생성한 Codex가 이어서 하거나 다른 에이전트), 사용자(승인 2번). 생성 세부는 history-image-assets 스킬과 [common_시각기준](common_시각기준.md).
 
 1. **시작**:
    - 편 `WORK_STATE.md`의 `## Codex 요청` 절을 읽는다.
@@ -22,7 +22,7 @@
    - 수정 요청이 있으면 해당 숏만 다시 만들고 다시 보인다.
 8. **기록**:
    - 승인되면 각 숏의 `review_status`를 pass로 둔다.
-   - `qa/review.json`의 image·consistency 역할을 pass로 둔다. reviewer는 ‘Codex 점검 + 사용자 승인’, evidence에는 점검표 경로와 승인 문구를 적는다.
+   - `qa/review.json`의 image·consistency 역할을 pass로 둔다. reviewer는 ‘<점검한 환경> 점검 + 사용자 승인’, evidence에는 점검표 경로와 승인 문구를 적는다.
    - 지문은 4단계에서 채운다.
 
 완료 조건 → 4단계:

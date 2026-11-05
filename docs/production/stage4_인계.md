@@ -1,6 +1,6 @@
 # 4단계 · 인계
 
-담당: Claude. Codex는 3단계가 끝나면 WORK_STATE의 담당을 해제한다. 패키지는 로컬에만 둔다(같은 Mac에서 외부 영상 작업).
+담당: 작업자(어느 에이전트든). 3단계 작업자는 끝나면 WORK_STATE의 담당을 해제한다. 패키지는 로컬에만 둔다(같은 Mac에서 외부 영상 작업).
 
 1. 업로드 정보 `publish/youtube-upload_v01.md`를 쓴다([common_업로드정보](common_업로드정보.md), history-upload-info).
 2. `HANDOFF.md`에 미확인 범위를 적는다. 생략(waived)한 검수와 재구성 비중이 큰 고증이 여기에 들어간다.

@@ -1,11 +1,11 @@
-# Codex·Claude Code 협업과 Git
+# 에이전트 협업과 Git
 
-규칙은 AGENTS.md, 스킬은 .agents/skills가 원본이다. .claude/skills는 같은 스킬을 가리킨다. 환경별 훅 설정만 각 설정 파일에 두고 검사 로직은 scripts에서 공유한다.
+규칙은 AGENTS.md, 스킬은 .agents/skills가 원본이다. .claude/skills는 같은 스킬을 가리킨다. 환경별 훅 설정만 각 설정 파일에 두고 검사 로직은 scripts에서 공유한다. 역할은 AGENTS.md ‘역할’을 따른다(이미지 생성=Codex, 영상·업로드=사용자, 나머지는 어느 에이전트든).
 
 ## 작업 시작과 인계
 
 1. git status와 최근 커밋, 편의 WORK_STATE.md, 해당 Notion 제작상태를 확인한다. 현재 작업자가 있으면 그 작업 범위를 확인하고 동일 파일을 병행 수정하지 않는다.
-2. WORK_STATE.md에 담당 환경·수정 범위·기준 커밋·다음 작업·Notion 갱신 담당을 기록한다. 이 파일은 인계 메모이며 자동 잠금 장치가 아니다.
+2. WORK_STATE.md에 담당 환경(실제 쓰는 에이전트 이름)·수정 범위·기준 커밋·다음 작업·Notion 갱신 담당을 기록한다. 이 파일은 인계 메모이며 자동 잠금 장치가 아니다.
 3. 같은 코드를 병행 편집해야 하면 별도 브랜치/worktree를 사용한다. 두 환경이 같은 Notion 속성을 동시에 쓰지 않도록 취합 담당 하나를 정한다.
 4. 종료할 때 검사 결과·남은 일·변경 파일을 기록하고 담당을 해제한다. 요청받은 범위의 파일을 검토해 커밋한다. 원격 게시·푸시는 요청한 경우에만 진행한다.
 
@@ -28,6 +28,7 @@
 - Codex 명령은 세션 작업 폴더에서 Git 루트를 찾아 실행한다. 다른 경로에 복제하거나 worktree를 만들어도 개인 절대 경로를 사용하지 않는다.
 - Claude Code는 CLAUDE_PROJECT_DIR로 같은 scripts/history_hook.py를 실행한다. 프로젝트 전용 history-notion MCP 연결을 사용한다.
 - 테스트는 한글·공백을 포함한 다른 경로의 임시 저장소와 하위 폴더에서 설정의 명령을 실제 실행한다. 두 도구명에 대한 미검수 업로드 거절도 확인한다. 명령마다 도는 PostToolUse 훅은 두지 않는다.
+- 훅 설정이 없는 에이전트는 SessionStart 대신 작업 시작 때 `python3 scripts/history_hook.py`가 보여 주는 것과 같은 검사(`quality_gate.py validate`)를 직접 실행하고, Notion 제작상태를 인계완료·최종본 반영·업로드완료로 바꾸기 전에 해당 단계 검사를 먼저 통과시킨다.
 - 이 검사는 앱이 훅을 자동으로 읽는지 확인하는 것과 다르다. 변경된 정의는 각 환경의 /hooks에서 검토한다. 기존 신뢰 설정을 임의로 바꾸지 않는다. Claude 규칙 로드는 /context all 또는 /memory로 확인한다.
 
 Codex 실행 위치 근거: https://developers.openai.com/de-DE/docs/hooks

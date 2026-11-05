@@ -40,6 +40,6 @@
 ## Notion·협업
 
 - 이 프로젝트 전용 연결만 쓴다(연결은 환경별 설정): Claude Code는 .mcp.json의 history-notion(전역 claude.ai Notion 차단), Codex는 현재 연결된 Notion 앱, 그 밖의 에이전트는 이 워크스페이스에 연결된 Notion MCP.
-- Notion은 상태판이다. 제작상태가 운영 원본이고 이정표에서만 갱신한다. 기존 상태·역할·영상 속성은 참고 기록으로 보존한다.
+- Notion은 상태판이다. 제작상태가 운영 원본이고 이정표에서만 갱신한다. DB 속성은 운영에 쓰는 15개만 둔다(목록 docs/production/common_양식.md). 2026-11-05에 지운 예전 속성 값은 analysis/archive/notion-legacy-properties-2026-11-05.json.
 - 커밋은 사용자가 변경을 확인하고 진행을 말한 뒤에만 한다. 작업이 끝나면 변경 파일·요지를 보고하고 커밋하지 않은 채 멈춘다. 커밋은 브랜치 없이 main에 하고, 푸시는 요청할 때만 한다.
 - 환경 간 인계는 docs/협업과_Git.md와 편의 WORK_STATE.md에 기록한다. 동일 파일 병행 수정은 별도 worktree에서 한다.

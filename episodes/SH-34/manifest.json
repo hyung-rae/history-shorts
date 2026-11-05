@@ -49,10 +49,12 @@
       "path": "episodes/SH-34/images/refs/SH-34_REF-UJ-OLD_v01.png",
       "kind": "image",
       "status": "pass",
-      "approval_status": "pending",
+      "approval_status": "approved",
       "sha256": "ad094d4c6d051e04d2a26ea8f8097bdb5fbbdebd6e2ff660421627bfeaf9aec6",
       "reviewer": "Codex",
-      "review_basis": "승인 UJ-MID에서 노화 파생, 실제 열람 일관성 확인. 사용자 승인과 구분."
+      "review_basis": "승인 UJ-MID에서 노화 파생, 실제 열람 일관성 확인. 사용자 승인과 구분.",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-05"
     },
     {
       "id": "CROWN",
@@ -487,7 +489,7 @@
   ],
   "review_file": "episodes/SH-34/qa/review.json",
   "notion_page_id": "40faeb6ca5a98196ba47f4daa05c47bb",
-  "workflow_stage": "draft",
+  "workflow_stage": "handoff",
   "source_episode": "SH-2",
   "thumbnail_asset": "episodes/SH-34/images/SH-34_thumbnail_v02_asset.json"
 }

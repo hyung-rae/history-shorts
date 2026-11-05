@@ -7,7 +7,7 @@
 - 선택본: images/SH-33_<숏ID>_v01.png, 1080×1920. 생성 원본·탈락 시도·정확한 프롬프트는 images/sources/ 및 images/generation-log.json
 - 수정: 2-1b 꽃신 장식을 수수한 신 조각으로 교정. 실제 이미지에 맞춰 영상화 프롬프트 조정
 - 검토: qa/image-review-v01.md. 생성자 육안 검토 및 사용자 장면 14장 검수 통과. 나머지 역할은 qa/review.json 참조
-- 다음 작업: 사용자 대본 문구 확인 → 썸네일 문구 확인·제작 → 남은 역할별 검수 → handoff 검사·정식 인계 패키지
+- 다음 작업: **Codex 썸네일 생성**(아래 ‘Codex 요청: 썸네일’) → 지문 갱신·handoff 담당자 점검 → --stage handoff → 인계 패키지 → Notion 인계완료
 - Notion: 2026-11-05 Codex가 제작상태=이미지 검수, 이미지목표수=14, 이미지버전=v02(draft-04), 다음작업 갱신 및 생성 도구 차단사유 해제. 대본·기존 상태/역할/영상 속성은 보존.
 - 자동 검사: qa/draft-validation-v01.json 참조. 초안 구조 통과와 최종 인계 승인은 별개
 
@@ -71,3 +71,17 @@ manifest.draft-03.json·storyboard.v1.3-13shots.csv·기존 모션 원문을 보
 ## 2026-11-05 · 사용자 이미지 검수 통과
 
 사용자 “검수 통과 확인했어”에 따라 draft-04 현행 14장 이미지 검수 통과를 기록했다. 개별 장면 review_status=pass, qa/review.json의 image=pass. 승인 대상 파일·해시·범위는 qa/user-image-approval-v02.json에 고정했다. 위 사용자 검토 대기·image pending은 이전 이력이다. 대본/사료·일관성 별도 역할·썸네일·인계 검수의 추가 완료로 확대하지 않으며, 정식 인계완료는 아니다.
+
+## 2026-11-05 · 인계 준비 결정 (Claude Code 기록)
+
+- 대본 v1.3 사용자 확정. 사료 검수(history) 사용자 결정으로 waived(qa/review.json). v1.3 변경 문장은 재검수하지 않음.
+- 업로드 정보 publish/youtube-upload_v01.md 작성(썸네일 경로는 생성 후 채움).
+- 썸네일 문구 사용자 확정: 라벨 “세종” / 1줄 “며느리 넷을” / 2줄 “내보낸 성군?”.
+- 인계는 썸네일 생성 뒤 진행(사용자 결정). 남은 점: consistency waived(2026-11-04)는 15장 세트 기준이라 현행 14장(5-2b 포함) 범위를 handoff 전 사용자에게 확인.
+
+## Codex 요청: 썸네일 (2026-11-05 작성)
+
+1. 기준 SEJONG(images/refs/)을 첨부하고 docs/production/stage2_프롬프트.md ‘썸네일’ 규칙(구도·문구 위치·색·금지 요소)으로 1장 생성한다.
+2. 문구는 위 확정본 그대로. 철자를 직접 읽어 확인한다.
+3. 파일: images/SH-33_thumbnail_v01_prompt.txt · _source.png · _1080x1920.jpg · _asset.json(문구·참조·크기·해시·검수 메모, 고증 승인과 별개임을 명시).
+4. 사용자 확인을 받은 뒤 publish/youtube-upload_v01.md의 썸네일 경로를 채우고 이 파일에 결과를 적는다.

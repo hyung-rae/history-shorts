@@ -1,7 +1,7 @@
 # SH-34 작업 상태 · 의자왕 이미지 재제작
 
-- 현재 작업자: 없음 · Codex 이미지 제작·검토 완료 · 다음: 사용자 장면 17장·노년형·썸네일 최종 확인 (manifest·Notion 취합 담당: Codex)
-- 현재 공정: images-v01 · 장면 17장 + 썸네일 v02 생성 완료, 에이전트 이미지·일관성 pass / 사용자 최종 승인 대기.
+- 현재 작업자: 없음 · 인계완료(2026-11-05, Claude Code) · 다음: 사용자 외부 영상 제작 → 최종 내레이션 회수(stage5)
+- 현재 공정: images-v01 인계 · 장면 17장·기준 4종·썸네일 v02 사용자 최종 승인, 패키지 deliveries/SH-34_images-v01_31abb3fa27c3.zip(로컬)
 - 원본 편: SH-2(업로드완료, 종료 기록 보존·수정 금지). 이 편은 이미지와 썸네일만 다시 만든다(사용자 결정 2026-11-05).
 - 대본: script-final.txt = 업로드 최종본(자막 OCR 표본을 v5와 대조해 오탈자만 정리). 문구는 고치지 않는다. 22행은 사용자 확인으로 “효심으로 이름을 알렸고”(2026-11-05).
 - 시각 고증: library/eras/baekje-7c.md(2026-11-05 첫 정리). 원문 직접 열람은 일부뿐이라 [2차]·[재구성] 비중이 크다.
@@ -57,3 +57,10 @@
 - qa/draft-validation-images-v01.json: draft pass, 이미지·참조 누락 경고 없음. 최종 승인/인계 통과라는 뜻은 아님.
 - Notion SH-34 제작상태 ‘이미지 검수’, 이미지버전·다음작업 갱신. 기존 상태·역할·영상 속성 보존.
 - 남은 작업: 사용자 장면/노년형/썸네일 검토 → 수정 여부 확정 → publish/ 업로드 정보·인계 패키지와 https 위치·인계 역할 검수. 고증 추가 조사 없음, 금꽃 미세 문양 차이는 인계 안내에 기록.
+
+## 2026-11-05 · 인계완료 (Claude Code)
+
+- 사용자 최종 승인 “승인함”: 장면 17장·UJ-OLD·썸네일 v02 → qa/user-final-approval-v01.json, manifest UJ-OLD approved, review.json image·consistency reviewer ‘Codex 점검 + 사용자 승인’.
+- 업로드 정보 publish/youtube-upload_v01.md(SH-2 문안 재사용, 썸네일 경로만 변경).
+- 지문 31abb3fa… 로 네 역할 갱신, handoff 담당자 점검 pass, --stage handoff pass.
+- 패키지 deliveries/SH-34_images-v01_31abb3fa27c3/ + .zip(README + shots/ 17폴더만. 같은 날 패키지 축소 규칙으로 재생성, 지문 동일). Notion 제작상태 인계완료·인계패키지·인계일 기록.

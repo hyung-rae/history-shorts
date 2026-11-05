@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-05",
+  "reviewer": "사용자",
+  "decision": "pass",
+  "recorded_by": "Claude Code",
+  "evidence": "Claude Code 질문 “SH-34 장면 17장·노년형 기준(UJ-OLD)·썸네일 v02 최종 승인?”에 사용자 답 “승인함” (2026-11-05)",
+  "scope": {
+    "scenes": [
+      {
+        "shot_id": "1-1a",
+        "image": "episodes/SH-34/images/SH-34_1-1a_v01.png",
+        "sha256": "ecfb68fc68aff1eae111ce0f1b3f5eef17d47c47f2c9f80bb840ba6372fa8c9e"
+      },
+      {
+        "shot_id": "1-1b",
+        "image": "episodes/SH-34/images/SH-34_1-1b_v01.png",
+        "sha256": "9c265bb425f71abf46df70adb5aa6976f0668624bb6b0cc5597c0686b0682233"
+      },
+      {
+        "shot_id": "2-1a",
+        "image": "episodes/SH-34/images/SH-34_2-1a_v02.png",
+        "sha256": "4f1e9c52315a47d813ee17a7ff95b42188cf204cdf39c03e3dfdd03c189ee9b5"
+      },
+      {
+        "shot_id": "2-1b",
+        "image": "episodes/SH-34/images/SH-34_2-1b_v01.png",
+        "sha256": "d87957c3284a152db58cbde56bc5292f85d2b43c4fb1d8635b4e6a3d0f2031d5"
+      },
+      {
+        "shot_id": "2-2a",
+        "image": "episodes/SH-34/images/SH-34_2-2a_v01.png",
+        "sha256": "2a237b4306a3cf1532db8c0826ef578bbf66c80cacf6fd2e6f42776a379a90ce"
+      },
+      {
+        "shot_id": "2-2b",
+        "image": "episodes/SH-34/images/SH-34_2-2b_v01.png",
+        "sha256": "5c3376430fcdc520947721aa6f05f26d615b052a7f1c94e55635ac95c098ec74"
+      },
+      {
+        "shot_id": "3-1a",
+        "image": "episodes/SH-34/images/SH-34_3-1a_v01.png",
+        "sha256": "e44b9c66336f57d96f7f14d5ce17ed9371660e27ec47c5fcb2bd4e86abc66564"
+      },
+      {
+        "shot_id": "3-2a",
+        "image": "episodes/SH-34/images/SH-34_3-2a_v01.png",
+        "sha256": "31c21b7aa3cad59956a5b91106cc9cdce43fa4ac3efab4fc9fb73cd19bf7e625"
+      },
+      {
+        "shot_id": "3-2b",
+        "image": "episodes/SH-34/images/SH-34_3-2b_v01.png",
+        "sha256": "d861b41da629a07443d23eaa5f084f760bf036c03d692ff3b0c727d6094d435a"
+      },
+      {
+        "shot_id": "4-1a",
+        "image": "episodes/SH-34/images/SH-34_4-1a_v01.png",
+        "sha256": "4b5802807c5e418bdc6bcf9ef94b6213cb67936f5c5f60c78a3f5c27a43c5271"
+      },
+      {
+        "shot_id": "4-1b",
+        "image": "episodes/SH-34/images/SH-34_4-1b_v01.png",
+        "sha256": "34c7cc11ada7a5d68140c0978264980752d37c9dcaa55c05bac122125a291988"
+      },
+      {
+        "shot_id": "4-1c",
+        "image": "episodes/SH-34/images/SH-34_4-1c_v01.png",
+        "sha256": "16e8df3e622f85d2f041091b426f9731ac7ba98098317a5e81fa562985e35cba"
+      },
+      {
+        "shot_id": "5-1a",
+        "image": "episodes/SH-34/images/SH-34_5-1a_v01.png",
+        "sha256": "b517f85879815041809770611ab69566c3ec44f840eba96f7e692c4c1df836c0"
+      },
+      {
+        "shot_id": "5-2a",
+        "image": "episodes/SH-34/images/SH-34_5-2a_v01.png",
+        "sha256": "d1683c4a6136dcb034062030432199208c8d53bf48505a3080ea05972d5315cf"
+      },
+      {
+        "shot_id": "5-2b",
+        "image": "episodes/SH-34/images/SH-34_5-2b_v01.png",
+        "sha256": "3d1960fe32689be8bf17915011fc125495d01083645fff8e691c99e462f92c8c"
+      },
+      {
+        "shot_id": "6-1a",
+        "image": "episodes/SH-34/images/SH-34_6-1a_v01.png",
+        "sha256": "f831c8560bac472ccb916fe8ce049ecba1f21805ba5b25b14d91d93841ca36e5"
+      },
+      {
+        "shot_id": "6-1b",
+        "image": "episodes/SH-34/images/SH-34_6-1b_v01.png",
+        "sha256": "99dce6d3816711da17ce1f76dfd09d6c397c26639afb7737d7bdd4c7a434735f"
+      }
+    ],
+    "reference": {
+      "id": "UJ-OLD",
+      "path": "episodes/SH-34/images/refs/SH-34_REF-UJ-OLD_v01.png"
+    },
+    "thumbnail": {
+      "path": "episodes/SH-34/images/SH-34_thumbnail_v02_1080x1920.jpg",
+      "sha256": "f8b2d05a3cea910c2dbf26ba4eec7f38b045a2913021b750f0cda26f7064f571"
+    }
+  }
+}

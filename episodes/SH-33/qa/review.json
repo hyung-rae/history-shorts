@@ -1,10 +1,14 @@
 {
   "history": {
-    "status": "pending",
+    "status": "waived",
     "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "reviewer": "사용자(우형래) 결정 · Claude Code 기록",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "Claude Code 질문 “SH-33 사료 검수(history) 어떻게?”에 사용자 답 “생략(waived)” (2026-11-05)",
+      "독립 사료 검수 pass는 v1.2 기준(qa/history-review-v1.2.md). v1.3 변경 문장(C19·C20·C23·C25 조합)은 재검수하지 않음 — 인계 안내에 미확인 범위로 명시",
+      "fingerprint는 handoff 직전 최종 입력 기준으로 갱신"
+    ]
   },
   "image": {
     "status": "pass",

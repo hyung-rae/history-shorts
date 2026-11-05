@@ -1,0 +1,13 @@
+# SH-38 기준 이미지 생성 프롬프트 v01
+
+장면보다 먼저 생성·승인한다. 기준 이미지는 ANIMALS 1장뿐이다(사용자 지정 예외 2026-11-05: 사람은 모두 1회 등장이라 글 참조, 동물 3종을 한 시트로). library/refs에 맞는 동물 기준 없음. 승인 후 images/refs/SH-38_REF-ANIMALS_v01.png로 저장하고 manifest reference_assets ANIMALS의 path·sha256·status를 채운다. 고증: library/eras/joseon-15c.md(‘선물 동물편 보충’ 절).
+
+## ANIMALS · 코끼리·물소·원숭이
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left, consistent scale cues.
+Top half: one adult Asian elephant (Elephas maximus), medium-large, grey wrinkled skin with faint pink depigmentation freckles on the ears and trunk base, small rounded ears, twin-domed head, short pale tusks just visible, a plain rope halter only. Show a full side view and a separate three-quarter front view with a clear eye, plus a small inset of the same elephant visibly thinner (sagging skin, visible hip bones).
+Lower left: Asian swamp water buffalo, slate-grey body, wide backward-curving crescent horns, pale chevron on the throat; full side view of an adult and a small lighter-grey calf beside it.
+Lower right: a macaque, stocky, thick grey-brown fur, pinkish-red face, short tail, intelligent wary eyes; one full-body sitting view and one close head-and-shoulders view.
+Natural anatomy and correct leg, toe and horn counts; each animal shown once per view, no humans.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders, no text, labels, logos or watermarks. Historical visual reconstruction for 15th-century Joseon gifts; no saddles, howdahs, decorative cloths, paint or jewellery on any animal.
+근거: 선물 기록=[확인] EC01·WC01·WC02·MC02, 종=[재구성](실록에 종 기술 없음). 코끼리=아시아코끼리(일본 국왕이 바친 동남아 교역품 정황), 물소=늪지형(일본·유구 경유), 원숭이=마카크 계열(태종 10년 일본 원숭이 기사 제목, 미열람)

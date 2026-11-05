@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image (planned): episodes/SH-38/images/SH-38_3-2a_v01.png
+Starting frame (planned; adjust to the actual image after generation): Buffalo wallowing at lower left, herd with calves across the pasture, magistrate pleased at the fence.
+Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The wallowing buffalo slowly sinks a little deeper and flicks its ear; calves amble.
+Camera: Slow lateral drift across the herd toward the magistrate.
+End state: Magistrate more central in frame, herd unchanged in number.
+Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.

@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image (planned): episodes/SH-38/images/SH-38_2-3a_v01.png
+Starting frame (planned; adjust to the actual image after generation): Thin elephant on the shore beside untouched grass, small boat far out on the water.
+Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The elephant slowly lowers its head and trunk; small waves lap the shore; the distant boat drifts a little further away.
+Camera: Slow lateral drift from left to right along the shore.
+End state: Head lowered, boat smaller in the distance; elephant stays in place, tear streak unchanged.
+Approximate length for external editing: about 7 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.

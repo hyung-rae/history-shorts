@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a Joseon village on a winter evening, 15th century CE, Korea.
+Reference notes: COMMONERS: Anonymous Joseon commoners in winter: thin undyed hemp jeogori and baji, worn straw sandals, cloth headwraps, a mother with a child wrapped in a thin blanket; faces small or turned. COUNTRY-ROAD: A 15th-century rural Joseon road: packed-earth track between harvested rice paddies, thatched farmhouses with earthen walls, stone markers, low hills.
+Create ONE still starting frame: A few commoners in thin hemp clothes huddle around a small fire beside a thatched house, a mother wrapping her child in a thin blanket, breath visible in the cold air.
+Composition: Foreground: the fire and hands held out to it. Midground: the huddled family. Background: snowy thatched roofs and a dim evening sky.
+Lighting and palette: Deep blue winter dusk with the warm orange firelight on faces and hands.
+Keep natural animal and human anatomy, coherent perspective and scale (an adult Asian elephant stands about 2.5-3 m at the shoulder), believable skin, fur, hemp, silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armour, no copy of present-day restored Gyeongbokgung or Changdeokgung; no rank badges (hyungbae) on any robe.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate animals or people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

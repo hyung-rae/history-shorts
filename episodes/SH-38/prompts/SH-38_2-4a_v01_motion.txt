@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image (planned): episodes/SH-38/images/SH-38_2-4a_v01.png
+Starting frame (planned; adjust to the actual image after generation): Elephant and keepers on the road walking toward viewer-left, villagers watching from the wall at lower right.
+Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The elephant and keepers walk a few steps along the road toward viewer-left.
+Camera: Locked camera with a slight pan following the elephant.
+End state: Elephant a little further left on the road, villagers still watching; road and hills unchanged.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.

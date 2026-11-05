@@ -243,6 +243,7 @@ def validate(manifest,stage='draft',root=ROOT):
             order=[row.get('shot_id') for row in csv.DictReader(f)]
         check(order==shot_ids,'장면표 순서/이미지 목록 불일치')
         if stage=='handoff':
+            check(bool(sorted((episode/'publish').glob('youtube-upload_v*.md'))),'업로드 정보 없음: publish/youtube-upload_vNN.md (docs/production/common_업로드정보.md)')
             fp=fingerprint(manifest,root)
             review=load(inside(root,m['review_file']))
             for role in ['history','image','consistency','handoff']:

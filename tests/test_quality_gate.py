@@ -55,6 +55,7 @@ class PreproductionTests(unittest.TestCase):
     def complete_fixture(self):
         (self.ep/'images').mkdir();(self.ep/'refs').mkdir()
         png(self.ep/'images/E1_1a_v01.png');png(self.ep/'refs/ref.png')
+        (self.ep/'publish/youtube-upload_v01.md').write_text('# 업로드 정보 fixture')
         self.m['reference_assets']=[{'id':'REF','path':'episodes/E1/refs/ref.png','status':'pass'}]
         shot=self.m['cuts'][0]['shots'][0]
         shot.update(image='episodes/E1/images/E1_1a_v01.png',image_sha256=digest(self.ep/'images/E1_1a_v01.png'),review_status='pass')
@@ -108,6 +109,10 @@ class PreproductionTests(unittest.TestCase):
     def test_images_complete_without_mp4_or_audio(self):
         self.complete_fixture();self.assertEqual(self.report('handoff')['errors'],[])
 
+    def test_handoff_requires_upload_info(self):
+        self.complete_fixture();(self.ep/'publish/youtube-upload_v01.md').unlink()
+        self.assertTrue(any('업로드 정보 없음' in e for e in self.report('handoff')['errors']))
+
     def test_text_reference_needs_description_not_image(self):
         self.complete_fixture()
         self.m['reference_assets'].append({'id':'MAID','kind':'text','description':'elderly maid in faded cotton'})
@@ -158,16 +163,17 @@ class PreproductionTests(unittest.TestCase):
         e=self.event();e['tool_name']='mcp__claude_ai_Notion__notion-update-page';e['tool_input']['command']='update_properties'
         self.assertIsNotNone(check_handoff(e,self.root))
         self.complete_fixture();e['tool_input']['telemetry']={'intent':'x'}
-        self.assertIsNone(check_handoff(e,self.root))
+        self.assertIn('인계 패키지 없음',check_handoff(e,self.root))
+        build(self.path,self.root);self.assertIsNone(check_handoff(e,self.root))
 
     def test_guard_allows_normal_progress(self):
-        e=self.event();e['tool_input']['properties']['제작상태']='이미지 검수'
+        e=self.event();e['tool_input']['properties']['제작상태']='이미지 작업중'
         self.assertIsNone(check_handoff(e,self.root))
 
-    def test_handoff_guard_needs_gate_and_package_url(self):
-        self.complete_fixture();e=self.event()
-        self.assertIsNone(check_handoff(e,self.root))
-        e['tool_input']['properties']['인계패키지']='not-a-url'
+    def test_handoff_guard_needs_local_package_not_url(self):
+        self.complete_fixture();e=self.event();e['tool_input']['properties']['인계패키지']='deliveries/E1.zip'
+        build(self.path,self.root);self.assertIsNone(check_handoff(e,self.root))
+        self.m['cuts'][0]['shots'][0]['estimated_duration_seconds']=6;self.save()  # 패키지 이후 자료 변경
         self.assertIsNotNone(check_handoff(e,self.root))
 
     def test_unused_claim_allowed_only_when_not_in_script(self):

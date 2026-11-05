@@ -1,4 +1,4 @@
-# 05 · 프로젝트 공통 양식
+# 공통 · 프로젝트 양식
 
 새 프로젝트마다 같은 구조로 만든다. 공통 가이드를 복사해 여러 버전으로 늘리지 않고 이 가이드 모음의 해당 버전을 연결한다.
 
@@ -12,7 +12,7 @@
 
 ## 로컬 편 폴더
 
-script(확정 대본) · claims.json · project-settings.json · storyboard.csv(장면표 원본) · prompts/ · images/ · qa/ · HANDOFF.md · WORK_STATE.md. 장면표 열은 아래와 같다.
+script(확정 대본) · claims.json · project-settings.json · storyboard.csv(장면표 원본) · prompts/ · images/ · qa/ · publish/(업로드 정보) · HANDOFF.md · WORK_STATE.md. 장면표 열은 아래와 같다.
 
 | 컷/숏 ID | 내레이션 | 이미지 의도 | 시대·장소 | 참조 ID | 이미지 파일 | 이미지 프롬프트 | 영상화 프롬프트 | 예상 길이 | 검수 |
 |---|---|---|---|---|---|---|---|---|---|

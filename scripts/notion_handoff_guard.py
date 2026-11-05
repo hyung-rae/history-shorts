@@ -1,5 +1,5 @@
-"""Protect only tracked pages entering 제작상태=인계완료: the handoff gate must pass."""
-from quality_gate import ROOT,load,validate
+"""Protect only tracked pages entering 제작상태=인계완료: the handoff gate must pass and the local package must exist."""
+from quality_gate import ROOT,fingerprint,load,validate
 
 
 def normalized(value):
@@ -21,5 +21,6 @@ def check_handoff(event,root=ROOT):
         if normalized(m.get('notion_page_id',''))!=normalized(payload.get('page_id','')):continue
         r=validate(path,'handoff',root)
         if r['errors']:return '이미지 인계 검사 미통과: '+'; '.join(r['errors'][:3])
-        if not str(props.get('인계패키지','')).startswith('https://'):return '접근 가능한 인계 자료 URL이 필요합니다.'
+        package=root/'deliveries'/(m['episode_id']+'_'+m['version']+'_'+fingerprint(path,root)[:12]+'.zip')
+        if not package.is_file():return '인계 패키지 없음: scripts/build_handoff.py로 '+package.name+' 생성 필요'
     return None

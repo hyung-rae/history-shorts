@@ -17,7 +17,7 @@
 |---|---|
 | 기획·사료 조사 | --stage planning. 컷·기준 이미지가 비어 있어도 허용, 필수 파일과 입력 구조는 확인 |
 | 대본·장면표 작성 후 | workflow_stage를 draft로 바꾸고 --stage draft |
-| 이미지 인계 직전 | --stage handoff (+ https 인계 자료 URL) |
+| 이미지 인계 직전 | --stage handoff (+ build_handoff.py 로컬 패키지) |
 | 최종 대본 회수 시작 | prepare_final.py + --stage returned |
 | 업로드완료 기록 | --stage final. 변경 기록 일치·바뀐 문장 사료 재확인·게시 정보 확인 |
 

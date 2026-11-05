@@ -2,6 +2,7 @@
 import argparse
 import csv
 import json
+import re
 import shutil
 import zipfile
 from pathlib import Path
@@ -40,6 +41,7 @@ def build(manifest,root=ROOT):
                 references.append({'id':ref['id'],'kind':'text','description':ref['description']});continue
             source=inside(root,ref['path']);dest=target/'references'/(ref['id']+source.suffix.lower())
             shutil.copy2(source,dest);references.append({'id':ref['id'],'path':str(dest.relative_to(target)),'sha256':digest(source)})
+        shutil.copy2(max((manifest.resolve().parent/'publish').glob('youtube-upload_v*.md'),key=lambda p:int(re.search(r'_v(\d+)',p.name).group(1))),target/'youtube-upload.md')
         shutil.copy2(inside(root,m['review_file']),target/'qa/review.json')
         shutil.copy2(inside(root,m['files']['claims']),target/'qa/claims.json')
         shutil.copy2(inside(root,m['files']['project_settings']),target/'qa/project-settings.json')

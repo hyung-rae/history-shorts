@@ -303,6 +303,17 @@ class PreproductionTests(unittest.TestCase):
         out=handle({'hook_event_name':'SessionStart'},self.root)
         self.assertIn('E2: pass [planning]',out['hookSpecificOutput']['additionalContext'])
 
+    def test_script_lesson_reminder_after_confirmation_only(self):
+        def ctx():return handle({'hook_event_name':'SessionStart'},self.root)['hookSpecificOutput']['additionalContext']
+        ep=create('E2','기획 시작',self.root);(ep/'history').mkdir();(ep/'history/script-v1.0.md').write_text('초안')
+        self.assertNotIn('E2: pass [planning] (공정별 검사, 최종 승인과 구분) ·',ctx())
+        m=json.loads((ep/'manifest.json').read_text());m['workflow_stage']='draft';(ep/'manifest.json').write_text(json.dumps(m))
+        self.assertIn('대본 학습 기록 없음, history/ 정리 필요',ctx().split('E2: ')[1])
+        doc=self.root/'docs/production/대본_수정_학습.md';doc.parent.mkdir(parents=True)
+        doc.write_text('## E20 다른 편\n## E2 기획 시작 · v1.0 → v1.1\n',encoding='utf-8')
+        (ep/'history/script-v1.0.md').unlink();(ep/'history').rmdir()
+        self.assertNotIn('·',ctx().split('E2: ')[1].split(' | ')[0])
+
     def test_planning_still_rejects_missing_required_file(self):
         ep=create('E2','기획 시작',self.root);(ep/'claims.json').unlink()
         self.assertTrue(validate(ep/'manifest.json','planning',self.root)['errors'])

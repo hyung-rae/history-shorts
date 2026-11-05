@@ -1,8 +1,0 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Starting frame: Hwang stands at viewer right beside the basin, memorial in his left hand.
-Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: A faint ripple crosses the water; Hwang glances from the water to the memorial.
-Camera: Slow push-in from the basin toward Hwang.
-End state: Hwang looking at the memorial, the ripple settled.
-Approximate length for external editing: about 9 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

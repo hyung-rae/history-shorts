@@ -8,7 +8,7 @@
 |---|---|---|
 | README.md | 채널 소개(공개 가능 범위만, Notion·내부 링크 없음) | 추적 |
 | docs/ | 제작_운영가이드.md(색인·상태·명령), production/(단계 stage1~5·공통 common_*), 협업과_Git.md, notion-home.md(Notion 홈 본문), archive/(지난 이관 영수증·운영 검토) | 추적 |
-| episodes/<ID>/ | 편별 작업. manifest(preproduction v2 계약)가 가리키는 현행 파일은 편 폴더 바로 아래, 옛 버전은 history/ | 텍스트만 추적, 생성 이미지는 로컬 전용 |
+| episodes/<ID>/ | 편별 작업. manifest(preproduction v2 계약)가 가리키는 현행 파일은 편 폴더 바로 아래. 옛 버전은 확정 뒤 지우고 Git 기록으로만 남긴다 | 텍스트만 추적, 생성 이미지는 로컬 전용 |
 | library/ | refs(승인 기준 이미지, 이미지까지 추적)·eras(시대별 고증). 새 편은 여기서 먼저 찾는다 | 추적 |
 | standards/ | 채널 시각 기준. current.json이 지정한 버전이 현행 | 추적 |
 | branding/channel/ | 채널 프로필·배너·워터마크·채널 소개. upload/ 업로드본, source/ 원본. 편 제작 자산이 아니다 | 추적 |
@@ -19,7 +19,7 @@
 | deliveries/ | build_handoff.py 출력 인계 패키지 폴더(zip은 사용자가 직접). 외부 제작이 끝난 편만, 사용자가 지우라고 할 때 지우고 기록한다(stage5_게시) | 제외 |
 | .omc/ | OMC 실행 상태. 저장소 루트에만 둔다 | 제외 |
 
-- 편 폴더: 삭제 금지, 이미지 강제 추가 금지. 옛 버전을 history/로 옮길 때 manifest가 가리키는 파일은 옮기지 않는다.
+- 편 폴더: 폴더 삭제 금지, 이미지 강제 추가 금지. 옛 버전 파일(대본·장면표·manifest·프롬프트)은 확정 뒤 지운다. 대본은 먼저 변경점을 docs/production/대본_수정_학습.md에 남긴다(스킬 history-script-lessons). manifest가 가리키는 파일과 script.md가 원본으로 적은 확정본은 지우지 않는다. 확정 전 피드백 중에는 버전 파일을 history/에 잠시 둔다.
 - 훅은 scripts/history_hook.py를 .codex/hooks.json·.claude/settings.json이 호출한다. 한쪽만 고치지 않는다.
 
 ## 역할
@@ -32,8 +32,8 @@
 ## 대본·사료
 
 - 사실·연구 추정·편집 해석·설화를 구분하고 대본 문장에 claim ID를 연결한다.
-- 대본 스타일은 docs/production/사용자_대본_스타일.md, 최종본 스타일은 docs/production/최종본_스타일_레퍼런스.md.
-- 사용자가 “이걸로 반영”한 수정본은 문구·중복·말투를 임의로 윤문하지 않는다. 제안·검수 의견은 원문과 분리하고, 원본 대본·근거는 보존한다.
+- 대본 스타일은 docs/production/사용자_대본_스타일.md, 최종본 스타일은 docs/production/최종본_스타일_레퍼런스.md, 편별 초안→확정 변경점은 docs/production/대본_수정_학습.md. 두 편 이상 반복된 패턴은 스타일 문서 규칙으로 올린다.
+- 사용자가 “이걸로 반영”한 수정본은 문구·중복·말투를 임의로 윤문하지 않는다. 제안·검수 의견은 원문과 분리하고, 확정 원본 대본·근거는 보존한다.
 
 ## 이미지
 

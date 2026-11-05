@@ -1,8 +1,0 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Starting frame: Kim Don kneels at lower viewer left, Sejong on the dais at upper viewer right.
-Preserve the face, age, beard, hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: Sejong leans a little further forward; Kim Don bows his head slightly.
-Camera: Locked camera.
-End state: Sejong leaning forward, Kim Don bowed.
-Approximate length for external editing: about 7 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

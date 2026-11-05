@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-05",
+  "reviewer": "Codex",
+  "scope": "장면 이미지 16장 + 썸네일 1장 제작",
+  "status": "production_complete",
+  "user_scope_note": "사용자: “아니 정조편 이미지 + 썸네일 이미지 작업 말한거야”",
+  "visual_review": "qa/image-review-v01.md",
+  "approval_status": "pending",
+  "note": "범위 정정은 이미지 최종 승인이나 검수 생략으로 간주하지 않음. 사용자 승인 없이 최종 pass로 바꾸지 않음.",
+  "shots": [
+    {
+      "shot_id": "1-1a",
+      "path": "episodes/SH-32/images/SH-32_1-1a_v01.png",
+      "sha256": "fe9f6a982db3dae9f350d5e3dde46ed156e39ae93fb947a2534affa11cab5f1f",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "1-1b",
+      "path": "episodes/SH-32/images/SH-32_1-1b_v01.png",
+      "sha256": "cdaebcc4e9d1737352ac7e74964f1b1839b51074e83ae4f657e9394efb0ada35",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "2-1a",
+      "path": "episodes/SH-32/images/SH-32_2-1a_v01.png",
+      "sha256": "74323e46e31658e38f4f7809c9c177ffffd251ca51a56cb369c892ce5abd9051",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "2-1b",
+      "path": "episodes/SH-32/images/SH-32_2-1b_v01.png",
+      "sha256": "a0700507db0a14159e19cefb17b78178e1142c9d0c4bbc02aae1bd1688ab34a1",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "2-2a",
+      "path": "episodes/SH-32/images/SH-32_2-2a_v01.png",
+      "sha256": "880d8a57cf5bea3410f3917e465936ebb920125ffda74a2ff6e3d7407b1f2168",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "2-2b",
+      "path": "episodes/SH-32/images/SH-32_2-2b_v01.png",
+      "sha256": "544bded7fe96f2fa6b07de9a9ba40b77703fd0e53a41d64fc99528f30f19187f",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "3-1a",
+      "path": "episodes/SH-32/images/SH-32_3-1a_v01.png",
+      "sha256": "404fe0aa86cb523ff6ac7309f86f25c64200e64494aeb76d8d935e328da09955",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "3-1b",
+      "path": "episodes/SH-32/images/SH-32_3-1b_v01.png",
+      "sha256": "33a25f5a627f7466485c10eb3faf64031dc05f2a43c0f5d350f6a18edfaf7876",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "3-1c",
+      "path": "episodes/SH-32/images/SH-32_3-1c_v02.png",
+      "sha256": "92ba56e1a545d37d6dda6acc434c6d870aa3b5f7d1abaa9ce612fe9c3d714559",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "3-1d",
+      "path": "episodes/SH-32/images/SH-32_3-1d_v01.png",
+      "sha256": "174891b37126b5479efbee10c4c9ec582ea658e8d8a5596db32bd0907e345d6c",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "4-1a",
+      "path": "episodes/SH-32/images/SH-32_4-1a_v01.png",
+      "sha256": "f1e126231b5d9318bfb798693c7f822d2a6229e8da0ed3c1a8162e12c5752c26",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "4-1b",
+      "path": "episodes/SH-32/images/SH-32_4-1b_v01.png",
+      "sha256": "6b1e147d0bee067605400d937e259fafe202e31816d774e8298a078accb4cfd4",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "5-1a",
+      "path": "episodes/SH-32/images/SH-32_5-1a_v01.png",
+      "sha256": "2871d2bcd8dfd9d12c8edc5bc6a05c1ab467dee0cb884bd76f267b1775cb21fd",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "5-1b",
+      "path": "episodes/SH-32/images/SH-32_5-1b_v01.png",
+      "sha256": "b6baeeb0772ec6bf6a02dc7493f13d10f18e8eaffa6f9402917337f58391ad76",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "6-1a",
+      "path": "episodes/SH-32/images/SH-32_6-1a_v01.png",
+      "sha256": "6d621d6063ccf43beea8aa4ed261114efe953bc4548a65cce9161b159d7484f8",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "shot_id": "6-1b",
+      "path": "episodes/SH-32/images/SH-32_6-1b_v01.png",
+      "sha256": "d76cbd1c8968b801de71c7819187b4b538061f2f2f1503d3d12322af639d7c32",
+      "size": [
+        1080,
+        1920
+      ]
+    }
+  ],
+  "thumbnail": {
+    "path": "episodes/SH-32/images/SH-32_thumbnail_v02_1080x1920.jpg",
+    "sha256": "c85df0b0fc60feab26705a1e9f27a9b719cefbae89f5277220b7f137bce2ca44",
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  "excluded_work": [
+    "업로드 정보 작성",
+    "인계 패키지 생성",
+    "Notion 인계완료",
+    "라이브러리 승격",
+    "커밋"
+  ]
+}

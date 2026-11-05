@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the faces, ages, costumes, props (SIMHWANJI, LETTER, LETTER-BOX, SIM-STUDY), architecture and light direction.
-Primary motion: The brush finishes one short stroke on the envelope.
+Primary motion: The brush in his right hand at image left finishes one tiny abstract stroke on the envelope, then rests. Keep the left hand flat and the open letter box at image right; no legible text appears.
 Camera: Slow push-in toward the open box.
 End state: The box and bundles larger in frame, the hand at rest.
 Approximate length for external editing: about 7 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.

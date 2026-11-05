@@ -7,4 +7,4 @@ First line warm ivory, second line antique gold, bold clean Korean sans serif wi
 No logos, watermark, arrows, stickers, collage, burning paper, fire spreading, modern objects, glowing magic, Qing or Chinese imperial costume, or black officials' robes. This thumbnail asks a question; it does not assert any poisoning theory.
 
 Attached images in order: JEONGJO identity and robe; LETTER folded letter and envelope; ROYAL-STUDY is text-directed. Make ONE thumbnail, never a reference sheet. Exact Korean typography only: 정조 / 태우라던 편지가 / 왜 남았을까?
-(문구는 가안. 생성 전에 사용자 확인 — stage2_프롬프트 ‘썸네일’)
+문구 사용자 확정: 2026-11-05 “이 문구로 제작”.

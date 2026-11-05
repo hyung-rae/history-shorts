@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (JEONGJO, HALL, OFFICIALS), architecture and light direction.
+Primary motion: The officials hold their bow while the king's gaze moves slowly across them.
+Camera: Slow push-in toward the king.
+End state: The same king slightly closer, gaze settled.
+Approximate length for external editing: about 4 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

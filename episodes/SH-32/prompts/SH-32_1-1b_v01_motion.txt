@@ -1,7 +1,7 @@
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the faces, ages, costumes, props (LETTER-BOX, LETTER, SIM-STUDY), architecture and light direction.
 Primary motion: Dust motes drift slowly through the beam.
-Camera: Slow downward tilt and push toward the bundles.
+Camera: One slow push-in toward the open box in the lower foreground; no tilt.
 End state: Closer on the lit bundles inside the same box.
 Approximate length for external editing: about 9 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
 Keep solid objects supported with stable contact shadows.

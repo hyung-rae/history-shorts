@@ -6,3 +6,5 @@ End state: The empty table smaller in the dark room.
 Approximate length for external editing: about 4 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+
+Image-specific lock: No people. Preserve the extinguished candle at image right, the opened letter centre-left, and both empty cushions.

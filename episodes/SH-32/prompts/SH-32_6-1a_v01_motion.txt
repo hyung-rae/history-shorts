@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the faces, ages, costumes, props (LETTER-BOX, LETTER, SIM-STUDY), architecture and light direction.
-Primary motion: The dawn light slowly brightens across the bundles.
+Primary motion: A few faint dust motes drift in the warm light. Preserve the existing dawn exposure, the open box in the lower centre, the cushion at image left and the oil lamp at image right.
 Camera: Slow push-in toward the box.
 End state: The box glowing in fuller light.
 Approximate length for external editing: about 9 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.

@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the faces, ages, costumes, props (JEONGJO, LETTER, ROYAL-STUDY), architecture and light direction.
-Primary motion: The candle flame flickers and the letter's edge trembles slightly; the paper never catches fire.
+Primary motion: Only the candle flame flickers gently. Hold the king’s hand and letter fixed, visibly separated from the flame; the paper never catches fire.
 Camera: Slow push-in toward the letter.
 End state: Closer on the letter beside the flame, still unburnt.
 Approximate length for external editing: about 6 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.

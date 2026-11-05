@@ -1,0 +1,312 @@
+{
+  "reviewer": "Codex",
+  "reviewed_at": "2026-11-05T13:31:33.971857+09:00",
+  "guide_version": "channel-v1.1",
+  "manifest_version": "draft-01",
+  "shots": [
+    {
+      "shot_id": "1-1a",
+      "image": "episodes/SH-32/images/SH-32_1-1a_v01.png",
+      "sha256": "fe9f6a982db3dae9f350d5e3dde46ed156e39ae93fb947a2534affa11cab5f1f",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_1-1a_v01_image.txt",
+      "image_prompt_sha256": "3d5b80b19ac44ab8910b69b9f348dba0d2f3d7e1ed92cc5eb6a9c40c8f53e132",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_1-1a_v01_motion.txt",
+      "motion_prompt_sha256": "258e023090718f9dbba1c8ecaec2f7f37aaf8e9dd2a85dd79bbb663acac02942",
+      "reference_ids": [
+        "JEONGJO",
+        "LETTER",
+        "ROYAL-STUDY"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "1-1b",
+      "image": "episodes/SH-32/images/SH-32_1-1b_v01.png",
+      "sha256": "cdaebcc4e9d1737352ac7e74964f1b1839b51074e83ae4f657e9394efb0ada35",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_1-1b_v01_image.txt",
+      "image_prompt_sha256": "c067eb7e28c93670c0ffe8ec32096516ef76cac3cbaadac93f85905aa4a291cf",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_1-1b_v01_motion.txt",
+      "motion_prompt_sha256": "aafc3d2fe988b353237deea185345abba278c7304f68f37d4a457924882396eb",
+      "reference_ids": [
+        "LETTER-BOX",
+        "LETTER",
+        "SIM-STUDY"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "2-1a",
+      "image": "episodes/SH-32/images/SH-32_2-1a_v01.png",
+      "sha256": "74323e46e31658e38f4f7809c9c177ffffd251ca51a56cb369c892ce5abd9051",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_2-1a_v01_image.txt",
+      "image_prompt_sha256": "17d664bedfb5d69b4fd66e236893925eb6c193a5a6a1e0d3d40eba2cd9c75967",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_2-1a_v01_motion.txt",
+      "motion_prompt_sha256": "b4f3e36e5e89c8424a4109886cc2194c4925802752b2b9c7cdf76a3e48722221",
+      "reference_ids": [
+        "SESON-BOY",
+        "COURTYARD-1762"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "2-1b",
+      "image": "episodes/SH-32/images/SH-32_2-1b_v01.png",
+      "sha256": "a0700507db0a14159e19cefb17b78178e1142c9d0c4bbc02aae1bd1688ab34a1",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_2-1b_v01_image.txt",
+      "image_prompt_sha256": "cebc347d8c61b3cd451809a05ec11692d8ee6fd8b65ddfa459520f62813466d3",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_2-1b_v01_motion.txt",
+      "motion_prompt_sha256": "3a110fc013d97da8eca7d1bccd46f26d63cc70050d3524775f684816c785eb8c",
+      "reference_ids": [
+        "SESON-YOUNG",
+        "YEONGJO",
+        "OFFICIALS",
+        "JIPGYEONGDANG"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "2-2a",
+      "image": "episodes/SH-32/images/SH-32_2-2a_v01.png",
+      "sha256": "880d8a57cf5bea3410f3917e465936ebb920125ffda74a2ff6e3d7407b1f2168",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_2-2a_v01_image.txt",
+      "image_prompt_sha256": "cd683fe1c6c95891174aa80bacef5ae4c958623ed29c654c7023438d7e00ac2f",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_2-2a_v01_motion.txt",
+      "motion_prompt_sha256": "dca18414985fbf7a09af158d71c7ea2ce9e08b33e1f253d0dca5aa4405e2e11a",
+      "reference_ids": [
+        "JEONGJO",
+        "HALL",
+        "OFFICIALS"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "2-2b",
+      "image": "episodes/SH-32/images/SH-32_2-2b_v01.png",
+      "sha256": "544bded7fe96f2fa6b07de9a9ba40b77703fd0e53a41d64fc99528f30f19187f",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_2-2b_v01_image.txt",
+      "image_prompt_sha256": "8a4fc8ef8af7a4b5ff1e33e285d7de717d75dbded146ae7f1c6d3669dca73227",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_2-2b_v01_motion.txt",
+      "motion_prompt_sha256": "68099276548415909fd383f9b4d7029bd9a3276fca551f10b7d827ea0c3628ce",
+      "reference_ids": [
+        "JEONGJO",
+        "LETTER",
+        "ROYAL-STUDY"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "3-1a",
+      "image": "episodes/SH-32/images/SH-32_3-1a_v01.png",
+      "sha256": "404fe0aa86cb523ff6ac7309f86f25c64200e64494aeb76d8d935e328da09955",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_3-1a_v01_image.txt",
+      "image_prompt_sha256": "709f14bcc821374e57b76388a1e913d13f53219b80301193053a49b8c14c0a7f",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_3-1a_v01_motion.txt",
+      "motion_prompt_sha256": "ebef28db26c02e3c25240fa49cbb9ebacba1f79760fed40e3e49d12f8a24b9e6",
+      "reference_ids": [
+        "JEONGJO",
+        "LETTER",
+        "ROYAL-STUDY"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "3-1b",
+      "image": "episodes/SH-32/images/SH-32_3-1b_v01.png",
+      "sha256": "33a25f5a627f7466485c10eb3faf64031dc05f2a43c0f5d350f6a18edfaf7876",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_3-1b_v01_image.txt",
+      "image_prompt_sha256": "007e8030dafdc02893305148465d11aeb0154640a7fd325fdb284251674fcdc6",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_3-1b_v01_motion.txt",
+      "motion_prompt_sha256": "66b6d540535c959b16e19c18ffd06bc403695571426c26a04852c01a009f3484",
+      "reference_ids": [
+        "SIMHWANJI",
+        "LETTER",
+        "SIM-STUDY"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "3-1c",
+      "image": "episodes/SH-32/images/SH-32_3-1c_v02.png",
+      "sha256": "92ba56e1a545d37d6dda6acc434c6d870aa3b5f7d1abaa9ce612fe9c3d714559",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_3-1c_v01_image.txt",
+      "image_prompt_sha256": "9a67ac7cd156930aece7534f72cde86400fbb595ab7686d6d3393019fb88035a",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_3-1c_v01_motion.txt",
+      "motion_prompt_sha256": "90bab59922447a8accf71ba378434ce114db35c5bc886d4a615df0384fa151a3",
+      "reference_ids": [
+        "SIMHWANJI",
+        "JEONGJO",
+        "OFFICIALS",
+        "JAESIL"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "3-1d",
+      "image": "episodes/SH-32/images/SH-32_3-1d_v01.png",
+      "sha256": "174891b37126b5479efbee10c4c9ec582ea658e8d8a5596db32bd0907e345d6c",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_3-1d_v01_image.txt",
+      "image_prompt_sha256": "fa078bcc8e61e0dc21ecc6aa2645db46bfe018970ec612267ea1403be7b3ceee",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_3-1d_v01_motion.txt",
+      "motion_prompt_sha256": "afc8babf1901e4379f3dbfc1b756b25fdf2c7eafd6b5778bd0bc9f2a0c874f1e",
+      "reference_ids": [
+        "JEONGJO",
+        "LETTER",
+        "JAESIL"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "4-1a",
+      "image": "episodes/SH-32/images/SH-32_4-1a_v01.png",
+      "sha256": "f1e126231b5d9318bfb798693c7f822d2a6229e8da0ed3c1a8162e12c5752c26",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_4-1a_v01_image.txt",
+      "image_prompt_sha256": "d9e5363a6c98479e946b0b3f52eea6f491a7e0f194304260f726a33e338d644e",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_4-1a_v01_motion.txt",
+      "motion_prompt_sha256": "f2c69d2e5a994fa1be225fadbe25fc972379b16d7e76320b93e134dd55022937",
+      "reference_ids": [
+        "SIMHWANJI",
+        "HALL",
+        "OFFICIALS"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "4-1b",
+      "image": "episodes/SH-32/images/SH-32_4-1b_v01.png",
+      "sha256": "6b1e147d0bee067605400d937e259fafe202e31816d774e8298a078accb4cfd4",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_4-1b_v01_image.txt",
+      "image_prompt_sha256": "01d5dd91be859d603364d5d1e56714603ec93115a0e5cd25ee9b988cc7848ed0",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_4-1b_v01_motion.txt",
+      "motion_prompt_sha256": "1a5d7742b44de358a2ba77db6d0d52fd83a4a5f802f054f9f79a2e67f0d03a5b",
+      "reference_ids": [
+        "SIMHWANJI",
+        "LETTER",
+        "LETTER-BOX",
+        "SIM-STUDY"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "5-1a",
+      "image": "episodes/SH-32/images/SH-32_5-1a_v01.png",
+      "sha256": "2871d2bcd8dfd9d12c8edc5bc6a05c1ab467dee0cb884bd76f267b1775cb21fd",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_5-1a_v01_image.txt",
+      "image_prompt_sha256": "3d5150cbaaf8a35701c644f281f856769893094fdaa06b6930f5263efe476331",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_5-1a_v01_motion.txt",
+      "motion_prompt_sha256": "95751f09908a00d997f7c45fbbc282e8b2aa7f0478c71b63e927f5e18b1971cb",
+      "reference_ids": [
+        "JEONGJO-ILL",
+        "LETTER",
+        "YEONGCHUNHEON"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "5-1b",
+      "image": "episodes/SH-32/images/SH-32_5-1b_v01.png",
+      "sha256": "b6baeeb0772ec6bf6a02dc7493f13d10f18e8eaffa6f9402917337f58391ad76",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_5-1b_v01_image.txt",
+      "image_prompt_sha256": "7f01c76ef2dcb2d7479ba1ef26162ec32dde2658af8ba14cd0b54a9acdcaf2f2",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_5-1b_v01_motion.txt",
+      "motion_prompt_sha256": "9fd792d8935eb8a64c1371bdccfca5cd5d4ea3bee0686f6a7c73b9f6b9c5f0b8",
+      "reference_ids": [
+        "LETTER",
+        "YEONGCHUNHEON"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "6-1a",
+      "image": "episodes/SH-32/images/SH-32_6-1a_v01.png",
+      "sha256": "6d621d6063ccf43beea8aa4ed261114efe953bc4548a65cce9161b159d7484f8",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_6-1a_v01_image.txt",
+      "image_prompt_sha256": "21a1681bbd688e00f5487555098af14002ebf6430edb5758def825da45faa724",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_6-1a_v01_motion.txt",
+      "motion_prompt_sha256": "cd05aec4200ba06eb42e79528ea72bc6f9607c28c727909eee5d15a675079540",
+      "reference_ids": [
+        "LETTER-BOX",
+        "LETTER",
+        "SIM-STUDY"
+      ],
+      "review_status": "pending"
+    },
+    {
+      "shot_id": "6-1b",
+      "image": "episodes/SH-32/images/SH-32_6-1b_v01.png",
+      "sha256": "d76cbd1c8968b801de71c7819187b4b538061f2f2f1503d3d12322af639d7c32",
+      "size": [
+        1080,
+        1920
+      ],
+      "image_prompt": "episodes/SH-32/prompts/SH-32_6-1b_v01_image.txt",
+      "image_prompt_sha256": "b452bab35e5cd606ee654387364169ae78c1684e7573e3276552f65439bf1e61",
+      "motion_prompt": "episodes/SH-32/prompts/SH-32_6-1b_v01_motion.txt",
+      "motion_prompt_sha256": "36037e714d100b84c4a364f370ef2d9a0746bd5048b6a4cb6ed114fca0274bf6",
+      "reference_ids": [
+        "HALL",
+        "LETTER"
+      ],
+      "review_status": "pending"
+    }
+  ]
+}

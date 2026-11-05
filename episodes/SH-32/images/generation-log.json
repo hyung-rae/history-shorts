@@ -1,0 +1,548 @@
+[
+  {
+    "shot_id": "1-1a",
+    "image": "episodes/SH-32/images/SH-32_1-1a_v01.png",
+    "image_sha256": "fe9f6a982db3dae9f350d5e3dde46ed156e39ae93fb947a2534affa11cab5f1f",
+    "native_path": "episodes/SH-32/images/sources/SH-32_1-1a_v01_native.png",
+    "native_sha256": "85d9f998a3d609968d7d6d7e15b1f22fe96f39092f289c111273dbf5cc3da5d2",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_1-1a_v01_prompt.txt",
+    "prompt_sha256": "280ff18ea7b2cc60a52031b481aaf2cba129dce3563bf3407d18bc3b9b80505d",
+    "attached_reference_ids": [
+      "JEONGJO",
+      "LETTER"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "1-1b",
+    "image": "episodes/SH-32/images/SH-32_1-1b_v01.png",
+    "image_sha256": "cdaebcc4e9d1737352ac7e74964f1b1839b51074e83ae4f657e9394efb0ada35",
+    "native_path": "episodes/SH-32/images/sources/SH-32_1-1b_v01_native.png",
+    "native_sha256": "b22931a38d3cb20de540a615c06a474a9eb0bdb6f4d306654f32ef45349e918b",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_1-1b_v01_prompt.txt",
+    "prompt_sha256": "310162eb99761cefacc84246a87992b18f6ef0da215dec159cb442816886666e",
+    "attached_reference_ids": [
+      "LETTER-BOX",
+      "LETTER",
+      "SIM-STUDY"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER-BOX_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-SIM-STUDY_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "c83bd1906cd1baea7e8cea6aa66c91ab8374e15c26e750ad90cf7739d2ada9dc",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c",
+      "c2c42262a1bb125e054b84eb5a33b98b4b78c4dc76c950b5f2eb8ef1c4ea20d6"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "2-1a",
+    "image": "episodes/SH-32/images/SH-32_2-1a_v01.png",
+    "image_sha256": "74323e46e31658e38f4f7809c9c177ffffd251ca51a56cb369c892ce5abd9051",
+    "native_path": "episodes/SH-32/images/sources/SH-32_2-1a_v01_native.png",
+    "native_sha256": "2ba200675a742889f1a74d16ebb4e6ff1ba73e7f4d112ea19051279655c8451f",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_2-1a_v01_prompt.txt",
+    "prompt_sha256": "e7734026eb61c2d52f3d1c2c3f14aaeea5d63c789795c02bf7ec9afe74e897f1",
+    "attached_reference_ids": [],
+    "attached_reference_paths": [],
+    "attached_reference_sha256": [],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "2-1b",
+    "image": "episodes/SH-32/images/SH-32_2-1b_v01.png",
+    "image_sha256": "a0700507db0a14159e19cefb17b78178e1142c9d0c4bbc02aae1bd1688ab34a1",
+    "native_path": "episodes/SH-32/images/sources/SH-32_2-1b_v01_native.png",
+    "native_sha256": "e254388916019bda542ab7659a7d0d6fbc983a73de395772781ec202b16ea874",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_2-1b_v01_prompt.txt",
+    "prompt_sha256": "adf3cce82f27fd964928550482143f4d2e94885bd2a5ed6437483d49ade1a2ea",
+    "attached_reference_ids": [
+      "JEONGJO"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "2-2a",
+    "image": "episodes/SH-32/images/SH-32_2-2a_v01.png",
+    "image_sha256": "880d8a57cf5bea3410f3917e465936ebb920125ffda74a2ff6e3d7407b1f2168",
+    "native_path": "episodes/SH-32/images/sources/SH-32_2-2a_v01_native.png",
+    "native_sha256": "66884cdaff12cf6fd15dd70cbb4ca4f3e64dba4f9a408d84ef18b3de9c14bba5",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_2-2a_v01_prompt.txt",
+    "prompt_sha256": "4af1a54b39f5c084ecdd1dc7b48fdf008e30c0a7ef3804007430f4111b4bca35",
+    "attached_reference_ids": [
+      "JEONGJO",
+      "HALL"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-HALL_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d",
+      "40d53ea6a4db85eadb0d2f59768f31fdd38aaa7ed76243bfcb8c579e77b0789c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "2-2b",
+    "image": "episodes/SH-32/images/SH-32_2-2b_v01.png",
+    "image_sha256": "544bded7fe96f2fa6b07de9a9ba40b77703fd0e53a41d64fc99528f30f19187f",
+    "native_path": "episodes/SH-32/images/sources/SH-32_2-2b_v01_native.png",
+    "native_sha256": "78ee7a65681372e358f229b6c51474b6260bf6b45e9e35cd3f2d066051d2b51d",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_2-2b_v01_prompt.txt",
+    "prompt_sha256": "0e0f644b70bc5855a49cd0dcd91713eb98e715f61d2c35021bd6472b8a23ad22",
+    "attached_reference_ids": [
+      "JEONGJO",
+      "LETTER"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-1a",
+    "image": "episodes/SH-32/images/SH-32_3-1a_v01.png",
+    "image_sha256": "404fe0aa86cb523ff6ac7309f86f25c64200e64494aeb76d8d935e328da09955",
+    "native_path": "episodes/SH-32/images/sources/SH-32_3-1a_v01_native.png",
+    "native_sha256": "9c07b38b52bd3966a48f1debf62843ddc7be2808c864ab0f6f90101d47beb666",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_3-1a_v01_prompt.txt",
+    "prompt_sha256": "9b31d79ae6af41a8edb93d7fb5ce94cae4cd11f847afc3bfd14addbc3a012afe",
+    "attached_reference_ids": [
+      "JEONGJO",
+      "LETTER"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-1b",
+    "image": "episodes/SH-32/images/SH-32_3-1b_v01.png",
+    "image_sha256": "33a25f5a627f7466485c10eb3faf64031dc05f2a43c0f5d350f6a18edfaf7876",
+    "native_path": "episodes/SH-32/images/sources/SH-32_3-1b_v01_native.png",
+    "native_sha256": "13400ee352e4454593eb28668e70b73904a3080f1ed61dc99dce23b456d8961d",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_3-1b_v01_prompt.txt",
+    "prompt_sha256": "d82e4415e142340e7f02002f87f0611de35c8aa8d9f8af2a71bdfcd8bdd76385",
+    "attached_reference_ids": [
+      "SIMHWANJI",
+      "LETTER",
+      "SIM-STUDY"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-SIM-STUDY_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "460f0e31b8499589567dcffc942acc4d7e63bc9c5b152140c86ecc8c6bc78bdb",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c",
+      "c2c42262a1bb125e054b84eb5a33b98b4b78c4dc76c950b5f2eb8ef1c4ea20d6"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-1c",
+    "image": "episodes/SH-32/images/SH-32_3-1c_v01.png",
+    "image_sha256": "a19b2bef4fe0a7d1ccfb850c8a73a1c3dd192a03c0ae5cf622dbb5a477de29b3",
+    "native_path": "episodes/SH-32/images/sources/SH-32_3-1c_v01_native.png",
+    "native_sha256": "dbe92b20aee1c9bc9bbcc27a8e611d8afd24819e06353fa5ebddfaeecb62f2a9",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_3-1c_v01_prompt.txt",
+    "prompt_sha256": "fd217825c4163624adf54291151d1bb8f651769f626fcee162f1c182f23a94ae",
+    "attached_reference_ids": [
+      "SIMHWANJI",
+      "JEONGJO"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "460f0e31b8499589567dcffc942acc4d7e63bc9c5b152140c86ecc8c6bc78bdb",
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-1d",
+    "image": "episodes/SH-32/images/SH-32_3-1d_v01.png",
+    "image_sha256": "174891b37126b5479efbee10c4c9ec582ea658e8d8a5596db32bd0907e345d6c",
+    "native_path": "episodes/SH-32/images/sources/SH-32_3-1d_v01_native.png",
+    "native_sha256": "f558ab5fcd2284cdab1559afa7e8b153eb3be68f3694019d4265ad3878c64606",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_3-1d_v01_prompt.txt",
+    "prompt_sha256": "f92bdba7c34f11ce29b4a7c029d09a68d79076a86996aa388c7ebdc5509f2b6f",
+    "attached_reference_ids": [
+      "JEONGJO",
+      "LETTER"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "4-1a",
+    "image": "episodes/SH-32/images/SH-32_4-1a_v01.png",
+    "image_sha256": "f1e126231b5d9318bfb798693c7f822d2a6229e8da0ed3c1a8162e12c5752c26",
+    "native_path": "episodes/SH-32/images/sources/SH-32_4-1a_v01_native.png",
+    "native_sha256": "27cb238ab72b127bbfcd216ae679221555b595d0f21f084c3a9228bd97239015",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_4-1a_v01_prompt.txt",
+    "prompt_sha256": "4a686697d5ce989057c2e33736c91ce5691456cbd19d002a9ccd87fa7b558c2b",
+    "attached_reference_ids": [
+      "SIMHWANJI",
+      "HALL"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-HALL_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "460f0e31b8499589567dcffc942acc4d7e63bc9c5b152140c86ecc8c6bc78bdb",
+      "40d53ea6a4db85eadb0d2f59768f31fdd38aaa7ed76243bfcb8c579e77b0789c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "4-1b",
+    "image": "episodes/SH-32/images/SH-32_4-1b_v01.png",
+    "image_sha256": "6b1e147d0bee067605400d937e259fafe202e31816d774e8298a078accb4cfd4",
+    "native_path": "episodes/SH-32/images/sources/SH-32_4-1b_v01_native.png",
+    "native_sha256": "9a06074e2ec98138cd65a1ba2cc0ab2b03c1bd5db9b61cbd9c4df776ef62bc7a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_4-1b_v01_prompt.txt",
+    "prompt_sha256": "1a91eece714645cd3c36be2ebb446e5a160ccc3ba9cd1caf84192efdb89acab4",
+    "attached_reference_ids": [
+      "SIMHWANJI",
+      "LETTER",
+      "LETTER-BOX",
+      "SIM-STUDY"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER-BOX_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-SIM-STUDY_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "460f0e31b8499589567dcffc942acc4d7e63bc9c5b152140c86ecc8c6bc78bdb",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c",
+      "c83bd1906cd1baea7e8cea6aa66c91ab8374e15c26e750ad90cf7739d2ada9dc",
+      "c2c42262a1bb125e054b84eb5a33b98b4b78c4dc76c950b5f2eb8ef1c4ea20d6"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "5-1a",
+    "image": "episodes/SH-32/images/SH-32_5-1a_v01.png",
+    "image_sha256": "2871d2bcd8dfd9d12c8edc5bc6a05c1ab467dee0cb884bd76f267b1775cb21fd",
+    "native_path": "episodes/SH-32/images/sources/SH-32_5-1a_v01_native.png",
+    "native_sha256": "341c7fc57c506bbb3dc3feb5eb9cc4829041163903bfbfcab2ece7c843740188",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_5-1a_v01_prompt.txt",
+    "prompt_sha256": "81c32da09ba8e9120a3effdcc93396482ccb8d8ea62a20dbeab44598067d2a22",
+    "attached_reference_ids": [
+      "JEONGJO",
+      "LETTER"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "5-1b",
+    "image": "episodes/SH-32/images/SH-32_5-1b_v01.png",
+    "image_sha256": "b6baeeb0772ec6bf6a02dc7493f13d10f18e8eaffa6f9402917337f58391ad76",
+    "native_path": "episodes/SH-32/images/sources/SH-32_5-1b_v01_native.png",
+    "native_sha256": "d61a52e1a629c2afed57106c8f74881394bef871aa8d941647858e49199e857c",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_5-1b_v01_prompt.txt",
+    "prompt_sha256": "4a73daa6db874c9e447d884d2c9112a73a641b323c20d6d5de826906a43d28e4",
+    "attached_reference_ids": [
+      "LETTER"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "6-1a",
+    "image": "episodes/SH-32/images/SH-32_6-1a_v01.png",
+    "image_sha256": "6d621d6063ccf43beea8aa4ed261114efe953bc4548a65cce9161b159d7484f8",
+    "native_path": "episodes/SH-32/images/sources/SH-32_6-1a_v01_native.png",
+    "native_sha256": "9eb46b022a231b54122ecf1c2ef6fb407d2c83d795d00b4ceaa15a94d76211fa",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_6-1a_v01_prompt.txt",
+    "prompt_sha256": "1bf73357d27f0bec02d6862e709c804b38a88dede1ad41f682ecb1be4a409957",
+    "attached_reference_ids": [
+      "LETTER-BOX",
+      "LETTER",
+      "SIM-STUDY"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER-BOX_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-SIM-STUDY_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "c83bd1906cd1baea7e8cea6aa66c91ab8374e15c26e750ad90cf7739d2ada9dc",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c",
+      "c2c42262a1bb125e054b84eb5a33b98b4b78c4dc76c950b5f2eb8ef1c4ea20d6"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "6-1b",
+    "image": "episodes/SH-32/images/SH-32_6-1b_v01.png",
+    "image_sha256": "d76cbd1c8968b801de71c7819187b4b538061f2f2f1503d3d12322af639d7c32",
+    "native_path": "episodes/SH-32/images/sources/SH-32_6-1b_v01_native.png",
+    "native_sha256": "d1dba35131cbc44eefd9e2f407a4ad22ca21b0b0e2c9195d0b73d4ccd51103be",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_6-1b_v01_prompt.txt",
+    "prompt_sha256": "599819d2e3d64e21aa288a46198ebfee4d33dcb3991f9e15d5ba3d6edc82e1f8",
+    "attached_reference_ids": [
+      "HALL",
+      "LETTER"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-HALL_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "40d53ea6a4db85eadb0d2f59768f31fdd38aaa7ed76243bfcb8c579e77b0789c",
+      "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-1c",
+    "image": "episodes/SH-32/images/SH-32_3-1c_v02.png",
+    "image_sha256": "92ba56e1a545d37d6dda6acc434c6d870aa3b5f7d1abaa9ce612fe9c3d714559",
+    "native_path": "episodes/SH-32/images/sources/SH-32_3-1c_v02_native.png",
+    "native_sha256": "d4e092756970d5a0a4e57634fd3cf0fc3d61f064edb1600da55ea6f04b34141f",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS uniform resize, minimal centered 9:16 crop; native retained",
+    "prompt_path": "episodes/SH-32/images/sources/SH-32_3-1c_v02_prompt.txt",
+    "prompt_sha256": "e2ae5dfead2ef9274f3b2d6477b44b05ef010a9aa05a3b081d0716b192e22ce9",
+    "attached_reference_ids": [
+      "SCENE-3-1c-v01",
+      "JEONGJO"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/SH-32_3-1c_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png"
+    ],
+    "attached_reference_sha256": [
+      "a19b2bef4fe0a7d1ccfb850c8a73a1c3dd192a03c0ae5cf622dbb5a477de29b3",
+      "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending",
+    "version": "v02",
+    "revision_reason": "왕의 의자형 자리 → 낮은 보료 좌식"
+  }
+]

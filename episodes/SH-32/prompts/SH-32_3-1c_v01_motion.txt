@@ -6,3 +6,5 @@ End state: The same scene slightly closer, the king's head settled after the nod
 Approximate length for external editing: about 7 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+
+Image-specific lock: The king sits cross-legged on a low cushion at rear right on a shallow platform, never on a chair. Sim kneels and bows at image left with his hands on the floor. Keep the small undecorated jaesil and all seated positions fixed.

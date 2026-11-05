@@ -1,33 +1,49 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": null,
+    "fingerprint": "58e7f5f2773e1abdcdd13366f815f6c8a29e3fb335a2b6fc474b6abebec65d75",
     "reviewer": "독립 사료 검수 에이전트(최초 조사자와 분리) · 취합 Claude Code",
     "reviewed_at": "2026-11-05",
     "evidence": [
       "qa/history-review-v1.4.md: claim pass 14 · unused 14 · fail 0. 차단 1건(“이틀 뒤”)은 사용자 승인(2026-11-05)으로 v1.5에서 “다음 날”로 해소, C16 pass",
-      "지문은 handoff 직전에 채운다."
+      "2026-11-05 handoff 직전 지문 기록(대본 v1.5 이후 대본·claims 변경 없음)"
     ]
   },
   "image": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "58e7f5f2773e1abdcdd13366f815f6c8a29e3fb335a2b6fc474b6abebec65d75",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-32/qa/image-review-v01.md",
+      "episodes/SH-32/qa/reference-review-v01.md",
+      "episodes/SH-32/qa/image-snapshot-v01.json",
+      "episodes/SH-32/images/SH-32_scene-overview_v01.jpg",
+      "episodes/SH-32/qa/user-final-approval-v01.json: 사용자 승인② “승인” (2026-11-05)"
+    ]
   },
   "consistency": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "58e7f5f2773e1abdcdd13366f815f6c8a29e3fb335a2b6fc474b6abebec65d75",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-32/qa/image-review-v01.md",
+      "episodes/SH-32/qa/reference-review-v01.md",
+      "episodes/SH-32/qa/image-snapshot-v01.json",
+      "episodes/SH-32/images/SH-32_scene-overview_v01.jpg",
+      "episodes/SH-32/qa/user-final-approval-v01.json: 사용자 승인② “승인” (2026-11-05)"
+    ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "58e7f5f2773e1abdcdd13366f815f6c8a29e3fb335a2b6fc474b6abebec65d75",
+    "reviewer": "Claude Code",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "HANDOFF.md 직접 작성·열람: 범위·기준 6종·썸네일·영상화 주의(3-1d 고정, 1-1a 불붙음 금지)·미확인 범위(얼굴 재구성, 용보 세부, 편지 글씨, 썸네일 헤드라인 위치, C16·C22) 기재 확인",
+      "publish/youtube-upload_v01.md 직접 작성·열람: 제목·설명·고정 댓글·태그·썸네일 경로·AI 고지·사실 표현 점검(claims 대조) 확인",
+      "manifest 16숏 이미지·image/motion 프롬프트 연결과 해시는 --stage handoff 검사, 패키지 파일 목록은 생성 후 확인"
+    ]
   }
 }

@@ -1,0 +1,7 @@
+Use case: historical-scene
+Asset: production reference, not scene image.
+Landscape 3:2 prop reference in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: A small sheet of Korean hanji paper covered in dense flowing cursive brush strokes that are unreadable texture only, folded into a narrow strip and slipped into a long slim paper envelope; paper tones vary between smooth burnished cream, pale paper with faint green fibres and rough off-white. A few faint unreadable strokes on the envelope face.
+Show one opened letter sheet, one folded letter inside its envelope, and one small tied bundle of envelopes in one uncluttered sheet; all writing is unreadable brush texture. No text, labels, logos or watermarks.
+Production requirements: One landscape 3:2 reference image, native output size, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+Keep a coherent restrained cinematic photorealistic CGI finish with natural cloth, skin and wood. Preserve native output dimensions; do not upscale.

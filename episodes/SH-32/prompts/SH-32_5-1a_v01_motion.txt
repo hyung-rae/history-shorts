@@ -6,3 +6,5 @@ End state: Closer on the same weary king and paper.
 Approximate length for external editing: about 9 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+
+Image-specific lock: Keep the light informal robe, exposed topknot and manggeon, the fan on the table at image right and the supporting cushion; never add a crown or dragon robe.

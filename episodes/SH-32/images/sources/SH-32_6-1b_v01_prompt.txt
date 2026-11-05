@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: The empty palace audience room, 1790s CE, 18th century. Joseon dynasty, Korea.
+Attach approved reference images (in order): HALL, LETTER. Lock their identities, costume construction and material style.
+Reference notes: HALL: Modest late-18th-century Joseon palace audience room used for working audiences: heated ondol floor with oiled yellow paper, wooden pillars and beams with restrained muted green and red dancheong, latticed paper doors, a low raised platform at the back with a floor cushion, a low writing table and a plain folding screen for the king, wide empty floor for kneeling officials. Not a grand throne hall, no golden throne. LETTER: A small sheet of Korean hanji paper covered in dense flowing cursive brush strokes that are unreadable texture only, folded into a narrow strip and slipped into a long slim paper envelope; paper tones vary between smooth burnished cream, pale paper with faint green fibres and rough off-white. A few faint unreadable strokes on the envelope face.
+Create ONE still starting frame: The empty hall (HALL) in late afternoon; on the low table in front of the king's raised platform lies a single folded letter (LETTER); no people.
+Composition: Central symmetric view, low table and letter at lower centre, platform and screen behind.
+Lighting and palette: Calm amber afternoon light with soft dust.
+Keep natural anatomy, coherent perspective, believable silk, hanji paper, wood, brass and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; letters, envelopes and documents show only soft unreadable brush-stroke texture. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, non-graphic historical storytelling, no blood. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+OUTPUT SIZE: portrait 9:16, ideally 1080x1920. One cinematic still, not reference sheet. References are identity/material guides only; never copy a two-person reference sheet layout into this scene.

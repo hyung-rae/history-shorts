@@ -1,0 +1,124 @@
+{
+  "episode_id": "SH-32",
+  "assets": [
+    {
+      "id": "JEONGJO",
+      "version": "v01",
+      "path": "episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png",
+      "sha256": "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt_path": "episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01_prompt.txt",
+      "prompt_sha256": "d7338de0b0bd2c9abb483999f821a9dbc939fe6c5e3ed530b886a08cd19591c2",
+      "tool": "built-in image_gen",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9df-e3b5-7b20-8a3d-81ff92b70a69/exec-5cadd679-135b-4474-9a5b-4aab99df3185.png",
+      "status": "candidate",
+      "created_at": "2026-11-05T13:10:19.504044+09:00"
+    },
+    {
+      "id": "SIMHWANJI",
+      "version": "v01",
+      "path": "episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v01.png",
+      "sha256": "b508fca01ff7fd6dc3c40af843a672c51a1fde54b5bb6aa587f19d00d34fbc0a",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt_path": "episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v01_prompt.txt",
+      "prompt_sha256": "102161119bf1d6360d4332e4dee36272af8a49d244cfb888b32c5f08ba55d7e9",
+      "tool": "built-in image_gen",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9df-e3b5-7b20-8a3d-81ff92b70a69/exec-700a535f-aea3-4f29-b949-988b39edb010.png",
+      "status": "candidate",
+      "created_at": "2026-11-05T13:10:19.505264+09:00"
+    },
+    {
+      "id": "LETTER",
+      "version": "v01",
+      "path": "episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png",
+      "sha256": "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt_path": "episodes/SH-32/images/refs/SH-32_REF-LETTER_v01_prompt.txt",
+      "prompt_sha256": "215e13d16181f094fb7dd1159ab4bb7b50e7547d849d1d00a67527e9f2ebe1b2",
+      "tool": "built-in image_gen",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9df-e3b5-7b20-8a3d-81ff92b70a69/exec-0fd801db-cabb-47b0-8cb5-99319d712750.png",
+      "status": "candidate",
+      "created_at": "2026-11-05T13:10:19.507067+09:00"
+    },
+    {
+      "id": "LETTER-BOX",
+      "version": "v01",
+      "path": "episodes/SH-32/images/refs/SH-32_REF-LETTER-BOX_v01.png",
+      "sha256": "c83bd1906cd1baea7e8cea6aa66c91ab8374e15c26e750ad90cf7739d2ada9dc",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt_path": "episodes/SH-32/images/refs/SH-32_REF-LETTER-BOX_v01_prompt.txt",
+      "prompt_sha256": "3ab3c442a459cd067eff86a13c78dfbaab834c639cb29833a79a2434e870bc50",
+      "tool": "built-in image_gen",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9df-e3b5-7b20-8a3d-81ff92b70a69/exec-fca47021-bc1b-41dc-8a01-6d5e774f1be6.png",
+      "status": "candidate",
+      "created_at": "2026-11-05T13:10:19.508502+09:00"
+    },
+    {
+      "id": "HALL",
+      "version": "v01",
+      "path": "episodes/SH-32/images/refs/SH-32_REF-HALL_v01.png",
+      "sha256": "40d53ea6a4db85eadb0d2f59768f31fdd38aaa7ed76243bfcb8c579e77b0789c",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt_path": "episodes/SH-32/images/refs/SH-32_REF-HALL_v01_prompt.txt",
+      "prompt_sha256": "c4e04fa25d5f036dd0176937884d6ab03b7d3d917b52e4637e1aa8f955bef6df",
+      "tool": "built-in image_gen",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9df-e3b5-7b20-8a3d-81ff92b70a69/exec-77fccf9b-ba44-42f7-b02e-9cab35574842.png",
+      "status": "candidate",
+      "created_at": "2026-11-05T13:10:19.509966+09:00"
+    },
+    {
+      "id": "SIM-STUDY",
+      "version": "v01",
+      "path": "episodes/SH-32/images/refs/SH-32_REF-SIM-STUDY_v01.png",
+      "sha256": "c2c42262a1bb125e054b84eb5a33b98b4b78c4dc76c950b5f2eb8ef1c4ea20d6",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt_path": "episodes/SH-32/images/refs/SH-32_REF-SIM-STUDY_v01_prompt.txt",
+      "prompt_sha256": "4098b69b61df71b51570e603d81cb8e0ca21871fe03ad526bb1b69ea78f8cbe7",
+      "tool": "built-in image_gen",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9df-e3b5-7b20-8a3d-81ff92b70a69/exec-145c4294-eee7-4e56-9649-995175161e68.png",
+      "status": "candidate",
+      "created_at": "2026-11-05T13:10:19.511375+09:00"
+    },
+    {
+      "id": "SIMHWANJI",
+      "version": "v02",
+      "path": "episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v02.png",
+      "sha256": "460f0e31b8499589567dcffc942acc4d7e63bc9c5b152140c86ecc8c6bc78bdb",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt_path": "episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v02_prompt.txt",
+      "prompt_sha256": "823f36ae711a9a46f6a6801b1721afa7b77a1c046a504b11232cfaacce73494f",
+      "tool": "built-in image_gen",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9df-e3b5-7b20-8a3d-81ff92b70a69/exec-a1f9c288-dc56-4970-973c-74566030cf5b.png",
+      "status": "candidate",
+      "created_at": "2026-11-05T13:10:19.513013+09:00"
+    }
+  ],
+  "museum_source": {
+    "url": "https://musenet.ggcf.kr/collections/33",
+    "image_url": "https://musenet.ggcf.kr/storage/upload/2023/02/13/RUNADc5qHAymL4ZYBYwRsfEB5hTSIL4Pg1crH7db.jpg",
+    "path": "episodes/SH-32/images/refs/SH-32_SIMHWANJI_museum-source.jpg",
+    "sha256": "7b26973ac785cb3850607938986bef163e81e9ec66f3bda4cc09015995a23ae2",
+    "use": "심환지 얼굴·수염 참조, 직접 열람 및 생성 첨부"
+  }
+}

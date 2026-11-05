@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the faces, ages, costumes, props (JEONGJO, LETTER, ROYAL-STUDY), architecture and light direction.
-Primary motion: The hands slide the folded letter into the envelope.
+Primary motion: The hand at image left lowers the already partly inserted letter only a few millimetres into the envelope held by the hand at image right. Keep the paper geometry and grip stable; no complete folding.
 Camera: Locked camera.
 End state: The letter halfway into the envelope.
 Approximate length for external editing: about 5 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.

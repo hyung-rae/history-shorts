@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the faces, ages, costumes, props (JEONGJO, LETTER, ROYAL-STUDY), architecture and light direction.
-Primary motion: The brush moves a little over the paper; the flame flickers.
+Primary motion: The king’s right-hand brush at image left makes one tiny stroke over the paper. Keep the left hand on the table, the candle at image right and the door frame fixed.
 Camera: Very slow push-in through the door gap.
 End state: Slightly closer on the writing king, same pose.
 Approximate length for external editing: about 5 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.

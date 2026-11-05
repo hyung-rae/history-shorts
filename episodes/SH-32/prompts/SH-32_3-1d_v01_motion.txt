@@ -1,7 +1,7 @@
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the faces, ages, costumes, props (JEONGJO, LETTER, JAESIL), architecture and light direction.
 Primary motion: The corner of his mouth deepens very slightly.
-Camera: Locked camera with a barely perceptible push-in.
+Camera: Locked camera; no zoom. Keep the whole cap inside frame and the folded letter visible at the chest.
 End state: The same faint expression held.
 Approximate length for external editing: about 4 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
 Keep solid objects supported with stable contact shadows.

@@ -1,0 +1,7 @@
+Use case: historical-scene
+Asset: production reference, not scene image.
+Landscape 3:2 prop reference in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: A plain unlacquered pine or paulownia wooden box with simple brass corner fittings, a brass hinge and a small brass lock plate, holding neat bundles of narrow envelopes tied with plain cord.
+Show the box closed from a three-quarter angle and open with the bundles inside, in one uncluttered sheet. No text, labels, logos or watermarks.
+Production requirements: One landscape 3:2 reference image, native output size, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+Keep a coherent restrained cinematic photorealistic CGI finish with natural cloth, skin and wood. Preserve native output dimensions; do not upscale.

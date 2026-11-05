@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "workflow_stage": "draft",
+  "workflow_stage": "handoff",
   "scope": "images-and-external-handoff",
   "episode_id": "SH-32",
-  "version": "draft-01",
+  "version": "images-v01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -32,60 +32,72 @@
       "subject": "정조 재위 중년(1790년대, 40대 중후반)",
       "basis": "복식=[확인] 대홍 곤룡포·오조룡 원보·익선관(encykorea E0004150), 얼굴=[재구성](어진 원본 없음)",
       "description": "Korean Joseon king in his mid-to-late 40s (1790s), composed scholarly face, neat black moustache and medium-length beard, calm sharp eyes; deep crimson silk dragon robe (gonryongpo) with round gold-thread five-clawed dragon roundels on the chest, back and both shoulders, moderately wide sleeves (not the very wide late-19th-century sleeves), jade-plaque hoop belt, black ikseongwan cap with two small rounded upright flaps at the back, black boots.",
-      "path": null,
+      "path": "episodes/SH-32/images/refs/SH-32_REF-JEONGJO_v01.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "e93d128914ecf78b1716e68054828382aa8bfb235f026ee45176517917b0785d",
+      "approval_note": "2026-11-05 사용자: “응 확인했어” — 기준 이미지 6종 모아 보기 승인"
     },
     {
       "id": "SIMHWANJI",
       "subject": "심환지 1797년 무렵(68세, 우참찬 정2품) · 관복과 집안 차림",
       "basis": "관복=[확인] 짙은 녹색 흑단령·쌍학흉배(encykorea E0079876·E0065867), 삽금대=[2차], 얼굴=보물 심환지 초상(경기도박물관) 참조, 집안 차림=[재구성]",
       "description": "Elderly Joseon senior official aged about 68, lean long face, long thin white-grey beard, deep-set stern eyes, slightly hollow cheeks. Court attire: deep dark-green (not black) round-collared official robe (dallyeong) with subtle cloud pattern, square rank badge with twin white cranes on the chest, tall black gauze samo hat with two flat oval wings at the back, stiff hoop belt with gold-edged plaques, black boots. Home attire: white or pale jade-tint dopo overcoat, black horsehair tanggeon cap over the topknot and headband.",
-      "path": null,
+      "path": "episodes/SH-32/images/refs/SH-32_REF-SIMHWANJI_v02.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "460f0e31b8499589567dcffc942acc4d7e63bc9c5b152140c86ecc8c6bc78bdb",
+      "approval_note": "2026-11-05 사용자: “응 확인했어” — 기준 이미지 6종 모아 보기 승인"
     },
     {
       "id": "LETTER",
       "subject": "정조 어찰(심환지 앞)과 피봉",
       "basis": "종이(간지·태지·피지)·수신일 부기=[확인](encykorea E0076871), 접는 방식·피봉 형태=[재구성]",
       "description": "A small sheet of Korean hanji paper covered in dense flowing cursive brush strokes that are unreadable texture only, folded into a narrow strip and slipped into a long slim paper envelope; paper tones vary between smooth burnished cream, pale paper with faint green fibres and rough off-white. A few faint unreadable strokes on the envelope face.",
-      "path": null,
+      "path": "episodes/SH-32/images/refs/SH-32_REF-LETTER_v01.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "e38e68a6ff76cc5d3432958389e6f0a96232a00b91398fb0f0c8c2e7ddca1a2c",
+      "approval_note": "2026-11-05 사용자: “응 확인했어” — 기준 이미지 6종 모아 보기 승인"
     },
     {
       "id": "LETTER-BOX",
       "subject": "편지 보관 함",
       "basis": "[재구성] 어찰 보관 상자 기록 없음, 18세기 무문 목함",
       "description": "A plain unlacquered pine or paulownia wooden box with simple brass corner fittings, a brass hinge and a small brass lock plate, holding neat bundles of narrow envelopes tied with plain cord.",
-      "path": null,
+      "path": "episodes/SH-32/images/refs/SH-32_REF-LETTER-BOX_v01.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "c83bd1906cd1baea7e8cea6aa66c91ab8374e15c26e750ad90cf7739d2ada9dc",
+      "approval_note": "2026-11-05 사용자: “응 확인했어” — 기준 이미지 6종 모아 보기 승인"
     },
     {
       "id": "HALL",
       "subject": "정조대 편전(소박한 좌식 접견 전각)",
       "basis": "[2차] 좌식 업무 전각(희정당 계열), 특정 전각 단정 안 함, 형태=[재구성]",
       "description": "Modest late-18th-century Joseon palace audience room used for working audiences: heated ondol floor with oiled yellow paper, wooden pillars and beams with restrained muted green and red dancheong, latticed paper doors, a low raised platform at the back with a floor cushion, a low writing table and a plain folding screen for the king, wide empty floor for kneeling officials. Not a grand throne hall, no golden throne.",
-      "path": null,
+      "path": "episodes/SH-32/images/refs/SH-32_REF-HALL_v01.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "40d53ea6a4db85eadb0d2f59768f31fdd38aaa7ed76243bfcb8c579e77b0789c",
+      "approval_note": "2026-11-05 사용자: “응 확인했어” — 기준 이미지 6종 모아 보기 승인"
     },
     {
       "id": "SIM-STUDY",
       "subject": "심환지 사가 사랑방",
       "basis": "[2차] 조선 후기 사랑방 가구, 배치=[재구성]",
       "description": "Late-18th-century Seoul senior official's sarangbang study: oiled yellow paper ondol floor, sliding paper lattice doors, a low rectangular writing table with an inkstone case, brush and water dropper, a low plain document chest, a floor cushion with an armrest, a wooden lamp stand holding an oil dish lamp. Sparse and sober, no mother-of-pearl inlaid furniture.",
-      "path": null,
+      "path": "episodes/SH-32/images/refs/SH-32_REF-SIM-STUDY_v01.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "c2c42262a1bb125e054b84eb5a33b98b4b78c4dc76c950b5f2eb8ef1c4ea20d6",
+      "approval_note": "2026-11-05 사용자: “응 확인했어” — 기준 이미지 6종 모아 보기 승인"
     },
     {
       "id": "SESON-BOY",
@@ -178,7 +190,9 @@
             "ROYAL-STUDY"
           ],
           "estimated_duration_seconds": 6.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_1-1a_v01.png",
+          "image_sha256": "fe9f6a982db3dae9f350d5e3dde46ed156e39ae93fb947a2534affa11cab5f1f"
         },
         {
           "id": "1-1b",
@@ -190,7 +204,9 @@
             "SIM-STUDY"
           ],
           "estimated_duration_seconds": 9.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_1-1b_v01.png",
+          "image_sha256": "cdaebcc4e9d1737352ac7e74964f1b1839b51074e83ae4f657e9394efb0ada35"
         }
       ]
     },
@@ -212,7 +228,9 @@
             "COURTYARD-1762"
           ],
           "estimated_duration_seconds": 5.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_2-1a_v01.png",
+          "image_sha256": "74323e46e31658e38f4f7809c9c177ffffd251ca51a56cb369c892ce5abd9051"
         },
         {
           "id": "2-1b",
@@ -225,7 +243,9 @@
             "JIPGYEONGDANG"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_2-1b_v01.png",
+          "image_sha256": "a0700507db0a14159e19cefb17b78178e1142c9d0c4bbc02aae1bd1688ab34a1"
         }
       ]
     },
@@ -247,7 +267,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 4.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_2-2a_v01.png",
+          "image_sha256": "880d8a57cf5bea3410f3917e465936ebb920125ffda74a2ff6e3d7407b1f2168"
         },
         {
           "id": "2-2b",
@@ -259,7 +281,9 @@
             "ROYAL-STUDY"
           ],
           "estimated_duration_seconds": 5.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_2-2b_v01.png",
+          "image_sha256": "544bded7fe96f2fa6b07de9a9ba40b77703fd0e53a41d64fc99528f30f19187f"
         }
       ]
     },
@@ -281,7 +305,9 @@
             "ROYAL-STUDY"
           ],
           "estimated_duration_seconds": 5.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_3-1a_v01.png",
+          "image_sha256": "404fe0aa86cb523ff6ac7309f86f25c64200e64494aeb76d8d935e328da09955"
         },
         {
           "id": "3-1b",
@@ -293,7 +319,9 @@
             "SIM-STUDY"
           ],
           "estimated_duration_seconds": 6.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_3-1b_v01.png",
+          "image_sha256": "33a25f5a627f7466485c10eb3faf64031dc05f2a43c0f5d350f6a18edfaf7876"
         },
         {
           "id": "3-1c",
@@ -306,7 +334,9 @@
             "JAESIL"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_3-1c_v02.png",
+          "image_sha256": "92ba56e1a545d37d6dda6acc434c6d870aa3b5f7d1abaa9ce612fe9c3d714559"
         },
         {
           "id": "3-1d",
@@ -318,7 +348,9 @@
             "JAESIL"
           ],
           "estimated_duration_seconds": 4.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_3-1d_v01.png",
+          "image_sha256": "174891b37126b5479efbee10c4c9ec582ea658e8d8a5596db32bd0907e345d6c"
         }
       ]
     },
@@ -341,7 +373,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_4-1a_v01.png",
+          "image_sha256": "f1e126231b5d9318bfb798693c7f822d2a6229e8da0ed3c1a8162e12c5752c26"
         },
         {
           "id": "4-1b",
@@ -354,7 +388,9 @@
             "SIM-STUDY"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_4-1b_v01.png",
+          "image_sha256": "6b1e147d0bee067605400d937e259fafe202e31816d774e8298a078accb4cfd4"
         }
       ]
     },
@@ -376,7 +412,9 @@
             "YEONGCHUNHEON"
           ],
           "estimated_duration_seconds": 9.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_5-1a_v01.png",
+          "image_sha256": "2871d2bcd8dfd9d12c8edc5bc6a05c1ab467dee0cb884bd76f267b1775cb21fd"
         },
         {
           "id": "5-1b",
@@ -387,7 +425,9 @@
             "YEONGCHUNHEON"
           ],
           "estimated_duration_seconds": 4.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_5-1b_v01.png",
+          "image_sha256": "b6baeeb0772ec6bf6a02dc7493f13d10f18e8eaffa6f9402917337f58391ad76"
         }
       ]
     },
@@ -410,7 +450,9 @@
             "SIM-STUDY"
           ],
           "estimated_duration_seconds": 9.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_6-1a_v01.png",
+          "image_sha256": "6d621d6063ccf43beea8aa4ed261114efe953bc4548a65cce9161b159d7484f8"
         },
         {
           "id": "6-1b",
@@ -421,7 +463,9 @@
             "LETTER"
           ],
           "estimated_duration_seconds": 6.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-32/images/SH-32_6-1b_v01.png",
+          "image_sha256": "d76cbd1c8968b801de71c7819187b4b538061f2f2f1503d3d12322af639d7c32"
         }
       ]
     }

@@ -1,0 +1,7 @@
+Use case: historical-scene
+Asset: production reference, not scene image.
+Landscape 3:2 environment reference in grounded cinematic photorealistic CGI, soft overcast daylight through paper doors.
+Subject: Modest late-18th-century Joseon palace audience room used for working audiences: heated ondol floor with oiled yellow paper, wooden pillars and beams with restrained muted green and red dancheong, latticed paper doors, a low raised platform at the back with a floor cushion, a low writing table and a plain folding screen for the king, wide empty floor for kneeling officials. Not a grand throne hall, no golden throne.
+Show the empty room in one clear wide view from the officials' side toward the king's platform, no people. No text, labels, logos or watermarks.
+Production requirements: One landscape 3:2 reference image, native output size, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+Keep a coherent restrained cinematic photorealistic CGI finish with natural cloth, skin and wood. Preserve native output dimensions; do not upscale.

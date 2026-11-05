@@ -485,5 +485,27 @@
     "tool": "built-in image_gen",
     "review_status": "pending",
     "authorization": "2026-11-05 사용자: 작업해줘 (2장 제외·1장 추가 권장안 수락)"
+  },
+  {
+    "asset_type": "thumbnail",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "source": "episodes/SH-33/images/SH-33_thumbnail_v01_source.png",
+    "source_sha256": "b4980626202e11cc8aec33a3fa811cbb096cf670f30fefcfb9593eabba7b872c",
+    "prompt_path": "episodes/SH-33/images/SH-33_thumbnail_v01_prompt.txt",
+    "prompt_sha256": "9132a61897636369a062579380b701f8005a9b24940eaf6e9b0d99adb2d10892",
+    "metadata_path": "episodes/SH-33/images/SH-33_thumbnail_v01_asset.json",
+    "review_status": "superseded"
+  },
+  {
+    "asset_type": "thumbnail",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "source": "episodes/SH-33/images/SH-33_thumbnail_v02_source.png",
+    "source_sha256": "0a8e4033ff2180700a199c779f614e4405c9b0e08851febd1d3a43041255ff25",
+    "prompt_path": "episodes/SH-33/images/SH-33_thumbnail_v02_prompt.txt",
+    "prompt_sha256": "e8759777d9c3fa511d35d5d45d07e2a92be7b450cddea1fe7176364bd15aeb0b",
+    "metadata_path": "episodes/SH-33/images/SH-33_thumbnail_v02_asset.json",
+    "review_status": "approved"
   }
 ]

@@ -1,0 +1,43 @@
+{
+  "episode_id": "SH-33",
+  "version": "v02",
+  "tool": "built-in image_gen",
+  "created_at": "2026-11-05T15:09:55+09:00",
+  "base_commit": "a623b14",
+  "text": {
+    "label": "세종",
+    "headline": [
+      "며느리 넷을",
+      "내보낸 성군?"
+    ]
+  },
+  "reference_ids": [
+    "SEJONG"
+  ],
+  "reference_path": "episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+  "reference_sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d",
+  "source": "episodes/SH-33/images/SH-33_thumbnail_v02_source.png",
+  "source_sha256": "0a8e4033ff2180700a199c779f614e4405c9b0e08851febd1d3a43041255ff25",
+  "native_size": [
+    916,
+    1717
+  ],
+  "prompt_path": "episodes/SH-33/images/SH-33_thumbnail_v02_prompt.txt",
+  "prompt_sha256": "e8759777d9c3fa511d35d5d45d07e2a92be7b450cddea1fe7176364bd15aeb0b",
+  "reviewer": "Codex",
+  "historical_accuracy_note": "승인된 시각 기준을 따른 재구성이며 고증 승인과 별개",
+  "approval_status": "approved",
+  "selected": "episodes/SH-33/images/SH-33_thumbnail_v02_1080x1920.jpg",
+  "sha256": "1f91648ccffe7471966301d3af00c068a598e66e9e1694be903b9736126c5add",
+  "size": [
+    1080,
+    1920
+  ],
+  "export": "sips mechanical resize to 1080x1920 and JPEG quality 95; native original retained",
+  "revision_of": "episodes/SH-33/images/SH-33_thumbnail_v01_source.png",
+  "revision_reason": "헤드라인 상향·관 위 여백 확보",
+  "visual_check": "실제 원본 및 1080×1920 선택본 열람. 세종 / 며느리 넷을 / 내보낸 성군? 철자 직접 확인. 얼굴·관 보존, 상단 여백 약 9.5%, 본문 약 y64~79%, 하단 여백 약 21%, 눈·관 비가림 확인. 기준 얼굴·수염·복식과 비교.",
+  "approved_by": "사용자",
+  "approved_at": "2026-11-05T15:09:55+09:00",
+  "approval_note": "이정도면 됐어"
+}

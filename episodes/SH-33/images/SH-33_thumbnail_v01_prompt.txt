@@ -1,0 +1,13 @@
+Use case: historical-scene.
+Asset type: ONE final Korean history Shorts thumbnail, portrait 9:16, ideally 1080x1920.
+Use the attached approved SEJONG reference as the identity and costume source only. Transform the two-view reference sheet into ONE new cinematic bust portrait of ONE King Sejong; no duplicate figures or panels.
+Subject: same broad full-faced Korean king, 40s to early 50s, same eyes, nose, neat black moustache and tapering chin beard with subtle grey. Same black two-tier ikseongwan with two upright rear wings; deep crimson royal silk robe, white collar, gold dragon roundels. Calm but searching, serious scholarly expression, looking at the viewer.
+Style: grounded cinematic photorealistic historical CGI, believable skin, silk and embroidery. Early 15th century Joseon, softly blurred timber palace interior. Warm amber light from frame left, cool blue shadow at frame right, subdued dark background.
+Composition: single chest-up close portrait, centered slightly right. Hat top at y8% or below, leave clear air above both wings; entire cap, wings, face and shoulders safely inside frame. Face occupies upper-middle area; hat-to-chest figure fills upper approximately 65%. No hands needed.
+Typography is part of the finished image. EXACT Korean text, no additions:
+Small antique-gold name label near x10%, y12%: "세종"
+Large bold clean Korean Gothic headline, two centered lines occupying only x10–90%, y62–81%:
+Line 1 in ivory: "며느리 넷을"
+Line 2 in antique gold: "내보낸 성군?"
+Legible thick type with subtle dark outline/shadow; second line includes exactly one question mark. Fit full headline within specified band, never below y81%. Keep bottom 12% free of all text. Text must not cover the eyes, face or hat. Add a soft dark gradient behind the headline for reading without a boxed panel.
+No other writing, Chinese characters, logos, watermarks, arrows, stickers, modern objects, collage, split-screen, other characters or extra jewelry. Preserve the reference identity, cap construction and costume; do not use a generic actor face.

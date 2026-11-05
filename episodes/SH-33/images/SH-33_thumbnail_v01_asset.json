@@ -1,0 +1,31 @@
+{
+  "episode_id": "SH-33",
+  "version": "v01",
+  "tool": "built-in image_gen",
+  "created_at": "2026-11-05T15:09:55+09:00",
+  "base_commit": "a623b14",
+  "text": {
+    "label": "세종",
+    "headline": [
+      "며느리 넷을",
+      "내보낸 성군?"
+    ]
+  },
+  "reference_ids": [
+    "SEJONG"
+  ],
+  "reference_path": "episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+  "reference_sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d",
+  "source": "episodes/SH-33/images/SH-33_thumbnail_v01_source.png",
+  "source_sha256": "b4980626202e11cc8aec33a3fa811cbb096cf670f30fefcfb9593eabba7b872c",
+  "native_size": [
+    941,
+    1672
+  ],
+  "prompt_path": "episodes/SH-33/images/SH-33_thumbnail_v01_prompt.txt",
+  "prompt_sha256": "9132a61897636369a062579380b701f8005a9b24940eaf6e9b0d99adb2d10892",
+  "reviewer": "Codex",
+  "historical_accuracy_note": "승인된 시각 기준을 따른 재구성이며 고증 승인과 별개",
+  "approval_status": "superseded",
+  "visual_check": "철자 일치. 본문이 약 y67~87%여서 위치 수정, v02로 대체. 원본 보존."
+}

@@ -477,5 +477,6 @@
   ],
   "review_file": "episodes/SH-33/qa/review.json",
   "notion_page_id": "40eaeb6ca5a981a993f9f41f543bfe2b",
-  "workflow_stage": "draft"
+  "workflow_stage": "handoff",
+  "thumbnail_asset": "episodes/SH-33/images/SH-33_thumbnail_v02_asset.json"
 }

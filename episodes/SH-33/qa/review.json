@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "waived",
-    "fingerprint": null,
+    "fingerprint": "ebd6f9908bc3eba90cf7376339ab642751a0560de8e36375e7b63393ec23b67b",
     "reviewer": "사용자(우형래) 결정 · Claude Code 기록",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -12,32 +12,39 @@
   },
   "image": {
     "status": "pass",
-    "fingerprint": "65ee951493719231e7c9f208d0fc1955818b447027d7f1ac191ecb1dd2a8ac85",
+    "fingerprint": "ebd6f9908bc3eba90cf7376339ab642751a0560de8e36375e7b63393ec23b67b",
     "reviewer": "사용자(우형래) · Codex 기록",
     "reviewed_at": "2026-11-05T11:44:08+09:00",
     "evidence": [
       "사용자 2026-11-05: “검수 통과 확인했어”",
       "qa/user-image-approval-v02.json: 현행 14장 파일·SHA256·범위",
-      "qa/image-review-5-2b-v01.json: 추가 장면 생성자 자체 확인"
+      "qa/image-review-5-2b-v01.json: 추가 장면 생성자 자체 확인",
+      "2026-11-05 Claude Code: 승인 14장 SHA256을 user-image-approval-v02.json과 전수 대조해 일치 확인, 최종 입력 지문으로 갱신"
     ]
   },
   "consistency": {
     "status": "waived",
-    "fingerprint": null,
+    "fingerprint": "ebd6f9908bc3eba90cf7376339ab642751a0560de8e36375e7b63393ec23b67b",
     "reviewer": "사용자(우형래) 결정 · Claude Code 기록",
     "reviewed_at": "2026-11-04",
     "evidence": [
       "사용자 결정 2026-11-04: “일관성 검수는 패스하자 이것도 토큰 잡아먹는 것같아”",
       "세트 일관성은 미확인 — 인계 안내에 명시",
       "fingerprint는 handoff 직전 최종 입력 기준으로 갱신 필요",
-      "draft-04의 추가 5-2b는 과거 15장 waived 범위 밖. 기준 및 인접 장면 자체 비교는 image-review-5-2b-v01.json. handoff 전 현재 세트 범위 정리 필요."
+      "draft-04의 추가 5-2b는 과거 15장 waived 범위 밖. 기준 및 인접 장면 자체 비교는 image-review-5-2b-v01.json. handoff 전 현재 세트 범위 정리 필요.",
+      "사용자 결정 2026-11-05: 생략 범위를 현행 14장(5-2b 포함)으로 확인 — “14장 전체 생략 유지”. HANDOFF.md 미확인 범위에 기재"
     ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "ebd6f9908bc3eba90cf7376339ab642751a0560de8e36375e7b63393ec23b67b",
+    "reviewer": "Claude Code",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "HANDOFF.md 직접 열람: 범위·썸네일 v02·업로드 정보 경로·미확인 범위(history v1.3 waived, consistency 14장 waived, 시각 재구성) 기재 확인",
+      "publish/youtube-upload_v01.md 직접 열람: 제목·설명·태그·고정 댓글·썸네일 경로·AI 고지·사실 표현 점검 확인",
+      "images/SH-33_thumbnail_v02_asset.json: 사용자 승인(“이정도면 됐어”)·1080×1920·문구 확인",
+      "manifest 14숏 이미지·image/motion 프롬프트 연결은 --stage handoff 검사, 패키지 파일 목록은 생성 후 확인"
+    ]
   }
 }

@@ -1,13 +1,13 @@
 # SH-33 작업 상태
 
-- 현재 작업자: 없음 · Codex 사용자 이미지 검수 통과 기록 완료(2026-11-05)
+- 현재 작업자: 없음 · 인계완료(2026-11-05, 맨 아래 절)
 - 현재 공정: draft-04 · 대본 v1.3 기준 14숏(5-1a·5-1b 제외, 5-2b 추가), 장면 14장 사용자 이미지 검수 통과
 - 대본: v1.3(2026-11-05 Notion 댓글 반영, 사용자 문구 확인 대기). v1.2 원본 script-v1.2.md. 실제 영상 제작·편집·음성은 실행하지 않음
 - 기준 이미지: 9종 사용자 승인(“이 기준대로 진행해줘 !”). 나머지 13종은 2026-11-04 규칙 변경(docs/production/02)으로 글 참조(kind: text)로 전환 — 장면 이미지를 기준 이미지로 역등록하지 않음. 라이브러리 승격은 이미지 검수 통과 후
 - 선택본: images/SH-33_<숏ID>_v01.png, 1080×1920. 생성 원본·탈락 시도·정확한 프롬프트는 images/sources/ 및 images/generation-log.json
 - 수정: 2-1b 꽃신 장식을 수수한 신 조각으로 교정. 실제 이미지에 맞춰 영상화 프롬프트 조정
 - 검토: qa/image-review-v01.md. 생성자 육안 검토 및 사용자 장면 14장 검수 통과. 나머지 역할은 qa/review.json 참조
-- 다음 작업: **Codex 썸네일 생성**(아래 ‘Codex 요청: 썸네일’) → 지문 갱신·handoff 담당자 점검 → --stage handoff → 인계 패키지 → Notion 인계완료
+- 다음 작업: 사용자 외부 영상 제작 → 5단계 회수(docs/production/stage5_게시.md)
 - Notion: 2026-11-05 Codex가 제작상태=이미지 검수, 이미지목표수=14, 이미지버전=v02(draft-04), 다음작업 갱신 및 생성 도구 차단사유 해제. 대본·기존 상태/역할/영상 속성은 보존.
 - 자동 검사: qa/draft-validation-v01.json 참조. 초안 구조 통과와 최종 인계 승인은 별개
 
@@ -85,3 +85,20 @@ manifest.draft-03.json·storyboard.v1.3-13shots.csv·기존 모션 원문을 보
 2. 문구는 위 확정본 그대로. 철자를 직접 읽어 확인한다.
 3. 파일: images/SH-33_thumbnail_v01_prompt.txt · _source.png · _1080x1920.jpg · _asset.json(문구·참조·크기·해시·검수 메모, 고증 승인과 별개임을 명시).
 4. 사용자 확인을 받은 뒤 publish/youtube-upload_v01.md의 썸네일 경로를 채우고 이 파일에 결과를 적는다.
+
+## 2026-11-05 · 썸네일 제작·사용자 승인 (Codex)
+
+- 사용자 요청 “썸네일만 만들어줘”에 따라 승인 SEJONG 기준을 첨부해 built-in image_gen으로 생성. 기준 커밋 a623b14.
+- 문구: 세종 / 며느리 넷을 / 내보낸 성군? 그대로. v01 생성 후 본문 위치·관 위 여백 1회 보정해 v02 선택. 원본 2장과 프롬프트·asset.json·로그 보존.
+- 선택본: images/SH-33_thumbnail_v02_1080x1920.jpg. Codex 실제 열람으로 철자·관과 얼굴·구도 확인. 고증 승인과 별개.
+- 사용자 “이정도면 됐어”로 썸네일 v02 승인. publish/youtube-upload_v01.md 경로 반영.
+- 썸네일만 완료. 장면·대본·기존 검수 범위는 유지. 인계 검사·패키지·Notion 갱신·커밋은 실행하지 않음.
+
+## 2026-11-05 · 인계완료 (Claude Code)
+
+- 사용자 결정: 일관성 생략(waived)을 현행 14장(5-2b 포함)에 적용 — “14장 전체 생략 유지”.
+- 승인 14장 SHA256을 qa/user-image-approval-v02.json과 전수 대조해 일치 확인. manifest workflow_stage=handoff, thumbnail_asset 기록. HANDOFF.md에 썸네일·업로드 정보·미확인 범위 정리.
+- 지문 ebd6f9908bc3…로 qa/review.json 네 역할 갱신(history·consistency waived, image pass, handoff pass·담당자 점검). `--stage handoff` 통과.
+- 패키지: deliveries/SH-33_draft-04_ebd6f9908bc3/ 및 .zip (14숏 이미지+모션, README가 업로드 정보·썸네일 v02를 가리킴).
+- Notion: 제작상태=인계완료, 인계일 2026-11-05, 인계패키지·이미지버전·다음작업 갱신.
+- 다음: 사용자 외부 영상 제작 → 5단계 회수. 패키지 이후 자료를 바꾸면 지문이 달라지므로 다시 만든다. 커밋 안 함.

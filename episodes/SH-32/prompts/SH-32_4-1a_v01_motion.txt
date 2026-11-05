@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (SIMHWANJI, HALL, OFFICIALS), architecture and light direction.
+Primary motion: The officials stay still; Sim's gaze stays fixed ahead.
+Camera: Slow lateral move along the row toward Sim.
+End state: Sim centred and sharp, others soft.
+Approximate length for external editing: about 7 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

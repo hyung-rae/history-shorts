@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "workflow_stage": "planning",
+  "workflow_stage": "draft",
   "scope": "images-and-external-handoff",
   "episode_id": "SH-32",
   "version": "draft-01",
@@ -9,7 +9,15 @@
     1080,
     1920
   ],
-  "expected_cut_ids": [],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "2-2",
+    "3-1",
+    "4-1",
+    "5-1",
+    "6-1"
+  ],
   "files": {
     "script": "episodes/SH-32/script.md",
     "claims": "episodes/SH-32/claims.json",
@@ -18,8 +26,406 @@
     "storyboard": "episodes/SH-32/storyboard.csv",
     "handoff_readme": "episodes/SH-32/HANDOFF.md"
   },
-  "reference_assets": [],
-  "cuts": [],
+  "reference_assets": [
+    {
+      "id": "JEONGJO",
+      "subject": "정조 재위 중년(1790년대, 40대 중후반)",
+      "basis": "복식=[확인] 대홍 곤룡포·오조룡 원보·익선관(encykorea E0004150), 얼굴=[재구성](어진 원본 없음)",
+      "description": "Korean Joseon king in his mid-to-late 40s (1790s), composed scholarly face, neat black moustache and medium-length beard, calm sharp eyes; deep crimson silk dragon robe (gonryongpo) with round gold-thread five-clawed dragon roundels on the chest, back and both shoulders, moderately wide sleeves (not the very wide late-19th-century sleeves), jade-plaque hoop belt, black ikseongwan cap with two small rounded upright flaps at the back, black boots.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "SIMHWANJI",
+      "subject": "심환지 1797년 무렵(68세, 우참찬 정2품) · 관복과 집안 차림",
+      "basis": "관복=[확인] 짙은 녹색 흑단령·쌍학흉배(encykorea E0079876·E0065867), 삽금대=[2차], 얼굴=보물 심환지 초상(경기도박물관) 참조, 집안 차림=[재구성]",
+      "description": "Elderly Joseon senior official aged about 68, lean long face, long thin white-grey beard, deep-set stern eyes, slightly hollow cheeks. Court attire: deep dark-green (not black) round-collared official robe (dallyeong) with subtle cloud pattern, square rank badge with twin white cranes on the chest, tall black gauze samo hat with two flat oval wings at the back, stiff hoop belt with gold-edged plaques, black boots. Home attire: white or pale jade-tint dopo overcoat, black horsehair tanggeon cap over the topknot and headband.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "LETTER",
+      "subject": "정조 어찰(심환지 앞)과 피봉",
+      "basis": "종이(간지·태지·피지)·수신일 부기=[확인](encykorea E0076871), 접는 방식·피봉 형태=[재구성]",
+      "description": "A small sheet of Korean hanji paper covered in dense flowing cursive brush strokes that are unreadable texture only, folded into a narrow strip and slipped into a long slim paper envelope; paper tones vary between smooth burnished cream, pale paper with faint green fibres and rough off-white. A few faint unreadable strokes on the envelope face.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "LETTER-BOX",
+      "subject": "편지 보관 함",
+      "basis": "[재구성] 어찰 보관 상자 기록 없음, 18세기 무문 목함",
+      "description": "A plain unlacquered pine or paulownia wooden box with simple brass corner fittings, a brass hinge and a small brass lock plate, holding neat bundles of narrow envelopes tied with plain cord.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "HALL",
+      "subject": "정조대 편전(소박한 좌식 접견 전각)",
+      "basis": "[2차] 좌식 업무 전각(희정당 계열), 특정 전각 단정 안 함, 형태=[재구성]",
+      "description": "Modest late-18th-century Joseon palace audience room used for working audiences: heated ondol floor with oiled yellow paper, wooden pillars and beams with restrained muted green and red dancheong, latticed paper doors, a low raised platform at the back with a floor cushion, a low writing table and a plain folding screen for the king, wide empty floor for kneeling officials. Not a grand throne hall, no golden throne.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "SIM-STUDY",
+      "subject": "심환지 사가 사랑방",
+      "basis": "[2차] 조선 후기 사랑방 가구, 배치=[재구성]",
+      "description": "Late-18th-century Seoul senior official's sarangbang study: oiled yellow paper ondol floor, sliding paper lattice doors, a low rectangular writing table with an inkstone case, brush and water dropper, a low plain document chest, a floor cushion with an armrest, a wooden lamp stand holding an oil dish lamp. Sparse and sober, no mother-of-pearl inlaid furniture.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "SESON-BOY",
+      "subject": "1762년 세손(11세) 뒷모습",
+      "basis": "[재구성]",
+      "description": "The future king as a slight eleven-year-old royal grandson in 1762, seen only from behind at a distance: small figure in a dark plain robe, hair neatly tied.",
+      "kind": "text"
+    },
+    {
+      "id": "SESON-YOUNG",
+      "subject": "1775년 왕세손 정조(24세)",
+      "basis": "세손 삼조 방룡보·수정대=[확인], 흑색=[2차]",
+      "description": "The same man as JEONGJO at 24 as royal grandson (1775): youthful face, thin early moustache, black gonryongpo with square three-clawed dragon badges on the chest and back only (no shoulder badges, not crimson), crystal-plaque belt, black ikseongwan cap.",
+      "kind": "text"
+    },
+    {
+      "id": "JEONGJO-ILL",
+      "subject": "1800년 여름 병중 정조(49세)",
+      "basis": "[재구성] 처소 차림 기록 없음",
+      "description": "The same king as JEONGJO aged 49 in summer 1800, gaunt and ill, sallow skin, sweat on the brow, tired eyes, thinner greyer beard; a light white or pale jade-tint single-layer informal robe, hair in a topknot with a manggeon headband, no crown, no dragon robe.",
+      "kind": "text"
+    },
+    {
+      "id": "YEONGJO",
+      "subject": "1775년 영조(82세)",
+      "basis": "복식=[확인], 얼굴=51세 어진 바탕 [재구성]",
+      "description": "Joseon king aged 82 in 1775, very old and thin, long white beard, deep wrinkles, crimson dragon robe with round five-clawed dragon badges, black ikseongwan cap, seated on a low floor cushion.",
+      "kind": "text"
+    },
+    {
+      "id": "OFFICIALS",
+      "subject": "조정 신료(배경 인물)",
+      "basis": "[확인] 짙은 녹색 단령·쌍학/단학 흉배",
+      "description": "Other Joseon officials of the 1770s-1790s: deep dark-green round-collared robes, tall black samo hats, square crane badges, kneeling or seated on the floor; faces not emphasized, no more than about eight in frame.",
+      "kind": "text"
+    },
+    {
+      "id": "ROYAL-STUDY",
+      "subject": "정조의 밤 처소(서재)",
+      "basis": "[재구성]",
+      "description": "The king's small private night study in the palace inner quarters: ondol room, latticed paper doors, a low writing table, a brass candlestick with a beeswax candle, brush and inkstone; sober and dim.",
+      "kind": "text"
+    },
+    {
+      "id": "YEONGCHUNHEON",
+      "subject": "1800년 창경궁 영춘헌 처소",
+      "basis": "장소=[확인] 실록 승하 기사, 형태=[재구성](현존 1834년 재건 건물 복제 금지)",
+      "description": "Small private living quarters in the inner area of Changgyeong palace in 1800: plain ondol room, paper lattice windows, restrained colours, a low table, humid summer air. Not a copy of the present rebuilt building.",
+      "kind": "text"
+    },
+    {
+      "id": "COURTYARD-1762",
+      "subject": "1762년 궁궐 마당",
+      "basis": "[재구성]",
+      "description": "A wide stone-paved Joseon palace courtyard at grey dusk, a closed wooden gate and plain corridor buildings, empty and quiet.",
+      "kind": "text"
+    },
+    {
+      "id": "JIPGYEONGDANG",
+      "subject": "1775년 경희궁 집경당 내부",
+      "basis": "장소=[확인] 실록 上御集慶堂, 형태=[재구성]",
+      "description": "Interior of the modest Jipgyeongdang hall in Gyeonghui palace, 1775: ondol floor, paper doors, the old king on a low cushion, the grandson and officials on the floor.",
+      "kind": "text"
+    },
+    {
+      "id": "JAESIL",
+      "subject": "1797년 차대 장소 재실",
+      "basis": "장소=[확인] 실록 行次對于齋室, 경모궁 부속 추정=[재구성]",
+      "description": "A small plain attendance hall (jaesil) near a royal shrine in 1797: simple timber room, ondol floor, minimal decoration, a low raised seat for the king, a handful of officials on the floor.",
+      "kind": "text"
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "“이 편지는, 읽는 즉시 불태워라.”\n정조가 한 신하에게 보낸 편지에 남긴 당부입니다.\n그런데 그 편지가, 지금도 3백 통 가까이 남아 있습니다.\n왕은 왜 태우라고 했을까요?\n그리고 그 편지는, 어떻게 살아남았을까요?",
+      "claim_ids": [
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "JEONGJO",
+            "LETTER",
+            "ROYAL-STUDY"
+          ],
+          "estimated_duration_seconds": 6.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "LETTER-BOX",
+            "LETTER",
+            "SIM-STUDY"
+          ],
+          "estimated_duration_seconds": 9.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "정조는, 폐위된 채 세상을 떠난 사도세자의 아들이었습니다.\n왕이 되기 전부터, 조정에는 그를 견제하는 목소리가 있었죠.\n“세손은 조정의 일을 알 필요가 없습니다.”",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C05"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "SESON-BOY",
+            "COURTYARD-1762"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1b",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_2-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "SESON-YOUNG",
+            "YEONGJO",
+            "OFFICIALS",
+            "JIPGYEONGDANG"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "narration": "왕위에 오른 뒤에도, 조정은 만만치 않았습니다.\n그래서 정조는, 조정 밖에서 또 하나의 정치를 펼칩니다.\n비밀 편지였죠.",
+      "claim_ids": [
+        "C20",
+        "C26"
+      ],
+      "shots": [
+        {
+          "id": "2-2a",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_2-2a_v01_motion.txt",
+          "reference_ids": [
+            "JEONGJO",
+            "HALL",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 4.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-2b",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_2-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_2-2b_v01_motion.txt",
+          "reference_ids": [
+            "JEONGJO",
+            "LETTER",
+            "ROYAL-STUDY"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "누가, 언제, 어떤 말을 할지.\n왕은 편지로 미리 정해 두었습니다.\n어느 날, 왕은 한 신하에게 지방 곡식 문제를 조정에서 꺼내라고 일러둡니다.\n다음 날, 그 신하는 정말로 그 문제를 아뢰었고,\n왕은 칭찬합니다. “아주 체통에 맞는 말이다.”\n각본은 왕이, 대사는 신하가 읽은 셈이죠.",
+      "claim_ids": [
+        "C16",
+        "C20"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "JEONGJO",
+            "LETTER",
+            "ROYAL-STUDY"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "SIMHWANJI",
+            "LETTER",
+            "SIM-STUDY"
+          ],
+          "estimated_duration_seconds": 6.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1c",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_3-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_3-1c_v01_motion.txt",
+          "reference_ids": [
+            "SIMHWANJI",
+            "JEONGJO",
+            "OFFICIALS",
+            "JAESIL"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1d",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_3-1d_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_3-1d_v01_motion.txt",
+          "reference_ids": [
+            "JEONGJO",
+            "LETTER",
+            "JAESIL"
+          ],
+          "estimated_duration_seconds": 4.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "그런데 이 신하, 심환지는 정조 편 사람이 아니었습니다.\n정조와 뜻이 달랐던 벽파의, 선봉이었죠.\n그리고 그는, 태우라던 편지를 태우지 않았습니다.\n받은 날짜까지 적어, 빠짐없이 모아 둡니다.",
+      "claim_ids": [
+        "C15",
+        "C25",
+        "C26"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "SIMHWANJI",
+            "HALL",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "SIMHWANJI",
+            "LETTER",
+            "LETTER-BOX",
+            "SIM-STUDY"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "마지막 편지는 1800년 여름.\n“뱃속의 열기가 오르기만 하고, 내려가지를 않는다.”\n왕은 그 신하에게, 자신의 병까지 털어놓습니다.\n그리고 13일 뒤, 정조는 세상을 떠납니다.",
+      "claim_ids": [
+        "C22",
+        "C23"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "JEONGJO-ILL",
+            "LETTER",
+            "YEONGCHUNHEON"
+          ],
+          "estimated_duration_seconds": 9.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "LETTER",
+            "YEONGCHUNHEON"
+          ],
+          "estimated_duration_seconds": 4.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "narration": "읽는 즉시 불태우라던 편지.\n조정이 몰라야 움직일 수 있는 정치였기 때문이겠죠.\n그 비밀은, 왕이 아닌 받은 사람의 손에서 살아남았습니다.\n위태로운 조정을 편지로 움직인 왕, 정조.\n그는 끝까지, 그 신하를 믿었던 걸까요?",
+      "claim_ids": [
+        "C20",
+        "C24",
+        "C26"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_6-1a_v01_motion.txt",
+          "reference_ids": [
+            "LETTER-BOX",
+            "LETTER",
+            "SIM-STUDY"
+          ],
+          "estimated_duration_seconds": 9.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "6-1b",
+          "image_prompt": "episodes/SH-32/prompts/SH-32_6-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-32/prompts/SH-32_6-1b_v01_motion.txt",
+          "reference_ids": [
+            "HALL",
+            "LETTER"
+          ],
+          "estimated_duration_seconds": 6.0,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
   "review_file": "episodes/SH-32/qa/review.json",
   "notion_page_id": "40eaeb6ca5a981a9b22ffb2a8598ab4c"
 }

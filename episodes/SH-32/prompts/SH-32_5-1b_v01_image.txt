@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: The same Yeongchunheon room, summer 1800 CE, 18th century. Joseon dynasty, Korea.
+Attach approved reference images (in order): LETTER. Lock their identities, costume construction and material style. YEONGCHUNHEON is a text-directed period reconstruction, not attached images.
+Reference notes: LETTER: A small sheet of Korean hanji paper covered in dense flowing cursive brush strokes that are unreadable texture only, folded into a narrow strip and slipped into a long slim paper envelope; paper tones vary between smooth burnished cream, pale paper with faint green fibres and rough off-white. A few faint unreadable strokes on the envelope face. YEONGCHUNHEON: Small private living quarters in the inner area of Changgyeong palace in 1800: plain ondol room, paper lattice windows, restrained colours, a low table, humid summer air. Not a copy of the present rebuilt building.
+Create ONE still starting frame: The same small room with no one in it: on the low table an unfinished sheet of paper with a few strokes, the brush laid down and dry, a candle just extinguished with a thin trail of smoke.
+Composition: Table and paper at centre, empty cushion behind, lattice window in the background.
+Lighting and palette: Deep navy darkness with a faint grey window glow.
+Keep natural anatomy, coherent perspective, believable silk, hanji paper, wood, brass and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; letters, envelopes and documents show only soft unreadable brush-stroke texture. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, non-graphic historical storytelling, no blood. Generate 1080 x 1920 if supported; preserve portrait 9:16.

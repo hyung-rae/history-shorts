@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (LETTER-BOX, LETTER, SIM-STUDY), architecture and light direction.
+Primary motion: The dawn light slowly brightens across the bundles.
+Camera: Slow push-in toward the box.
+End state: The box glowing in fuller light.
+Approximate length for external editing: about 9 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: A Joseon palace courtyard in Hanyang, 1762 CE, 18th century. Joseon dynasty, Korea.
+Attach approved reference images (in order): . Lock their identities, costume construction and material style. SESON-BOY, COURTYARD-1762 are text-directed period reconstructions, not attached images.
+Reference notes: SESON-BOY: The future king as a slight eleven-year-old royal grandson in 1762, seen only from behind at a distance: small figure in a dark plain robe, hair neatly tied. COURTYARD-1762: A wide stone-paved Joseon palace courtyard at grey dusk, a closed wooden gate and plain corridor buildings, empty and quiet.
+Create ONE still starting frame: A small boy (SESON-BOY) seen from behind stands alone in the middle of a vast empty stone courtyard, facing a closed wooden gate, a long faint shadow behind him.
+Composition: High wide shot. The boy small at lower centre, the closed gate in the middle distance, empty space around him.
+Lighting and palette: Desaturated grey-blue dusk.
+Keep natural anatomy, coherent perspective, believable silk, hanji paper, wood, brass and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; letters, envelopes and documents show only soft unreadable brush-stroke texture. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, non-graphic historical storytelling, no blood. Generate 1080 x 1920 if supported; preserve portrait 9:16.

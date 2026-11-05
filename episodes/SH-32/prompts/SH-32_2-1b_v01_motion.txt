@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (SESON-YOUNG, YEONGJO, OFFICIALS, JIPGYEONGDANG), architecture and light direction.
+Primary motion: The grandson slowly lifts his eyes; everyone else stays still.
+Camera: Slow lateral slide from behind the officials toward the grandson.
+End state: The grandson clearer between the officials, eyes raised.
+Approximate length for external editing: about 7 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

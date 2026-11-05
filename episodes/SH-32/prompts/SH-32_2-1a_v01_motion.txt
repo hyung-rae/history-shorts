@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (SESON-BOY, COURTYARD-1762), architecture and light direction.
+Primary motion: A faint wind stirs dust and the hem of the boy's robe; the boy stays still.
+Camera: Slow pull-back and slight rise.
+End state: The boy smaller and more alone in the same courtyard.
+Approximate length for external editing: about 5 seconds (syllable estimate before narration recording). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

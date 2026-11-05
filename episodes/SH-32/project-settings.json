@@ -2,8 +2,21 @@
   "guide_version": "channel-v1.1",
   "project_id": "SH-32",
   "title": "정조 — 위태로운 왕의 은밀한 정치",
-  "reference_status": "pending",
+  "reference_status": "프롬프트 작성 완료 · 기준 이미지 6종 생성 전",
   "planning_status": "기획 초안 v0.1",
   "notion_topic_id": "40eaeb6ca5a981ad9c97c01d0a172fff",
-  "angle": "위태로운 왕의 정치적 맥락과 은밀한 어찰 정치"
+  "angle": "위태로운 왕의 정치적 맥락과 은밀한 어찰 정치",
+  "era": "조선 영조 말~정조대 1762~1800",
+  "places": [
+    "정조 처소(서재)",
+    "정조대 편전",
+    "1797 경모궁 재실(추정)",
+    "심환지 사가 사랑방",
+    "창경궁 영춘헌",
+    "경희궁 집경당",
+    "궁궐 마당(1762)"
+  ],
+  "script_version": "v1.5 (script-v1-draft.md, 사용자 확정)",
+  "image_set_version": "v01 계획 16장 + 썸네일 v01",
+  "era_doc": "library/eras/joseon-18c.md"
 }

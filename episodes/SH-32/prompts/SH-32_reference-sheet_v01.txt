@@ -1,0 +1,52 @@
+# SH-32 기준 이미지 생성 프롬프트 v01
+
+장면보다 먼저 생성·승인한다. 이미지 참조는 6종(JEONGJO·SIMHWANJI·LETTER·LETTER-BOX·HALL·SIM-STUDY)이고, 나머지는 장면 프롬프트 안의 글 참조다. 승인 후 images/refs/에 저장하고 manifest reference_assets의 path·sha256·status를 채운다. 고증: library/eras/joseon-18c.md.
+
+## JEONGJO · 정조 재위 중년(1790년대, 40대 중후반)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Korean Joseon king in his mid-to-late 40s (1790s), composed scholarly face, neat black moustache and medium-length beard, calm sharp eyes; deep crimson silk dragon robe (gonryongpo) with round gold-thread five-clawed dragon roundels on the chest, back and both shoulders, moderately wide sleeves (not the very wide late-19th-century sleeves), jade-plaque hoop belt, black ikseongwan cap with two small rounded upright flaps at the back, black boots.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate late-18th-century Joseon royal costume. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+근거: 복식=[확인] 대홍 곤룡포·오조룡 원보·익선관(encykorea E0004150), 얼굴=[재구성](어진 원본 없음)
+
+## SIMHWANJI · 심환지 1797년 무렵(68세, 우참찬 정2품) · 관복과 집안 차림
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Elderly Joseon senior official aged about 68, lean long face, long thin white-grey beard, deep-set stern eyes, slightly hollow cheeks. Court attire: deep dark-green (not black) round-collared official robe (dallyeong) with subtle cloud pattern, square rank badge with twin white cranes on the chest, tall black gauze samo hat with two flat oval wings at the back, stiff hoop belt with gold-edged plaques, black boots. Home attire: white or pale jade-tint dopo overcoat, black horsehair tanggeon cap over the topknot and headband.
+Show a full-figure front view in court attire and a separate three-quarter view in home attire, same face and build in both, clear face. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+근거: 관복=[확인] 짙은 녹색 흑단령·쌍학흉배(encykorea E0079876·E0065867), 삽금대=[2차], 얼굴=보물 심환지 초상(경기도박물관) 참조, 집안 차림=[재구성]
+참고: 보물 심환지 초상(경기도박물관)을 열람할 수 있으면 얼굴·수염의 기준으로 첨부한다. 회화 화풍을 베끼지 않고 같은 인물의 사실적 재구성으로 만든다. 열람이 안 되면 묘사대로 만들고 그 사실을 기록한다.
+
+## LETTER · 정조 어찰(심환지 앞)과 피봉
+
+Vertical 9:16 prop reference in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: A small sheet of Korean hanji paper covered in dense flowing cursive brush strokes that are unreadable texture only, folded into a narrow strip and slipped into a long slim paper envelope; paper tones vary between smooth burnished cream, pale paper with faint green fibres and rough off-white. A few faint unreadable strokes on the envelope face.
+Show one opened letter sheet, one folded letter inside its envelope, and one small tied bundle of envelopes in one uncluttered sheet; all writing is unreadable brush texture. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+근거: 종이(간지·태지·피지)·수신일 부기=[확인](encykorea E0076871), 접는 방식·피봉 형태=[재구성]
+
+## LETTER-BOX · 편지 보관 함
+
+Vertical 9:16 prop reference in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: A plain unlacquered pine or paulownia wooden box with simple brass corner fittings, a brass hinge and a small brass lock plate, holding neat bundles of narrow envelopes tied with plain cord.
+Show the box closed from a three-quarter angle and open with the bundles inside, in one uncluttered sheet. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+근거: [재구성] 어찰 보관 상자 기록 없음, 18세기 무문 목함
+
+## HALL · 정조대 편전(소박한 좌식 접견 전각)
+
+Vertical 9:16 environment reference in grounded cinematic photorealistic CGI, soft overcast daylight through paper doors.
+Subject: Modest late-18th-century Joseon palace audience room used for working audiences: heated ondol floor with oiled yellow paper, wooden pillars and beams with restrained muted green and red dancheong, latticed paper doors, a low raised platform at the back with a floor cushion, a low writing table and a plain folding screen for the king, wide empty floor for kneeling officials. Not a grand throne hall, no golden throne.
+Show the empty room in one clear wide view from the officials' side toward the king's platform, no people. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+근거: [2차] 좌식 업무 전각(희정당 계열), 특정 전각 단정 안 함, 형태=[재구성]
+
+## SIM-STUDY · 심환지 사가 사랑방
+
+Vertical 9:16 environment reference in grounded cinematic photorealistic CGI, warm oil-lamp light with soft fill.
+Subject: Late-18th-century Seoul senior official's sarangbang study: oiled yellow paper ondol floor, sliding paper lattice doors, a low rectangular writing table with an inkstone case, brush and water dropper, a low plain document chest, a floor cushion with an armrest, a wooden lamp stand holding an oil dish lamp. Sparse and sober, no mother-of-pearl inlaid furniture.
+Show the empty study in one clear wide view with the writing table, lamp stand and document chest visible, no people. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor or of a modern standard portrait. No late-19th-century very wide-sleeved dragon robes, no all-black officials' robes, no Qing queue, Qing hats or Chinese-style imperial costume, no jeongjagwan hats, no glittering golden throne, no crowds of dozens of officials, no modern objects.
+근거: [2차] 조선 후기 사랑방 가구, 배치=[재구성]

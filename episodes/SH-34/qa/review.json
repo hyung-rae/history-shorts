@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "waived",
-    "fingerprint": null,
+    "fingerprint": "02bcf447bb7a6b23152ae51a9e072225cf6ea6e2e1ed08271eb764b6a1adfea4",
     "reviewer": "사용자(결정)",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -9,18 +9,28 @@
     ]
   },
   "image": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "02bcf447bb7a6b23152ae51a9e072225cf6ea6e2e1ed08271eb764b6a1adfea4",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-34/qa/image-review-v01.md",
+      "episodes/SH-34/qa/image-snapshot-v01.json",
+      "episodes/SH-34/images/SH-34_scene-overview_v01.jpg",
+      "에이전트 실제 시각 검토. 사용자 최종 승인과 구분."
+    ]
   },
   "consistency": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "02bcf447bb7a6b23152ae51a9e072225cf6ea6e2e1ed08271eb764b6a1adfea4",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-34/qa/image-review-v01.md",
+      "episodes/SH-34/qa/image-snapshot-v01.json",
+      "episodes/SH-34/images/SH-34_scene-overview_v01.jpg",
+      "에이전트 실제 시각 검토. 사용자 최종 승인과 구분."
+    ]
   },
   "handoff": {
     "status": "pending",

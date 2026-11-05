@@ -10,3 +10,7 @@ Keep the upper 22-33% of the frame calm and low in detail for later subtitles; k
 No generated text, readable characters, question marks, logos or watermarks. No Joseon or Ming/Qing costume, no dragon robes, no bead-curtain crown, no Silla tree-shaped gold crown, no Japanese armor, no late-period palace architecture.
 
 OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; documents blank or abstract strokes only. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, non-graphic historical storytelling, no blood. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+SCENE OVERRIDE: no royal cap or gold ornament anywhere on the king. A simple dark cloth hair wrap only, no tall hat.
+
+REFERENCE INPUT ROLES in attached order: UJ-OLD. These are reference sheets only: make ONE cinematic portrait scene, never copy their studio layout. Use the rounded modest cap with no rear protrusion; use no feathers. Frame all faces and cap below the top quarter, with safe margins. Native portrait 9:16 composition intended for 1080x1920 delivery.

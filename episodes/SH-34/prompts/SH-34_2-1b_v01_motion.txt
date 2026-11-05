@@ -6,3 +6,5 @@ End state: The cap framed between his shoulder and the empty seat.
 Approximate length for external editing: about 8.4 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+
+Continuity: the king remains bareheaded with a tied topknot; the royal cap stays on its cushion and stand, never floating or appearing on his head.

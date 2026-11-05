@@ -2,7 +2,7 @@
   "guide_version": "channel-v1.1",
   "project_id": "SH-34",
   "title": "의자왕 — 늦게 쓴 왕관 (이미지 재제작)",
-  "reference_status": "pending",
+  "reference_status": "3종 사용자 승인 + UJ-OLD 에이전트 일관성 확인",
   "era": "백제 의자왕대 630년대~660년",
   "places": [
     "사비 왕궁(관북리 추정)",
@@ -13,7 +13,7 @@
   "notion_page_id": "40faeb6ca5a98196ba47f4daa05c47bb",
   "source_episode": "SH-2",
   "script_version": "업로드 최종본(script-final.txt)",
-  "image_set_version": "v01 (미생성)",
+  "image_set_version": "v01 (17장, 2-1a만 v02) / thumbnail v02",
   "palette_arc": [
     "Cool dusk blue with small amber lamp accents.",
     "Fading violet-grey dusk, mist on the water.",

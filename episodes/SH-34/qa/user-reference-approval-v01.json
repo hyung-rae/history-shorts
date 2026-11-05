@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-05",
+  "reviewer": "사용자",
+  "decision": "pass",
+  "evidence": "기준 확인했어 통과",
+  "reference_ids": [
+    "UJ-MID",
+    "CROWN",
+    "PALACE-SABI"
+  ],
+  "thumbnail_text_approval": {
+    "label": "의자왕",
+    "headline": [
+      "삼천 궁녀가",
+      "전부일까?"
+    ],
+    "evidence": "기존 문구 사용"
+  }
+}

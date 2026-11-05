@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the faces, ages, costumes, props (UJ-OLD, TANG-SOLDIER, SILLA-SOLDIER, FORTRESS), architecture and light direction.
-Primary motion: The king takes two slow steps forward; banners on both sides hang heavy.
+Primary motion: The king takes two small slow steps forward while the soldiers keep their existing positions. Preserve the plain cloth hair wrap and absence of royal cap or gold ornament.
 Camera: Slow pull-back down the road.
 End state: The king between the two lines of soldiers.
 Approximate length for external editing: about 6.7 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.

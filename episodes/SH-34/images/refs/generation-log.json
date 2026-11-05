@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-11-05",
+  "assets": [
+    {
+      "id": "UJ-MID",
+      "version": "v01",
+      "tool": "built-in image_gen",
+      "path": "episodes/SH-34/images/refs/SH-34_REF-UJ-MID_v01.png",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9a2-bb5d-7260-8298-fdf8c6a9f5d8/exec-08a0b5fa-3a55-449b-8a67-1c586d5eeef2.png",
+      "prompt_path": "episodes/SH-34/images/refs/SH-34_REF-UJ-MID_v01_prompt.txt",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "be79d63cfe73d306da92abbf8852b0657d307690123b1adb780bfc51e9536791",
+      "approval_status": "pending",
+      "notes": "UJ-MID 관모 불일치로 v02 수정 중",
+      "selected": false
+    },
+    {
+      "id": "CROWN",
+      "version": "v01",
+      "tool": "built-in image_gen",
+      "path": "episodes/SH-34/images/refs/SH-34_REF-CROWN_v01.png",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9a2-bb5d-7260-8298-fdf8c6a9f5d8/exec-82371ea7-313d-4353-b919-77725ced61db.png",
+      "prompt_path": "episodes/SH-34/images/refs/SH-34_REF-CROWN_v01_prompt.txt",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "c8c9d2fc250ca413c0d2ae34b2df4e03ec09800acd02843d7b5132e9fe302566",
+      "approval_status": "approved",
+      "notes": "사용자 시각 확인 대기; 고증 검수 waived",
+      "selected": true,
+      "approved_by": "사용자",
+      "approval_evidence": "기준 확인했어 통과 (2026-11-05)"
+    },
+    {
+      "id": "PALACE-SABI",
+      "version": "v01",
+      "tool": "built-in image_gen",
+      "path": "episodes/SH-34/images/refs/SH-34_REF-PALACE-SABI_v01.png",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9a2-bb5d-7260-8298-fdf8c6a9f5d8/exec-24bfcac2-fc69-4da8-88be-6924dedc5087.png",
+      "prompt_path": "episodes/SH-34/images/refs/SH-34_REF-PALACE-SABI_v01_prompt.txt",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "1effcf110143197acae928969052a8dc166c81ad5570ed49126b878e9eb7a0b3",
+      "approval_status": "approved",
+      "notes": "사용자 시각 확인 대기; 고증 검수 waived",
+      "selected": true,
+      "approved_by": "사용자",
+      "approval_evidence": "기준 확인했어 통과 (2026-11-05)"
+    },
+    {
+      "id": "UJ-MID",
+      "version": "v02",
+      "tool": "built-in image_gen",
+      "path": "episodes/SH-34/images/refs/SH-34_REF-UJ-MID_v02.png",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9a2-bb5d-7260-8298-fdf8c6a9f5d8/exec-66589d31-9322-4f56-9077-ebe60fc88e9e.png",
+      "prompt_path": "episodes/SH-34/images/refs/SH-34_REF-UJ-MID_v02_prompt.txt",
+      "reference_inputs": [
+        "episodes/SH-34/images/refs/SH-34_REF-UJ-MID_v01.png",
+        "episodes/SH-34/images/refs/SH-34_REF-CROWN_v01.png"
+      ],
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "f5457259a8153f51433b7428b4647961ddb76a6e3546be00ce39b34f59359a52",
+      "approval_status": "approved",
+      "notes": "관모 뒤 돌출 제거. 얼굴·복식 보존. 금꽃 세부는 소품 참조와 완전 일치하지 않음; 사용자 확인 대기.",
+      "selected": true,
+      "approved_by": "사용자",
+      "approval_evidence": "기준 확인했어 통과 (2026-11-05)"
+    },
+    {
+      "id": "UJ-OLD",
+      "kind": "ref",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a9a2-bb5d-7260-8298-fdf8c6a9f5d8/exec-888def9f-5892-4891-a313-dcd164115e58.png",
+      "prompt_path": "episodes/SH-34/images/refs/SH-34_REF-UJ-OLD_v01_prompt.txt",
+      "reference_ids": [
+        "UJ-MID",
+        "CROWN"
+      ],
+      "native_path": "episodes/SH-34/images/refs/SH-34_REF-UJ-OLD_v01.png",
+      "path": "episodes/SH-34/images/refs/SH-34_REF-UJ-OLD_v01.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "native_dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "ad094d4c6d051e04d2a26ea8f8097bdb5fbbdebd6e2ff660421627bfeaf9aec6",
+      "approval_status": "pending",
+      "tool": "built-in image_gen",
+      "normalization": "native unchanged",
+      "selected": true,
+      "agent_review_status": "pass",
+      "user_approval": "pending"
+    }
+  ]
+}

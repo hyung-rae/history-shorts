@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-34",
-  "version": "draft-01",
+  "version": "images-v01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -33,40 +33,52 @@
       "subject": "의자왕 즉위 전후·재위 초 중년(641~650년경)",
       "basis": "복식=『당서』 계열 기록 일부, 얼굴=재구성(초상 없음)",
       "description": "Korean king of Baekje in his late 30s to 40s, strong square face, dark neatly trimmed moustache and short chin beard, composed and sharp gaze; wide-sleeved deep purple silk robe closed left-over-right, dark blue brocade trousers at the hem, plain leather belt with a few small flat gold plaques, black leather shoes; black silk gauze cap of modest height with a small delicate openwork gold flower ornament at the front.",
-      "path": null,
+      "path": "episodes/SH-34/images/refs/SH-34_REF-UJ-MID_v02.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "f5457259a8153f51433b7428b4647961ddb76a6e3546be00ce39b34f59359a52",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-05"
     },
     {
       "id": "UJ-OLD",
       "subject": "의자왕 말년(655~660년)",
       "basis": "얼굴·말년 외모=재구성",
       "description": "The same king as UJ-MID aged about sixty, thin and worn, deep lines at the eyes and mouth, greying thin beard, tired heavy-lidded eyes, shoulders slightly bowed. At court he still wears the deep purple robe and the black gauze cap with the small gold flower; after the fall he wears a plain dark purple robe with no cap ornament, hair tied in a simple dark cloth wrap.",
-      "path": null,
+      "path": "episodes/SH-34/images/refs/SH-34_REF-UJ-OLD_v01.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "pending",
+      "sha256": "ad094d4c6d051e04d2a26ea8f8097bdb5fbbdebd6e2ff660421627bfeaf9aec6",
+      "reviewer": "Codex",
+      "review_basis": "승인 UJ-MID에서 노화 파생, 실제 열람 일관성 확인. 사용자 승인과 구분."
     },
     {
       "id": "CROWN",
       "subject": "백제 왕의 오라관(검은 라관+금꽃)",
       "basis": "검은 라관+금꽃=기록, 형태=재구성. 무령왕릉 관식 복제 금지",
       "description": "A black silk gauze cap of modest height with a small openwork gold flower ornament at the front, fine and delicate, not a large gold crown; for ritual scenes only, one slim bird feather rises on each side. No dangling bead curtain, no Silla tree-shaped gold crown, no copy of the 6th-century Muryeong tomb ornaments.",
-      "path": null,
+      "path": "episodes/SH-34/images/refs/SH-34_REF-CROWN_v01.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "c8c9d2fc250ca413c0d2ae34b2df4e03ec09800acd02843d7b5132e9fe302566",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-05"
     },
     {
       "id": "PALACE-SABI",
       "subject": "사비 왕궁(관북리 추정)",
       "basis": "위치=관북리 왕궁 추정 2차, 건축 형태=재구성",
       "description": "Baekje royal palace at Sabi: a large single-story timber hall with gray tiled hipped roof, lotus-pattern round eave-end tiles, reddish painted wooden pillars, set on a low earthen and stone platform in a wide courtyard, a lotus pond nearby and wooded hills behind. Restrained and earthy, much smaller and plainer than Joseon Gyeongbokgung.",
-      "path": null,
+      "path": "episodes/SH-34/images/refs/SH-34_REF-PALACE-SABI_v01.png",
       "kind": "image",
-      "status": "pending",
-      "approval_status": "pending"
+      "status": "pass",
+      "approval_status": "approved",
+      "sha256": "1effcf110143197acae928969052a8dc166c81ad5570ed49126b878e9eb7a0b3",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-05"
     },
     {
       "id": "MU",
@@ -164,10 +176,13 @@
           "reference_ids": [
             "UJ-OLD",
             "PALACE-SABI",
-            "COURT-LADY"
+            "COURT-LADY",
+            "CROWN"
           ],
           "estimated_duration_seconds": 8.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_1-1a_v01.png",
+          "image_sha256": "ecfb68fc68aff1eae111ce0f1b3f5eef17d47c47f2c9f80bb840ba6372fa8c9e"
         },
         {
           "id": "1-1b",
@@ -177,7 +192,9 @@
             "FORTRESS"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_1-1b_v01.png",
+          "image_sha256": "9c265bb425f71abf46df70adb5aa6976f0668624bb6b0cc5597c0686b0682233"
         }
       ]
     },
@@ -191,15 +208,17 @@
       "shots": [
         {
           "id": "2-1a",
-          "image_prompt": "episodes/SH-34/prompts/SH-34_2-1a_v01_image.txt",
-          "motion_prompt": "episodes/SH-34/prompts/SH-34_2-1a_v01_motion.txt",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_2-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_2-1a_v02_motion.txt",
           "reference_ids": [
             "UJ-MID",
             "PALACE-SABI",
             "MU"
           ],
           "estimated_duration_seconds": 6.6,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_2-1a_v02.png",
+          "image_sha256": "4f1e9c52315a47d813ee17a7ff95b42188cf204cdf39c03e3dfdd03c189ee9b5"
         },
         {
           "id": "2-1b",
@@ -211,7 +230,9 @@
             "PALACE-SABI"
           ],
           "estimated_duration_seconds": 8.4,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_2-1b_v01.png",
+          "image_sha256": "d87957c3284a152db58cbde56bc5292f85d2b43c4fb1d8635b4e6a3d0f2031d5"
         }
       ]
     },
@@ -229,10 +250,13 @@
           "motion_prompt": "episodes/SH-34/prompts/SH-34_2-2a_v01_motion.txt",
           "reference_ids": [
             "UJ-MID",
-            "BAEKJE-SOLDIER"
+            "BAEKJE-SOLDIER",
+            "CROWN"
           ],
           "estimated_duration_seconds": 6.6,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_2-2a_v01.png",
+          "image_sha256": "2a237b4306a3cf1532db8c0826ef578bbf66c80cacf6fd2e6f42776a379a90ce"
         },
         {
           "id": "2-2b",
@@ -243,7 +267,9 @@
             "FORTRESS"
           ],
           "estimated_duration_seconds": 6.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_2-2b_v01.png",
+          "image_sha256": "5c3376430fcdc520947721aa6f05f26d615b052a7f1c94e55635ac95c098ec74"
         }
       ]
     },
@@ -262,10 +288,13 @@
             "UJ-OLD",
             "PALACE-SABI",
             "COURT-LADY",
-            "OFFICIAL"
+            "OFFICIAL",
+            "CROWN"
           ],
           "estimated_duration_seconds": 5,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_3-1a_v01.png",
+          "image_sha256": "e44b9c66336f57d96f7f14d5ce17ed9371660e27ec47c5fcb2bd4e86abc66564"
         }
       ]
     },
@@ -284,10 +313,13 @@
             "UJ-OLD",
             "PALACE-SABI",
             "BANQUET-WARE",
-            "COURT-LADY"
+            "COURT-LADY",
+            "CROWN"
           ],
           "estimated_duration_seconds": 6.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_3-2a_v01.png",
+          "image_sha256": "31c21b7aa3cad59956a5b91106cc9cdce43fa4ac3efab4fc9fb73cd19bf7e625"
         },
         {
           "id": "3-2b",
@@ -298,7 +330,9 @@
             "MEMORIAL"
           ],
           "estimated_duration_seconds": 3.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_3-2b_v01.png",
+          "image_sha256": "d861b41da629a07443d23eaa5f084f760bf036c03d692ff3b0c727d6094d435a"
         }
       ]
     },
@@ -318,7 +352,9 @@
             "FORTRESS"
           ],
           "estimated_duration_seconds": 3.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_4-1a_v01.png",
+          "image_sha256": "4b5802807c5e418bdc6bcf9ef94b6213cb67936f5c5f60c78a3f5c27a43c5271"
         },
         {
           "id": "4-1b",
@@ -331,7 +367,9 @@
             "FORTRESS"
           ],
           "estimated_duration_seconds": 6.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_4-1b_v01.png",
+          "image_sha256": "34c7cc11ada7a5d68140c0978264980752d37c9dcaa55c05bac122125a291988"
         },
         {
           "id": "4-1c",
@@ -343,7 +381,9 @@
             "TANG-FLEET"
           ],
           "estimated_duration_seconds": 3.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_4-1c_v01.png",
+          "image_sha256": "16e8df3e622f85d2f041091b426f9731ac7ba98098317a5e81fa562985e35cba"
         }
       ]
     },
@@ -361,7 +401,9 @@
             "PALACE-SABI"
           ],
           "estimated_duration_seconds": 6.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_5-1a_v01.png",
+          "image_sha256": "b517f85879815041809770611ab69566c3ec44f840eba96f7e692c4c1df836c0"
         }
       ]
     },
@@ -381,10 +423,13 @@
           "motion_prompt": "episodes/SH-34/prompts/SH-34_5-2a_v01_motion.txt",
           "reference_ids": [
             "UJ-MID",
-            "PALACE-SABI"
+            "PALACE-SABI",
+            "CROWN"
           ],
           "estimated_duration_seconds": 5,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_5-2a_v01.png",
+          "image_sha256": "d1683c4a6136dcb034062030432199208c8d53bf48505a3080ea05972d5315cf"
         },
         {
           "id": "5-2b",
@@ -394,7 +439,9 @@
             "PALACE-SABI"
           ],
           "estimated_duration_seconds": 5,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_5-2b_v01.png",
+          "image_sha256": "3d1960fe32689be8bf17915011fc125495d01083645fff8e691c99e462f92c8c"
         }
       ]
     },
@@ -417,7 +464,9 @@
             "COURT-LADY"
           ],
           "estimated_duration_seconds": 8.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_6-1a_v01.png",
+          "image_sha256": "f831c8560bac472ccb916fe8ce049ecba1f21805ba5b25b14d91d93841ca36e5"
         },
         {
           "id": "6-1b",
@@ -429,7 +478,9 @@
             "PALACE-SABI"
           ],
           "estimated_duration_seconds": 10.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-34/images/SH-34_6-1b_v01.png",
+          "image_sha256": "99dce6d3816711da17ce1f76dfd09d6c397c26639afb7737d7bdd4c7a434735f"
         }
       ]
     }
@@ -437,5 +488,6 @@
   "review_file": "episodes/SH-34/qa/review.json",
   "notion_page_id": "40faeb6ca5a98196ba47f4daa05c47bb",
   "workflow_stage": "draft",
-  "source_episode": "SH-2"
+  "source_episode": "SH-2",
+  "thumbnail_asset": "episodes/SH-34/images/SH-34_thumbnail_v02_asset.json"
 }

@@ -1,0 +1,41 @@
+{
+  "project_id": "SH-34",
+  "version": "v02",
+  "text": {
+    "label": "의자왕",
+    "headline": [
+      "삼천 궁녀가",
+      "전부일까?"
+    ]
+  },
+  "text_approved_by": "사용자",
+  "text_approval_evidence": "기존 문구 사용 (2026-11-05)",
+  "reference_ids": [
+    "UJ-MID",
+    "CROWN",
+    "PALACE-SABI"
+  ],
+  "edit_target": "episodes/SH-34/images/SH-34_thumbnail_v01_source.png",
+  "prompt_path": "episodes/SH-34/images/SH-34_thumbnail_v02_prompt.txt",
+  "source_path": "episodes/SH-34/images/SH-34_thumbnail_v02_source.png",
+  "selected_path": "episodes/SH-34/images/SH-34_thumbnail_v02_1080x1920.jpg",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "sha256": "f8b2d05a3cea910c2dbf26ba4eec7f38b045a2913021b750f0cda26f7064f571",
+  "image_review": "pass",
+  "user_image_approval": "pending",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-11-05",
+  "review_notes": [
+    "실제 열람: 의자왕 / 삼천 궁녀가 / 전부일까? 철자 정확",
+    "얼굴·자주 복식·검은 라관+금꽃, 머리 잘림 없음",
+    "v01 헤드라인 위치를 v02에서 위로 옮기고 축소, 하단 12% 이상 여백",
+    "고증 승인과 별개: 사용자 결정으로 history waived 유지"
+  ]
+}

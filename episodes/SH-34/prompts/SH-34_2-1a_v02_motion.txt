@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (UJ-MID, PALACE-SABI, MU), architecture and light direction.
+Primary motion: Both men breathe softly while keeping their existing hands in stable contact around the bowl. Do not transfer the bowl or add fingers.
+Camera: Very slight slow push-in.
+End state: Both men hold the same bowl in the same supported position, framed slightly closer.
+Approximate length for external editing: about 6.6 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

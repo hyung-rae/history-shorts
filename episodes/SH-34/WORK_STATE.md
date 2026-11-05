@@ -1,7 +1,7 @@
 # SH-34 작업 상태 · 의자왕 이미지 재제작
 
-- 현재 작업자: 없음 · 다음은 Codex(이미지 생성) — 아래 ‘Codex 요청’부터
-- 현재 공정: draft-01 · 기준 이미지 4종·장면 17숏·썸네일 프롬프트 작성 완료, 이미지 미생성
+- 현재 작업자: 없음 · Codex 이미지 제작·검토 완료 · 다음: 사용자 장면 17장·노년형·썸네일 최종 확인 (manifest·Notion 취합 담당: Codex)
+- 현재 공정: images-v01 · 장면 17장 + 썸네일 v02 생성 완료, 에이전트 이미지·일관성 pass / 사용자 최종 승인 대기.
 - 원본 편: SH-2(업로드완료, 종료 기록 보존·수정 금지). 이 편은 이미지와 썸네일만 다시 만든다(사용자 결정 2026-11-05).
 - 대본: script-final.txt = 업로드 최종본(자막 OCR 표본을 v5와 대조해 오탈자만 정리). 문구는 고치지 않는다. 22행은 사용자 확인으로 “효심으로 이름을 알렸고”(2026-11-05).
 - 시각 고증: library/eras/baekje-7c.md(2026-11-05 첫 정리). 원문 직접 열람은 일부뿐이라 [2차]·[재구성] 비중이 크다.
@@ -30,3 +30,30 @@
    - images/SH-34_scene-overview_v01.jpg를 장면표 순서로 만든다.
    - `python3 scripts/quality_gate.py validate episodes/SH-34/manifest.json --stage draft`를 통과시킨다.
    - 결과는 이 파일과 HANDOFF.md에 기록하고, 사용자 장면 검토를 요청한다.
+
+## Codex 기준 이미지 생성 결과 (2026-11-05)
+
+- 내장 image_gen 사용. UJ-MID v01·v02, CROWN v01, PALACE-SABI v01을 images/refs/에 원본 크기로 보존. 프롬프트 전문은 각 _prompt.txt, 경로·크기·해시는 generation-log.json.
+- 검토용 모아 보기: images/SH-34_reference-overview_v01.jpg. 기준 원본에는 확대·크롭 없음.
+- 실제 확인: UJ-MID v01의 뒤로 솟은 관모를 v02에서 제거. 얼굴·자주색 복식은 유지. 금꽃 세부는 인물·소품 사이 완전 일치하지 않으므로 승인 판단 대상. 고증 검수는 기존 사용자 waived 유지.
+- manifest의 생성 3종에 path·sha256을 기록했으며 approval_status=pending. 사용자 승인 전 장면 생성 안 함.
+- UJ-OLD는 UJ-MID 승인 후 동일 얼굴로 파생. 장면 17장·썸네일 미생성. 썸네일 문구 확인도 남음.
+- Notion은 이정표 전이라 수정하지 않음. SH-2 수정 없음.
+
+## 사용자 기준 승인 (2026-11-05)
+
+- “기준 확인했어 통과”: UJ-MID v02·CROWN v01·PALACE-SABI v01 승인.
+- 썸네일: “기존 문구 사용” → 의자왕 / 삼천 궁녀가 / 전부일까? 확정.
+- 다음: 승인된 UJ-MID에서 UJ-OLD를 파생한 후 장면 제작.
+
+## Codex 장면 생성·검토 결과 (2026-11-05)
+
+- 기준 사용자 승인 3종에 이어 UJ-OLD v01을 UJ-MID·CROWN 참조로 생성. 얼굴 골격·복식·자연 노화 실제 열람 확인. UJ-OLD의 사용자 승인은 별도 대기.
+- 장면 17장 모두 생성·선택. 2-1a는 관모 금장식을 제거한 v02, 나머지는 v01. 썸네일은 문구 위치를 수정한 v02 선택.
+- 선택본 1080×1920. 생성 원본은 941×1672이며 images/sources/에 보존. 약 14.8% 리샘플 및 좌우 합계 1px 미만 중심 맞춤. 기준 이미지는 원본 크기 유지.
+- 모아 보기: images/SH-34_scene-overview_v01.jpg. 썸네일: images/SH-34_thumbnail_v02_1080x1920.jpg.
+- 프롬프트 실제 본문·영상화 작은 동작/카메라·장면표/manifest 경로와 해시 동기화. 실제 결과와 어긋난 그릇 전달·없는 깃발·장막 통과 동작을 정리.
+- qa/image-review-v01.md 실제 시각 검토, qa/image-snapshot-v01.json 선택본 해시·관찰 기록. qa/review.json image·consistency=pass(Codex), history=waived(기존 사용자 결정), handoff=pending. 사용자 최종 승인과 구분.
+- qa/draft-validation-images-v01.json: draft pass, 이미지·참조 누락 경고 없음. 최종 승인/인계 통과라는 뜻은 아님.
+- Notion SH-34 제작상태 ‘이미지 검수’, 이미지버전·다음작업 갱신. 기존 상태·역할·영상 속성 보존.
+- 남은 작업: 사용자 장면/노년형/썸네일 검토 → 수정 여부 확정 → publish/ 업로드 정보·인계 패키지와 https 위치·인계 역할 검수. 고증 추가 조사 없음, 금꽃 미세 문양 차이는 인계 안내에 기록.

@@ -1,11 +1,24 @@
 # SH-37 작업 인계
 
-- 현재 작업자: SH-36 세션으로 인계(2026-11-05, 사용자 지시). 이전: Claude Code(SH-37 1~2단계)
-- 기준 커밋: b3de2a7
-- 최근 작업: 2단계 초안 — storyboard.csv 9숏(약 76초 추정, 사용자 요청으로 12→9), 숏별 image/motion 프롬프트, 황희는 SH-36 HWANG library 재사용(자체 기준 시트 없음), 썸네일 프롬프트 v01, manifest draft, 15세기 고증 문서 보충. --stage draft pass
-- 다음 작업: SH-36 Codex 작업(HWANG 승인·library 승격) 끝난 뒤 아래 Codex 요청 진행. Notion 이미지 작업중으로 갱신함
-- Notion 갱신 담당: Claude Code
+- 현재 작업자: 없음 · 4단계 인계완료(2026-11-05, Claude Code)
+- 기준 커밋: f9b9e7f (main)
+- 최근 작업: 4단계 인계 — publish/youtube-upload_v01.md, HANDOFF.md 인계본·미확인 범위, manifest version prompts-v01 → images-v01, review.json 네 역할 지문 2054a3ef4cb2(history는 script·claims 불변 확인 후 기록, 판단 변경 없음), handoff 담당자 점검 pass, 패키지 deliveries/SH-37_images-v01_2054a3ef4cb2/(로컬 폴더), Notion 인계완료
+- 다음 작업: 외부 영상 제작·업로드(사용자) → Notion 업로드완료 직접 기록. 로컬 회수는 요청 시(stage5)
+- Notion 갱신 담당: 작업자(이정표에서만)
 - 참고: 황희 전체 조사(SH-36과 공유 가능)는 research/topics/2026-11-05_황희_사료조사.json. SH-36 파일은 다른 세션 작업 중이라 건드리지 않음.
+
+## Codex 실행 결과 (2026-11-05)
+
+- SH-36 LIB-J15-HWANG v01 파일·sha256 확인, SH-37 manifest 연결 완료. 50세 전후 삽입 얼굴 사용. 별도 기준 생성·승인 요청·신규 library 승격 없음(공유 승인 재사용).
+- 기본 제공 image_gen으로 장면9장·썸네일 생성. HWANG 첨부는 4-1a와 썸네일만, 나머지는 글 참조. 이전 장면은 시각적으로 비교하되 첨부하지 않음.
+- 선택본: 1-1a·3-1a·4-1a는 v02, 나머지6장은 v01. 썸네일 v02. 각 1회 재생성 이력·실패본·정확한 제출 프롬프트·해시·첨부 기준은 images/generation-log.json 및 images/sources/.
+- 장면 모아 보기: images/SH-37_scene-overview_v01.jpg. 썸네일: images/SH-37_thumbnail_v02_1080x1920.jpg. 라벨 “육조판서 황희”, 문구 “600년 전에도 / 여기로 출근했다” 직접 확인.
+- 최종 장면9장 1080×1920 PNG, 썸네일1080×1920 JPG. 원본941×1672 보존 후 소폭 확대·미세 비율 조정. 공유 기준 원본은 변형 없음.
+- 실제 좌우/손/문서 위치에 맞춰 motion9종 보정. manifest·storyboard 선택 경로와 해시·project-settings 현황 갱신.
+- 점검표: qa/image-review-v01.md, 공유 기준 확인: qa/reference-review-v01.md. 현대/역사 건물과 산은 재구성. 높은 시점 대응쌍(2-1a↔5-1a)은 정문 높이·배율 차이가 있어 정밀 겹침 전환이 아닌 북향 축의 컷 대응. 사용자에게 고지한 구도 차이를 유지해 승인 ② 수령.
+- 승인 ②: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.
+- image·consistency 및 숏 review_status pass. 기존 history 검수 보존(지문은 4단계), handoff 미완료.
+- --stage draft pass. 단계 변경 없어 Notion 쓰기 없음. 커밋·푸시 없음.
 
 공통 절차: docs/협업과_Git.md
 

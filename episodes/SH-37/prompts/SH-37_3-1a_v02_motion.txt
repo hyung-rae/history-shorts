@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_3-1a_v02.png
+Starting frame: Nearest roofed office gate is at viewer right with two guards and a dark-red-robed clerk carrying registers. Rice sacks and a cart occupy mid-left, timber carriers stand further back; street recedes toward the distant gate at far viewer left.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: One porter makes a small supported adjustment to a rice sack; guards hold their spears still, other workers remain nearly still.
+Camera: Very shallow lateral track toward viewer left along the gates; do not reveal unseen rooms or move past the first gate.
+End state: Same supported sacks and cart, first gate still within frame. Keep each official in a small-wing samo, no brimmed hats.
+Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

@@ -1,0 +1,12 @@
+Vertical 9:16 illustration in grounded cinematic photorealistic CGI, the same render style, lens feel and lighting texture as this episode's historical scenes.
+Setting: present-day Gwanghwamun Square, Seoul, early weekday morning, 21st century.
+No reference images attached; all elements are text-directed reconstructions.
+Reference notes: MODERN-GWANGHWAMUN: Present-day Gwanghwamun Square and Sejong-daero, Seoul: a wide stone-paved plaza and boulevard running south from the restored Gwanghwamun gate with Bugaksan mountain behind; on the west side (left when looking north toward the gate) the tall pale rectangular modernist office tower of the Government Complex Seoul with a dense regular window grid; street trees, a few buses and cars; ALL signage, building names, logos, flags and readable text omitted. CIVIL-SERVANT: Anonymous present-day Korean civil servant in a plain dark suit or coat with a plain lanyard ID card showing no readable text, carrying a bag or a paper coffee cup without logo; seen from behind, in silhouette or in soft focus, never an identifiable face; ordinary and unglamorous.
+Create ONE still starting frame: Eye-level view looking north along the square toward the gate and Bugaksan; several anonymous commuters seen from behind walk north on the wide stone pavement, the Government Complex Seoul tower on the left.
+Composition: Foreground: two commuters' backs in the lower third. Midground: the open square and street trees. Background: the gate and the mountain under a pale morning sky.
+Lighting and palette: Cool blue-gold early morning, low sun from the right (east) casting long shadows to the left.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood, stone, glass and concrete, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable signs, building names, flags, logos, brand marks, license plates, screens with content or watermarks. Modern people stay anonymous: seen from behind, in silhouette or out of focus, no identifiable faces, no celebrities.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

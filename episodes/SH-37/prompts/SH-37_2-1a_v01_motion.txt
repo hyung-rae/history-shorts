@@ -1,8 +1,9 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Starting frame (planned; adjust to the actual image after generation): Elevated wide view, avenue as a straight central line to the gate.
-Preserve the face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: Tiny figures walk along the avenue; light haze drifts slightly.
-Camera: Slow forward aerial drift along the avenue.
-End state: The gate slightly closer and centred; compounds still visible on both sides.
+Selected image: episodes/SH-37/images/SH-37_2-1a_v01.png
+Starting frame: Elevated north-facing view: earth avenue converges to the central single-roof gate, long haengnang corridors line both sides, compounds sit behind them, foreground roof corners frame the lower edges. Tiny officials and workers occupy the avenue.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: Only tiny walking figures advance slightly; roofs and mountain stay rigid.
+Camera: Very slow forward aerial drift along the central avenue; keep a fixed camera height and pitch.
+End state: Gate a little closer while both rows of compounds remain visible. No modern objects appear.
 Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

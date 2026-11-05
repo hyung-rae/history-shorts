@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_1-1a_v02.png
+Starting frame: Two anonymous commuters seen from behind occupy lower viewer left and lower viewer right. The restored gate is centred in the distance; the pale grid-window tower stands at far viewer left; vehicles are at viewer right.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: The commuters take a small slow step away toward the gate; keep all faces turned away.
+Camera: Very slow straight push-in along the north-facing central axis.
+End state: Commuters slightly further away; gate still centred and tower at viewer left.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

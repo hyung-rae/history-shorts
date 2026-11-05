@@ -1,6 +1,6 @@
 cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 1-1,1-1a,"매일 아침, 광화문 앞.
-수많은 공무원이 이 거리로 출근합니다.",SH-37_1-1a_v01.png,episodes/SH-37/prompts/SH-37_1-1a_v01_image.txt,episodes/SH-37/prompts/SH-37_1-1a_v01_motion.txt,5
+수많은 공무원이 이 거리로 출근합니다.",SH-37_1-1a_v02.png,episodes/SH-37/prompts/SH-37_1-1a_v02_image.txt,episodes/SH-37/prompts/SH-37_1-1a_v02_motion.txt,5
 1-1,1-1b,"그런데 600년 전에도,
 이 길로 출근하던 사람들이 있었습니다.
 누구였을까요?",SH-37_1-1b_v01.png,episodes/SH-37/prompts/SH-37_1-1b_v01_image.txt,episodes/SH-37/prompts/SH-37_1-1b_v01_motion.txt,6
@@ -13,7 +13,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 호조는 나라 살림을,
 병조는 군사를,
 형조는 법과 재판을,
-공조는 건물과 공사를 맡았습니다.",SH-37_3-1a_v01.png,episodes/SH-37/prompts/SH-37_3-1a_v01_image.txt,episodes/SH-37/prompts/SH-37_3-1a_v01_motion.txt,8
+공조는 건물과 공사를 맡았습니다.",SH-37_3-1a_v02.png,episodes/SH-37/prompts/SH-37_3-1a_v02_image.txt,episodes/SH-37/prompts/SH-37_3-1a_v02_motion.txt,8
 3-1,3-1b,"그런데 예조.
 나라 제사에, 외국 사신 맞이에,
 학교와 과거 시험까지.
@@ -25,7 +25,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 여섯 곳 판서를 모두 지낸 사람이 있습니다.
 형조, 병조, 예조, 이조, 호조, 공조.
 칠 년 사이에 여섯 곳을 다 거친 사람.
-황희입니다.",SH-37_4-1a_v01.png,episodes/SH-37/prompts/SH-37_4-1a_v01_image.txt,episodes/SH-37/prompts/SH-37_4-1a_v01_motion.txt,12
+황희입니다.",SH-37_4-1a_v02.png,episodes/SH-37/prompts/SH-37_4-1a_v02_image.txt,episodes/SH-37/prompts/SH-37_4-1a_v02_motion.txt,12
 5-1,5-1a,"다시, 지금의 광화문.
 육조라는 이름은 이제 없습니다.
 그 일들은 여러 부처가 나눠 맡고 있죠.

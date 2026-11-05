@@ -1,0 +1,376 @@
+[
+  {
+    "shot_id": "1-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "native_path": "episodes/SH-37/images/sources/SH-37_1-1a_v01_rejected.png",
+    "native_sha256": "5dadecedcb665742213b28939bd3a557ae073929c8bd8b8b773ca058421c73a6",
+    "native_size": [
+      941,
+      1672
+    ],
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_1-1a_v01_submitted.txt",
+    "prompt_sha256": "3591856e8abd9491eba7c1a8b654f03db3968c07a39e45743a1c669bf5a5666f",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-db87a1c1-8a9f-47ec-842e-eb1c240a974b.png",
+    "generated_at": "2026-11-05T18:15:28+09:00",
+    "status": "rejected",
+    "reason": "정문이 화면 오른쪽으로 치우쳐 대응 구도 보정"
+  },
+  {
+    "shot_id": "3-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "native_path": "episodes/SH-37/images/sources/SH-37_3-1a_v01_rejected.png",
+    "native_sha256": "d3c798d2616265a0e755f907aa9957d8b115c073aa69537b2604aa0f79c644e1",
+    "native_size": [
+      941,
+      1672
+    ],
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_3-1a_v01_submitted.txt",
+    "prompt_sha256": "528a5c3f9b666919879699bc258713424837648cf3f6f5da6bb397096074e21f",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-99e8de70-b2df-4606-8fb3-41b433938823.png",
+    "generated_at": "2026-11-05T18:20:51+09:00",
+    "status": "rejected",
+    "reason": "일부 관원의 모자가 사모 대신 챙 있는 모자로 보여 보정"
+  },
+  {
+    "shot_id": "4-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "native_path": "episodes/SH-37/images/sources/SH-37_4-1a_v01_rejected.png",
+    "native_sha256": "2bb66759a2dd3e2d0169cbdc55cfe402e21658447ee636358ff4a302ebb12dfc",
+    "native_size": [
+      941,
+      1672
+    ],
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_4-1a_v01_submitted.txt",
+    "prompt_sha256": "8461d73ad755a78bf32e9c7f9924c9198237897b36321d7cb05c43ce3ab8e0cb",
+    "reference_ids": [
+      "HWANG"
+    ],
+    "reference_paths": [
+      "library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "reference_sha256": [
+      "6caa0dc388c2e9803e3a38fd7d4bfdc868549afcea2643bbc1fab55e099f839f"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-2c8dd92c-5a56-4254-8db7-4dcee67a1a8e.png",
+    "generated_at": "2026-11-05T18:25:49+09:00",
+    "status": "rejected",
+    "reason": "황희가 50세보다 70세 기준에 가까운 흰 수염으로 나와 연령 보정"
+  },
+  {
+    "shot_id": "thumbnail",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "native_path": "episodes/SH-37/images/sources/SH-37_thumbnail_v01_rejected.png",
+    "native_sha256": "216ad47f03cc43aa9e9e3f1cf6d7be1536013210a97dacfb225da4f0b3c13dc8",
+    "native_size": [
+      941,
+      1672
+    ],
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_thumbnail_v01_submitted.txt",
+    "prompt_sha256": "aaf60d3f9e9045256da1527566c813615b7aef951f13cc7d82af71aab064b7bb",
+    "reference_ids": [
+      "HWANG"
+    ],
+    "reference_paths": [
+      "library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "reference_sha256": [
+      "6caa0dc388c2e9803e3a38fd7d4bfdc868549afcea2643bbc1fab55e099f839f"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-cf09a3e2-1626-460e-8bba-2ca177b520ff.png",
+    "generated_at": "2026-11-05T18:30:12+09:00",
+    "status": "rejected",
+    "reason": "역사 장면 배경에 2층 문루가 들어가 단층 문루로 보정"
+  },
+  {
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_1-1a_v02.png",
+    "image_sha256": "94107c835cfc9d2988e53201aa59c75dd27181909ff1611d2d4a3a3c4f0f6a62",
+    "native_path": "episodes/SH-37/images/sources/SH-37_1-1a_v02_native.png",
+    "native_sha256": "e4ebfaabebcc0444f4d23009a53e88b7efda0c4eb50769f517f330c994b048c2",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/prompts/SH-37_1-1a_v02_image.txt",
+    "prompt_sha256": "f6e98feee74b8a83cc01dc52697d64b4c687f8f653861af8d299fbcfbd4324b0",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-156c265e-7416-43d3-a679-d9182137bcb8.png",
+    "generated_at": "2026-11-05T18:16:25+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "1-1a"
+  },
+  {
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_1-1b_v01.png",
+    "image_sha256": "a2120543792a65914b10bb2321ea262c12c4f94557b64e55a324accb04a344da",
+    "native_path": "episodes/SH-37/images/sources/SH-37_1-1b_v01_native.png",
+    "native_sha256": "c61d28d73cededfdb2d530a9f1aab9e088f2072d2fce13b56784a8034be7ea68",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_1-1b_v01_submitted.txt",
+    "prompt_sha256": "914c7e6f17f364d5a6aeca2545993089d6310593fcd318170a3b108a3b1c27f0",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-1ece998c-646b-498a-8226-9f9e558accdd.png",
+    "generated_at": "2026-11-05T18:18:12+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "1-1b"
+  },
+  {
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_2-1a_v01.png",
+    "image_sha256": "c4e26ddb56489a8ee93e2daca3594dafb09e3dae9526b927732848276a1daf38",
+    "native_path": "episodes/SH-37/images/sources/SH-37_2-1a_v01_native.png",
+    "native_sha256": "2820a683086c06bda36b404688e6544958c183898165b87d5be3f4f46c2081b3",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_2-1a_v01_submitted.txt",
+    "prompt_sha256": "26b9a3a125aad5a6fccfa18e34238065cda1fefc4d4f18f5cc844d22626ba6b5",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-89feb7a7-844e-4805-8439-7d0e0939ff53.png",
+    "generated_at": "2026-11-05T18:19:07+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "2-1a"
+  },
+  {
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_3-1a_v02.png",
+    "image_sha256": "ad4f524169cdbf1fa2ec7da40b346bef0a68b51561f1301204accc7bec2a775a",
+    "native_path": "episodes/SH-37/images/sources/SH-37_3-1a_v02_native.png",
+    "native_sha256": "6e25937f62361c4640b6a4cbf161909f98a6b0085bd72a8772b3c4342cc190fa",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/prompts/SH-37_3-1a_v02_image.txt",
+    "prompt_sha256": "77735c21122d52472673a0b106708763c3fc453cd0164c66a98ebdc0a1314f22",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-976c53ef-2e70-4ce8-929c-4b16de451e25.png",
+    "generated_at": "2026-11-05T18:22:37+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "3-1a"
+  },
+  {
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_3-1b_v01.png",
+    "image_sha256": "78e304b45e9cafcc904a1e8d6f6585d487e6682e65e72a50cdb891d351c365c9",
+    "native_path": "episodes/SH-37/images/sources/SH-37_3-1b_v01_native.png",
+    "native_sha256": "38fd66585cb098f017451f68c7488a879bad4023f115b25220983d53b10f2222",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_3-1b_v01_submitted.txt",
+    "prompt_sha256": "f4ab947d4bb15c3ecdd11e596a28baf95fdfeebb95e61c6826c9e517aa93b552",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-82feb44a-103f-4bbf-bd0c-222177017d35.png",
+    "generated_at": "2026-11-05T18:23:26+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "3-1b"
+  },
+  {
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_3-1c_v01.png",
+    "image_sha256": "616422d1ac1c75f3fe1ef5ea42462808b2dc6de07207064ab136fe7783f27a66",
+    "native_path": "episodes/SH-37/images/sources/SH-37_3-1c_v01_native.png",
+    "native_sha256": "ae54136bfa7be38c66a6887a5a3c3656014413e251d44fb32f189e23195ac84b",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_3-1c_v01_submitted.txt",
+    "prompt_sha256": "12947c513734084fcc47e7132e3e176944c659c16680584b97f79f6d14a27486",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-658a84a0-945b-4f33-b141-5b1c88b0f262.png",
+    "generated_at": "2026-11-05T18:24:12+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "3-1c"
+  },
+  {
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_4-1a_v02.png",
+    "image_sha256": "8e9acb6f13932b8eb40fa4a1772f403bad0efce38cc06bab7c06ac943f15ded7",
+    "native_path": "episodes/SH-37/images/sources/SH-37_4-1a_v02_native.png",
+    "native_sha256": "e0e6455191cc26dc53ebf96285330629250d89283ba34190e612d208f29115f2",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/prompts/SH-37_4-1a_v02_image.txt",
+    "prompt_sha256": "638645d7c1e2c2b2badc4756e9018517769b9accd4e1ddc6e964692929479282",
+    "reference_ids": [
+      "HWANG"
+    ],
+    "reference_paths": [
+      "library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "reference_sha256": [
+      "6caa0dc388c2e9803e3a38fd7d4bfdc868549afcea2643bbc1fab55e099f839f"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-b8c9da27-4742-4a02-ac77-2629e36b181c.png",
+    "generated_at": "2026-11-05T18:27:32+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "4-1a"
+  },
+  {
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_5-1a_v01.png",
+    "image_sha256": "b3100cc63c09a9583837d79a9f2bc0dc9fad8596778310482144978b8355d12e",
+    "native_path": "episodes/SH-37/images/sources/SH-37_5-1a_v01_native.png",
+    "native_sha256": "ffb10a595984d01d7277aba82525df1c28f82ca84a6650009d5ae117d7a4a3fb",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_5-1a_v01_submitted.txt",
+    "prompt_sha256": "893401719efa7663d2316d68722ba3d8dfb921310cfbb7ceb9164dd33f93cd54",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-1b299588-8dbc-4952-8683-b86d28c7fab1.png",
+    "generated_at": "2026-11-05T18:28:33+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "5-1a"
+  },
+  {
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_5-1b_v01.png",
+    "image_sha256": "c2581520b3acea4d9eccc542f86a90620419ab70e23919573d98ab3814e31f6d",
+    "native_path": "episodes/SH-37/images/sources/SH-37_5-1b_v01_native.png",
+    "native_sha256": "0583a0818ecfef67892013840dfc51d4113f24f64ec234f002969d6c00f001ef",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/images/sources/SH-37_5-1b_v01_submitted.txt",
+    "prompt_sha256": "23b2ab3b4a6029b3e2f9971716fcde313e606df9423f3ddb8c5e46935a8fc724",
+    "reference_ids": [],
+    "reference_paths": [],
+    "reference_sha256": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-19a3ccf9-2748-46ab-ba3f-61d46cdc7b50.png",
+    "generated_at": "2026-11-05T18:29:16+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "shot_id": "5-1b"
+  },
+  {
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-37/images/SH-37_thumbnail_v02_1080x1920.jpg",
+    "image_sha256": "4f190f3ede31089d69893e024a66d408ec30d69fae74e2cbd6117e905ca30ce8",
+    "native_path": "episodes/SH-37/images/SH-37_thumbnail_v02_source.png",
+    "native_sha256": "1b386c5a5880fe16ba2f6b91f0f36bd80c6995cbf73cc8f3f281673ad3649a1d",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native 941x1672 retained; slight enlargement and subpixel aspect correction",
+    "prompt_path": "episodes/SH-37/images/SH-37_thumbnail_v02_prompt.txt",
+    "prompt_sha256": "fdbceea2d6f6bc110baf09587ff869ad6b4877cc773a56e5d475e4662a92e9c5",
+    "reference_ids": [
+      "HWANG"
+    ],
+    "reference_paths": [
+      "library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "reference_sha256": [
+      "6caa0dc388c2e9803e3a38fd7d4bfdc868549afcea2643bbc1fab55e099f839f"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1aae3-98dd-7340-a7cb-621781e16c55/exec-ae5a4509-577e-4daf-85bf-bac264d089a7.png",
+    "generated_at": "2026-11-05T18:31:12+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+    "asset_type": "thumbnail"
+  }
+]

@@ -1,8 +1,9 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Starting frame (planned; adjust to the actual image after generation): Officials from behind mid-stride on the earth avenue, gate centred in the distance.
-Preserve the face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The officials keep walking slowly away from the camera toward the gate; robe hems sway slightly.
-Camera: Slow push-in along the avenue, matching the previous shot.
-End state: Officials a little further away, the gate slightly larger in the centre.
+Selected image: episodes/SH-37/images/SH-37_1-1b_v01.png
+Starting frame: Two officials in dark red robes and small-wing samo are seen from behind at lower viewer left and right. A servant with a document bundle is ahead left of centre. Packed earth avenue and single-roof gate share the central axis.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: The two officials take one small step toward the gate; robe hems move a little.
+Camera: Very slow straight push-in on the same north-facing axis as 1-1a, with comparable gentle speed.
+End state: Officials slightly further away; gate and long single-storey corridors remain fixed. Do not morph eras within this clip.
 Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

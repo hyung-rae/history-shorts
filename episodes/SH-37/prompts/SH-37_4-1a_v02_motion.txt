@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_4-1a_v02.png
+Starting frame: Around-50 Hwang stands in the left foreground with mostly black medium beard, dark madder danryeong, small-wing samo and gold-plaque belt. A folded document is in his left hand at viewer right of his torso, right arm hangs at viewer left. Two junior officials stand behind at viewer right with downturned faces; nearest office gate is at right, main gate far left behind.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: Hwang makes only a small eye and head turn toward the camera; both hands keep their starting support and the junior officials remain still.
+Camera: Very slow shallow push-in retaining his complete hat, folded document and both juniors.
+End state: Calm three-quarter face a little nearer camera, same around-50 age; no greying into the elderly sheet versions.
+Approximate length for external editing: about 12 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

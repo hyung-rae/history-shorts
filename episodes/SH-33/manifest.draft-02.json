@@ -1,0 +1,476 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-33",
+  "version": "draft-02",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    1080,
+    1920
+  ],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "2-2",
+    "3-1",
+    "3-2",
+    "4-1",
+    "5-1",
+    "5-2",
+    "6-1"
+  ],
+  "files": {
+    "script": "episodes/SH-33/script-v1-draft.md",
+    "claims": "episodes/SH-33/claims.json",
+    "project_settings": "episodes/SH-33/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-33/storyboard.csv",
+    "handoff_readme": "episodes/SH-33/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "SEJONG",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "status": "pass",
+      "sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "SEJONG-OLD",
+      "kind": "text",
+      "description": "The same king (SEJONG identity) aged 53, gaunt and frail, puffy eyelids, tired clouded eyes, thinner greyer beard, half-reclining on floor bedding in a plain ivory silk inner robe; crimson robe folded beside him, not worn. Ill rather than extremely old."
+    },
+    {
+      "id": "MUNJONG-YOUNG",
+      "kind": "text",
+      "description": "Crown prince in his early 20s, slender, serious refined face, faint thin moustache; black narrow-sleeved round-collared robe, black two-tiered ikseongwan cap with upturned rear wings, simple belt; no gold five-clawed roundels; visibly one rank below the king."
+    },
+    {
+      "id": "BIN-COSTUME",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-BIN-COSTUME_v01.png",
+      "status": "pass",
+      "sha256": "c0688d96d6a987d82b386c3c4027ae8df9663a75310a4430778acddfdd785be8",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "HWIBIN",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01.png",
+      "status": "pass",
+      "sha256": "579945c8c391d38f56588de0046ab9076c52304928184ae291c911a516917d2b",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "SUNBIN",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01.png",
+      "status": "pass",
+      "sha256": "8bf71ba3d459399a13ad59c07c9fba9ebd6266aef46df13549cda3b4802eb2a0",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "NAM",
+      "kind": "text",
+      "description": "Girl about 12 to 13, small and thin, downcast eyes; plainer BIN-COSTUME in pale brown-rose and ivory, one hairpin; viewed mostly from behind."
+    },
+    {
+      "id": "SONG",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png",
+      "status": "pass",
+      "sha256": "b99b31c0a5251cf7dd2288e8cc59af2f86d58a15fb0dee410a8eb9696c8e72f3",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "YEONGEUNG-CHILD",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG-CHILD_v01.png",
+      "status": "pass",
+      "sha256": "18555a1a291a403e319aad7d01cc53e8846f1c80be40d65cd051a4ecb9d540a9",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "YEONGEUNG",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02.png",
+      "status": "pass",
+      "sha256": "16c555a8a316114cd1869eaf3224be0e90035e34bae105680bf7adbfefb4ef27",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "HOCHO",
+      "kind": "text",
+      "description": "Palace maid in her late teens to 20s, plain cotton long jacket and skirt, sleeves slightly tucked, hair coiled low."
+    },
+    {
+      "id": "COURT-LADY",
+      "kind": "text",
+      "description": "Palace ladies in plain silk long jackets and muted green or indigo skirts, neatly bound hair, no ornaments."
+    },
+    {
+      "id": "OLD-MAID",
+      "kind": "text",
+      "description": "Elderly female servant, faded brown cotton jacket and skirt, small grey bun, weathered hands."
+    },
+    {
+      "id": "PALACE-GB",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png",
+      "status": "pass",
+      "sha256": "6a3593a4fa341a13607a045ee8fadc6af4eba70ca8d56b98b4528372be58f6e7",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "EASTPALACE",
+      "path": "episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png",
+      "status": "pass",
+      "sha256": "5d9d3537b18c4b7092d1847a19890808b6744903f318ddb7cc04f087ca09d6f1",
+      "approval_status": "approved",
+      "approval_note": "2026-11-04 사용자: 이 기준대로 진행해줘 ! (시각 기준 승인)"
+    },
+    {
+      "id": "MANOR",
+      "kind": "text",
+      "description": "Large yangban-style compound with tiled earthen walls, a plain gate, and a separate detached pavilion (the East Byeolgung) with ondol rooms."
+    },
+    {
+      "id": "WALL-GATE",
+      "kind": "text",
+      "description": "Tiled earth-and-stone wall with a low plank side door, one paper lantern."
+    },
+    {
+      "id": "PROP-POUCH",
+      "kind": "text",
+      "description": "Round drawstring silk pouch with embroidered plum blossoms and a knotted cord."
+    },
+    {
+      "id": "PROP-BOWL",
+      "kind": "text",
+      "description": "Large grey-green buncheong stoneware bowl with dense stamped white-inlaid patterns."
+    },
+    {
+      "id": "PROP-HUNMIN",
+      "kind": "text",
+      "description": "A single thin woodblock-printed thread-bound book, pale buff hanji cover, stitched spine, framed text blocks with vertical ruled columns; characters rendered small and illegible."
+    },
+    {
+      "id": "PROP-DOC",
+      "kind": "text",
+      "description": "Large hanji sheet on a low writing table, brush, ink stone; strokes abstract and unreadable, no seal."
+    },
+    {
+      "id": "PROP-GIFT",
+      "kind": "text",
+      "description": "Rows of plain wooden chests and bundles wrapped in silk bojagi cloth, bolts of silk; no mother-of-pearl inlay."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "한글을 만든 성군, 세종대왕.\n그런데 그 집 며느리로 사는 건 어땠을까요?\n세종은 며느리를, 넷이나 내보냈습니다.\n대체 무슨 일이 있었던 걸까요?",
+      "claim_ids": [
+        "C26"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image": "episodes/SH-33/images/SH-33_1-1a_v01.png",
+          "image_sha256": "abf0bc35f3231a6f7ccf85c49324eae486c6ba5611f6514b4c965bb473dfb816",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEJONG",
+            "PALACE-GB",
+            "PROP-HUNMIN"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "1-1b",
+          "image": "episodes/SH-33/images/SH-33_1-1b_v01.png",
+          "image_sha256": "5f22987ec55e7d6c144a2744cf5e4d06a1c474e1dc49780acc1ff2a5bf584ee7",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "HWIBIN",
+            "SUNBIN",
+            "NAM",
+            "SONG",
+            "BIN-COSTUME",
+            "PALACE-GB"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "첫 번째는 문종의 세자빈, 휘빈 김씨.\n문종의 사랑을 얻고 싶었던 그녀는, 시녀에게 비법을 묻습니다.\n남편이 아끼는 여인의 신을 태워, 그 가루를 술에 타 먹이라.\n뱀의 정기를 닦은 수건을, 몸에 지니라.",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image": "episodes/SH-33/images/SH-33_2-1a_v01.png",
+          "image_sha256": "98d4beb1453545e96b91c309dfd5e3760489b1a86b12c3e6e979f2eeea5a3e6f",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "HWIBIN",
+            "HOCHO",
+            "EASTPALACE"
+          ],
+          "estimated_duration_seconds": 6.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1b",
+          "image": "episodes/SH-33/images/SH-33_2-1b_v01.png",
+          "image_sha256": "04d27b6d7ebb24956d970b17108d0737001c7624ce099af15186dac4f93dd8d0",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_2-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "PROP-POUCH",
+            "PROP-BOWL",
+            "EASTPALACE"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "narration": "몰래 신을 잘라 품었지만, 써보기도 전에 들키고 맙니다.\n세자빈이 된 지 2년 만에 그녀는 궁 밖으로 쫓겨나고,\n비법을 알려준 시녀는 목숨을 잃었습니다.",
+      "claim_ids": [
+        "C02",
+        "C04",
+        "C05"
+      ],
+      "shots": [
+        {
+          "id": "2-2a",
+          "image": "episodes/SH-33/images/SH-33_2-2a_v01.png",
+          "image_sha256": "ad035ed897e83c1ab0db984236cb1c69d9b5914615145110c3a9f6cb708fa322",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_2-2a_v01_motion.txt",
+          "reference_ids": [
+            "HWIBIN",
+            "PALACE-GB"
+          ],
+          "estimated_duration_seconds": 10.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "두 번째 세자빈, 순빈 봉씨.\n문종과의 사이는 몇 해째 차가웠습니다.\n후궁이 먼저 아이를 갖자, 봉씨는 자신도 아이를 가졌다고 말합니다.\n하지만, 거짓이었죠.",
+      "claim_ids": [
+        "C08",
+        "C09"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image": "episodes/SH-33/images/SH-33_3-1a_v01.png",
+          "image_sha256": "fd2fcd2db7cf696596a6d6341679b2e6483faac967fa02d3b6b43cf043773dde",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "SUNBIN",
+            "MUNJONG-YOUNG",
+            "EASTPALACE"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1b",
+          "image": "episodes/SH-33/images/SH-33_3-1b_v01.png",
+          "image_sha256": "b4ebfce9dea2305136617cedfd366d6d6ee52b7fef377e23c6ed95ec271bfeb4",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "OLD-MAID",
+            "SUNBIN",
+            "PALACE-GB"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "narration": "방에 술을 두고 큰 그릇으로 마셨고,\n궁녀들에겐 남자를 그리는 노래를 부르게 했습니다.\n그리고 세종이 끝내 교지에 적지 못한 일.\n궁녀 소쌍과, 늘 잠자리를 함께했다는 증언이었습니다.\n“이 일은 너무 추잡해서, 교지에 적을 수 없다.”\n봉씨 역시, 궁을 떠납니다.",
+      "claim_ids": [
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "shots": [
+        {
+          "id": "3-2a",
+          "image": "episodes/SH-33/images/SH-33_3-2a_v01.png",
+          "image_sha256": "c60e55ad3a9a1297c9b62786a45220857ee4766e6e2fb2c07de26a00706f378c",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_3-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_3-2a_v01_motion.txt",
+          "reference_ids": [
+            "SUNBIN",
+            "PROP-BOWL",
+            "COURT-LADY",
+            "EASTPALACE"
+          ],
+          "estimated_duration_seconds": 6.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-2b",
+          "image": "episodes/SH-33/images/SH-33_3-2b_v01.png",
+          "image_sha256": "95c5952bcf3816543b856df4220f41481969e11d81978ff20e82eff9a086952b",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_3-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_3-2b_v01_motion.txt",
+          "reference_ids": [
+            "SEJONG",
+            "PALACE-GB",
+            "PROP-DOC"
+          ],
+          "estimated_duration_seconds": 10.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "쫓겨난 건 세자빈만이 아니었습니다.\n임영대군의 부인 남씨, 그리고 영응대군의 부인 송씨.\n둘 다 병을 이유로 내보내졌습니다.",
+      "claim_ids": [
+        "C17",
+        "C19",
+        "C20"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image": "episodes/SH-33/images/SH-33_4-1a_v01.png",
+          "image_sha256": "bdedf175d23f51fa6a74d2fba744fae4041dac7b485dadada015c85b97cce14e",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "SONG",
+            "MANOR"
+          ],
+          "estimated_duration_seconds": 9.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "영응대군은 세종이 유난히 아끼던 막내 대군이었습니다.\n혼례 때 보낸 물품만 해도, 다른 아들들과 달랐을 정도였죠.\n세종이 눈을 감은 곳도, 바로 이 아들의 집이었습니다.",
+      "claim_ids": [
+        "C28",
+        "C22"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image": "episodes/SH-33/images/SH-33_5-1a_v01.png",
+          "image_sha256": "aa6470a37bb36f5c28ba85a29132d294098c93a429f8493494681f66a875f1da",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEJONG",
+            "YEONGEUNG-CHILD",
+            "PALACE-GB",
+            "PROP-GIFT"
+          ],
+          "estimated_duration_seconds": 8.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1b",
+          "image": "episodes/SH-33/images/SH-33_5-1b_v01.png",
+          "image_sha256": "72946abf9080aa7b80b4dd4ad940fb319ca8a3948d63330158edaf510dc02429",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "SEJONG-OLD",
+            "YEONGEUNG",
+            "MANOR"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-2",
+      "narration": "그런데 그런 영응대군이,\n아버지가 떠난 뒤 다시 만난 사람.\n바로 아버지가 내보낸 며느리, 송씨였습니다.",
+      "claim_ids": [
+        "C23"
+      ],
+      "shots": [
+        {
+          "id": "5-2a",
+          "image": "episodes/SH-33/images/SH-33_5-2a_v01.png",
+          "image_sha256": "3467189f9cfb96bfc864dd32aa934b49cb786ef2ddb619b301f6af2cbeceee04",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_5-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_5-2a_v01_motion.txt",
+          "reference_ids": [
+            "YEONGEUNG",
+            "SONG",
+            "WALL-GATE"
+          ],
+          "estimated_duration_seconds": 8.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "narration": "성군 세종, 정말 까다로운 시아버지였을까요?\n세종은 이렇게 말했습니다.\n“나와 문종이, 집안을 바로 다스리지 못한 탓이다.”\n백성에겐 성군이었던 왕.\n그 궁궐에서 가장 버티기 힘든 자리는,\n어쩌면 며느리의 자리 아니었을까요?",
+      "claim_ids": [
+        "C13",
+        "C25"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "image": "episodes/SH-33/images/SH-33_6-1a_v01.png",
+          "image_sha256": "e8ac3c755846e7a07528ed9c75a1229f90210fa08d8b0179ca145a9b6dffb37d",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_6-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEJONG",
+            "PALACE-GB"
+          ],
+          "estimated_duration_seconds": 8.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "6-1b",
+          "image": "episodes/SH-33/images/SH-33_6-1b_v01.png",
+          "image_sha256": "2ecb52b1b6d266dfe3e002bd5fcc99a0c4865d9b0afe91f2c5e821e3ce00ef55",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_6-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_6-1b_v01_motion.txt",
+          "reference_ids": [
+            "BIN-COSTUME",
+            "EASTPALACE"
+          ],
+          "estimated_duration_seconds": 8.0,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-33/qa/review.json",
+  "notion_page_id": "40eaeb6ca5a981a993f9f41f543bfe2b",
+  "workflow_stage": "draft"
+}

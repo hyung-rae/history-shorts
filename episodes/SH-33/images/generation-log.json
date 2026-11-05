@@ -1,0 +1,489 @@
+[
+  {
+    "shot_id": "1-1a",
+    "image": "episodes/SH-33/images/SH-33_1-1a_v01.png",
+    "image_sha256": "abf0bc35f3231a6f7ccf85c49324eae486c6ba5611f6514b4c965bb473dfb816",
+    "native_path": "episodes/SH-33/images/sources/SH-33_1-1a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Gyeongbokgung council hall, mid-1440s CE (15th century). Joseon Korea.\nReference images actually attached (in order): SEJONG, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: SEJONG: Korean king in his 40s to early 50s, heavy-set broad frame, full face, neatly trimmed black moustache and chin beard with a few grey strands, calm scholarly gaze; deep crimson narrow-sleeved round-collared royal robe with round gold-embroidered dragon roundels on chest, back and shoulders, black two-tiered ikseongwan cap with two upturned rear wings, jade belt. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild. PROP-HUNMIN: A single thin woodblock-printed thread-bound book, pale buff hanji cover, stitched spine, framed text blocks with vertical ruled columns; characters rendered small and illegible.\nCreate ONE still starting frame: SEJONG seated upright at a low wooden desk, one hand resting beside an open thread-bound book (PROP-HUNMIN), looking slightly off-camera with composure.\nComposition: Foreground: the open book and brush stand, softly in focus. Midground: the king from the waist up. Background: lattice doors and timber columns in warm haze.\nLighting and palette: Warm amber window light from frame left, gentle contact shadows, calm golden palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "SEJONG",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "PROP-HUNMIN"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "1-1b",
+    "image": "episodes/SH-33/images/SH-33_1-1b_v01.png",
+    "image_sha256": "5f22987ec55e7d6c144a2744cf5e4d06a1c474e1dc49780acc1ff2a5bf584ee7",
+    "native_path": "episodes/SH-33/images/sources/SH-33_1-1b_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Gyeongbokgung roofed corridor, early 15th century. Joseon Korea.\nReference images actually attached (in order): HWIBIN, SUNBIN, SONG, BIN-COSTUME, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: HWIBIN: Young woman 16 to 18, delicate anxious face, pale complexion; BIN-COSTUME in dark green jacket over ivory skirt; small embroidered plum-blossom pouch at the waist. SUNBIN: Woman late teens to early 20s, sharper bold features, direct gaze; BIN-COSTUME in deep indigo jacket over pale rose skirt; one jade pendant ornament. NAM: Girl about 12 to 13, small and thin, downcast eyes; plainer BIN-COSTUME in pale brown-rose and ivory, one hairpin; viewed mostly from behind. SONG: Young woman mid-teens to around 20, round soft face, quiet expression; plainer BIN-COSTUME in brown-rose and ivory, one hairpin, one pendant. BIN-COSTUME: Early-15th-century Joseon royal lady: long hip-length silk jacket with symmetric square front collar or tiny ties and side slits, near-straight wide sleeves, over a very full high-waisted multi-panel silk skirt; muted rich colours with subtle woven lotus or cloud patterns; hair parted and coiled loosely on top with a modest added hairpiece, lower part covering the nape, a few gold or jade hairpins. No towering wig, no short late-Joseon jacket, no wonsam or jeogui. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.\nCreate ONE still starting frame: Four young women seen from behind, spaced apart along a long roofed corridor, each in a different jacket colour (dark green, deep indigo, pale brown-rose, brown-rose), walking away toward a bright open gate at the far end. Faces not visible.\nComposition: Deep one-point perspective of columns; women small to mid-size in the midground; bright gate opening in the background.\nLighting and palette: Cool blue-grey shade in the corridor, cold daylight spilling from the gate; transition from warm to cold.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\nSymbolic montage of separate lives, not a literal shared historical meeting. Exactly four women, all facing away.\n",
+    "attached_reference_ids": [
+      "HWIBIN",
+      "SUNBIN",
+      "SONG",
+      "BIN-COSTUME",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-BIN-COSTUME_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "NAM"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "2-1a",
+    "image": "episodes/SH-33/images/SH-33_2-1a_v01.png",
+    "image_sha256": "98d4beb1453545e96b91c309dfd5e3760489b1a86b12c3e6e979f2eeea5a3e6f",
+    "native_path": "episodes/SH-33/images/sources/SH-33_2-1a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Crown prince quarters in Gyeongbokgung, night, 1429 CE. Joseon Korea.\nReference images actually attached (in order): HWIBIN, EASTPALACE. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: HWIBIN: Young woman 16 to 18, delicate anxious face, pale complexion; BIN-COSTUME in dark green jacket over ivory skirt; small embroidered plum-blossom pouch at the waist. HOCHO: Palace maid in her late teens to 20s, plain cotton long jacket and skirt, sleeves slightly tucked, hair coiled low. EASTPALACE: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.\nCreate ONE still starting frame: HWIBIN kneels on the ondol floor leaning toward HOCHO, who whispers close to her ear; HWIBIN listens with anxious hope, hands clasped on her knees.\nComposition: Foreground: a brass candlestick with a beeswax candle, slightly out of focus. Midground: the two women in a medium two-shot. Background: paper lattice door, dark.\nLighting and palette: Single candle key light from frame right, deep shadows, dark gold palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "HWIBIN",
+      "EASTPALACE"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png"
+    ],
+    "text_only_reference_ids": [
+      "HOCHO"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "2-1b",
+    "image": "episodes/SH-33/images/SH-33_2-1b_v01.png",
+    "image_sha256": "04d27b6d7ebb24956d970b17108d0737001c7624ce099af15186dac4f93dd8d0",
+    "native_path": "episodes/SH-33/images/sources/SH-33_2-1b_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Crown prince quarters, night, 1429 CE. Joseon Korea.\nReference images actually attached (in order): EASTPALACE, HWIBIN. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: PROP-POUCH: Round drawstring silk pouch with embroidered plum blossoms and a knotted cord. PROP-BOWL: Large grey-green buncheong stoneware bowl with dense stamped white-inlaid patterns. EASTPALACE: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.\nCreate ONE still starting frame: Still life on a low wooden tray: a few cut pieces of a woman's embroidered silk shoe, the open plum-blossom pouch (PROP-POUCH), a small buncheong cup, and a folded white cloth. No people.\nComposition: Top-down three-quarter angle, objects grouped in the lower centre, dark floor around them.\nLighting and palette: Red-tinted candlelight from the side, strong shadows, tense palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\nUse attached HWIBIN image ONLY for her plum-blossom pouch design. No person in this scene; no ash, burning, snake or completed ritual. Small cup only, NOT large drinking bowl.\n",
+    "attached_reference_ids": [
+      "EASTPALACE",
+      "HWIBIN"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "PROP-POUCH",
+      "PROP-BOWL"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending",
+    "revision_prompt": "Edit this historical still-life image. Preserve the exact composition, tray, pouch with plum-blossom embroidery, small stamped buncheong cup, folded white cloth, candle and moody red-amber light. Change ONLY the shoe fragments: replace the ornate floral embroidered curved shoe with a few small chopped pieces of a PLAIN dark brown silk-covered cloth shoe, unadorned flat practical early 15th-century shape; NO floral embroidery, NO decorative gold patterns, NO complete shoe. Shoe fragments must be visibly cut, not burnt. No ash or smoke. No people, no text, no letters. Preserve all other objects and calm upper-quarter space. One portrait 9:16 image.",
+    "revision_input": "episodes/SH-33/images/sources/SH-33_2-1b_attempt01_export.png",
+    "selected_native_path": "episodes/SH-33/images/sources/SH-33_2-1b_attempt02_native.png",
+    "selected_native_size": [
+      941,
+      1672
+    ],
+    "revision_reason": "후기 화려한 꽃신 장식 제거"
+  },
+  {
+    "shot_id": "2-2a",
+    "image": "episodes/SH-33/images/SH-33_2-2a_v01.png",
+    "image_sha256": "ad035ed897e83c1ab0db984236cb1c69d9b5914615145110c3a9f6cb708fa322",
+    "native_path": "episodes/SH-33/images/sources/SH-33_2-2a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Outer gate of Gyeongbokgung at dawn, 1429 CE. Joseon Korea.\nReference images actually attached (in order): HWIBIN, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: HWIBIN: Young woman 16 to 18, delicate anxious face, pale complexion; BIN-COSTUME in dark green jacket over ivory skirt; small embroidered plum-blossom pouch at the waist. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.\nCreate ONE still starting frame: HWIBIN, hairpins removed and hair simply coiled, stands with head bowed beside a plain covered palanquin outside a large wooden palace gate; two attendants wait at a distance.\nComposition: Midground: HWIBIN and palanquin, small within the frame. Background: the tall gate and grey roof, gate leaves half closed.\nLighting and palette: Cold blue-grey dawn light, mist near the ground, muted palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "HWIBIN",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "text_only_reference_ids": [],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-1a",
+    "image": "episodes/SH-33/images/SH-33_3-1a_v01.png",
+    "image_sha256": "fd2fcd2db7cf696596a6d6341679b2e6483faac967fa02d3b6b43cf043773dde",
+    "native_path": "episodes/SH-33/images/sources/SH-33_3-1a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Crown prince quarters, 1430s CE. Joseon Korea.\nReference images actually attached (in order): SUNBIN, EASTPALACE. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: SUNBIN: Woman late teens to early 20s, sharper bold features, direct gaze; BIN-COSTUME in deep indigo jacket over pale rose skirt; one jade pendant ornament. MUNJONG-YOUNG: Crown prince in his early 20s, slender, serious refined face, faint thin moustache; black narrow-sleeved round-collared robe, black two-tiered ikseongwan cap with upturned rear wings, simple belt; no gold five-clawed roundels; visibly one rank below the king. EASTPALACE: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.\nCreate ONE still starting frame: A wide ondol room: MUNJONG-YOUNG sits at a low desk on the left facing away, SUNBIN sits on the far right facing the opposite direction; empty floor between them.\nComposition: Symmetrical wide shot, large empty centre, paper doors behind.\nLighting and palette: Cool teal daylight through paper doors, soft and distant mood.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "SUNBIN",
+      "EASTPALACE"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png"
+    ],
+    "text_only_reference_ids": [
+      "MUNJONG-YOUNG"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-1b",
+    "image": "episodes/SH-33/images/SH-33_3-1b_v01.png",
+    "image_sha256": "b4ebfce9dea2305136617cedfd366d6d6ee52b7fef377e23c6ed95ec271bfeb4",
+    "native_path": "episodes/SH-33/images/sources/SH-33_3-1b_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Queen's inner quarters, Gyeongbokgung, 1430s CE. Joseon Korea.\nReference images actually attached (in order): SUNBIN, PALACE-GB, EASTPALACE. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: OLD-MAID: Elderly female servant, faded brown cotton jacket and skirt, small grey bun, weathered hands. SUNBIN: Woman late teens to early 20s, sharper bold features, direct gaze; BIN-COSTUME in deep indigo jacket over pale rose skirt; one jade pendant ornament. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.\nCreate ONE still starting frame: Rumpled silk bedding on the floor, turned back to show nothing beneath; the weathered hand of OLD-MAID holds a small lamp over it; SUNBIN blurred in the background.\nComposition: Foreground: bedding and lamp in sharp focus. Background: SUNBIN out of focus, seated.\nLighting and palette: Dim murky yellow lamplight, heavy shadows.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "SUNBIN",
+      "PALACE-GB",
+      "EASTPALACE"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png"
+    ],
+    "text_only_reference_ids": [
+      "OLD-MAID"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-2a",
+    "image": "episodes/SH-33/images/SH-33_3-2a_v01.png",
+    "image_sha256": "c60e55ad3a9a1297c9b62786a45220857ee4766e6e2fb2c07de26a00706f378c",
+    "native_path": "episodes/SH-33/images/sources/SH-33_3-2a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Crown prince quarters, evening, 1430s CE. Joseon Korea.\nReference images actually attached (in order): SUNBIN, EASTPALACE. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: SUNBIN: Woman late teens to early 20s, sharper bold features, direct gaze; BIN-COSTUME in deep indigo jacket over pale rose skirt; one jade pendant ornament. PROP-BOWL: Large grey-green buncheong stoneware bowl with dense stamped white-inlaid patterns. COURT-LADY: Palace ladies in plain silk long jackets and muted green or indigo skirts, neatly bound hair, no ornaments. EASTPALACE: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.\nCreate ONE still starting frame: SUNBIN sits holding a large buncheong bowl (PROP-BOWL) in both hands, cheeks slightly flushed; behind her several COURT-LADY figures sit in a row, softly blurred, as if singing.\nComposition: Foreground: SUNBIN and the bowl in medium shot. Background: court ladies as soft silhouettes.\nLighting and palette: Deep purple-and-amber evening light, intimate and heavy.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "SUNBIN",
+      "EASTPALACE"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png"
+    ],
+    "text_only_reference_ids": [
+      "PROP-BOWL",
+      "COURT-LADY"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "3-2b",
+    "image": "episodes/SH-33/images/SH-33_3-2b_v01.png",
+    "image_sha256": "95c5952bcf3816543b856df4220f41481969e11d81978ff20e82eff9a086952b",
+    "native_path": "episodes/SH-33/images/sources/SH-33_3-2b_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Sajeongjeon council hall, Gyeongbokgung, 1436 CE. Joseon Korea.\nReference images actually attached (in order): SEJONG, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: SEJONG: Korean king in his 40s to early 50s, heavy-set broad frame, full face, neatly trimmed black moustache and chin beard with a few grey strands, calm scholarly gaze; deep crimson narrow-sleeved round-collared royal robe with round gold-embroidered dragon roundels on chest, back and shoulders, black two-tiered ikseongwan cap with two upturned rear wings, jade belt. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild. PROP-DOC: Large hanji sheet on a low writing table, brush, ink stone; strokes abstract and unreadable, no seal.\nCreate ONE still starting frame: SEJONG at a low writing table, brush stopped in his hand above a half-written sheet (PROP-DOC); his face troubled and restrained.\nComposition: Foreground: the paper and brush tip. Midground: the king in medium close-up. Background: dim hall columns.\nLighting and palette: Cold daylight from high windows, steel-grey palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "SEJONG",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "PROP-DOC"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "4-1a",
+    "image": "episodes/SH-33/images/SH-33_4-1a_v01.png",
+    "image_sha256": "bdedf175d23f51fa6a74d2fba744fae4041dac7b485dadada015c85b97cce14e",
+    "native_path": "episodes/SH-33/images/sources/SH-33_4-1a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Gate of a grand prince's residence in Hanseong, mid-15th century. Joseon Korea.\nReference images actually attached (in order): SONG, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: SONG: Young woman mid-teens to around 20, round soft face, quiet expression; plainer BIN-COSTUME in brown-rose and ivory, one hairpin, one pendant. MANOR: Large yangban-style compound with tiled earthen walls, a plain gate, and a separate detached pavilion (the East Byeolgung) with ondol rooms.\nCreate ONE still starting frame: A young noblewoman (SONG) steps out through a plain wooden gate of a tiled-wall residence, face half turned back toward the courtyard; a covered palanquin waits outside.\nComposition: Midground: the woman framed by the gate. Background: courtyard roofs. Foreground: edge of the wall.\nLighting and palette: Overcast grey light, soft and colourless palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "SONG",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "MANOR"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "5-1a",
+    "image": "episodes/SH-33/images/SH-33_5-1a_v01.png",
+    "image_sha256": "aa6470a37bb36f5c28ba85a29132d294098c93a429f8493494681f66a875f1da",
+    "native_path": "episodes/SH-33/images/sources/SH-33_5-1a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Gyeongbokgung courtyard, 1445 CE. Joseon Korea.\nReference images actually attached (in order): SEJONG, YEONGEUNG-CHILD, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: SEJONG: Korean king in his 40s to early 50s, heavy-set broad frame, full face, neatly trimmed black moustache and chin beard with a few grey strands, calm scholarly gaze; deep crimson narrow-sleeved round-collared royal robe with round gold-embroidered dragon roundels on chest, back and shoulders, black two-tiered ikseongwan cap with two upturned rear wings, jade belt. YEONGEUNG-CHILD: Joseon royal boy aged 11, slim boyish face, hair tied in a youthful topknot; dark round-collared silk robe with NO rank badge, simple belt. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild. PROP-GIFT: Rows of plain wooden chests and bundles wrapped in silk bojagi cloth, bolts of silk; no mother-of-pearl inlay.\nCreate ONE still starting frame: SEJONG stands on a terrace looking down fondly at YEONGEUNG-CHILD beside him; in front of them rows of wedding gifts (PROP-GIFT) fill the stone-paved court.\nComposition: Foreground: gift chests and silk bundles. Midground: king and boy. Background: palace roof.\nLighting and palette: Warm gold afternoon light, affectionate palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "SEJONG",
+      "YEONGEUNG-CHILD",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG-CHILD_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "PROP-GIFT"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "5-1b",
+    "image": "episodes/SH-33/images/SH-33_5-1b_v01.png",
+    "image_sha256": "72946abf9080aa7b80b4dd4ad940fb319ca8a3948d63330158edaf510dc02429",
+    "native_path": "episodes/SH-33/images/sources/SH-33_5-1b_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: East Byeolgung pavilion in Prince Yeongeung's residence, 1450 CE. Joseon Korea.\nReference images actually attached (in order): YEONGEUNG, SEJONG, EASTPALACE. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: SEJONG-OLD: The same king (SEJONG identity) aged 53, gaunt and frail, puffy eyelids, tired clouded eyes, thinner greyer beard, half-reclining on floor bedding in a plain ivory silk inner robe; crimson robe folded beside him, not worn. Ill rather than extremely old. YEONGEUNG: Same identity as YEONGEUNG-CHILD grown to 16 to 19, slim face, topknot; at home a plain silk straight-collared robe or a cheollik with fine pleated lower skirt, cord belt; NO rank badge (pre-1454). MANOR: Large yangban-style compound with tiled earthen walls, a plain gate, and a separate detached pavilion (the East Byeolgung) with ondol rooms.\nCreate ONE still starting frame: SEJONG-OLD lies on floor bedding, eyes half closed; YEONGEUNG kneels at his side holding his hand.\nComposition: Midground: the two figures in a medium shot. Background: paper doors, a single dimming lamp.\nLighting and palette: Deep navy night with one fading lamp, sombre palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "YEONGEUNG",
+      "SEJONG",
+      "EASTPALACE"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png"
+    ],
+    "text_only_reference_ids": [
+      "SEJONG-OLD",
+      "MANOR"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "5-2a",
+    "image": "episodes/SH-33/images/SH-33_5-2a_v01.png",
+    "image_sha256": "3467189f9cfb96bfc864dd32aa934b49cb786ef2ddb619b301f6af2cbeceee04",
+    "native_path": "episodes/SH-33/images/sources/SH-33_5-2a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Side door in a tiled wall, Hanseong, early 1450s CE, night. Joseon Korea.\nReference images actually attached (in order): YEONGEUNG, SONG, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: YEONGEUNG: Same identity as YEONGEUNG-CHILD grown to 16 to 19, slim face, topknot; at home a plain silk straight-collared robe or a cheollik with fine pleated lower skirt, cord belt; NO rank badge (pre-1454). SONG: Young woman mid-teens to around 20, round soft face, quiet expression; plainer BIN-COSTUME in brown-rose and ivory, one hairpin, one pendant. WALL-GATE: Tiled earth-and-stone wall with a low plank side door, one paper lantern.\nCreate ONE still starting frame: YEONGEUNG stands just inside an open low plank side door; SONG stands outside facing him, a paper lantern in her hand; both still, an arm's length apart.\nComposition: Two-shot in profile across the doorway, wall dividing the frame, moon above the roof line.\nLighting and palette: Blue moonlight with a small warm lantern glow between them.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "YEONGEUNG",
+      "SONG",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "text_only_reference_ids": [
+      "WALL-GATE"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "6-1a",
+    "image": "episodes/SH-33/images/SH-33_6-1a_v01.png",
+    "image_sha256": "e8ac3c755846e7a07528ed9c75a1229f90210fa08d8b0179ca145a9b6dffb37d",
+    "native_path": "episodes/SH-33/images/sources/SH-33_6-1a_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Sajeongjeon council hall, Gyeongbokgung, late 1430s CE. Joseon Korea.\nReference images actually attached (in order): SEJONG, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: SEJONG: Korean king in his 40s to early 50s, heavy-set broad frame, full face, neatly trimmed black moustache and chin beard with a few grey strands, calm scholarly gaze; deep crimson narrow-sleeved round-collared royal robe with round gold-embroidered dragon roundels on chest, back and shoulders, black two-tiered ikseongwan cap with two upturned rear wings, jade belt. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.\nCreate ONE still starting frame: SEJONG sits alone in profile at a low desk, a closed book under his hand, gazing at the paper doors.\nComposition: Wide-medium shot with generous empty space around the king.\nLighting and palette: Calm muted amber light, quiet palette.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "SEJONG",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "text_only_reference_ids": [],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "6-1b",
+    "image": "episodes/SH-33/images/SH-33_6-1b_v01.png",
+    "image_sha256": "2ecb52b1b6d266dfe3e002bd5fcc99a0c4865d9b0afe91f2c5e821e3ce00ef55",
+    "native_path": "episodes/SH-33/images/sources/SH-33_6-1b_v01_native.png",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "mechanical LANCZOS resize; original retained",
+    "submitted_prompt": "Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.\nSetting: Crown prince quarters, sunset, early 15th century. Joseon Korea.\nReference images actually attached (in order): BIN-COSTUME, EASTPALACE. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.\nReference notes: BIN-COSTUME: Early-15th-century Joseon royal lady: long hip-length silk jacket with symmetric square front collar or tiny ties and side slits, near-straight wide sleeves, over a very full high-waisted multi-panel silk skirt; muted rich colours with subtle woven lotus or cloud patterns; hair parted and coiled loosely on top with a modest added hairpiece, lower part covering the nape, a few gold or jade hairpins. No towering wig, no short late-Joseon jacket, no wonsam or jeogui. EASTPALACE: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.\nCreate ONE still starting frame: An empty silk floor cushion in a quiet room with a neatly folded crown princess jacket placed on it; a folding screen behind. No people.\nComposition: Low eye-level still life, cushion in lower centre, open space above.\nLighting and palette: Warm sunset light through paper doors, long soft shadows.\nKeep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.\nKeep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.\nNo generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.\n\nOUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.\n",
+    "attached_reference_ids": [
+      "BIN-COSTUME",
+      "EASTPALACE"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-BIN-COSTUME_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png"
+    ],
+    "text_only_reference_ids": [],
+    "tool": "built-in image_gen",
+    "review_status": "pending"
+  },
+  {
+    "shot_id": "5-2b",
+    "image": "episodes/SH-33/images/SH-33_5-2b_v01.png",
+    "image_sha256": "3e2c1a6e4f6a2c71e8e08160c9e41df27a721e8a8a4ee9d9dbce6f669272f568",
+    "native_path": "episodes/SH-33/images/sources/SH-33_5-2b_v01_native.png",
+    "native_sha256": "469c34de1e418ae1006f2ac1b79440943c0d8b239e1f8b501de575fe48333eab",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit to exact 9:16 with LANCZOS; original retained; only negligible edge crop",
+    "prompt_path": "episodes/SH-33/prompts/SH-33_5-2b_v01_image.txt",
+    "prompt_sha256": "296b28b3ad53aecd2a2e2e906d92fa116ca6548fd4bddd72918f01b2bc5cb77f",
+    "attached_reference_ids": [
+      "SONG",
+      "YEONGEUNG"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02.png"
+    ],
+    "supporting_scene_path": "/Users/hyung-rae/Documents/ChatGPT/역사쇼츠/episodes/SH-33/images/SH-33_5-2a_v01.png",
+    "text_only_reference_ids": [
+      "WALL-GATE"
+    ],
+    "tool": "built-in image_gen",
+    "review_status": "pending",
+    "authorization": "2026-11-05 사용자: 작업해줘 (2장 제외·1장 추가 권장안 수락)"
+  }
+]

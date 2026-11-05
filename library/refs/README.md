@@ -4,7 +4,7 @@
 
 ## Git
 
-`index.json`과 이 README만 Git으로 추적한다. 이미지 파일은 episodes/처럼 로컬 전용(.gitignore)이며 별도 백업이 필요하다. index의 sha256으로 파일이 맞는지 확인한다.
+이미지·`index.json`·README를 모두 Git으로 추적한다(편 폴더 이미지는 Git 제외). 승인본만 들어오고 덮어쓰지 않으므로 저장소 크기는 승격 수만큼만 는다. index의 sha256으로 파일이 맞는지 확인한다.
 
 ## 승격 조건
 

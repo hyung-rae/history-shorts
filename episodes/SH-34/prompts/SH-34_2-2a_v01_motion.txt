@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (UJ-MID, BAEKJE-SOLDIER), architecture and light direction.
+Primary motion: Banners stir in the wind; the king turns his head slightly toward the valley.
+Camera: Slow lateral move from the king toward the valley.
+End state: The marching column fills more of the frame.
+Approximate length for external editing: about 6.6 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

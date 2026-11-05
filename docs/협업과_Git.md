@@ -35,8 +35,8 @@ Claude 규칙 로드 근거: https://code.claude.com/docs/en/memory#agentsmd
 
 ## 파일과 백업
 
-Git은 공용 문서·코드·스킬·설정·채널 브랜딩 자료를 추적한다. 편별 작업물인 episodes/ 전체, 영상·음성 원본과 재생성 가능한 deliveries는 제외한다. 이미 추적하던 episodes 파일은 로컬에 보존하고 Git 추적에서만 제외했다. 과거 커밋의 이력은 유지한다.
+Git은 공용 문서·코드·스킬·설정·채널 브랜딩 자료와 편별 텍스트(대본·claims·manifest·프롬프트·검수 기록·WORK_STATE.md)를 추적한다. 승인 기준 이미지 library/refs는 이미지까지 추적한다. 편 폴더의 생성 이미지(png·jpg·jpeg·webp), 영상·음성 원본과 재생성 가능한 deliveries는 제외한다.
 
-편별 대본·이미지·manifest·WORK_STATE.md는 같은 로컬 작업 폴더와 Notion에서 관리하며 이 Git 저장소로 백업되지 않는다. 다른 컴퓨터나 worktree에는 episodes가 자동으로 따라오지 않으므로 필요한 편의 작업물을 별도로 준비한다. 원본 파일은 별도 보관 위치에서 유지하며 경로·SHA256만으로 복원되지는 않는다. 제외된 작업물을 임의로 git add -f 하지 않는다.
+편별 생성 이미지는 로컬 작업 폴더에만 있으며 이 Git 저장소로 백업되지 않는다. 다른 컴퓨터나 worktree에는 편 이미지가 따라오지 않으므로 필요한 편의 이미지를 별도로 준비하고 manifest의 SHA256으로 대조한다. 여러 편에서 쓸 기준 이미지는 library/refs로 승격해 공유한다(조건은 library/refs/README.md). 제외된 편 이미지를 임의로 git add -f 하지 않는다.
 
 현재 원격 저장소는 등록되어 있지 않다. 로컬 커밋과 원격 백업을 구분한다. 원격 저장소·Git LFS 추가는 필요가 생겼을 때 결정한다.

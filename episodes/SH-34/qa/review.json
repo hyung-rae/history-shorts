@@ -1,0 +1,32 @@
+{
+  "history": {
+    "status": "waived",
+    "fingerprint": null,
+    "reviewer": "사용자(결정)",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "사용자: “고증은 일단 패스” (2026-11-05). 사료 claims(SH-2 복사, 재검수 없음)와 시각 고증(library/eras/baekje-7c.md, 원문 직접 열람 일부·[2차]·[재구성] 비중 큼)을 추가 조사 없이 그대로 사용. 지문은 handoff 직전에 채운다."
+    ]
+  },
+  "image": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "consistency": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "history": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "image": {
+    "status": "pass",
+    "fingerprint": "65ee951493719231e7c9f208d0fc1955818b447027d7f1ac191ecb1dd2a8ac85",
+    "reviewer": "사용자(우형래) · Codex 기록",
+    "reviewed_at": "2026-11-05T11:44:08+09:00",
+    "evidence": [
+      "사용자 2026-11-05: “검수 통과 확인했어”",
+      "qa/user-image-approval-v02.json: 현행 14장 파일·SHA256·범위",
+      "qa/image-review-5-2b-v01.json: 추가 장면 생성자 자체 확인"
+    ]
+  },
+  "consistency": {
+    "status": "waived",
+    "fingerprint": null,
+    "reviewer": "사용자(우형래) 결정 · Claude Code 기록",
+    "reviewed_at": "2026-11-04",
+    "evidence": [
+      "사용자 결정 2026-11-04: “일관성 검수는 패스하자 이것도 토큰 잡아먹는 것같아”",
+      "세트 일관성은 미확인 — 인계 안내에 명시",
+      "fingerprint는 handoff 직전 최종 입력 기준으로 갱신 필요",
+      "draft-04의 추가 5-2b는 과거 15장 waived 범위 밖. 기준 및 인접 장면 자체 비교는 image-review-5-2b-v01.json. handoff 전 현재 세트 범위 정리 필요."
+    ]
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

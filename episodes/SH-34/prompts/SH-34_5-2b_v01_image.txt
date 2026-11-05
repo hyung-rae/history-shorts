@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Ruins of the Sabi royal palace, 660 CE, dusk. Baekje kingdom, Korea, 7th century.
+Attach approved reference images (in order): PALACE-SABI. Lock their identities, costume construction and material style. Other described characters/props are text-directed period reconstructions, not attached images.
+Reference notes: PALACE-SABI: Baekje royal palace at Sabi: a large single-story timber hall with gray tiled hipped roof, lotus-pattern round eave-end tiles, reddish painted wooden pillars, set on a low earthen and stone platform in a wide courtyard, a lotus pond nearby and wooded hills behind. Restrained and earthy, much smaller and plainer than Joseon Gyeongbokgung.
+Create ONE still starting frame: The burned palace hall: charred pillars, a collapsed tiled roof, broken lotus roof-end tiles scattered on the platform, thin smoke drifting toward the river; no people.
+Composition: Wide view from the courtyard, ruin in the midground, river and hills behind.
+Lighting and palette: Dull red dusk fading to blue-grey.
+Keep natural anatomy, coherent perspective, believable silk, lacquer, wood, earth and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks. No Joseon or Ming/Qing costume, no dragon robes, no bead-curtain crown, no Silla tree-shaped gold crown, no Japanese armor, no late-period palace architecture.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; documents blank or abstract strokes only. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, non-graphic historical storytelling, no blood. Generate 1080 x 1920 if supported; preserve portrait 9:16.

@@ -2,8 +2,12 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# 편별 작업물은 로컬·Notion에서 관리하고 공용 제작 도구만 버전 관리
-/episodes/
+# 편별 텍스트(대본·claims·manifest·프롬프트)는 추적하고 생성 이미지는 로컬 전용
+# 편을 넘어 쓸 기준 이미지는 library/refs로 승격해 추적한다
+/episodes/**/*.png
+/episodes/**/*.jpg
+/episodes/**/*.jpeg
+/episodes/**/*.webp
 
 # 영상·음성 원본은 용량이 커서 제외 (경로·SHA256은 문서/JSON에 기록)
 *.mp4
@@ -18,9 +22,3 @@ deliveries/
 # 에이전트 런타임 상태·개인 설정
 .omc/
 .claude/settings.local.json
-
-# 기준 이미지 라이브러리는 목록(index.json·README)만 추적하고 이미지는 로컬 전용
-/library/refs/**/*.png
-/library/refs/**/*.jpg
-/library/refs/**/*.jpeg
-/library/refs/**/*.webp

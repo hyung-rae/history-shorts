@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (CROWN, PALACE-SABI, COURT-LADY), architecture and light direction.
+Primary motion: The curtain shadows sway softly; the cap stays still.
+Camera: Slow push-in toward the cap through the curtain.
+End state: The cap visible through the parted curtain.
+Approximate length for external editing: about 8.3 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

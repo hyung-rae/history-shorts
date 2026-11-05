@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Queen's inner quarters, Gyeongbokgung, 1430s CE. Joseon Korea.
+Reference images actually attached (in order): SUNBIN, PALACE-GB, EASTPALACE. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.
+Reference notes: OLD-MAID: Elderly female servant, faded brown cotton jacket and skirt, small grey bun, weathered hands. SUNBIN: Woman late teens to early 20s, sharper bold features, direct gaze; BIN-COSTUME in deep indigo jacket over pale rose skirt; one jade pendant ornament. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.
+Create ONE still starting frame: Rumpled silk bedding on the floor, turned back to show nothing beneath; the weathered hand of OLD-MAID holds a small lamp over it; SUNBIN blurred in the background.
+Composition: Foreground: bedding and lamp in sharp focus. Background: SUNBIN out of focus, seated.
+Lighting and palette: Dim murky yellow lamplight, heavy shadows.
+Keep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.

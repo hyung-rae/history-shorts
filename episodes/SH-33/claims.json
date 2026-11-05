@@ -1,0 +1,442 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://sillok.history.go.kr/id/kda_10904009_001",
+      "locator": "세종실록 세종 9.4.9 휘빈 책봉",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S02",
+      "url": "https://sillok.history.go.kr/id/kda_11107020_003",
+      "locator": "세종실록 세종 11.7.20 휘빈 폐빈 교서",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S03",
+      "url": "https://sillok.history.go.kr/id/kda_11107018_004",
+      "locator": "세종실록 세종 11.7.18 호초 하옥·휘빈 사제 출송",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S04",
+      "url": "https://sillok.history.go.kr/id/kda_11107019_005",
+      "locator": "세종실록 세종 11.7.19 종묘 고유 축문",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S05",
+      "url": "https://sillok.history.go.kr/id/kda_11107020_008",
+      "locator": "세종실록 세종 11.7.20 김오문 직첩 회수 (호초 참형은 kda_11107020_011)",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S06",
+      "url": "https://sillok.history.go.kr/id/kda_11107021_005",
+      "locator": "세종실록 세종 11.7.21·7.22 김오문 부부 국문 요청 거부 (kda_11107021_005, kda_11107022_003. 중가이·하봉래 건은 kda_11107021_004)",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S08",
+      "url": "https://sillok.history.go.kr/id/kda_11110015_002",
+      "locator": "세종실록 세종 11.10.15 순빈 책봉",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S09",
+      "url": "https://sillok.history.go.kr/id/kda_11810026_002",
+      "locator": "세종실록 세종 18.10.26 봉씨 폐출 하교",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S10",
+      "url": "https://sillok.history.go.kr/id/kda_11811007_001",
+      "locator": "세종실록 세종 18.11.7 봉씨 추가 하교",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S11",
+      "url": "https://sillok.history.go.kr/id/kda_11811004_001",
+      "locator": "세종실록 세종 18.11.4 봉여 고신 회수",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S12",
+      "url": "https://sillok.history.go.kr/id/kda_11506014_002",
+      "locator": "세종실록 세종 15.6.14 임영대군 부인 남씨 논의",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S13",
+      "url": "https://sillok.history.go.kr/id/kda_11508107_002",
+      "locator": "세종실록 세종 15.윤8.7 남씨 견출 언급·처녀 간택",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S14",
+      "url": "https://sillok.history.go.kr/id/kda_11512018_004",
+      "locator": "세종실록 세종 15.12.18 임영대군 재혼",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S15",
+      "url": "https://sillok.history.go.kr/id/kda_12704021_002",
+      "locator": "세종실록 세종 27.4.21 영응대군·송씨 혼인",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S16",
+      "url": "https://sillok.history.go.kr/id/kda_13103018_001",
+      "locator": "세종실록 세종 31.3.18 송씨 이질견출",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S17",
+      "url": "https://sillok.history.go.kr/id/kda_13106026_001",
+      "locator": "세종실록 세종 31.6.26 정충경의 딸과 혼인 (숙부 정충석은 kda_13106027_001)",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S18",
+      "url": "https://sillok.history.go.kr/id/kfa_10111028_004",
+      "locator": "단종실록 단종 1.11.28 정씨 관교 회수·송씨 복봉",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S19",
+      "url": "https://sillok.history.go.kr/id/kfa_10112011_001",
+      "locator": "단종실록 단종 1.12.11·12.15 대간 반대 (kfa_10112015_001 포함)",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S21",
+      "url": "https://sillok.history.go.kr/id/kga_11302002_001",
+      "locator": "세조실록 세조 13.2.2 영응대군 졸기",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S22",
+      "url": "https://sillok.history.go.kr/id/kda_13202017_001",
+      "locator": "세종실록 세종 32.2.17 영응대군 집 동별궁에서 승하",
+      "type": "조선왕조실록 국역·원문"
+    },
+    {
+      "id": "S23",
+      "url": "https://encykorea.aks.ac.kr/Article/E0037632",
+      "locator": "한국민족문화대백과 「영응대군」",
+      "type": "사전"
+    },
+    {
+      "id": "S24",
+      "url": "https://scholarworks.sookmyung.ac.kr/item/eb8a010a-9c52-4610-ad1e-ed52250c79bb",
+      "locator": "한희숙, 「조선 태조·세종대 세자빈 폐출 사건의 의미」, 한국인물사연구 14, 2010 (초록만 열람)",
+      "type": "논문"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "휘빈 김씨는 1427년(세종 9) 4월 9일 세자빈에 책봉됐다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C02",
+      "text": "1429년 7월 18일 사가로 내보내고 19~20일 종묘에 고해 서인으로 삼았다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C03",
+      "text": "시녀 호초가 좋아하는 여인의 신을 태워 술에 타 먹이는 법과 뱀 교접 정기를 닦은 수건을 차는 법을 가르쳤다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C04",
+      "text": "김씨는 신을 베어 지녔으나 술법을 실제로 써볼 틈을 얻지 못했다(未得其間)",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조) · 신 술법만 未得其間. 뱀 수건 술법 사용 여부는 기록 없음"
+    },
+    {
+      "id": "C05",
+      "text": "호초는 참형, 김오문은 직첩 회수, 김중엄은 파면됐다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S05"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C06",
+      "text": "세종은 대간의 김오문 부부 국문 요청을 거부했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S06"
+      ],
+      "review_status": "unused",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C08",
+      "text": "순빈 봉씨는 봉여의 딸로 1429년 10월 15일 책봉됐다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S08",
+        "S11"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C09",
+      "text": "봉씨는 임신·유산을 주장했으나 실록은 거짓으로 판정했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S09"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조) · 거짓 판정은 세종 측 하교(妄也)"
+    },
+    {
+      "id": "C10",
+      "text": "궁녀 소쌍과 동숙했다는 진술이 폐출의 결정적 사유였다(세종 측 진술, 봉씨는 부인)",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S09"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C11",
+      "text": "세종은 동숙 건이 추잡해 교지에 적을 수 없다며 투기·무자·노래 등을 공식 사유로 들게 했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S09"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C12",
+      "text": "봉씨는 방에 술을 두고 큰 그릇으로 마셨다(11월 7일 추가 하교)",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S10"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C13",
+      "text": "세종은 나와 세자가 집안을 바로잡지 못한 탓이라고 말했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S10"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C14",
+      "text": "봉씨를 동성애자로 규정하는 표현",
+      "classification": "editorial",
+      "source_ids": [],
+      "review_status": "unused",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C15",
+      "text": "1433년 세종은 임영대군 부인 남씨가 12세가 넘어도 오줌을 싸고 광증 같은 모습이 있다고 말했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S12"
+      ],
+      "review_status": "unused",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C16",
+      "text": "소헌왕후는 남씨를 내보내는 데 반대했고 세종은 동궁에 이어 임영까지 아내를 버리는 것은 부끄러운 일이라 했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S12"
+      ],
+      "review_status": "unused",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C17",
+      "text": "남씨는 병으로 쫓겨났고 임영대군은 같은 해 12월 재혼했다(폐출 날짜 미확인)",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S13",
+        "S14"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C18",
+      "text": "영응대군은 1445년 송복원의 딸과 혼인했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S15"
+      ],
+      "review_status": "unused",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C19",
+      "text": "송씨는 1449년 3월 이전 병으로 내쫓겼다(병명·날짜 미확인)",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S16"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C20",
+      "text": "세종이 명하여 송씨를 버리게 했다(단종·세조대 편찬 기록)",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S18",
+        "S21"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C21",
+      "text": "두 번째 부인은 정충경의 딸이며 1449년 6월 26일 혼인했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S17"
+      ],
+      "review_status": "unused",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C22",
+      "text": "세종은 1450년 영응대군 집 동별궁에서 승하했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S22"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C23",
+      "text": "영응대군은 송씨와 몰래 만나 두 딸을 낳았고 1453년(단종 1) 정씨를 내보내고 송씨를 다시 부인으로 봉했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S18",
+        "S21"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조) · 잠통 시작 시점 미기재. 세종 승하 후는 復合 기준"
+    },
+    {
+      "id": "C24",
+      "text": "대간은 선왕의 명을 뒤집는다며 반대했고 졸기는 정씨가 죄 없이 쫓겨난 것을 단점으로 적었다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S19",
+        "S21"
+      ],
+      "review_status": "unused",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C25",
+      "text": "세종이 까다로운 성격·개인 감정으로 며느리를 내쫓았다",
+      "classification": "editorial",
+      "source_ids": [],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C26",
+      "text": "세종 재위 중 그의 결정으로 쫓겨난 며느리는 넷이며 그중 송씨는 훗날 복귀했다",
+      "classification": "scholarly_inference",
+      "source_ids": [
+        "S09",
+        "S12",
+        "S16",
+        "S18",
+        "S13"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조) · 남씨는 세종 명령 문장 직접 없음(논의 주도·간택 정황). 쫓겨난 며느리가 4명뿐인지 전수 확인 안 함"
+    },
+    {
+      "id": "C27",
+      "text": "세자빈 폐출은 종묘에 고하는 공식 폐빈, 대군 부인은 견출로 격이 다르다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S04",
+        "S09",
+        "S13",
+        "S16"
+      ],
+      "review_status": "unused",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    },
+    {
+      "id": "C28",
+      "text": "세종은 영응대군을 매우 사랑해 혼례 물품을 다른 아들들과 달리했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S15",
+        "S21",
+        "S23"
+      ],
+      "review_status": "pass",
+      "note": "2026-11-04 독립 사료 검수 pass(실록 국역·원문 대조)"
+    }
+  ],
+  "excluded": [
+    {
+      "text": "김오문이 딸을 죽이고 자결했다",
+      "classification": "legend",
+      "note": "실록 미발견, 사용 금지"
+    },
+    {
+      "text": "1453년 송씨 복봉은 수양대군·정순왕후 간택과 관련",
+      "classification": "scholarly_inference",
+      "note": "근거 기사 없음, 사용 보류"
+    },
+    {
+      "text": "송씨가 평생 영응대군 부인(대방부인)으로 남았다",
+      "classification": "recorded_fact",
+      "note": "성종·중종실록 검색 요약으로만 확인, 원문 확인 후 사용"
+    },
+    {
+      "text": "두 번째 부인이 정충석의 딸",
+      "classification": "recorded_fact",
+      "note": "오류. 정충경의 딸이며 정충석은 숙부"
+    }
+  ]
+}

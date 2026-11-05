@@ -1,0 +1,30 @@
+{
+  "scope": "5-2b 생성자 자체 육안 확인",
+  "reviewer": "Codex",
+  "reviewed_at": "2026-11-05T11:42:25.837758+09:00",
+  "manifest_version": "draft-04",
+  "script_version": "v1.3",
+  "image_sha256": "3e2c1a6e4f6a2c71e8e08160c9e41df27a721e8a8a4ee9d9dbce6f669272f568",
+  "image_prompt_sha256": "296b28b3ad53aecd2a2e2e906d92fa116ca6548fd4bddd72918f01b2bc5cb77f",
+  "motion_prompt_sha256": "7846cfa93dabb8dc0e780e8eeab7c923229fee4ddd731ed4e7c59e0457876ff8",
+  "viewed_evidence": [
+    "episodes/SH-33/images/SH-33_5-2b_v01.png",
+    "episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png",
+    "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02.png",
+    "episodes/SH-33/images/SH-33_5-2a_v01.png",
+    "episodes/SH-33/images/SH-33_scene-overview_v03.jpg"
+  ],
+  "observations": [
+    "승인 기준과 얼굴·연령·머리·의상 대조. 큰 신원 차이 없음.",
+    "기존 재회와 좌우 위치·문·담장·밤빛·등롱 조명 연결됨.",
+    "송씨 손이 손잡이를 잡음. 명백한 손·팔다리 오류 없음. 등롱 하부는 의도적 크롭, 모션도 유지.",
+    "문자·새 인물·혼례·임종 요소 없음. 얼굴·머리 잘리지 않음. 상단 자막 여백 있음.",
+    "14장 전체 보기 직접 열어 순서·화풍을 간단히 확인. 전수 정밀 검수 아님."
+  ],
+  "result": "추가 장면 사용 가능, 사용자 검토 및 전체 역할 검수 전",
+  "limitations": [
+    "기존 15장 consistency waived를 5-2b까지 확대 적용하지 않음.",
+    "장소·밤·표정은 시각 재구성. 고증 최종 승인 아님.",
+    "실제 모션 및 낭독 미검증. 7초+7초는 가안."
+  ]
+}

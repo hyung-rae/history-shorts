@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (SEJONG-OLD, YEONGEUNG, MANOR), architecture and light direction.
+Primary motion: The prince gently bows his head while maintaining the existing handhold.
+Camera: Locked camera.
+End state: Prince with bowed head, hand still holding the king's.
+Approximate length for external editing: about 5 seconds (estimate).
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

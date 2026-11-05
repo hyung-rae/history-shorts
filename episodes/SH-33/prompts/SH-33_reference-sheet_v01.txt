@@ -1,0 +1,66 @@
+# SH-33 기준 이미지 생성 프롬프트 v01
+
+장면 이미지보다 먼저 생성·승인한다. 인물은 정면과 3/4 측면을 한 장씩, 같은 조명. 무문자. 승인 후 images/refs/에 저장하고 manifest reference_assets.path를 채운다.
+
+## SEJONG · 세종 1430~40년대
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Korean king in his 40s to early 50s, heavy-set broad frame, full face, neatly trimmed black moustache and chin beard with a few grey strands, calm scholarly gaze; deep crimson narrow-sleeved round-collared royal robe with round gold-embroidered dragon roundels on chest, back and shoulders, black two-tiered ikseongwan cap with two upturned rear wings, jade belt.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.
+근거: 복식=기록(1444~), 1444년 이전·얼굴=재구성
+
+## BIN-COSTUME · 15세기 전반 왕실 여성 복식 공통
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Early-15th-century Joseon royal lady: long hip-length silk jacket with symmetric square front collar or tiny ties and side slits, near-straight wide sleeves, over a very full high-waisted multi-panel silk skirt; muted rich colours with subtle woven lotus or cloud patterns; hair parted and coiled loosely on top with a modest added hairpiece, lower part covering the nape, a few gold or jade hairpins. No towering wig, no short late-Joseon jacket, no wonsam or jeogui.
+Show the costume on a neutral mannequin-like figure, front and back views. No text or labels.
+근거: 15세기 사대부가 출토·기록, 왕실 적용=재구성
+
+## HWIBIN · 휘빈 김씨
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Young woman 16 to 18, delicate anxious face, pale complexion; BIN-COSTUME in dark green jacket over ivory skirt; small embroidered plum-blossom pouch at the waist.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.
+근거: 인물=기록, 외모=재구성
+
+## SUNBIN · 순빈 봉씨
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Woman late teens to early 20s, sharper bold features, direct gaze; BIN-COSTUME in deep indigo jacket over pale rose skirt; one jade pendant ornament.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.
+근거: 인물=기록, 외모=재구성
+
+## SONG · 영응대군 부인 송씨
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Young woman mid-teens to around 20, round soft face, quiet expression; plainer BIN-COSTUME in brown-rose and ivory, one hairpin, one pendant.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.
+근거: 인물=기록, 외모=재구성
+
+## YEONGEUNG-CHILD · 영응대군 1445 (11세)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Joseon royal boy aged 11, slim boyish face, hair tied in a youthful topknot; dark round-collared silk robe with NO rank badge, simple belt.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.
+근거: 흉배 부재=기록(1454 제정), 형태=재구성
+
+## YEONGEUNG · 영응대군 1450년대 (16~19세)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Same identity as YEONGEUNG-CHILD grown to 16 to 19, slim face, topknot; at home a plain silk straight-collared robe or a cheollik with fine pleated lower skirt, cord belt; NO rank badge (pre-1454).
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.
+근거: 흉배 부재=기록, 형태=재구성
+
+## PALACE-GB · 15세기 경복궁 근정전·사정전
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.
+Establishing view, eye level, overcast daylight, no people, no text.
+근거: 칸수·월대=기록, 외관=재구성
+
+## EASTPALACE · 동궁 자선당 내부 (1427 신축)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.
+Establishing view, eye level, overcast daylight, no people, no text.
+근거: 건립=기록(2차), 내부=재구성

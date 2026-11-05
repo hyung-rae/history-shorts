@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://db.history.go.kr/item/compareViewer.do?levelId=sg_028_0020_0010",
+      "locator": "삼국사기 권28 백제본기 의자왕 즉위 기사·번역·주석"
+    },
+    {
+      "id": "S2",
+      "url": "https://encykorea.aks.ac.kr/Article/E0043357",
+      "locator": "의자왕, 생애/활동사항: 출생 연령 추정·641 즉위·660 이송/사망"
+    },
+    {
+      "id": "S3",
+      "url": "https://db.history.go.kr/item/compareViewer.do?levelId=sg_005_0020_0300",
+      "locator": "삼국사기 신라본기 선덕왕 11년 642년 7월 기사"
+    },
+    {
+      "id": "S4",
+      "url": "https://db.history.go.kr/id/sg_028r_0020_0060",
+      "locator": "삼국사기 백제본기 의자왕 2년 642년 8월 윤충 기사"
+    },
+    {
+      "id": "S5",
+      "url": "https://db.history.go.kr/item/compareViewer.do?levelId=sg_028r_0020_0260",
+      "locator": "삼국사기 백제본기 의자왕 16년 656년 3월 기사와 주석"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S1"
+      ],
+      "review_status": "waived",
+      "note": "SH-2에서 복사(2026-11-05). 이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님. · 2026-11-05 사용자 결정으로 사료 검수 생략(waived).",
+      "text": "효성·우애의 인물평, 632 태자 책봉, 641 무왕 사후 계승"
+    },
+    {
+      "id": "C2",
+      "classification": "scholarly_inference",
+      "source_ids": [
+        "S2"
+      ],
+      "review_status": "waived",
+      "note": "SH-2에서 복사(2026-11-05). 이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님. · 2026-11-05 사용자 결정으로 사료 검수 생략(waived).",
+      "text": "즉위 당시 중년이었을 것으로 추정"
+    },
+    {
+      "id": "C3",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S3"
+      ],
+      "review_status": "waived",
+      "note": "SH-2에서 복사(2026-11-05). 이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님. · 2026-11-05 사용자 결정으로 사료 검수 생략(waived).",
+      "text": "642년 7월 신라 40여 성 함락"
+    },
+    {
+      "id": "C4",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S4"
+      ],
+      "review_status": "waived",
+      "note": "SH-2에서 복사(2026-11-05). 이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님. · 2026-11-05 사용자 결정으로 사료 검수 생략(waived).",
+      "text": "642년 8월 윤충의 대야성 함락"
+    },
+    {
+      "id": "C5",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S5"
+      ],
+      "review_status": "waived",
+      "note": "SH-2에서 복사(2026-11-05). 이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님. · 2026-11-05 사용자 결정으로 사료 검수 생략(waived).",
+      "text": "말년 향락·성충 투옥 비판을 전하는 사료 기록"
+    },
+    {
+      "id": "C6",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S2"
+      ],
+      "review_status": "waived",
+      "note": "SH-2에서 복사(2026-11-05). 이전 분석에서 열람한 근거. 수정 대본에 대한 별도 사료 검수 전이며 최종 승인 아님. · 2026-11-05 사용자 결정으로 사료 검수 생략(waived).",
+      "text": "660년 나당 침공·항복·당 이송·같은 해 사망의 개요"
+    },
+    {
+      "id": "C7",
+      "text": "효심 때문에 왕위 계승을 기다렸다(“효심으로 기다렸고”)",
+      "classification": "editorial",
+      "source_ids": [],
+      "review_status": "unused",
+      "note": "업로드 최종본 자막 OCR 1회 표본(75초)에서 읽힌 문구. v5는 “효심으로 이름을 알렸고”. SH-2 설화논쟁: 효심 때문에 기다렸다는 동기 미확인. 대본은 업로드본이라 고치지 않고 이미지도 이 동기를 사실처럼 그리지 않는다. → 2026-11-05 사용자 확인: 업로드본은 “효심으로 이름을 알렸고”. OCR 오독으로 대본에서 쓰지 않음."
+    }
+  ]
+}

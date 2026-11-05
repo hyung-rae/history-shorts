@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Mouth of the Baengma River approaching Sabi, summer 660 CE, overcast. Baekje kingdom, Korea, 7th century.
+Attach approved reference images (in order): none. Lock their identities, costume construction and material style. Other described characters/props are text-directed period reconstructions, not attached images.
+Reference notes: TANG-FLEET: A fleet of 7th-century Tang wooden war junks with layered mat sails and plain dark hulls, oars out, rows of armored men on deck; no cannons, no later Ming treasure ships. FORTRESS: Korean hill fortress of the 7th century: a long earthen and stone wall following a ridge, a timber gate tower with gray tiled roof, wooden palisade and watch platforms, forested slopes. No Joseon or European stone castle, no Great Wall.
+Create ONE still starting frame: A Tang war fleet (TANG-FLEET) moves up the wide river in a long line; on the far bank, a Baekje fortress wall (FORTRESS) runs along the wooded hills.
+Composition: Wide shot from the riverbank, ships crossing the midground, hills behind.
+Lighting and palette: Heavy blue-grey overcast, muted colours.
+Keep natural anatomy, coherent perspective, believable silk, lacquer, wood, earth and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks. No Joseon or Ming/Qing costume, no dragon robes, no bead-curtain crown, no Silla tree-shaped gold crown, no Japanese armor, no late-period palace architecture.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; documents blank or abstract strokes only. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, non-graphic historical storytelling, no blood. Generate 1080 x 1920 if supported; preserve portrait 9:16.

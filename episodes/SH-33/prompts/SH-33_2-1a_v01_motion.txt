@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (HWIBIN, HOCHO, EASTPALACE), architecture and light direction.
+Primary motion: HOCHO keeps whispering; HWIBIN slowly turns her face toward her; candle flame flickers softly.
+Camera: Slow lateral drift right toward the candle.
+End state: HWIBIN facing HOCHO with lips parted, same positions.
+Approximate length for external editing: about 6 seconds (estimate).
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

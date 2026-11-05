@@ -1,0 +1,441 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-34",
+  "version": "draft-01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    1080,
+    1920
+  ],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "2-2",
+    "3-1",
+    "3-2",
+    "4-1",
+    "5-1",
+    "5-2",
+    "6-1"
+  ],
+  "files": {
+    "script": "episodes/SH-34/script-final.txt",
+    "claims": "episodes/SH-34/claims.json",
+    "project_settings": "episodes/SH-34/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-34/storyboard.csv",
+    "handoff_readme": "episodes/SH-34/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "UJ-MID",
+      "subject": "의자왕 즉위 전후·재위 초 중년(641~650년경)",
+      "basis": "복식=『당서』 계열 기록 일부, 얼굴=재구성(초상 없음)",
+      "description": "Korean king of Baekje in his late 30s to 40s, strong square face, dark neatly trimmed moustache and short chin beard, composed and sharp gaze; wide-sleeved deep purple silk robe closed left-over-right, dark blue brocade trousers at the hem, plain leather belt with a few small flat gold plaques, black leather shoes; black silk gauze cap of modest height with a small delicate openwork gold flower ornament at the front.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "UJ-OLD",
+      "subject": "의자왕 말년(655~660년)",
+      "basis": "얼굴·말년 외모=재구성",
+      "description": "The same king as UJ-MID aged about sixty, thin and worn, deep lines at the eyes and mouth, greying thin beard, tired heavy-lidded eyes, shoulders slightly bowed. At court he still wears the deep purple robe and the black gauze cap with the small gold flower; after the fall he wears a plain dark purple robe with no cap ornament, hair tied in a simple dark cloth wrap.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "CROWN",
+      "subject": "백제 왕의 오라관(검은 라관+금꽃)",
+      "basis": "검은 라관+금꽃=기록, 형태=재구성. 무령왕릉 관식 복제 금지",
+      "description": "A black silk gauze cap of modest height with a small openwork gold flower ornament at the front, fine and delicate, not a large gold crown; for ritual scenes only, one slim bird feather rises on each side. No dangling bead curtain, no Silla tree-shaped gold crown, no copy of the 6th-century Muryeong tomb ornaments.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "PALACE-SABI",
+      "subject": "사비 왕궁(관북리 추정)",
+      "basis": "위치=관북리 왕궁 추정 2차, 건축 형태=재구성",
+      "description": "Baekje royal palace at Sabi: a large single-story timber hall with gray tiled hipped roof, lotus-pattern round eave-end tiles, reddish painted wooden pillars, set on a low earthen and stone platform in a wide courtyard, a lotus pond nearby and wooded hills behind. Restrained and earthy, much smaller and plainer than Joseon Gyeongbokgung.",
+      "path": null,
+      "kind": "image",
+      "status": "pending",
+      "approval_status": "pending"
+    },
+    {
+      "id": "MU",
+      "subject": "무왕 말년(630년대)",
+      "basis": "인물=기록, 외모=재구성",
+      "description": "Elderly Baekje king in his late 60s, frail, thin white beard, gentle tired eyes, in the same wide-sleeved deep purple royal robe and black gauze cap with a small gold flower, seated on a low platform with a fur-edged cushion.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "OFFICIAL",
+      "subject": "백제 관인",
+      "basis": "관등 복색·관식=2차, 세부=재구성",
+      "description": "Baekje court official in a wide-sleeved, left-over-right belted robe in muted purple or deep red, narrow trousers and dark leather shoes, black gauze cap with a slender silver flower-and-leaf openwork ornament at the front; lower ranks in blue or plain robes with no silver ornament.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "COURT-LADY",
+      "subject": "백제 궁중 여성",
+      "basis": "머리=『수서』 2차, 복식=재구성",
+      "description": "Baekje court woman in a short waist-length jacket with a left-over-right front and contrasting trim at collar and cuffs, over a long pleated floor-length skirt in muted madder red or indigo; hair braided and coiled on top of the head, no face powder, minimal jewelry. Not a Joseon hanbok, not a Tang court gown.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "BAEKJE-SOLDIER",
+      "subject": "640년대 백제군",
+      "basis": "갑옷=공산성 출토 미늘 2차, 구성=재구성",
+      "description": "Baekje soldier of the 640s in black-lacquered scale armor of small overlapping leather scales over chest and shoulders, simple iron helmet, dark tunic and trousers, leather boots, iron ring-pommel sword and spear; matte worn lacquer, no readable writing, no round mirror plate on the chest.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "TANG-SOLDIER",
+      "subject": "660년 당군",
+      "basis": "전부 재구성",
+      "description": "Tang Chinese soldier of 660 in iron lamellar armor with layered shoulder cover and a pointed iron helmet with neck guard, dark red or brown surcoat, round wooden shield, long spear, practical and battle-worn; not Ming-style, no theatrical decoration.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "SILLA-SOLDIER",
+      "subject": "660년 신라군",
+      "basis": "전부 재구성",
+      "description": "Silla soldier of 660 in simple iron lamellar armor over a short dark blue or brown tunic, trousers in cloth wraps, plain iron helmet, spear and straight sword, leaner and less ornate than Tang troops.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "FORTRESS",
+      "subject": "백제·신라 산성",
+      "basis": "부소산성=2차, 형태=재구성",
+      "description": "Korean hill fortress of the 7th century: a long earthen and stone wall following a ridge, a timber gate tower with gray tiled roof, wooden palisade and watch platforms, forested slopes. No Joseon or European stone castle, no Great Wall.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "BANQUET-WARE",
+      "subject": "백제 연회 그릇",
+      "basis": "전부 재구성",
+      "description": "Baekje banquet vessels: gray-blue unglazed pedestal cups and small bowls, lidded jars, and a few plain bronze or silver cups on a low wooden table; simple shapes, no celadon, no Joseon porcelain, no gold fantasy goblets.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "TANG-FLEET",
+      "subject": "660년 당 수군 선단",
+      "basis": "기록(소정방 수군)=개요, 선박 형태=재구성",
+      "description": "A fleet of 7th-century Tang wooden war junks with layered mat sails and plain dark hulls, oars out, rows of armored men on deck; no cannons, no later Ming treasure ships.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "MEMORIAL",
+      "subject": "상소문 두루마리",
+      "basis": "성충 간언 기록=개요, 형태=재구성",
+      "description": "A rolled paper memorial tied with a plain cord, its inner surface blank or with abstract unreadable strokes only.",
+      "path": null,
+      "kind": "text"
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "의자왕 하면, 삼천 궁녀부터 떠오르죠.\n정말 궁녀들만 챙기고 나라는 팽개쳤을까요?\n아니면 우리가 반쪽만 아는 진실이 있는 걸까요?",
+      "claim_ids": [
+        "C1"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "UJ-OLD",
+            "PALACE-SABI",
+            "COURT-LADY"
+          ],
+          "estimated_duration_seconds": 8.3,
+          "review_status": "pending"
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "FORTRESS"
+          ],
+          "estimated_duration_seconds": 3.4,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "왕위에 오르기 전, 그는 효자로 이름이 났습니다.\n오죽하면 ‘효자 중의 효자’라고 불렸을까요.\n그런 그가 왕위에 오른 건, 아버지 무왕이 세상을 떠난 뒤였습니다.\n당시에는 이미 중년이었을 것으로 보입니다.",
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "UJ-MID",
+            "PALACE-SABI",
+            "MU"
+          ],
+          "estimated_duration_seconds": 6.6,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1b",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_2-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "UJ-MID",
+            "CROWN",
+            "PALACE-SABI"
+          ],
+          "estimated_duration_seconds": 8.4,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "narration": "642년, 왕이 된 뒤 초반.\n집권한 의자왕은 영토를 넓히며 전투에서 승승장구했고,\n신라를 압박해 백제의 판도를 키웠습니다.\n백제를 다시 세우려 한 왕이죠.",
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "shots": [
+        {
+          "id": "2-2a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_2-2a_v01_motion.txt",
+          "reference_ids": [
+            "UJ-MID",
+            "BAEKJE-SOLDIER"
+          ],
+          "estimated_duration_seconds": 6.6,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-2b",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_2-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_2-2b_v01_motion.txt",
+          "reference_ids": [
+            "BAEKJE-SOLDIER",
+            "FORTRESS"
+          ],
+          "estimated_duration_seconds": 6.7,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "안정이 온 뒤.\n전장보다 궁 안이 더 붐비기 시작합니다.",
+      "claim_ids": [
+        "C5"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "UJ-OLD",
+            "PALACE-SABI",
+            "COURT-LADY",
+            "OFFICIAL"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "narration": "말년으로 갈수록 술과 연회에 빠져 정사를 소홀히 하기 시작했습니다.\n초심을 잃은 거죠.\n잘 나가던 기세가, 안에서부터 금이 가기 시작합니다.",
+      "claim_ids": [
+        "C5"
+      ],
+      "shots": [
+        {
+          "id": "3-2a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_3-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_3-2a_v01_motion.txt",
+          "reference_ids": [
+            "UJ-OLD",
+            "PALACE-SABI",
+            "BANQUET-WARE",
+            "COURT-LADY"
+          ],
+          "estimated_duration_seconds": 6.7,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-2b",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_3-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_3-2b_v01_motion.txt",
+          "reference_ids": [
+            "PALACE-SABI",
+            "MEMORIAL"
+          ],
+          "estimated_duration_seconds": 3.3,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "그리고 멸망이 찾아옵니다.\n660년, 신라와 당이 손을 잡자 사비가 함락되고, 의자왕은 항복합니다.\n이후 당으로 붙잡혀 가서, 병으로 생을 마감합니다.",
+      "claim_ids": [
+        "C6"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "TANG-FLEET",
+            "FORTRESS"
+          ],
+          "estimated_duration_seconds": 3.3,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "UJ-OLD",
+            "TANG-SOLDIER",
+            "SILLA-SOLDIER",
+            "FORTRESS"
+          ],
+          "estimated_duration_seconds": 6.7,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1c",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_4-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_4-1c_v01_motion.txt",
+          "reference_ids": [
+            "UJ-OLD",
+            "TANG-SOLDIER",
+            "TANG-FLEET"
+          ],
+          "estimated_duration_seconds": 3.3,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "궁녀만 챙기고 나라를 팽개친 왕이냐고요?\n기록만 보면, 그건 전부가 아닙니다.",
+      "claim_ids": [],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "CROWN",
+            "PALACE-SABI"
+          ],
+          "estimated_duration_seconds": 6.7,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-2",
+      "narration": "효심으로 이름을 알렸고, 초반엔 이겨 가며 영토를 넓힌 시기가 있었습니다.\n다만 그 초심을 지키지 못한 채 기울었고, 나라는 무너졌습니다.",
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "shots": [
+        {
+          "id": "5-2a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_5-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_5-2a_v01_motion.txt",
+          "reference_ids": [
+            "UJ-MID",
+            "PALACE-SABI"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-2b",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_5-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_5-2b_v01_motion.txt",
+          "reference_ids": [
+            "PALACE-SABI"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "narration": "삼천 궁녀로만 남은 왕.\n그 앞에 가려져 있던 효심과 초반의 승리까지 같이 봐야,\n‘늦게 쓴 왕관’이 제대로 보입니다.\n훌륭했지만 초심을 잃고 망한 왕.\n그의 빛과 그림자를, 이제는 함께 기억해야 하지 않을까요?",
+      "claim_ids": [
+        "C1",
+        "C3",
+        "C6"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_6-1a_v01_motion.txt",
+          "reference_ids": [
+            "CROWN",
+            "PALACE-SABI",
+            "COURT-LADY"
+          ],
+          "estimated_duration_seconds": 8.3,
+          "review_status": "pending"
+        },
+        {
+          "id": "6-1b",
+          "image_prompt": "episodes/SH-34/prompts/SH-34_6-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-34/prompts/SH-34_6-1b_v01_motion.txt",
+          "reference_ids": [
+            "UJ-MID",
+            "CROWN",
+            "PALACE-SABI"
+          ],
+          "estimated_duration_seconds": 10.9,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-34/qa/review.json",
+  "notion_page_id": "40faeb6ca5a98196ba47f4daa05c47bb",
+  "workflow_stage": "draft",
+  "source_episode": "SH-2"
+}

@@ -1,0 +1,203 @@
+{
+  "tool": "built-in imagegen",
+  "approval_status": "pending",
+  "records": [
+    {
+      "id": "SEJONG",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.\nSubject: Korean king in his 40s to early 50s, heavy-set broad frame, full face, neatly trimmed black moustache and chin beard with a few grey strands, calm scholarly gaze; deep crimson narrow-sleeved round-collared royal robe with round gold-embroidered dragon roundels on chest, back and shoulders, black two-tiered ikseongwan cap with two upturned rear wings, jade belt.\nShow the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.\nProduction requirements: One vertical 9:16 reference image, ideally 1080x1920, full figure(s) entirely within frame, feet and hat not cropped. Two views in a single uncluttered reference sheet, with no panel borders. This is historical visual reconstruction, not a likeness of an actor. Calm cinematic natural materials consistent with a serious Korean history short. No legible letters, characters, numbers or calligraphy anywhere. For garments use genuinely long hip-length jackets and modest hair volume; avoid late Joseon styling.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-fee72c29-cf6a-4acc-b582-6961694a9920.png",
+      "approval_status": "pending",
+      "selected_version": "v01",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-fee72c29-cf6a-4acc-b582-6961694a9920.png",
+      "reference_inputs": [],
+      "native_dimensions": [
+        941,
+        1672
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d",
+      "user_approval": "pending"
+    },
+    {
+      "id": "BIN-COSTUME",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.\nSubject: Early-15th-century Joseon royal lady: long hip-length silk jacket with symmetric square front collar or tiny ties and side slits, near-straight wide sleeves, over a very full high-waisted multi-panel silk skirt; muted rich colours with subtle woven lotus or cloud patterns; hair parted and coiled loosely on top with a modest added hairpiece, lower part covering the nape, a few gold or jade hairpins. No towering wig, no short late-Joseon jacket, no wonsam or jeogui.\nShow the costume on a neutral mannequin-like figure, front and back views. No text or labels. Mannequin has a simple smooth featureless head and is fully clothed, a tailoring display rather than a person.\nProduction requirements: One vertical 9:16 reference image, ideally 1080x1920, full figure(s) entirely within frame, feet and hat not cropped. Two views in a single uncluttered reference sheet, with no panel borders. This is historical visual reconstruction, not a likeness of an actor. Calm cinematic natural materials consistent with a serious Korean history short. No legible letters, characters, numbers or calligraphy anywhere. For garments use genuinely long hip-length jackets and modest hair volume; avoid late Joseon styling.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-dddb3163-b4db-425d-9148-649204c15adf.png",
+      "approval_status": "pending",
+      "selected_version": "v01",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-dddb3163-b4db-425d-9148-649204c15adf.png",
+      "reference_inputs": [],
+      "native_dimensions": [
+        941,
+        1672
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-BIN-COSTUME_v01.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "c0688d96d6a987d82b386c3c4027ae8df9663a75310a4430778acddfdd785be8",
+      "user_approval": "pending"
+    },
+    {
+      "id": "HWIBIN",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.\nSubject: Young woman 16 to 18, delicate anxious face, pale complexion; BIN-COSTUME in dark green jacket over ivory skirt; small embroidered plum-blossom pouch at the waist.\nShow the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.\nReference image role: costume construction and photographic CGI style ONLY. The reference is a fully clothed faceless tailoring mannequin; now portray a real historical Korean young woman matching the specified subject, not a faceless figure. Preserve the genuinely long hip-length outer jacket, full skirt, small ties, restrained hair volume and natural silk. Change the costume COLORS exactly to this character's requested colors. Produce a distinct face for this character, different from the other princess consorts. One vertical 9:16 image with a full-length front view and three-quarter view of the SAME character side by side. Both views must show matching face, garment, hair and ornament. Entire figure including feet visible, room around edges. No legible text, labels, numbers, seals, logos or watermarks anywhere. Plain neutral backdrop, soft left light, no erotic framing, no modern fashion or cosmetics. This is a historical reconstruction.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-3edb886c-ab0f-4ba9-b812-ca510c4ac041.png",
+      "approval_status": "pending",
+      "selected_version": "v01",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-3edb886c-ab0f-4ba9-b812-ca510c4ac041.png",
+      "reference_inputs": [
+        "BIN-COSTUME"
+      ],
+      "native_dimensions": [
+        941,
+        1672
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "579945c8c391d38f56588de0046ab9076c52304928184ae291c911a516917d2b",
+      "user_approval": "pending"
+    },
+    {
+      "id": "SUNBIN",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.\nSubject: Woman late teens to early 20s, sharper bold features, direct gaze; BIN-COSTUME in deep indigo jacket over pale rose skirt; one jade pendant ornament.\nShow the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.\nReference image role: costume construction and photographic CGI style ONLY. The reference is a fully clothed faceless tailoring mannequin; now portray a real historical Korean young woman matching the specified subject, not a faceless figure. Preserve the genuinely long hip-length outer jacket, full skirt, small ties, restrained hair volume and natural silk. Change the costume COLORS exactly to this character's requested colors. Produce a distinct face for this character, different from the other princess consorts. One vertical 9:16 image with a full-length front view and three-quarter view of the SAME character side by side. Both views must show matching face, garment, hair and ornament. Entire figure including feet visible, room around edges. No legible text, labels, numbers, seals, logos or watermarks anywhere. Plain neutral backdrop, soft left light, no erotic framing, no modern fashion or cosmetics. This is a historical reconstruction.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-96195602-ef5e-4666-bd40-d496421f7896.png",
+      "approval_status": "pending",
+      "selected_version": "v01",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-96195602-ef5e-4666-bd40-d496421f7896.png",
+      "reference_inputs": [
+        "BIN-COSTUME"
+      ],
+      "native_dimensions": [
+        941,
+        1672
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "8bf71ba3d459399a13ad59c07c9fba9ebd6266aef46df13549cda3b4802eb2a0",
+      "user_approval": "pending"
+    },
+    {
+      "id": "SONG",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.\nSubject: Young woman mid-teens to around 20, round soft face, quiet expression; plainer BIN-COSTUME in brown-rose and ivory, one hairpin, one pendant.\nShow the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.\nReference image role: costume construction and photographic CGI style ONLY. The reference is a fully clothed faceless tailoring mannequin; now portray a real historical Korean young woman matching the specified subject, not a faceless figure. Preserve the genuinely long hip-length outer jacket, full skirt, small ties, restrained hair volume and natural silk. Change the costume COLORS exactly to this character's requested colors. Produce a distinct face for this character, different from the other princess consorts. One vertical 9:16 image with a full-length front view and three-quarter view of the SAME character side by side. Both views must show matching face, garment, hair and ornament. Entire figure including feet visible, room around edges. No legible text, labels, numbers, seals, logos or watermarks anywhere. Plain neutral backdrop, soft left light, no erotic framing, no modern fashion or cosmetics. This is a historical reconstruction.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-a92446ca-3f5a-44ea-a880-74b200590dbf.png",
+      "approval_status": "pending",
+      "selected_version": "v02",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-11995bfb-7aed-492d-8ad0-ceeb559167ac.png",
+      "revision_prompt": "Edit only the costume colors, ornament count and fabric decoration in this two-view historical character reference sheet. Keep the same young Korean woman's face, hair shape, poses, proportions, framing and studio light exactly. Her clothing must be noticeably plainer than a crown-princess outfit: a muted dusty brown-rose LONG hip-length jacket with only faint subtle woven pattern, over an entirely IVORY single-color full skirt. Remove the green and rust striped skirt completely; replace it with uninterrupted ivory silk. Keep just ONE modest gold hairpin, no jade flower crown ornament. One simple small pendant at the neckline. Plain dark cloth shoes without embroidery. Preserve both matching full-length views. No words, letters, numbers, logos or watermark. Vertical 9:16.",
+      "reference_inputs": [
+        "BIN-COSTUME"
+      ],
+      "native_dimensions": [
+        941,
+        1671
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "b99b31c0a5251cf7dd2288e8cc59af2f86d58a15fb0dee410a8eb9696c8e72f3",
+      "user_approval": "pending"
+    },
+    {
+      "id": "YEONGEUNG-CHILD",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.\nSubject: Joseon royal boy aged 11, slim boyish face, hair tied in a youthful topknot; dark round-collared silk robe with NO rank badge, simple belt.\nShow the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.\nProduction requirements: One vertical 9:16 reference image, ideally 1080x1920, full figure(s) entirely within frame, feet and hat not cropped. Two views in a single uncluttered reference sheet, with no panel borders. This is historical visual reconstruction, not a likeness of an actor. Calm cinematic natural materials consistent with a serious Korean history short. No legible letters, characters, numbers or calligraphy anywhere. For garments use genuinely long hip-length jackets and modest hair volume; avoid late Joseon styling.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-f7921129-53f7-4f8e-89da-2df3a9de3753.png",
+      "approval_status": "pending",
+      "selected_version": "v01",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-f7921129-53f7-4f8e-89da-2df3a9de3753.png",
+      "reference_inputs": [],
+      "native_dimensions": [
+        941,
+        1672
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG-CHILD_v01.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "18555a1a291a403e319aad7d01cc53e8846f1c80be40d65cd051a4ecb9d540a9",
+      "user_approval": "pending"
+    },
+    {
+      "id": "YEONGEUNG",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.\nSubject: Same identity as YEONGEUNG-CHILD grown to 16 to 19, slim face, topknot; at home a plain silk straight-collared robe or a cheollik with fine pleated lower skirt, cord belt; NO rank badge (pre-1454).\nShow the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-15th-century Joseon costume. No text, labels, logos or watermarks.\nImage reference: the SAME prince as the child reference, now a fully clothed young man aged 18. Preserve his eye spacing, gentle brow, mouth shape and slim jaw; use subtle growth rather than a different identity. No moustache or beard. At home wear a plain muted blue-grey silk straight-collared robe with no rank badge and no dragon emblems, simple cord belt. Two full-length views in ONE vertical 9:16 sheet, front and three-quarter. Feet fully visible, simple plain dark shoes, no embroidery on shoes. Warm-grey studio backdrop and soft left light. No text or labels anywhere.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-cc8260ab-c93b-443d-ae71-d9d2b05af523.png",
+      "approval_status": "pending",
+      "selected_version": "v02",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-86fca77b-ed04-4c65-a4aa-442f645e342a.png",
+      "revision_prompt": "Age the fully clothed prince in this two-view reference sheet into a clearly 19-year-old young man instead of a child. Preserve recognizable eye shape and spacing, brow line, nose and mouth identity, same topknot and blue-grey plain robe, cord belt, photographic CGI style and background. His body should have young adult proportions with taller torso, broader adult shoulders, more defined cheekbones and subtly firmer jaw; he is a grown youth, not a small boy. No moustache or beard. Keep front and three-quarter views consistent. Do not add rank badges or ornaments. Plain shoes. Both complete figures visible with matching identities. No text or symbols. Vertical 9:16.",
+      "reference_inputs": [
+        "YEONGEUNG-CHILD"
+      ],
+      "native_dimensions": [
+        941,
+        1672
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "16c555a8a316114cd1869eaf3224be0e90035e34bae105680bf7adbfefb4ef27",
+      "user_approval": "pending"
+    },
+    {
+      "id": "PALACE-GB",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, historically reconstructed architectural environment, soft overcast daylight.\nSubject: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.\nEstablishing view, eye level, overcast daylight, no people, no text.\nOne coherent vertical 9:16 architectural view, not a collage and not a studio model. Real grounded building, believable scale and depth. Restrained natural timber, plaster, granite and paper. Not an exact copy of any modern restoration. No people, text, characters, calligraphic plaques, numbers, signs, labels, logos or watermarks. Leave plaques blank or absent. No modern objects or electric lights. Present the early Joseon environment specified above.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-8d3013a5-a80e-45f1-9b92-8d06f0f539b6.png",
+      "approval_status": "pending",
+      "selected_version": "v01",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-8d3013a5-a80e-45f1-9b92-8d06f0f539b6.png",
+      "reference_inputs": [],
+      "native_dimensions": [
+        941,
+        1672
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "6a3593a4fa341a13607a045ee8fadc6af4eba70ca8d56b98b4528372be58f6e7",
+      "user_approval": "pending"
+    },
+    {
+      "id": "EASTPALACE",
+      "prompt": "Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, historically reconstructed architectural environment, soft overcast daylight.\nSubject: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.\nEstablishing view, eye level, overcast daylight, no people, no text.\nOne coherent vertical 9:16 architectural view, not a collage and not a studio model. Real grounded building, believable scale and depth. Restrained natural timber, plaster, granite and paper. Not an exact copy of any modern restoration. No people, text, characters, calligraphic plaques, numbers, signs, labels, logos or watermarks. Leave plaques blank or absent. No modern objects or electric lights. Present the early Joseon environment specified above.",
+      "source_path": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-898fbca9-0deb-4fb4-9132-776504848e9f.png",
+      "approval_status": "pending",
+      "selected_version": "v02",
+      "selected_source": "/Users/hyung-rae/.codex/generated_images/01a1a448-622b-7f71-a609-1e62d0693dd8/exec-1515ba38-1020-4c94-bb5c-e71680ea5966.png",
+      "revision_prompt": "Recompose this early-Joseon palace quarters reference as an INTERIOR establishing view. Move the viewpoint inside the room, looking diagonally across a calm ondol room. Preserve the same simple natural-timber construction, pale oiled-paper floor, paper-covered lattice doors, low unpainted wooden table, plain folding screen and blue-grey sitting cushion. Room interior fills at least 85% of frame; show ceiling beams, floor, two room walls and soft side daylight through paper doors. A small sliver of outside porch can appear at an edge, not the main subject. No people. No readable writing on books, screens, doors or plaques. No text, modern objects, electric lights, lacquered ornate furniture or watermark. Grounded cinematic photorealistic historical CGI. Vertical 9:16.",
+      "reference_inputs": [],
+      "native_dimensions": [
+        941,
+        1672
+      ],
+      "selected_path": "episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "5d9d3537b18c4b7092d1847a19890808b6744903f318ddb7cc04f087ca09d6f1",
+      "user_approval": "pending"
+    }
+  ],
+  "user_approval": {
+    "status": "approved",
+    "date": "2026-11-04",
+    "message": "이 기준대로 진행해줘 !",
+    "scope": "선택 기준 이미지 9종의 시각 기준"
+  }
+}

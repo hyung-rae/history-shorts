@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Gate of a grand prince's residence in Hanseong, mid-15th century. Joseon Korea.
+Reference images actually attached (in order): SONG, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.
+Reference notes: SONG: Young woman mid-teens to around 20, round soft face, quiet expression; plainer BIN-COSTUME in brown-rose and ivory, one hairpin, one pendant. MANOR: Large yangban-style compound with tiled earthen walls, a plain gate, and a separate detached pavilion (the East Byeolgung) with ondol rooms.
+Create ONE still starting frame: A young noblewoman (SONG) steps out through a plain wooden gate of a tiled-wall residence, face half turned back toward the courtyard; a covered palanquin waits outside.
+Composition: Midground: the woman framed by the gate. Background: courtyard roofs. Foreground: edge of the wall.
+Lighting and palette: Overcast grey light, soft and colourless palette.
+Keep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.

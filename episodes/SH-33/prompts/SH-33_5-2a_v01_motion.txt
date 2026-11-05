@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (YEONGEUNG, SONG, WALL-GATE), architecture and light direction.
+Primary motion: SONG lowers the lantern slightly; YEONGEUNG takes one step toward the doorway.
+Camera: Slow push-in on the doorway.
+End state: The two closer, framed by the door.
+Approximate length for external editing: about 7 seconds (estimate). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

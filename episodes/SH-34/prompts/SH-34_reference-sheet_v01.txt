@@ -1,0 +1,35 @@
+# SH-34 기준 이미지 생성 프롬프트 v01
+
+장면보다 먼저 생성·승인한다. 이미지 참조는 4종(UJ-MID·UJ-OLD·CROWN·PALACE-SABI)이고, 나머지는 장면 프롬프트 안의 글 참조다. UJ-OLD는 승인된 UJ-MID를 첨부해 같은 골격으로 만든다. 승인 후 images/refs/에 저장하고 manifest reference_assets.path를 채운다. 고증: library/eras/baekje-7c.md.
+
+## UJ-MID · 의자왕 즉위 전후·재위 초 중년(641~650년경)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Korean king of Baekje in his late 30s to 40s, strong square face, dark neatly trimmed moustache and short chin beard, composed and sharp gaze; wide-sleeved deep purple silk robe closed left-over-right, dark blue brocade trousers at the hem, plain leather belt with a few small flat gold plaques, black leather shoes; black silk gauze cap of modest height with a small delicate openwork gold flower ornament at the front.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate 7th-century Baekje costume. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor. No Joseon or Ming/Qing costume, no dragon robes, no bead-curtain crown, no Silla tree-shaped gold crown, no Japanese armor, no late-period palace architecture.
+근거: 복식=『당서』 계열 기록 일부, 얼굴=재구성(초상 없음)
+
+## UJ-OLD · 의자왕 말년(655~660년)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: The same king as UJ-MID aged about sixty, thin and worn, deep lines at the eyes and mouth, greying thin beard, tired heavy-lidded eyes, shoulders slightly bowed. At court he still wears the deep purple robe and the black gauze cap with the small gold flower; after the fall he wears a plain dark purple robe with no cap ornament, hair tied in a simple dark cloth wrap.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate 7th-century Baekje costume. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor. No Joseon or Ming/Qing costume, no dragon robes, no bead-curtain crown, no Silla tree-shaped gold crown, no Japanese armor, no late-period palace architecture.
+근거: 얼굴·말년 외모=재구성
+
+## CROWN · 백제 왕의 오라관(검은 라관+금꽃)
+
+Vertical 9:16 prop reference in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: A black silk gauze cap of modest height with a small openwork gold flower ornament at the front, fine and delicate, not a large gold crown; for ritual scenes only, one slim bird feather rises on each side. No dangling bead curtain, no Silla tree-shaped gold crown, no copy of the 6th-century Muryeong tomb ornaments.
+Show the cap alone from the front and from a three-quarter angle in one uncluttered sheet, true scale against nothing else. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor. No Joseon or Ming/Qing costume, no dragon robes, no bead-curtain crown, no Silla tree-shaped gold crown, no Japanese armor, no late-period palace architecture.
+근거: 검은 라관+금꽃=기록, 형태=재구성. 무령왕릉 관식 복제 금지
+
+## PALACE-SABI · 사비 왕궁(관북리 추정)
+
+Vertical 9:16 environment reference in grounded cinematic photorealistic CGI, overcast neutral daylight.
+Subject: Baekje royal palace at Sabi: a large single-story timber hall with gray tiled hipped roof, lotus-pattern round eave-end tiles, reddish painted wooden pillars, set on a low earthen and stone platform in a wide courtyard, a lotus pond nearby and wooded hills behind. Restrained and earthy, much smaller and plainer than Joseon Gyeongbokgung.
+Show the hall and courtyard in one clear wide view with no people. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor. No Joseon or Ming/Qing costume, no dragon robes, no bead-curtain crown, no Silla tree-shaped gold crown, no Japanese armor, no late-period palace architecture.
+근거: 위치=관북리 왕궁 추정 2차, 건축 형태=재구성

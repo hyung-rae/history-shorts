@@ -1,0 +1,15 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Crown prince quarters, night, 1429 CE. Joseon Korea.
+Reference images actually attached (in order): EASTPALACE, HWIBIN. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.
+Reference notes: PROP-POUCH: Round drawstring silk pouch with embroidered plum blossoms and a knotted cord. PROP-BOWL: Large grey-green buncheong stoneware bowl with dense stamped white-inlaid patterns. EASTPALACE: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.
+Create ONE still starting frame: Still life on a low wooden tray: a few cut pieces of a woman's plain dark-brown silk-covered cloth shoe, without floral or gold decoration, the open plum-blossom pouch (PROP-POUCH), a small buncheong cup, and a folded white cloth. No people.
+Composition: Top-down three-quarter angle, objects grouped in the lower centre, dark floor around them.
+Lighting and palette: Red-tinted candlelight from the side, strong shadows, tense palette.
+Keep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+Use attached HWIBIN image ONLY for her plum-blossom pouch design. No person in this scene; no ash, burning, snake or completed ritual. Small cup only, NOT large drinking bowl.
+
+Selected image incorporates the precise shoe-decoration correction documented in images/sources/SH-33_2-1b_revision.txt.

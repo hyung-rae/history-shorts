@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (UJ-OLD, PALACE-SABI, BANQUET-WARE, COURT-LADY), architecture and light direction.
+Primary motion: The king slowly lowers the cup without drinking; lamp flames flicker.
+Camera: Slow push-in on the king.
+End state: The king framed closer, cup resting on the table.
+Approximate length for external editing: about 6.7 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

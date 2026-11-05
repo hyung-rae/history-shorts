@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: A dim records room in the Sabi palace, symbolic. Baekje kingdom, Korea, 7th century.
+Attach approved reference images (in order): CROWN, PALACE-SABI. Lock their identities, costume construction and material style. Other described characters/props are text-directed period reconstructions, not attached images.
+Reference notes: CROWN: A black silk gauze cap of modest height with a small openwork gold flower ornament at the front, fine and delicate, not a large gold crown; for ritual scenes only, one slim bird feather rises on each side. No dangling bead curtain, no Silla tree-shaped gold crown, no copy of the 6th-century Muryeong tomb ornaments. PALACE-SABI: Baekje royal palace at Sabi: a large single-story timber hall with gray tiled hipped roof, lotus-pattern round eave-end tiles, reddish painted wooden pillars, set on a low earthen and stone platform in a wide courtyard, a lotus pond nearby and wooded hills behind. Restrained and earthy, much smaller and plainer than Joseon Gyeongbokgung.
+Create ONE still starting frame: The royal cap (CROWN) rests on a low wooden table beside neatly rolled blank documents and a bundle of wooden slips; a narrow shaft of light falls across them.
+Composition: Close still-life at table height, cap in focus, scrolls leading into the background.
+Lighting and palette: Neutral soft light with a single warm beam.
+Keep natural anatomy, coherent perspective, believable silk, lacquer, wood, earth and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks. No Joseon or Ming/Qing costume, no dragon robes, no bead-curtain crown, no Silla tree-shaped gold crown, no Japanese armor, no late-period palace architecture.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; documents blank or abstract strokes only. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, non-graphic historical storytelling, no blood. Generate 1080 x 1920 if supported; preserve portrait 9:16.

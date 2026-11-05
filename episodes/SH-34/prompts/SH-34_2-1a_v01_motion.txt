@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (UJ-MID, PALACE-SABI, MU), architecture and light direction.
+Primary motion: The father slowly reaches to accept the bowl; the prince keeps his head respectfully lowered.
+Camera: Locked camera with a very slight push-in.
+End state: Both hands near the bowl, not yet transferred.
+Approximate length for external editing: about 6.6 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

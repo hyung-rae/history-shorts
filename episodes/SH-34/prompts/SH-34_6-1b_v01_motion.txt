@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (UJ-MID, CROWN, PALACE-SABI), architecture and light direction.
+Primary motion: He blinks slowly and holds his gaze; the lamp light breathes gently.
+Camera: Very slow push-in.
+End state: Face and cap fill the middle of the frame, light and shadow balanced.
+Approximate length for external editing: about 10.9 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

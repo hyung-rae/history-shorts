@@ -1,0 +1,10 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Crown prince quarters, sunset, early 15th century. Joseon Korea.
+Use the attached approved reference images for: BIN-COSTUME, EASTPALACE.
+Reference notes: BIN-COSTUME: Early-15th-century Joseon royal lady: long hip-length silk jacket with symmetric square front collar or tiny ties and side slits, near-straight wide sleeves, over a very full high-waisted multi-panel silk skirt; muted rich colours with subtle woven lotus or cloud patterns; hair parted and coiled loosely on top with a modest added hairpiece, lower part covering the nape, a few gold or jade hairpins. No towering wig, no short late-Joseon jacket, no wonsam or jeogui. EASTPALACE: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.
+Create ONE still starting frame: An empty silk floor cushion in a quiet room with a neatly folded crown princess jacket placed on it; a folding screen behind. No people.
+Composition: Low eye-level still life, cushion in lower centre, open space above.
+Lighting and palette: Warm sunset light through paper doors, long soft shadows.
+Keep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.

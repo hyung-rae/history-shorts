@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (UJ-OLD, PALACE-SABI, COURT-LADY, OFFICIAL), architecture and light direction.
+Primary motion: People walk across the courtyard at a natural pace; the king stays on the terrace.
+Camera: Slow crane-down toward the courtyard.
+End state: Courtyard bustle at eye level with the hall behind.
+Approximate length for external editing: about 5 seconds (estimate from the uploaded edit). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

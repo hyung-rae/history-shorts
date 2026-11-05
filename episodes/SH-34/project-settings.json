@@ -1,0 +1,144 @@
+{
+  "guide_version": "channel-v1.1",
+  "project_id": "SH-34",
+  "title": "의자왕 — 늦게 쓴 왕관 (이미지 재제작)",
+  "reference_status": "pending",
+  "era": "백제 의자왕대 630년대~660년",
+  "places": [
+    "사비 왕궁(관북리 추정)",
+    "부소산·백마강",
+    "대야성",
+    "당 선상"
+  ],
+  "notion_page_id": "40faeb6ca5a98196ba47f4daa05c47bb",
+  "source_episode": "SH-2",
+  "script_version": "업로드 최종본(script-final.txt)",
+  "image_set_version": "v01 (미생성)",
+  "palette_arc": [
+    "Cool dusk blue with small amber lamp accents.",
+    "Fading violet-grey dusk, mist on the water.",
+    "Warm amber side light from a paper window.",
+    "Calm pale morning light through open doors, soft dust in the air.",
+    "Clear daylight, crisp blue sky with high clouds.",
+    "Bright afternoon light with drifting dust.",
+    "Warm low late-afternoon sun with long shadows.",
+    "Dim amber lamp light, desaturated warm palette.",
+    "Cold blue night against the warm door glow.",
+    "Heavy blue-grey overcast, muted colours.",
+    "Blue-grey overcast, desaturated, no blood.",
+    "Cold grey sea light, low contrast.",
+    "Neutral soft light with a single warm beam.",
+    "Warm golden sunrise light.",
+    "Dull red dusk fading to blue-grey.",
+    "Soft amber behind the curtain, cool shadow in front.",
+    "Split lighting: warm amber from the left, cool blue-grey shadow on the right."
+  ],
+  "reference_priority": [
+    "UJ-MID",
+    "UJ-OLD",
+    "CROWN",
+    "PALACE-SABI"
+  ],
+  "visual_research": "library/eras/baekje-7c.md",
+  "continuity": "의자왕은 UJ-MID→UJ-OLD를 같은 골격으로 노화. 관은 CROWN 하나로 고정(즉위 전 2-1a는 금꽃 없는 검은 관모, 항복 이후는 관 없음).",
+  "references": [
+    {
+      "id": "UJ-MID",
+      "subject": "의자왕 즉위 전후·재위 초 중년(641~650년경)",
+      "basis": "복식=『당서』 계열 기록 일부, 얼굴=재구성(초상 없음)",
+      "description": "Korean king of Baekje in his late 30s to 40s, strong square face, dark neatly trimmed moustache and short chin beard, composed and sharp gaze; wide-sleeved deep purple silk robe closed left-over-right, dark blue brocade trousers at the hem, plain leather belt with a few small flat gold plaques, black leather shoes; black silk gauze cap of modest height with a small delicate openwork gold flower ornament at the front.",
+      "kind": "image"
+    },
+    {
+      "id": "UJ-OLD",
+      "subject": "의자왕 말년(655~660년)",
+      "basis": "얼굴·말년 외모=재구성",
+      "description": "The same king as UJ-MID aged about sixty, thin and worn, deep lines at the eyes and mouth, greying thin beard, tired heavy-lidded eyes, shoulders slightly bowed. At court he still wears the deep purple robe and the black gauze cap with the small gold flower; after the fall he wears a plain dark purple robe with no cap ornament, hair tied in a simple dark cloth wrap.",
+      "kind": "image"
+    },
+    {
+      "id": "CROWN",
+      "subject": "백제 왕의 오라관(검은 라관+금꽃)",
+      "basis": "검은 라관+금꽃=기록, 형태=재구성. 무령왕릉 관식 복제 금지",
+      "description": "A black silk gauze cap of modest height with a small openwork gold flower ornament at the front, fine and delicate, not a large gold crown; for ritual scenes only, one slim bird feather rises on each side. No dangling bead curtain, no Silla tree-shaped gold crown, no copy of the 6th-century Muryeong tomb ornaments.",
+      "kind": "image"
+    },
+    {
+      "id": "PALACE-SABI",
+      "subject": "사비 왕궁(관북리 추정)",
+      "basis": "위치=관북리 왕궁 추정 2차, 건축 형태=재구성",
+      "description": "Baekje royal palace at Sabi: a large single-story timber hall with gray tiled hipped roof, lotus-pattern round eave-end tiles, reddish painted wooden pillars, set on a low earthen and stone platform in a wide courtyard, a lotus pond nearby and wooded hills behind. Restrained and earthy, much smaller and plainer than Joseon Gyeongbokgung.",
+      "kind": "image"
+    },
+    {
+      "id": "MU",
+      "subject": "무왕 말년(630년대)",
+      "basis": "인물=기록, 외모=재구성",
+      "description": "Elderly Baekje king in his late 60s, frail, thin white beard, gentle tired eyes, in the same wide-sleeved deep purple royal robe and black gauze cap with a small gold flower, seated on a low platform with a fur-edged cushion.",
+      "kind": "text"
+    },
+    {
+      "id": "OFFICIAL",
+      "subject": "백제 관인",
+      "basis": "관등 복색·관식=2차, 세부=재구성",
+      "description": "Baekje court official in a wide-sleeved, left-over-right belted robe in muted purple or deep red, narrow trousers and dark leather shoes, black gauze cap with a slender silver flower-and-leaf openwork ornament at the front; lower ranks in blue or plain robes with no silver ornament.",
+      "kind": "text"
+    },
+    {
+      "id": "COURT-LADY",
+      "subject": "백제 궁중 여성",
+      "basis": "머리=『수서』 2차, 복식=재구성",
+      "description": "Baekje court woman in a short waist-length jacket with a left-over-right front and contrasting trim at collar and cuffs, over a long pleated floor-length skirt in muted madder red or indigo; hair braided and coiled on top of the head, no face powder, minimal jewelry. Not a Joseon hanbok, not a Tang court gown.",
+      "kind": "text"
+    },
+    {
+      "id": "BAEKJE-SOLDIER",
+      "subject": "640년대 백제군",
+      "basis": "갑옷=공산성 출토 미늘 2차, 구성=재구성",
+      "description": "Baekje soldier of the 640s in black-lacquered scale armor of small overlapping leather scales over chest and shoulders, simple iron helmet, dark tunic and trousers, leather boots, iron ring-pommel sword and spear; matte worn lacquer, no readable writing, no round mirror plate on the chest.",
+      "kind": "text"
+    },
+    {
+      "id": "TANG-SOLDIER",
+      "subject": "660년 당군",
+      "basis": "전부 재구성",
+      "description": "Tang Chinese soldier of 660 in iron lamellar armor with layered shoulder cover and a pointed iron helmet with neck guard, dark red or brown surcoat, round wooden shield, long spear, practical and battle-worn; not Ming-style, no theatrical decoration.",
+      "kind": "text"
+    },
+    {
+      "id": "SILLA-SOLDIER",
+      "subject": "660년 신라군",
+      "basis": "전부 재구성",
+      "description": "Silla soldier of 660 in simple iron lamellar armor over a short dark blue or brown tunic, trousers in cloth wraps, plain iron helmet, spear and straight sword, leaner and less ornate than Tang troops.",
+      "kind": "text"
+    },
+    {
+      "id": "FORTRESS",
+      "subject": "백제·신라 산성",
+      "basis": "부소산성=2차, 형태=재구성",
+      "description": "Korean hill fortress of the 7th century: a long earthen and stone wall following a ridge, a timber gate tower with gray tiled roof, wooden palisade and watch platforms, forested slopes. No Joseon or European stone castle, no Great Wall.",
+      "kind": "text"
+    },
+    {
+      "id": "BANQUET-WARE",
+      "subject": "백제 연회 그릇",
+      "basis": "전부 재구성",
+      "description": "Baekje banquet vessels: gray-blue unglazed pedestal cups and small bowls, lidded jars, and a few plain bronze or silver cups on a low wooden table; simple shapes, no celadon, no Joseon porcelain, no gold fantasy goblets.",
+      "kind": "text"
+    },
+    {
+      "id": "TANG-FLEET",
+      "subject": "660년 당 수군 선단",
+      "basis": "기록(소정방 수군)=개요, 선박 형태=재구성",
+      "description": "A fleet of 7th-century Tang wooden war junks with layered mat sails and plain dark hulls, oars out, rows of armored men on deck; no cannons, no later Ming treasure ships.",
+      "kind": "text"
+    },
+    {
+      "id": "MEMORIAL",
+      "subject": "상소문 두루마리",
+      "basis": "성충 간언 기록=개요, 형태=재구성",
+      "description": "A rolled paper memorial tied with a plain cord, its inner surface blank or with abstract unreadable strokes only.",
+      "kind": "text"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (HWIBIN, SUNBIN, NAM, SONG, BIN-COSTUME, PALACE-GB), architecture and light direction.
+Primary motion: The four women continue walking slowly away, skirts swaying naturally.
+Camera: Locked camera with a very slight pull-back.
+End state: Women smaller, nearer the bright gate; no one disappears or merges.
+Approximate length for external editing: about 5 seconds (estimate).
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

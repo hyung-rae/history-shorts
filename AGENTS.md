@@ -5,8 +5,8 @@
 ## 위치
 
 - 운영 색인·상태·명령: docs/제작_운영가이드.md. 단계 세부: docs/production/01~06. 공통 시각값: standards/current.json이 지정한 버전.
-- 편별 작업: episodes/<ID>/ (Git 제외, 삭제·강제 추가 금지). manifest는 preproduction v2 계약.
-- 재사용 자산: library/refs(승인 기준 이미지), library/eras(시대별 고증). 새 편은 여기서 먼저 찾는다.
+- 편별 작업: episodes/<ID>/ (텍스트는 Git 추적, 생성 이미지는 Git 제외·로컬 전용. 삭제 금지, 이미지 강제 추가 금지). manifest는 preproduction v2 계약.
+- 재사용 자산: library/refs(승인 기준 이미지, 이미지까지 Git 추적), library/eras(시대별 고증). 새 편은 여기서 먼저 찾는다.
 - 스킬 원본 .agents/skills(.claude/skills는 링크), 훅은 scripts/history_hook.py를 .codex/hooks.json·.claude/settings.json이 호출. 한쪽만 고치지 않는다.
 
 ## 대본·사료

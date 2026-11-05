@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (SEJONG, PALACE-GB, PROP-DOC), architecture and light direction.
+Primary motion: The king slowly moves the paused brush away from the sheet toward the ink stone; add no further ink marks.
+Camera: Slow push-in.
+End state: Brush held above the ink stone, king looking down at the unchanged paper.
+Approximate length for external editing: about 10 seconds (estimate).
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

@@ -1,1 +1,196 @@
-{"version": 1, "entries": []}
+{
+  "version": 1,
+  "entries": [
+    {
+      "library_id": "LIB-J15-SEJONG",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-SEJONG_v01.png",
+      "sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d",
+      "kind": "person",
+      "subject": "세종 40~50대 (1430~40년대)",
+      "era": "1418–1450",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01_prompt.txt",
+      "basis": "복식=[확인] 대홍 곤룡포·익선관(1444 정복화), 체형=[2차] 비중, 얼굴=[재구성]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "어진·초상 없음, 얼굴 재구성",
+        "1444년 이전 포의 색·보는 미확인(같은 기준으로 재구성)",
+        "임종 무렵은 이 이미지로 병약 변형(SH-33 SEJONG-OLD)"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-BIN-COSTUME",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-BIN-COSTUME_v01.png",
+      "sha256": "c0688d96d6a987d82b386c3c4027ae8df9663a75310a4430778acddfdd785be8",
+      "kind": "costume",
+      "subject": "15세기 전반 왕실 여성 복식 공통 (세자빈·대군부인급)",
+      "era": "1400–1450",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-BIN-COSTUME_v01.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-BIN-COSTUME_v01_prompt.txt",
+      "basis": "[확인] 15세기 사대부가 착장(긴 저고리·폭 넓은 치마·얹은머리), 왕실 적용=[재구성]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "특정 인물 신원 아님, 색·장식만 바꿔 인물별 적용",
+        "적의·원삼·당의·후기 가체 아님"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-HWIBIN",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-HWIBIN_v01.png",
+      "sha256": "579945c8c391d38f56588de0046ab9076c52304928184ae291c911a516917d2b",
+      "kind": "person",
+      "subject": "휘빈 김씨 (문종 첫 세자빈, 16~18세)",
+      "era": "1427–1429",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01_prompt.txt",
+      "basis": "복식=BIN-COSTUME, 얼굴=[재구성]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "어진·초상 없음, 얼굴 재구성",
+        "BIN-COSTUME 짙은 녹색 저고리·아이보리 치마 변형"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-SUNBIN",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-SUNBIN_v01.png",
+      "sha256": "8bf71ba3d459399a13ad59c07c9fba9ebd6266aef46df13549cda3b4802eb2a0",
+      "kind": "person",
+      "subject": "순빈 봉씨 (문종 두 번째 세자빈, 10대 후반~20대 초)",
+      "era": "1429–1436",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01_prompt.txt",
+      "basis": "복식=BIN-COSTUME, 얼굴=[재구성]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "어진·초상 없음, 얼굴 재구성",
+        "BIN-COSTUME 남색 저고리·연분홍 치마·옥 장식 1점 변형"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-SONG",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-SONG_v01.png",
+      "sha256": "b99b31c0a5251cf7dd2288e8cc59af2f86d58a15fb0dee410a8eb9696c8e72f3",
+      "kind": "person",
+      "subject": "영응대군 부인 송씨",
+      "era": "1440s–1450s",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-SONG_v02_prompt.txt",
+      "basis": "복식=BIN-COSTUME보다 수수하게(세자빈 아래 위계), 얼굴=[재구성]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "어진·초상 없음, 얼굴 재구성",
+        "SH-33 v02(색·장식 수정본)을 승격"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-YEONGEUNG-CHILD",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-YEONGEUNG-CHILD_v01.png",
+      "sha256": "18555a1a291a403e319aad7d01cc53e8846f1c80be40d65cd051a4ecb9d540a9",
+      "kind": "person",
+      "subject": "영응대군 11세 (1445)",
+      "era": "1434–1445",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG-CHILD_v01.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG-CHILD_v01_prompt.txt",
+      "basis": "[확인] 흉배 없는 포(흉배 제도 1454 시작), 얼굴=[재구성]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "어진·초상 없음, 얼굴 재구성",
+        "흉배 없음 — 1454년 이후 장면에 그대로 쓰지 않는다"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-YEONGEUNG",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-YEONGEUNG_v01.png",
+      "sha256": "16c555a8a316114cd1869eaf3224be0e90035e34bae105680bf7adbfefb4ef27",
+      "kind": "person",
+      "subject": "영응대군 16~19세 (1450년대)",
+      "era": "1450–1454",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02_prompt.txt",
+      "basis": "[확인] 흉배 없는 포·사저 직령/철릭, 얼굴=YEONGEUNG-CHILD 골격 유지 [재구성]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "어진·초상 없음, 얼굴 재구성",
+        "SH-33 v02(성인화 수정본)을 승격",
+        "흉배 없음 — 1454년 이후 장면에 그대로 쓰지 않는다"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-PALACE-GB",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-PALACE-GB_v01.png",
+      "sha256": "6a3593a4fa341a13607a045ee8fadc6af4eba70ca8d56b98b4528372be58f6e7",
+      "kind": "place",
+      "subject": "15세기 전반 경복궁 근정전·사정전 외경",
+      "era": "1395–1450",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01_prompt.txt",
+      "basis": "[확인] 1867 중건 이전, 2단 월대·회색 기와·절제된 단청 / 규모 [2차]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "현존 1867 중건 건물보다 작고 단출하게 재구성",
+        "근정전 창건 당시 층수·단청 미확인"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J15-EASTPALACE",
+      "version": "v01",
+      "path": "library/refs/joseon-15c/LIB-J15-EASTPALACE_v01.png",
+      "sha256": "5d9d3537b18c4b7092d1847a19890808b6744903f318ddb7cc04f087ca09d6f1",
+      "kind": "place",
+      "subject": "동궁 자선당 내부 (1427 신축)",
+      "era": "1427–1450",
+      "source_episode": "SH-33",
+      "source_path": "episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png",
+      "prompt": "episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02_prompt.txt",
+      "basis": "장소=[2차], 내부=[재구성]",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-04",
+      "qa": "episodes/SH-33/qa/image-review-v01.md (참조 구분: 기준 9종 사용자 시각 승인 pass)",
+      "known_limits": [
+        "내부 배치·가구는 재구성",
+        "SH-33 v02(내부 구도 수정본)을 승격"
+      ],
+      "status": "active"
+    }
+  ]
+}

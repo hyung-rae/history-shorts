@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-05",
+  "script_version": "v1.3",
+  "manifest_version": "draft-03",
+  "active_shots": 13,
+  "excluded_shots": [
+    "5-1a",
+    "5-1b"
+  ],
+  "excluded_files_preserved": true,
+  "proposed_addition": {
+    "id": "5-2b",
+    "status": "proposal_only_not_generated_or_added"
+  },
+  "estimated_seconds_total": 100.0,
+  "timing_measured": false,
+  "checks": [
+    {
+      "shot_id": "1-1a",
+      "image": "episodes/SH-33/images/SH-33_1-1a_v01.png",
+      "sha256": "abf0bc35f3231a6f7ccf85c49324eae486c6ba5611f6514b4c965bb473dfb816",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_1-1a_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "1-1b",
+      "image": "episodes/SH-33/images/SH-33_1-1b_v01.png",
+      "sha256": "5f22987ec55e7d6c144a2744cf5e4d06a1c474e1dc49780acc1ff2a5bf584ee7",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_1-1b_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "2-1a",
+      "image": "episodes/SH-33/images/SH-33_2-1a_v01.png",
+      "sha256": "98d4beb1453545e96b91c309dfd5e3760489b1a86b12c3e6e979f2eeea5a3e6f",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_2-1a_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "2-1b",
+      "image": "episodes/SH-33/images/SH-33_2-1b_v01.png",
+      "sha256": "04d27b6d7ebb24956d970b17108d0737001c7624ce099af15186dac4f93dd8d0",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_2-1b_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "2-2a",
+      "image": "episodes/SH-33/images/SH-33_2-2a_v01.png",
+      "sha256": "ad035ed897e83c1ab0db984236cb1c69d9b5914615145110c3a9f6cb708fa322",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_2-2a_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "3-1a",
+      "image": "episodes/SH-33/images/SH-33_3-1a_v01.png",
+      "sha256": "fd2fcd2db7cf696596a6d6341679b2e6483faac967fa02d3b6b43cf043773dde",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_3-1a_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "3-1b",
+      "image": "episodes/SH-33/images/SH-33_3-1b_v01.png",
+      "sha256": "b4ebfce9dea2305136617cedfd366d6d6ee52b7fef377e23c6ed95ec271bfeb4",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_3-1b_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "3-2a",
+      "image": "episodes/SH-33/images/SH-33_3-2a_v01.png",
+      "sha256": "c60e55ad3a9a1297c9b62786a45220857ee4766e6e2fb2c07de26a00706f378c",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_3-2a_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "3-2b",
+      "image": "episodes/SH-33/images/SH-33_3-2b_v01.png",
+      "sha256": "95c5952bcf3816543b856df4220f41481969e11d81978ff20e82eff9a086952b",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_3-2b_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "4-1a",
+      "image": "episodes/SH-33/images/SH-33_4-1a_v01.png",
+      "sha256": "bdedf175d23f51fa6a74d2fba744fae4041dac7b485dadada015c85b97cce14e",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_4-1a_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "5-2a",
+      "image": "episodes/SH-33/images/SH-33_5-2a_v01.png",
+      "sha256": "3467189f9cfb96bfc864dd32aa934b49cb786ef2ddb619b301f6af2cbeceee04",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_5-2a_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "6-1a",
+      "image": "episodes/SH-33/images/SH-33_6-1a_v01.png",
+      "sha256": "e8ac3c755846e7a07528ed9c75a1229f90210fa08d8b0179ca145a9b6dffb37d",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_6-1a_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    },
+    {
+      "shot_id": "6-1b",
+      "image": "episodes/SH-33/images/SH-33_6-1b_v01.png",
+      "sha256": "2ecb52b1b6d266dfe3e002bd5fcc99a0c4865d9b0afe91f2c5e821e3ce00ef55",
+      "motion_prompt": "episodes/SH-33/prompts/SH-33_6-1b_v01_motion.txt",
+      "result": "files_and_mapping_pass"
+    }
+  ]
+}

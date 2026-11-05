@@ -197,6 +197,12 @@ class PreproductionTests(unittest.TestCase):
         self.assertIn('episodes/E1/images/E1_thumbnail_v02_1080x1920.jpg',readme);self.assertIn('episodes/E1/publish/youtube-upload_v01.md',readme)
         with self.assertRaises(ValueError):build(self.path,self.root)
 
+    def test_package_readme_uses_storyboard_shot_narration(self):
+        (self.ep/'storyboard.csv').write_text('shot_id,narration\n1a,"숏 첫 줄\n숏 둘째 줄"\n')
+        self.complete_fixture()
+        readme=(build(self.path,self.root)/'README.md').read_text()
+        self.assertIn('| 01_1a | 1 | 5 | 숏 첫 줄 숏 둘째 줄 |',readme);self.assertNotIn('〃',readme)
+
     def test_new_project_isolated_and_no_overwrite(self):
         ep=create('E2','두 번째 편',self.root)
         self.assertTrue((ep/'manifest.json').exists())

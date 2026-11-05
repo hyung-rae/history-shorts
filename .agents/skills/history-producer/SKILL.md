@@ -11,5 +11,5 @@ AGENTS.md 규칙을 따른다. 이미지 생성(Codex)과 영상·업로드(사�
 - 순서: 조사(history-research) → 대본(history-hook-script) → 시각 기준·프롬프트(history-video-prompts) → 이미지(history-image-assets, Codex 고정) → 검수(history-image-qa) → 업로드 정보(history-upload-info) → 인계 패키지.
 - 시대 고증·기준 이미지는 library/eras·library/refs에서 먼저 찾는다.
 - 하위 에이전트는 필요할 때만 쓰고 입력·출력 경로를 분리한다. manifest·Notion 쓰기는 직접 취합한다. Notion은 이정표에서만 갱신한다.
-- 최종본 공유 시 docs/production/stage5_게시.md로 회수한다.
+- 사용자가 회수를 요청하면 Notion의 최종 대본·게시 정보를 docs/production/stage5_게시.md로 회수한다.
 - 미생성 이미지·미실행 검수를 완료로 보고하지 않는다.

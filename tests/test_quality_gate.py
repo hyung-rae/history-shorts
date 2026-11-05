@@ -121,7 +121,7 @@ class PreproductionTests(unittest.TestCase):
         self.write('qa/review.json',{r:{'status':'pass','fingerprint':fp,'reviewer':'TEST FIXTURE ONLY','reviewed_at':'2026-11-04','evidence':['unit test only']} for r in ['history','image','consistency','handoff']})
         self.assertEqual(self.report('handoff')['errors'],[])
         p=build(self.path,self.root)
-        self.assertIn('MAID',(p/'assets.json').read_text());self.assertFalse((p/'references/MAID.png').exists())
+        self.assertFalse((p/'references').exists())
         self.m['reference_assets'][-1]['description']=''
         self.assertTrue(any('글 참조' in e for e in self.report()['errors']))
 
@@ -187,12 +187,15 @@ class PreproductionTests(unittest.TestCase):
         self.assertTrue(any('unused' in e for e in self.report('handoff')['errors']))
 
     def test_build_portable_package_without_video(self):
-        self.complete_fixture();p=build(self.path,self.root)
+        self.complete_fixture()
+        (self.ep/'images/E1_thumbnail_v01_1080x1920.jpg').write_bytes(b'old');(self.ep/'images/E1_thumbnail_v02_1080x1920.jpg').write_bytes(b'new')
+        p=build(self.path,self.root)
         with zipfile.ZipFile(str(p)+'.zip') as z:
-            names=z.namelist()
-            self.assertTrue(any('/images/E1_1a_v01.png' in n for n in names))
-            self.assertFalse(any(n.endswith('.mp4') for n in names))
-        self.assertIn('images/E1_1a_v01.png',(p/'storyboard.csv').read_text())
+            names=sorted(n.split('/',1)[1] for n in z.namelist())
+        # 패키지는 README와 숏별 이미지+모션 쌍뿐이다.
+        self.assertEqual(names,['README.md','shots/01_1a/E1_1a_v01.png','shots/01_1a/E1_1a_v01_motion.txt'])
+        readme=(p/'README.md').read_text();self.assertIn('| 01_1a | 1 | 5 | 검증 문장 |',readme)
+        self.assertIn('episodes/E1/images/E1_thumbnail_v02_1080x1920.jpg',readme);self.assertIn('episodes/E1/publish/youtube-upload_v01.md',readme)
         with self.assertRaises(ValueError):build(self.path,self.root)
 
     def test_new_project_isolated_and_no_overwrite(self):

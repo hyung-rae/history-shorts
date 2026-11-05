@@ -5,7 +5,7 @@
 ## 언제·어디에
 
 - 파일: `episodes/<ID>/publish/youtube-upload_vNN.md`.
-- 4단계 인계에서 v01을 쓴다. `--stage handoff` 검사가 파일이 있는지 확인하고, `build_handoff.py`가 최신 버전을 패키지에 `youtube-upload.md`로 넣는다.
+- 4단계 인계에서 v01을 쓴다. `--stage handoff` 검사가 파일이 있는지 확인하고, `build_handoff.py`가 패키지 README에 최신 버전 경로를 적는다.
 - 외부 최종본을 회수(stage5_게시)한 뒤 대본·제목이 바뀌면 버전을 올린다. 이전 버전은 지우지 않는다.
 - 업로드 후에는 실제 게시 제목·URL·날짜를 stage5_게시의 `prepare_final.py`로 기록하고, 이 파일의 `게시` 줄에도 적는다.
 

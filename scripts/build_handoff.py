@@ -1,12 +1,30 @@
-"""Package reviewed still images and animation instructions; never requires video."""
+"""Package reviewed still images and their motion prompts for an external video tool; never requires video."""
 import argparse
-import csv
 import json
 import re
 import shutil
 import zipfile
 from pathlib import Path
-from quality_gate import ROOT,digest,fingerprint,inside,load,validate,image_size
+from quality_gate import ROOT,fingerprint,inside,load,validate
+
+
+def readme(m,shots,upload,thumb):
+    cell=lambda s:' '.join(str(s or '').split()).replace('|','／')
+    # 한 컷의 내레이션은 여러 숏이 나눠 쓰므로 컷의 첫 숏에만 적는다.
+    rows=[f"| {s['folder']} | {s['cut_id']} | {s['seconds'] or 0:g} | {cell(s['narration']) if i==0 or shots[i-1]['cut_id']!=s['cut_id'] else '〃'} |" for i,s in enumerate(shots)]
+    total=sum(s['seconds'] or 0 for s in shots)
+    return '\n'.join([
+        f"# {m['episode_id']} 외부 영상 제작 안내 ({m['version']})",'',
+        '## 사용 순서','',
+        '1. `shots/` 폴더를 번호 순서대로 연다. 폴더마다 이미지(`.png`) 1장과 영상화 프롬프트(`_motion.txt`) 1개가 들어 있다.',
+        '2. 외부 영상 툴에 이미지를 시작 프레임으로 넣고 `_motion.txt` 내용을 프롬프트로 넣는다. 얼굴·관·손이 바뀌지 않게 작은 동작만 쓴다.',
+        '3. 만든 클립을 같은 순서로 이어 붙이고 아래 내레이션에 맞춘다.',
+        '4. 대본을 고쳤으면 최종 내레이션을 작업자에게 넘긴다(회수).','',
+        f'## 숏 순서 (예상 합계 약 {total:g}초)','',
+        '| 폴더 | 컷 | 초 | 내레이션 (〃 = 위 숏과 같은 내레이션) |','|---|---|---|---|',*rows,'',
+        '## 업로드할 때 (패키지 밖, 프로젝트 폴더)','',
+        f'- 제목·설명·태그: `{upload}`',
+        f'- 썸네일: `{thumb}`' if thumb else '- 썸네일: 아직 없음(작업자에게 요청)',''])
 
 
 def build(manifest,root=ROOT):
@@ -21,39 +39,20 @@ def build(manifest,root=ROOT):
     target.mkdir(parents=True)
     zip_created=False
     try:
-        for directory in ['images','prompts','references','qa']:
-            (target/directory).mkdir()
-        for key,name in [('script','script.md'),('storyboard','storyboard.csv'),('handoff_readme','README.md')]:
-            shutil.copy2(inside(root,m['files'][key]),target/name)
-        assets=[]
+        # 영상 툴에 필요한 이미지+모션 쌍만 넣는다. 검수·추적 기록의 원본은 episodes/<ID>/에 있다.
+        shots=[]
         for cut in m['cuts']:
             for shot in cut['shots']:
-                paths={}
-                for key,folder in [('image','images'),('image_prompt','prompts'),('motion_prompt','prompts')]:
-                    source=inside(root,shot[key]);dest=target/folder/source.name
-                    if dest.exists():
-                        raise ValueError('인계 파일명 충돌: '+source.name)
-                    shutil.copy2(source,dest);paths[key]=str(dest.relative_to(target))
-                assets.append({'cut_id':cut['id'],'shot_id':shot['id'],'narration':cut['narration'],'estimated_duration_seconds':shot.get('estimated_duration_seconds'),'files':paths,'image_sha256':digest(inside(root,shot['image'])),'dimensions':image_size(inside(root,shot['image']))})
-        references=[]
-        for ref in m['reference_assets']:
-            if ref.get('kind')=='text':
-                references.append({'id':ref['id'],'kind':'text','description':ref['description']});continue
-            source=inside(root,ref['path']);dest=target/'references'/(ref['id']+source.suffix.lower())
-            shutil.copy2(source,dest);references.append({'id':ref['id'],'path':str(dest.relative_to(target)),'sha256':digest(source)})
-        shutil.copy2(max((manifest.resolve().parent/'publish').glob('youtube-upload_v*.md'),key=lambda p:int(re.search(r'_v(\d+)',p.name).group(1))),target/'youtube-upload.md')
-        shutil.copy2(inside(root,m['review_file']),target/'qa/review.json')
-        shutil.copy2(inside(root,m['files']['claims']),target/'qa/claims.json')
-        shutil.copy2(inside(root,m['files']['project_settings']),target/'qa/project-settings.json')
-        shutil.copy2(inside(root,m['files']['channel_guide']),target/'qa/channel-guide.json')
-        (target/'assets.json').write_text(json.dumps({'episode_id':m['episode_id'],'version':m['version'],'guide_version':m['guide_version'],'fingerprint':fp,'scope':m['scope'],'assets':assets,'references':references},ensure_ascii=False,indent=2))
-        # A portable order table uses package-relative paths rather than workspace paths.
-        with (target/'storyboard.csv').open('w',newline='') as f:
-            w=csv.writer(f);w.writerow(['cut_id','shot_id','narration','image','image_prompt','motion_prompt','estimated_seconds'])
-            for row in assets:
-                w.writerow([row['cut_id'],row['shot_id'],row['narration'],row['files']['image'],row['files']['image_prompt'],row['files']['motion_prompt'],row['estimated_duration_seconds']])
-        checksums={str(p.relative_to(target)):digest(p) for p in sorted(target.rglob('*')) if p.is_file()}
-        (target/'checksums.json').write_text(json.dumps(checksums,ensure_ascii=False,indent=2))
+                folder=f'{len(shots)+1:02d}_'+shot['id'];(target/'shots'/folder).mkdir(parents=True)
+                for key in ['image','motion_prompt']:
+                    source=inside(root,shot[key]);shutil.copy2(source,target/'shots'/folder/source.name)
+                shots.append({'folder':folder,'cut_id':cut['id'],'narration':cut['narration'],'seconds':shot.get('estimated_duration_seconds')})
+        episode=manifest.resolve().parent
+        latest=lambda paths:max(paths,key=lambda p:int(re.search(r'_v(\d+)',p.name).group(1)),default=None)
+        rel=lambda p:p and str(p.relative_to(root.resolve()))
+        upload=latest(episode.glob('publish/youtube-upload_v*.md'))
+        thumb=latest(episode.glob('images/'+m['episode_id']+'_thumbnail_v*_1080x1920.jpg'))
+        (target/'README.md').write_text(readme(m,shots,rel(upload),rel(thumb)))
         z=zipfile.ZipFile(zip_path,'x',zipfile.ZIP_DEFLATED)
         zip_created=True
         with z:

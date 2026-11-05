@@ -1,0 +1,27 @@
+# SH-35 기준 이미지 생성 프롬프트 v01
+
+장면보다 먼저 생성·승인한다. 이미지 참조는 2개 이상 장면에 나오는 인물 3명(TAEJONG·MININ·YEONSAN)뿐이고, 나머지는 장면 프롬프트 안의 글 참조다. 승인 후 images/refs/에 저장하고 manifest reference_assets.path·sha256을 채운다. 고증: library/eras/joseon-15c.md(‘태종 초·연산군대 보충’ 절).
+
+## TAEJONG · 태종(이방원) 30대 중후반(1401~1404)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Joseon king Taejong (Yi Bang-won) in his mid-to-late 30s, robust build, square jaw, dark short moustache and short full beard, alert intense eyes with a trace of dry humour. At court: deep crimson round-collared royal robe with narrow sleeves and small gold dragon roundels on chest and shoulders, black winged ikseongwan cap, jade-plaque belt. When hunting: dark red cheollik riding robe with a pleated lower skirt, leather belt with quiver, black moderate-brim hunting hat tied under the chin, leather boots.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-to-late 15th-century Joseon costume. Include a small inset of the hunting outfit on the same figure. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+근거: 인물=기록, 얼굴=재구성(어진 없음), 복식=세종대 기준 연속 재구성
+
+## MININ · 사관 민인생(1401)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Joseon junior court historian (sagwan) Min In-saeng in his late 20s, slender upright posture, narrow calm face, very light moustache, steady unwavering gaze, faint ink stains on the fingertips; plain dark green round-collared official robe (danryeong) with no rank badge, black gauze official hat (samo) with small side wings, thin black belt; holds a slim brush and a folded sheaf of blank paper.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-to-late 15th-century Joseon costume. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+근거: 인물·직책=기록(태종실록 1.4.29), 나이·얼굴=재구성, 관복 색=재구성
+
+## YEONSAN · 연산군 22세(1498)
+
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left.
+Subject: Joseon king Yeonsangun aged about 22 in 1498, lean, pale complexion, sharp narrow eyes, thin moustache, cold restless expression; deep crimson round-collared royal robe with gold five-clawed dragon roundels on chest and shoulders, black winged ikseongwan cap, jade-plaque belt.
+Show the full figure front view and a separate three-quarter view with a clear face, consistent identity, accurate early-to-late 15th-century Joseon costume. No text, labels, logos or watermarks.
+Production requirements: One vertical 9:16 reference image, ideally 1080x1920, everything entirely within frame, nothing cropped, no panel borders. Historical visual reconstruction, not a likeness of an actor. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+근거: 인물=기록, 얼굴=재구성(어진 없음), 복식=1444 이후 곤룡포 제도

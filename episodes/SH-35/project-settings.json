@@ -1,0 +1,25 @@
+{
+  "guide_version": "channel-v1.1",
+  "project_id": "SH-35",
+  "title": "사관 — “위에 하늘이 있습니다”",
+  "reference_status": "pending (TAEJONG·MININ·YEONSAN 생성 전)",
+  "era": "조선 태종 1년(1401)·4년(1404), 연산군 4년(1498), 현재",
+  "places": [
+    "조선 초 전각·뜰(1401)",
+    "초봄 사냥터(1404)",
+    "연산군대 전각 밤(1498)",
+    "빗속 빈 사관 자리(1498)",
+    "사고(史庫)",
+    "오늘날 열람실"
+  ],
+  "notion_page_id": "40faeb6ca5a98142a51fd20fca5cffd8",
+  "script_version": "v2.4 확정(script.md)",
+  "image_set_version": "v01 (12장) 계획",
+  "palette_arc": [
+    "차분한 흐린 아침(1401)",
+    "엷은 초봄 낮, 가벼운 웃음(1404)",
+    "차가운 밤 촛불(1498)",
+    "빗속 회청(1498)",
+    "새벽 금빛 → 따뜻한 서고 → 오늘의 중립광 → 맑은 새벽 하늘(결말)"
+  ]
+}

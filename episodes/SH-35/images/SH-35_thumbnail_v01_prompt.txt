@@ -1,0 +1,7 @@
+# 문구는 사용자 확인 전 제안(후보 A). 생성 전에 확정 문구로 바꾼다(docs/production/stage2_프롬프트.md ‘썸네일’).
+Vertical 9:16 Korean history YouTube Shorts thumbnail in grounded cinematic photorealistic CGI, same style and lighting texture as the episode's scene images.
+Attach approved reference image: MININ. Lock his face, age, light moustache, dark green round-collared robe without rank badge and black samo hat.
+Single frame, no split or collage: chest-up close-up of the young Joseon court historian Min In-saeng (1401), holding a slim brush near his chest, looking slightly up with calm unwavering resolve; he fills the upper ~65% of the frame with clear margin around the hat.
+Background: softly blurred early-Joseon palace hall pillars; warm light from one side falling into cool blue shadow on the other.
+Text, exactly and only: small gold person label '민인생' at about x10% y12%; two-line bold Korean sans-serif headline in the lower middle (inside x10%-90%, y62%-81%): first line ivory '왕에게도', second line antique gold '안 보여준 기록?'. Faint dark outline and shadow. Text must not cover the eyes or hat. Leave the lowest 12% free of text.
+No other text, logos, arrows, stickers or watermarks. Fully clothed, non-graphic. Generate 1080 x 1920 if supported.

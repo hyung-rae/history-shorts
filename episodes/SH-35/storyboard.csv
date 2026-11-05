@@ -1,0 +1,44 @@
+cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
+1-1,1-1a,"“신이 곧게 쓰지 않는다면, 위에 하늘이 있습니다.”
+1401년, 태종 앞에서 한 신하가 한 말입니다.",SH-35_1-1a_v01.png,episodes/SH-35/prompts/SH-35_1-1a_v01_image.txt,episodes/SH-35/prompts/SH-35_1-1a_v01_motion.txt,6
+1-1,1-1b,"쉬는 곳엔 들어오지 말라는 왕에게,
+이렇게 답한 사람.
+그의 이름은 민인생.
+하는 일은, 사관이었습니다.",SH-35_1-1b_v01.png,episodes/SH-35/prompts/SH-35_1-1b_v01_image.txt,episodes/SH-35/prompts/SH-35_1-1b_v01_motion.txt,7
+2-1,2-1a,"사관은 왕 곁을 지키는 사람.
+왕이 한 말, 신하들과 나눈 이야기를
+그대로 적었습니다.
+이 기록을 사초라고 합니다.
+왕이 세상을 떠나면, 이 사초를 모아
+실록이라는 역사책을 만들었죠.
+그리고 사초는, 왕조차 볼 수 없게 했습니다.",SH-35_2-1a_v01.png,episodes/SH-35/prompts/SH-35_2-1a_v01_image.txt,episodes/SH-35/prompts/SH-35_2-1a_v01_motion.txt,13
+3-1,3-1a,"이 사람들이 얼마나 꼼꼼했냐면요.
+1404년, 사냥터.
+노루를 쫓던 태종의 말이 고꾸라집니다.",SH-35_3-1a_v01.png,episodes/SH-35/prompts/SH-35_3-1a_v01_image.txt,episodes/SH-35/prompts/SH-35_3-1a_v01_motion.txt,6
+3-1,3-1b,"왕이 땅에 떨어집니다.
+다행히 다친 데는 없었습니다.
+태종은 주위를 둘러보며 말합니다.
+“사관이 알게 하지 말라.”
+그런데 이 말까지, 실록에 그대로 적혔습니다.",SH-35_3-1b_v01.png,episodes/SH-35/prompts/SH-35_3-1b_v01_image.txt,episodes/SH-35/prompts/SH-35_3-1b_v01_motion.txt,10
+4-1,4-1a,"하지만 이 기록이, 늘 웃을 일만 만든 건 아니었습니다.
+1498년, 연산군.
+사관 김일손의 사초를 가져오라 명합니다.
+신하들이 말렸지만, 왕은 물러서지 않았습니다.",SH-35_4-1a_v01.png,episodes/SH-35/prompts/SH-35_4-1a_v01_image.txt,episodes/SH-35/prompts/SH-35_4-1a_v01_motion.txt,9
+4-1,4-1b,"문제가 된 건, 사초에 실린 김종직의 글.
+앞선 임금을 헐뜯었다는 이유로,",SH-35_4-1b_v01.png,episodes/SH-35/prompts/SH-35_4-1b_v01_image.txt,episodes/SH-35/prompts/SH-35_4-1b_v01_motion.txt,6
+4-1,4-1c,"김종직은 무덤까지 파헤쳐졌고,
+그 글을 옮겨 적은 김일손은 목숨을 잃었습니다.
+기록한 사람이, 기록 때문에 죽은 겁니다.",SH-35_4-1c_v01.png,episodes/SH-35/prompts/SH-35_4-1c_v01_image.txt,episodes/SH-35/prompts/SH-35_4-1c_v01_motion.txt,8
+5-1,5-1a,"말에서 떨어진 왕의 한마디도,
+사관을 죽인 왕의 명령도,
+모두 기록으로 남았습니다.
+사관이 죽은 뒤에도,
+붓은 멈추지 않았습니다.",SH-35_5-1a_v01.png,episodes/SH-35/prompts/SH-35_5-1a_v01_image.txt,episodes/SH-35/prompts/SH-35_5-1a_v01_motion.txt,9
+5-1,5-1b,"태조부터 철종까지, 472년.
+수많은 사관이 그 자리를 지켰고,
+그 기록은 지금, 유네스코 세계기록유산이 되었습니다.",SH-35_5-1b_v01.png,episodes/SH-35/prompts/SH-35_5-1b_v01_image.txt,episodes/SH-35/prompts/SH-35_5-1b_v01_motion.txt,8
+5-1,5-1c,"왕의 실수도, 왕의 잘못도 감추지 않은 기록.
+600여 년이 지난 지금,
+우리가 그 시대를 이렇게 가까이 볼 수 있는 건,",SH-35_5-1c_v01.png,episodes/SH-35/prompts/SH-35_5-1c_v01_image.txt,episodes/SH-35/prompts/SH-35_5-1c_v01_motion.txt,7
+5-1,5-1d,"“위에 하늘이 있습니다.”
+그 한마디를 끝까지 지킨 사람들 덕분 아닐까요?",SH-35_5-1d_v01.png,episodes/SH-35/prompts/SH-35_5-1d_v01_image.txt,episodes/SH-35/prompts/SH-35_5-1d_v01_motion.txt,6

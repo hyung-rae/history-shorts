@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (TAEJONG, MININ, HALL-1401), architecture and light direction.
+Primary motion: The king's smile deepens slightly and he gives a small nod; the historian stays still.
+Camera: Locked camera, very slight slow pull-back.
+End state: King still seated, historian still kneeling, both visible.
+Approximate length for external editing: about 7 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

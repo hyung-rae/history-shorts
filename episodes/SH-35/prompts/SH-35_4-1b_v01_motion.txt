@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (YEONSAN, HALL-1498, SILLOK), architecture and light direction.
+Primary motion: His fingers tighten and crease the paper; candle flame trembles.
+Camera: Slow push-in to his eyes.
+End state: Tighter on his eyes above the creased paper.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

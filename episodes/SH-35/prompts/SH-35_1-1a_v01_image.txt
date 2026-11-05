@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: courtyard of a modest early-Joseon palace hall, 1401 CE (early 15th century), overcast morning. Joseon dynasty, Korea.
+Attach approved reference images (in order): MININ. Lock their identities, costume construction and material style. Other described elements are text-directed period reconstructions, not attached images.
+Reference notes: MININ: Joseon junior court historian (sagwan) Min In-saeng in his late 20s, slender upright posture, narrow calm face, very light moustache, steady unwavering gaze, faint ink stains on the fingertips; plain dark green round-collared official robe (danryeong) with no rank badge, black gauze official hat (samo) with small side wings, thin black belt; holds a slim brush and a folded sheaf of blank paper. HALL-1401: Modest early-Joseon timber audience hall: red-brown pillars, paper lattice doors, a raised wooden dais with a plain folding screen, restrained dancheong, stone steps down to a swept courtyard; smaller and plainer than present-day Gyeongbokgung.
+Create ONE still starting frame: MININ kneels on the stone courtyard at the foot of the hall steps, back straight, head raised, brush and folded paper held at his chest, looking up toward the hall just off-frame with calm resolve.
+Composition: Foreground: edge of worn stone steps. Midground: Min In-saeng from chest up, slightly low angle. Background: blurred red pillars and lattice doors.
+Lighting and palette: Cool neutral overcast light, muted greens and stone greys.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.

@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (MININ, HALL-1401), architecture and light direction.
+Primary motion: A light breeze moves his sleeves; he lifts his gaze slightly higher.
+Camera: Slow push-in.
+End state: Same pose, slightly closer, eyes on the sky.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

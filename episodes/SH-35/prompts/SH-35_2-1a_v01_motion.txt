@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (SAGWAN, HALL-1401, SILLOK), architecture and light direction.
+Primary motion: The historian's brush keeps writing in small steady strokes.
+Camera: Slow lateral slide from the writing hand to the sealed chest.
+End state: Frame settles on the sealed chest and tied drafts, the writing hand just leaving frame.
+Approximate length for external editing: about 13 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

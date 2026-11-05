@@ -1,0 +1,325 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-35",
+  "version": "draft-01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    1080,
+    1920
+  ],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1",
+    "5-1"
+  ],
+  "files": {
+    "script": "episodes/SH-35/script.md",
+    "claims": "episodes/SH-35/claims.json",
+    "project_settings": "episodes/SH-35/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-35/storyboard.csv",
+    "handoff_readme": "episodes/SH-35/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "TAEJONG",
+      "subject": "태종(이방원) 30대 중후반(1401~1404)",
+      "basis": "인물=기록, 얼굴=재구성(어진 없음), 복식=세종대 기준 연속 재구성",
+      "description": "Joseon king Taejong (Yi Bang-won) in his mid-to-late 30s, robust build, square jaw, dark short moustache and short full beard, alert intense eyes with a trace of dry humour. At court: deep crimson round-collared royal robe with narrow sleeves and small gold dragon roundels on chest and shoulders, black winged ikseongwan cap, jade-plaque belt. When hunting: dark red cheollik riding robe with a pleated lower skirt, leather belt with quiver, black moderate-brim hunting hat tied under the chin, leather boots.",
+      "path": null,
+      "kind": "image",
+      "status": "pending"
+    },
+    {
+      "id": "MININ",
+      "subject": "사관 민인생(1401)",
+      "basis": "인물·직책=기록(태종실록 1.4.29), 나이·얼굴=재구성, 관복 색=재구성",
+      "description": "Joseon junior court historian (sagwan) Min In-saeng in his late 20s, slender upright posture, narrow calm face, very light moustache, steady unwavering gaze, faint ink stains on the fingertips; plain dark green round-collared official robe (danryeong) with no rank badge, black gauze official hat (samo) with small side wings, thin black belt; holds a slim brush and a folded sheaf of blank paper.",
+      "path": null,
+      "kind": "image",
+      "status": "pending"
+    },
+    {
+      "id": "YEONSAN",
+      "subject": "연산군 22세(1498)",
+      "basis": "인물=기록, 얼굴=재구성(어진 없음), 복식=1444 이후 곤룡포 제도",
+      "description": "Joseon king Yeonsangun aged about 22 in 1498, lean, pale complexion, sharp narrow eyes, thin moustache, cold restless expression; deep crimson round-collared royal robe with gold five-clawed dragon roundels on chest and shoulders, black winged ikseongwan cap, jade-plaque belt.",
+      "path": null,
+      "kind": "image",
+      "status": "pending"
+    },
+    {
+      "id": "SAGWAN",
+      "subject": "이름 없는 사관(일반)",
+      "description": "Anonymous Joseon court historian in a plain dark green round-collared robe without rank badge and a black samo hat, writing with a slim brush at a low desk with inkstone and paper; face small, turned away or out of focus; clearly not the same person as Min In-saeng.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "HALL-1401",
+      "subject": "조선 초 전각(1401)",
+      "description": "Modest early-Joseon timber audience hall: red-brown pillars, paper lattice doors, a raised wooden dais with a plain folding screen, restrained dancheong, stone steps down to a swept courtyard; smaller and plainer than present-day Gyeongbokgung.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "HUNT-1404",
+      "subject": "초봄 사냥터(1404, 음력 2월)",
+      "description": "Early-spring hunting ground in central Korea: low brown hills, dry winter grass, bare trees, a few patches of old snow in shadow, pale sky; mounted attendants with bows in the distance.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "HALL-1498",
+      "subject": "연산군대 전각 밤(1498)",
+      "description": "Dim Joseon palace throne hall at night: red pillars, a five-peaks folding screen behind a raised throne, tall candle stands, officials in round-collared robes kneeling low on the stone floor.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "SILLOK",
+      "subject": "사초 묶음·실록 책·봉인 궤",
+      "description": "Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "SAGO",
+      "subject": "사고(史庫) 내부",
+      "description": "Joseon mountain archive (sago) interior: tall wooden shelves and lacquered chests holding long rows of thread-bound annal volumes, soft daylight through lattice windows, floating dust.",
+      "path": null,
+      "kind": "text"
+    },
+    {
+      "id": "MODERN",
+      "subject": "오늘날 열람(현재)",
+      "description": "Present-day quiet reading room or museum: a visitor's hands in plain modern sleeves gently turning a page of a thread-bound Joseon annal volume on a cloth-covered table; soft neutral light; no screens, no logos.",
+      "path": null,
+      "kind": "text"
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "“신이 곧게 쓰지 않는다면, 위에 하늘이 있습니다.”\n1401년, 태종 앞에서 한 신하가 한 말입니다.\n쉬는 곳엔 들어오지 말라는 왕에게,\n이렇게 답한 사람.\n그의 이름은 민인생.\n하는 일은, 사관이었습니다.",
+      "claim_ids": [
+        "C16"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "MININ",
+            "HALL-1401"
+          ],
+          "estimated_duration_seconds": 6,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "TAEJONG",
+            "MININ",
+            "HALL-1401"
+          ],
+          "estimated_duration_seconds": 7,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "사관은 왕 곁을 지키는 사람.\n왕이 한 말, 신하들과 나눈 이야기를\n그대로 적었습니다.\n이 기록을 사초라고 합니다.\n왕이 세상을 떠나면, 이 사초를 모아\n실록이라는 역사책을 만들었죠.\n그리고 사초는, 왕조차 볼 수 없게 했습니다.",
+      "claim_ids": [
+        "C17",
+        "C18",
+        "C19"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "SAGWAN",
+            "HALL-1401",
+            "SILLOK"
+          ],
+          "estimated_duration_seconds": 13,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "이 사람들이 얼마나 꼼꼼했냐면요.\n1404년, 사냥터.\n노루를 쫓던 태종의 말이 고꾸라집니다.\n왕이 땅에 떨어집니다.\n다행히 다친 데는 없었습니다.\n태종은 주위를 둘러보며 말합니다.\n“사관이 알게 하지 말라.”\n그런데 이 말까지, 실록에 그대로 적혔습니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "TAEJONG",
+            "HUNT-1404"
+          ],
+          "estimated_duration_seconds": 6,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "TAEJONG",
+            "HUNT-1404",
+            "SAGWAN"
+          ],
+          "estimated_duration_seconds": 10,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "하지만 이 기록이, 늘 웃을 일만 만든 건 아니었습니다.\n1498년, 연산군.\n사관 김일손의 사초를 가져오라 명합니다.\n신하들이 말렸지만, 왕은 물러서지 않았습니다.\n문제가 된 건, 사초에 실린 김종직의 글.\n앞선 임금을 헐뜯었다는 이유로,\n김종직은 무덤까지 파헤쳐졌고,\n그 글을 옮겨 적은 김일손은 목숨을 잃었습니다.\n기록한 사람이, 기록 때문에 죽은 겁니다.",
+      "claim_ids": [
+        "C08",
+        "C09",
+        "C11",
+        "C12"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "YEONSAN",
+            "HALL-1498"
+          ],
+          "estimated_duration_seconds": 9,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "YEONSAN",
+            "HALL-1498",
+            "SILLOK"
+          ],
+          "estimated_duration_seconds": 6,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "4-1c",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_4-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_4-1c_v01_motion.txt",
+          "reference_ids": [
+            "SILLOK"
+          ],
+          "estimated_duration_seconds": 8,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "말에서 떨어진 왕의 한마디도,\n사관을 죽인 왕의 명령도,\n모두 기록으로 남았습니다.\n사관이 죽은 뒤에도,\n붓은 멈추지 않았습니다.\n태조부터 철종까지, 472년.\n수많은 사관이 그 자리를 지켰고,\n그 기록은 지금, 유네스코 세계기록유산이 되었습니다.\n왕의 실수도, 왕의 잘못도 감추지 않은 기록.\n600여 년이 지난 지금,\n우리가 그 시대를 이렇게 가까이 볼 수 있는 건,\n“위에 하늘이 있습니다.”\n그 한마디를 끝까지 지킨 사람들 덕분 아닐까요?",
+      "claim_ids": [
+        "C03",
+        "C22",
+        "C20",
+        "C21",
+        "C14",
+        "C15",
+        "C16"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "SAGWAN"
+          ],
+          "estimated_duration_seconds": 9,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "SAGO",
+            "SILLOK"
+          ],
+          "estimated_duration_seconds": 8,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "5-1c",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_5-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_5-1c_v01_motion.txt",
+          "reference_ids": [
+            "MODERN",
+            "SILLOK"
+          ],
+          "estimated_duration_seconds": 7,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "5-1d",
+          "image_prompt": "episodes/SH-35/prompts/SH-35_5-1d_v01_image.txt",
+          "motion_prompt": "episodes/SH-35/prompts/SH-35_5-1d_v01_motion.txt",
+          "reference_ids": [
+            "MININ",
+            "HALL-1401"
+          ],
+          "estimated_duration_seconds": 6,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-35/qa/review.json",
+  "notion_page_id": "40faeb6ca5a98142a51fd20fca5cffd8",
+  "workflow_stage": "draft"
+}

@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (SAGO, SILLOK), architecture and light direction.
+Primary motion: Dust drifts slowly in the light beams.
+Camera: Slow dolly forward along the aisle.
+End state: Deeper in the aisle, more shelves revealed.
+Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

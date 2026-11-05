@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a Joseon mountain archive (sago) interior, Joseon period. Joseon dynasty, Korea.
+No reference images attached; all elements are text-directed period reconstructions.
+Reference notes: SAGO: Joseon mountain archive (sago) interior: tall wooden shelves and lacquered chests holding long rows of thread-bound annal volumes, soft daylight through lattice windows, floating dust. SILLOK: Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.
+Create ONE still starting frame: A long aisle of tall wooden shelves and chests filled with rows of thread-bound annal volumes, receding into the distance.
+Composition: Foreground: the nearest volumes' spines. Midground: the aisle. Background: a lattice window with daylight.
+Lighting and palette: Warm calm daylight beams with floating dust.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.

@@ -1,0 +1,34 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": null,
+    "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-35/qa/history-review-v2.4.md",
+      "실록 원문 4건·국편 실록 소개 1건 재열람 대조, 대본 연결 claim 16개 pass(주의 5: C08·C11·C15·C16·C22)",
+      "fingerprint는 handoff 직전 최종 입력 기준으로 갱신"
+    ]
+  },
+  "image": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "consistency": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

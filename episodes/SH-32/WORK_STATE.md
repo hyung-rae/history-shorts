@@ -87,3 +87,15 @@
 - qa/review.json 네 역할의 지문을 갱신하고 근거를 덧붙임. 검수 판단은 다시 하지 않음.
 - `--stage handoff` pass. 새 패키지 deliveries/SH-32_images-v01_cc27d1f9d633/. 이전 패키지 deliveries/SH-32_images-v01_58e7f5f2773e와 shots·README 내용이 같음(diff 확인). 아직 외부에 넘긴 패키지가 없어 이전 패키지와 모든 zip은 사용자 결정으로 삭제. 앞으로 zip은 사용자가 직접 만든다.
 - Notion 인계패키지 속성을 새 패키지 폴더 경로로 갱신함(2026-11-05, Claude Code). 4단계 가이드 페이지의 zip 안내도 폴더로 고침.
+
+## 최종본 회수 1·2단계 (2026-11-07 · Claude Code)
+
+- 사용자가 채팅으로 준 최종 영상 대본을 script-final.txt에 저장. 붙여 넣은 글의 첫 줄 “필재”는 내레이션이 아니라고 보고 제외(사용자 확인 필요).
+- 실제 내레이션 차이(script-v1-draft.md v1.5 대비): “세손은 조정의 일을 알 필요가 없습니다.” 줄 삭제(C05 인용), “그래서 정조는,” 쉼표 삭제. 새 사실 주장 없음 → claims_rechecked=true.
+- completion-record.json(상태 최종본 반영) 생성. 주의: manifest.files.script가 포인터 파일 script.md라서 기록의 script_changes는 포인터 대 최종본 비교로 남음(도구 한계, 미수정).
+- `--stage final` pass, `--stage handoff` pass. Notion 갱신·게시 정보(3단계)는 하지 않음. 커밋 안 함.
+
+## 게시·업로드완료 (2026-11-07 · Claude Code)
+
+- 사용자 업로드 확인: https://youtube.com/shorts/K1UNtZgk-ag (oEmbed 제목 일치). completion-record 업로드완료로 재생성(--refresh), claims_rechecked 재표시, `--stage final` pass. publish/youtube-upload_v01.md 게시 줄 기록.
+- Notion: 제작상태=업로드완료, 게시제목·업로드URL·완료일(2026-11-07)·대본버전·다음작업 갱신. 커밋 안 함.

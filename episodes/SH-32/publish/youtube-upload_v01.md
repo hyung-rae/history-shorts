@@ -1,7 +1,7 @@
 # 정조 쇼츠 업로드 정보 (SH-32 · v01)
 
 작성: 2026-11-05 · 기준 대본: script-v1-draft.md v1.5(사용자 확정) · 썸네일: images/SH-32_thumbnail_v02_1080x1920.jpg
-게시: (업로드 후) 제목 / URL / 날짜
+게시: “읽는 즉시 태워라” 정조의 비밀 편지는 왜 남았을까? / https://youtube.com/shorts/K1UNtZgk-ag / 2026-11-07
 
 ## 추천 제목
 

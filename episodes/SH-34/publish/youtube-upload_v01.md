@@ -1,7 +1,7 @@
 # 의자왕 쇼츠 업로드 정보 (SH-34 · v01)
 
 작성: 2026-11-05 · 기준 대본: script-final.txt(SH-2 업로드 최종본, 문구 변경 없음) · 썸네일: images/SH-34_thumbnail_v02_1080x1920.jpg
-게시: (업로드 후) 제목 / URL / 날짜
+게시: 의자왕 하면 삼천 궁녀? 그게 전부일까요 / https://youtube.com/shorts/NgFRprY6tLc / 2026-11-07 (이미지 재제작본, 원본 SH-2와 별도 업로드)
 
 이미지 재제작 편이라 대본이 같으므로 SH-2 업로드 문안(episodes/SH-2/publish/youtube-upload_v01.md, 사용자 사용본)을 그대로 옮겼다. 썸네일 경로만 SH-34 선택본으로 바꿨다.
 

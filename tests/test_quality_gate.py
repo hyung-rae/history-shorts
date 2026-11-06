@@ -253,6 +253,15 @@ class PreproductionTests(unittest.TestCase):
         self.final_record()
         self.assertIn('최종 주장 검수 미완료: C1',self.report('final')['errors'])
 
+    def test_final_accepts_waived_claim_only_when_history_role_waived(self):
+        self.claims['claims'][0]['review_status']='waived';self.write('claims.json',self.claims)
+        self.final_record()
+        self.assertIn('최종 주장 검수 미완료: C1',self.report('final')['errors'])
+        rev=json.loads((self.ep/'qa/review.json').read_text())
+        rev['history'].update(status='waived',reviewer='사용자',evidence=['사용자 결정: 고증 생략'])
+        self.write('qa/review.json',rev)
+        self.assertEqual(self.report('final')['errors'],[])
+
     def test_final_script_must_not_overwrite_handoff_script(self):
         with self.assertRaises(ValueError):
             prepare_final(self.path,'episodes/E1/script.md',root=self.root)

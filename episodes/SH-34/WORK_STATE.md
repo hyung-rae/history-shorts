@@ -71,3 +71,10 @@
 - qa/review.json 네 역할의 지문을 갱신하고 근거를 덧붙임. 검수 판단은 다시 하지 않음.
 - `--stage handoff` pass. 새 패키지 deliveries/SH-34_images-v01_44cf24d71310/. 이전 패키지 deliveries/SH-34_images-v01_31abb3fa27c3와 shots·README 내용이 같음(diff 확인). 아직 외부에 넘긴 패키지가 없어 이전 패키지와 모든 zip은 사용자 결정으로 삭제. 앞으로 zip은 사용자가 직접 만든다.
 - Notion 인계패키지 속성을 새 패키지 폴더 경로로 갱신함(2026-11-05, Claude Code). 4단계 가이드 페이지의 zip 안내도 폴더로 고침.
+
+## 게시·업로드완료 (2026-11-07 · Claude Code)
+
+- 사용자: “의자왕은 재제작 한거임”. 재제작본을 새 영상으로 업로드: https://youtube.com/shorts/NgFRprY6tLc (oEmbed 제목 일치). SH-2 원본 영상과 별도.
+- 최종 대본은 인계 대본(script-final.txt = SH-2 업로드 최종본)과 같다고 보고 script-upload-final.txt로 복사해 회수(변경 0줄). 영상 낭독을 직접 대조하지는 않음.
+- 사료 claims C1~C6은 2026-11-05 사용자 결정으로 waived. final 검사가 waived를 막아 사용자 결정(“waived 허용”)으로 quality_gate final 규칙을 handoff와 같게 고침(history 역할 waived일 때만 항목 waived 인정). `--stage final` pass. 미확인 범위: 사료 검수 생략.
+- Notion: 제작상태=업로드완료, 게시제목·업로드URL·완료일(2026-11-07)·다음작업 갱신. 커밋 안 함.

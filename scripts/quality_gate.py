@@ -130,8 +130,11 @@ def validate_final(manifest,root=ROOT,stage='final'):
             check(rec.get('claims_rechecked') is True,'변경 문장 사료 재확인 미완료')
             claims=load(inside(root,m['files']['claims']))
             source_ids={s['id'] for s in claims['sources']}
+            # 사용자가 사료 검수 역할 전체를 생략(waived)했을 때만 항목별 waived를 인정한다(handoff와 같은 규칙).
+            history_waived=load(inside(root,m['review_file'])).get('history',{}).get('status')=='waived'
             for claim in claims['claims']:
-                check(claim.get('review_status') in ('pass','unused'),'최종 주장 검수 미완료: '+claim['id'])
+                st=claim.get('review_status')
+                check(st in ('pass','unused') or (st=='waived' and history_waived),'최종 주장 검수 미완료: '+claim['id'])
                 if claim.get('classification')!='editorial':
                     check(bool(claim.get('source_ids')) and set(claim['source_ids'])<=source_ids,'최종 주장 근거 누락: '+claim['id'])
             if rec.get('status')=='업로드완료':

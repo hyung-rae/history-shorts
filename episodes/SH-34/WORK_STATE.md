@@ -78,3 +78,4 @@
 - 최종 대본은 인계 대본(script-final.txt = SH-2 업로드 최종본)과 같다고 보고 script-upload-final.txt로 복사해 회수(변경 0줄). 영상 낭독을 직접 대조하지는 않음.
 - 사료 claims C1~C6은 2026-11-05 사용자 결정으로 waived. final 검사가 waived를 막아 사용자 결정(“waived 허용”)으로 quality_gate final 규칙을 handoff와 같게 고침(history 역할 waived일 때만 항목 waived 인정). `--stage final` pass. 미확인 범위: 사료 검수 생략.
 - Notion: 제작상태=업로드완료, 게시제목·업로드URL·완료일(2026-11-07)·다음작업 갱신. 커밋 안 함.
+- 2026-11-07 인계 패키지 deliveries/SH-34_images-v01_44cf24d71310/ 삭제. 사용자 지시: “다시 작업하는 편들 deliveries 패키징한거 다 삭제해주고 (이미 완료된 두편도 제거해줘)” · Claude Code.

@@ -3,6 +3,6 @@ Preserve the faces, ages, costumes, props (SONG, MANOR), architecture and light 
 Primary motion: She turns her face forward and takes one slow step toward the palanquin.
 Camera: Slight pull-back.
 End state: Woman outside the gate, facing the palanquin.
-Approximate length for external editing: about 9 seconds (estimate).
+Approximate length for external editing: about 7 seconds (estimate).
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

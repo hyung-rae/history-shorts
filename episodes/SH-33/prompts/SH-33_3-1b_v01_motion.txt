@@ -3,6 +3,6 @@ Preserve the faces, ages, costumes, props (OLD-MAID, SUNBIN, PALACE-GB), archite
 Primary motion: The lamp moves slowly across the empty bedding.
 Camera: Locked camera, slight rack focus from bedding to background figure.
 End state: Lamp at rest; background figure slightly sharper.
-Approximate length for external editing: about 5 seconds (estimate).
+Approximate length for external editing: about 6.5 seconds (estimate).
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

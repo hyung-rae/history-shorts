@@ -5,5 +5,5 @@ Preserve the identity, visible age, beard, hat geometry, costume, prop geometry,
 Primary motion: He pauses with the rice held steady and gives a tiny rueful smile; no bite or swallowing action.
 Camera: Very slow shallow push-in retaining the meal tray and poem sheet.
 End state: Rice still held near his chest, smile held. No king or recipient enters; the poem is not presented to the king.
-Approximate length for external editing: about 13 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Approximate length for external editing: about 7 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

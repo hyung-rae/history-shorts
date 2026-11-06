@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (SUNBIN, PALACE-GB), architecture and light direction.
+Primary motion: SUNBIN walks slowly away toward the gate with the attendant following; her back stays to the camera.
+Camera: Slow push-in following at the same pace.
+End state: SUNBIN smaller near the gate, her face never shown.
+Approximate length for external editing: about 5 seconds (estimate).
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

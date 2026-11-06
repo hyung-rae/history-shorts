@@ -1,9 +1,9 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_6-1b_v01.png
-Starting frame: Empty study: the tied memorial stack is on the low desk at lower centre-right. Cushion and curved armrest sit on the floor at mid-right; staff leans behind them slightly left of centre. The sunlit lattice doors are at viewer left. No people are present.
+Starting frame: The official walks along the lane from viewer left toward the gate at viewer right, bundle held to his chest. (planned composition; Codex corrects this to the actual generated image.)
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
-Primary motion: Dawn light brightens subtly through the left doors; all paper, furniture and the staff remain still.
-Camera: Very slow shallow push-in toward the memorial stack, retaining the armrest and staff.
-End state: Same empty room, slightly brighter stack. No people, silhouette, body, deathbed or apparition appears.
-Approximate length for external editing: about 12 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Primary motion: The official takes a few brisk steps toward the gate and stays outside it.
+Camera: Locked camera.
+End state: Official nearer the gate but not through it; no one else appears.
+Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

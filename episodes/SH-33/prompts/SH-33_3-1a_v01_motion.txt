@@ -3,6 +3,6 @@ Preserve the faces, ages, costumes, props (SUNBIN, MUNJONG-YOUNG, EASTPALACE), a
 Primary motion: Both remain still; only the light through the paper doors shifts slightly.
 Camera: Slow push-in toward the empty centre.
 End state: Same positions, tighter frame emphasising the gap.
-Approximate length for external editing: about 7 seconds (estimate).
+Approximate length for external editing: about 5 seconds (estimate).
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

@@ -99,3 +99,4 @@
 
 - 사용자 업로드 확인: https://youtube.com/shorts/K1UNtZgk-ag (oEmbed 제목 일치). completion-record 업로드완료로 재생성(--refresh), claims_rechecked 재표시, `--stage final` pass. publish/youtube-upload_v01.md 게시 줄 기록.
 - Notion: 제작상태=업로드완료, 게시제목·업로드URL·완료일(2026-11-07)·대본버전·다음작업 갱신. 커밋 안 함.
+- 2026-11-07 인계 패키지 deliveries/SH-32_images-v01_cc27d1f9d633/ 삭제. 사용자 지시: “다시 작업하는 편들 deliveries 패키징한거 다 삭제해주고 (이미 완료된 두편도 제거해줘)” · Claude Code.

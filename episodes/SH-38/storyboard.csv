@@ -1,41 +1,41 @@
 cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 1-1,1-1a,"조선시대에는, 재밌는 동물 이야기도 있습니다.
-외국에서 선물로 건너온 코끼리, 물소, 그리고 원숭이.
-이 귀한 선물들, 조선에서 어떻게 지냈을까요?",episodes/SH-38/images/SH-38_1-1a_v01.png,episodes/SH-38/prompts/SH-38_1-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_1-1a_v01_motion.txt,7
+외국에서 선물로 건너온 코끼리, 물소, 그리고 원숭이.",episodes/SH-38/images/SH-38_1-1a_v01.png,episodes/SH-38/prompts/SH-38_1-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_1-1a_v01_motion.txt,7.5
+1-1,1-1b,"이 귀한 선물들, 조선에서 어떻게 지냈을까요?",,episodes/SH-38/prompts/SH-38_1-1b_v01_image.txt,episodes/SH-38/prompts/SH-38_1-1b_v01_motion.txt,3.5
 2-1,2-1a,"태종, 1411년.
 일본에서 귀한 선물이 옵니다.
 조선에선 처음 보는 짐승, 코끼리.",episodes/SH-38/images/SH-38_2-1a_v01.png,episodes/SH-38/prompts/SH-38_2-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_2-1a_v01_motion.txt,5
 2-2,2-2a,"그런데 한 관리가 코끼리를 보고
-못생겼다며 침을 뱉었다가,
-그대로 밟혀 목숨을 잃습니다.
-코끼리가 화난 건, 못생겼다는 소리 때문일까요, 침 때문일까요?",episodes/SH-38/images/SH-38_2-2a_v02.png,episodes/SH-38/prompts/SH-38_2-2a_v01_image.txt,episodes/SH-38/prompts/SH-38_2-2a_v01_motion.txt,7
+못생겼다며 침을 뱉었다가,",episodes/SH-38/images/SH-38_2-2a_v02.png,episodes/SH-38/prompts/SH-38_2-2a_v01_image.txt,episodes/SH-38/prompts/SH-38_2-2a_v01_motion.txt,4.5
+2-2,2-2b,"그대로 밟혀 목숨을 잃습니다.
+코끼리가 화난 건, 못생겼다는 소리 때문일까요, 침 때문일까요?",,episodes/SH-38/prompts/SH-38_2-2b_v01_image.txt,episodes/SH-38/prompts/SH-38_2-2b_v01_motion.txt,7
 2-3,2-3a,"사람을 해친 데다, 먹이는 1년에 수백 섬.
-태종은 코끼리를 섬으로 보냅니다.
-섬에서 풀도 먹지 않고 여위어,
-사람만 보면 눈물을 흘렸다는 코끼리.",episodes/SH-38/images/SH-38_2-3a_v01.png,episodes/SH-38/prompts/SH-38_2-3a_v01_image.txt,episodes/SH-38/prompts/SH-38_2-3a_v01_motion.txt,7
+태종은 코끼리를 섬으로 보냅니다.",episodes/SH-38/images/SH-38_2-3a_v01.png,episodes/SH-38/prompts/SH-38_2-3a_v01_image.txt,episodes/SH-38/prompts/SH-38_2-3a_v01_motion.txt,5.5
+2-3,2-3b,"섬에서 풀도 먹지 않고 여위어,
+사람만 보면 눈물을 흘렸다는 코끼리.",,episodes/SH-38/prompts/SH-38_2-3b_v01_image.txt,episodes/SH-38/prompts/SH-38_2-3b_v01_motion.txt,5
 2-4,2-4a,"불쌍히 여긴 태종 덕에 뭍으로 돌아오지만,
-이번엔 전라도, 충청도, 경상도가
-돌아가며 떠맡는 신세가 됩니다.",episodes/SH-38/images/SH-38_2-4a_v01.png,episodes/SH-38/prompts/SH-38_2-4a_v01_image.txt,episodes/SH-38/prompts/SH-38_2-4a_v01_motion.txt,5
+이번엔 전라도, 충청도, 경상도가",episodes/SH-38/images/SH-38_2-4a_v01.png,episodes/SH-38/prompts/SH-38_2-4a_v01_image.txt,episodes/SH-38/prompts/SH-38_2-4a_v01_motion.txt,5.5
+2-4,2-4b,돌아가며 떠맡는 신세가 됩니다.,,episodes/SH-38/prompts/SH-38_2-4b_v01_image.txt,episodes/SH-38/prompts/SH-38_2-4b_v01_motion.txt,2.5
 3-1,3-1a,"세조, 1461년.
-이번엔 물소입니다.
-일본에서, 이듬해엔 유구, 지금의 오키나와에서도 물소가 건너옵니다.",episodes/SH-38/images/SH-38_3-1a_v02.png,episodes/SH-38/prompts/SH-38_3-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_3-1a_v01_motion.txt,6
+이번엔 물소입니다.",episodes/SH-38/images/SH-38_3-1a_v02.png,episodes/SH-38/prompts/SH-38_3-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_3-1a_v01_motion.txt,2
+3-1,3-1b,"일본에서, 이듬해엔 유구, 지금의 오키나와에서도 물소가 건너옵니다.",,episodes/SH-38/prompts/SH-38_3-1b_v01_image.txt,episodes/SH-38/prompts/SH-38_3-1b_v01_motion.txt,5.5
 3-2,3-2a,"조선은 물소를 여러 고을에 나눠 기르게 했습니다.
-17년 동안 불어난 새끼는 70여 마리.
-조선 생활이, 꽤 적성에 맞았나 봅니다.
-더 늘리려고, 물소를 잘 키운 고을 수령에게 상까지 내걸죠.",episodes/SH-38/images/SH-38_3-2a_v01.png,episodes/SH-38/prompts/SH-38_3-2a_v01_image.txt,episodes/SH-38/prompts/SH-38_3-2a_v01_motion.txt,8
+17년 동안 불어난 새끼는 70여 마리.",episodes/SH-38/images/SH-38_3-2a_v01.png,episodes/SH-38/prompts/SH-38_3-2a_v01_image.txt,episodes/SH-38/prompts/SH-38_3-2a_v01_motion.txt,6
+3-2,3-2b,"조선 생활이, 꽤 적성에 맞았나 봅니다.
+더 늘리려고, 물소를 잘 키운 고을 수령에게 상까지 내걸죠.",,episodes/SH-38/prompts/SH-38_3-2b_v01_image.txt,episodes/SH-38/prompts/SH-38_3-2b_v01_motion.txt,7
 4-1,4-1a,"성종, 1477년.
 마지막은 원숭이.
 궁에서 기르던 외국 원숭이에게
-겨울옷을 입히자는 말이 나옵니다.",episodes/SH-38/images/SH-38_4-1a_v02.png,episodes/SH-38/prompts/SH-38_4-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_4-1a_v01_motion.txt,6
+겨울옷을 입히자는 말이 나옵니다.",episodes/SH-38/images/SH-38_4-1a_v02.png,episodes/SH-38/prompts/SH-38_4-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_4-1a_v01_motion.txt,7
 4-2,4-2a,"한 신하가 반대합니다.
-그 옷 한 벌이면, 백성 한 사람이 추위를 피한다고요.
-그러자 성종이 말합니다.
-""외국에서 바친 것을, 얼어 죽게 둘 수는 없다.""",episodes/SH-38/images/SH-38_4-2a_v01.png,episodes/SH-38/prompts/SH-38_4-2a_v01_image.txt,episodes/SH-38/prompts/SH-38_4-2a_v01_motion.txt,7
+그 옷 한 벌이면, 백성 한 사람이 추위를 피한다고요.",episodes/SH-38/images/SH-38_4-2a_v01.png,episodes/SH-38/prompts/SH-38_4-2a_v01_image.txt,episodes/SH-38/prompts/SH-38_4-2a_v01_motion.txt,5.5
+4-2,4-2b,"그러자 성종이 말합니다.
+""외국에서 바친 것을, 얼어 죽게 둘 수는 없다.""",,episodes/SH-38/prompts/SH-38_4-2b_v01_image.txt,episodes/SH-38/prompts/SH-38_4-2b_v01_motion.txt,5
 4-3,4-3a,"원숭이는 옷을 입었을까요?
-성종은 생각해 보겠다고만 했습니다.",episodes/SH-38/images/SH-38_4-3a_v01.png,episodes/SH-38/prompts/SH-38_4-3a_v01_image.txt,episodes/SH-38/prompts/SH-38_4-3a_v01_motion.txt,4
+성종은 생각해 보겠다고만 했습니다.",episodes/SH-38/images/SH-38_4-3a_v01.png,episodes/SH-38/prompts/SH-38_4-3a_v01_image.txt,episodes/SH-38/prompts/SH-38_4-3a_v01_motion.txt,5
 5-1,5-1a,"동물 이야기였지만,
-들여다보면 결국 사람 이야기입니다.
-코끼리를 비웃은 사람, 불쌍히 여긴 사람,
-그리고 원숭이보다 백성의 추위를 먼저 떠올린 사람까지.",episodes/SH-38/images/SH-38_5-1a_v01.png,episodes/SH-38/prompts/SH-38_5-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_5-1a_v01_motion.txt,7
+들여다보면 결국 사람 이야기입니다.",,episodes/SH-38/prompts/SH-38_5-1a_v01_image.txt,episodes/SH-38/prompts/SH-38_5-1a_v01_motion.txt,4.5
+5-1,5-1b,"코끼리를 비웃은 사람, 불쌍히 여긴 사람,
+그리고 원숭이보다 백성의 추위를 먼저 떠올린 사람까지.",episodes/SH-38/images/SH-38_5-1b_v01.png,episodes/SH-38/prompts/SH-38_5-1b_v01_image.txt,episodes/SH-38/prompts/SH-38_5-1b_v01_motion.txt,7.5
 5-2,5-2a,"조선의 동물 이야기, 꽤 재밌지 않았나요?
-근데…여러분이라면, 그 원숭이에게 옷을 입혔을까요?",episodes/SH-38/images/SH-38_5-2a_v01.png,episodes/SH-38/prompts/SH-38_5-2a_v01_image.txt,episodes/SH-38/prompts/SH-38_5-2a_v01_motion.txt,5
+근데…여러분이라면, 그 원숭이에게 옷을 입혔을까요?",episodes/SH-38/images/SH-38_5-2a_v01.png,episodes/SH-38/prompts/SH-38_5-2a_v01_image.txt,episodes/SH-38/prompts/SH-38_5-2a_v01_motion.txt,7

@@ -3,7 +3,7 @@ Preserve the faces, ages, hairstyle, costumes, pendant, lantern, doorway, wall a
 Primary motion: SONG's expression softens very slightly while both maintain their gaze; bodies, hands and lantern remain still.
 Camera: Locked camera.
 End state: The same quiet two-shot, with a slightly softer expression on SONG's face.
-Approximate length for external editing: about 7 seconds (estimate, pending narration timing). If the platform clip is shorter, hold the final state in the edit.
+Approximate length for external editing: about 7 seconds (estimate). If the platform clip is shorter, hold the final state in the edit.
 Continue directly from shot 5-2a in the same place and night. This is an illustrative reconstruction after Sejong's death, not evidence of a specific historical meeting.
 Keep the lantern firmly held and supported; preserve its existing crop at the lower edge and stable light/shadows.
 No face morphing, extra limbs, floating props, kissing, embracing, hand-holding, tears, magical transformations, new characters, generated captions, logos or watermarks.

@@ -1,0 +1,8 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (BIN-COSTUME, EASTPALACE), architecture and light direction.
+Primary motion: Sunset light slowly fades across the folded jacket.
+Camera: Imperceptible push-in.
+End state: Light lower and dimmer; objects unmoved.
+Approximate length for external editing: about 6 seconds (estimate).
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

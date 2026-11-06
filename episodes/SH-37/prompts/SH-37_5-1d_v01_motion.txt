@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_5-1d_v01.png
+Starting frame: Anonymous civil servant sits with back to camera at lower viewer left/centre, holding a document over the desk. Warm desk lamp and plain coffee cup are at viewer right, abstract blue monitor at left; night window shows illuminated gate in the distance at viewer right and grid-window tower at viewer left.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: The reader slightly lowers the page and pauses; distant headlights move a little outside. Do not show the face.
+Camera: Very slow shallow pull-back, staying within the original office view and retaining lamp and window.
+End state: Same back-facing reader, paper slightly lower, warm lamp and distant lit windows steady. No readable print or monitor UI appears.
+Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

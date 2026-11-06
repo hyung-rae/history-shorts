@@ -1,0 +1,12 @@
+Vertical 9:16 illustration in grounded cinematic photorealistic CGI, the same render style, lens feel and lighting texture as this episode's historical scenes.
+Setting: a present-day government office near Gwanghwamun, Seoul, late night, 21st century.
+No reference images attached; all elements are text-directed reconstructions. Where an adjacent selected scene image is attached for composition and light only, keep the same place and light; do not copy its people.
+Reference notes: OFFICE-NIGHT: Present-day government office at night: plain desks, monitors showing only a soft abstract glow with no readable content, stacked documents with unreadable text, a warm desk lamp; tall window looking onto the lit boulevard and the illuminated gate in the distance. CIVIL-SERVANT: Anonymous present-day Korean civil servant in a plain dark suit or coat with a plain lanyard ID card showing no readable text, carrying a bag or a paper coffee cup without logo; seen from behind, in silhouette or in soft focus, never an identifiable face; ordinary and unglamorous.
+Create ONE still starting frame: Close-up of a desk under a warm desk lamp in the same office as the night window scene: folded documents with unreadable text, a plain paper cup without logo, and one hand resting on the papers; no face and no body above the wrist visible. A calm closing frame.
+Composition: Foreground: the desk edge and the hand. Midground: lamp, documents and cup. Background: the dark window with a few soft lit windows.
+Lighting and palette: Warm lamp light inside, deep blue night outside with a few warm yellow window lights.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood, stone, glass and concrete, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable signs, building names, flags, logos, brand marks, license plates, screens with content or watermarks. Modern people stay anonymous: seen from behind, in silhouette or out of focus, no identifiable faces, no celebrities.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

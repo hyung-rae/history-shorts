@@ -183,11 +183,24 @@
             "PORT-15C",
             "ENVOYS"
           ],
-          "estimated_duration_seconds": 7,
-          "review_status": "pass",
+          "estimated_duration_seconds": 7.5,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_1-1a_v01.png",
           "image_sha256": "d86e6e78d4a2bb0ff447250777936568da72a99c549256c7c3feb58b9d96eefc",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-38/prompts/SH-38_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-38/prompts/SH-38_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "ANIMALS",
+            "PORT-15C"
+          ],
+          "estimated_duration_seconds": 3.5,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -210,10 +223,10 @@
             "TAEJONG"
           ],
           "estimated_duration_seconds": 5,
-          "review_status": "pass",
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_2-1a_v01.png",
           "image_sha256": "7dd82441ffa2c4f5a5c0220d5ecebf052fa92d54fe546b560a0a5916402266ef",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
         }
       ]
     },
@@ -233,11 +246,24 @@
             "STABLE-15C",
             "YI-U"
           ],
-          "estimated_duration_seconds": 7,
-          "review_status": "pass",
+          "estimated_duration_seconds": 4.5,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_2-2a_v02.png",
           "image_sha256": "8d2d1169e768545ad9a67a6cc9ee237830d3e086d9e9fe32b8e2fb034c63e060",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+        },
+        {
+          "id": "2-2b",
+          "image_prompt": "episodes/SH-38/prompts/SH-38_2-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-38/prompts/SH-38_2-2b_v01_motion.txt",
+          "reference_ids": [
+            "ANIMALS",
+            "STABLE-15C"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -258,11 +284,24 @@
             "ISLAND-JANGDO",
             "OFFICIALS-EARLY"
           ],
-          "estimated_duration_seconds": 7,
-          "review_status": "pass",
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_2-3a_v01.png",
           "image_sha256": "1aacad899752ee147ed373650c91d0a1b737eac8c1fcd2f88710c43a3cbe5516",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+        },
+        {
+          "id": "2-3b",
+          "image_prompt": "episodes/SH-38/prompts/SH-38_2-3b_v01_image.txt",
+          "motion_prompt": "episodes/SH-38/prompts/SH-38_2-3b_v01_motion.txt",
+          "reference_ids": [
+            "ANIMALS",
+            "ISLAND-JANGDO"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -283,11 +322,25 @@
             "COUNTRY-ROAD",
             "OFFICIALS-EARLY"
           ],
-          "estimated_duration_seconds": 5,
-          "review_status": "pass",
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_2-4a_v01.png",
           "image_sha256": "7b25cb5a1736cefb3eb007a5d0490317843e1d6b792fdb2b602888bbe060ede7",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+        },
+        {
+          "id": "2-4b",
+          "image_prompt": "episodes/SH-38/prompts/SH-38_2-4b_v01_image.txt",
+          "motion_prompt": "episodes/SH-38/prompts/SH-38_2-4b_v01_motion.txt",
+          "reference_ids": [
+            "ANIMALS",
+            "COUNTRY-ROAD",
+            "OFFICIALS-EARLY"
+          ],
+          "estimated_duration_seconds": 2.5,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -308,11 +361,25 @@
             "PORT-15C",
             "ENVOYS"
           ],
-          "estimated_duration_seconds": 6,
-          "review_status": "pass",
+          "estimated_duration_seconds": 2.0,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_3-1a_v02.png",
           "image_sha256": "83870ccb06ec4d89c2eec88241c281e82279f4b7a9a2ca98f53b82ddf363a150",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-38/prompts/SH-38_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-38/prompts/SH-38_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "ANIMALS",
+            "PORT-15C",
+            "ENVOYS"
+          ],
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -332,11 +399,25 @@
             "PASTURE",
             "OFFICIALS-LATE"
           ],
-          "estimated_duration_seconds": 8,
-          "review_status": "pass",
+          "estimated_duration_seconds": 6.0,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_3-2a_v01.png",
           "image_sha256": "568025ebeee1325b7221a3944a24b94ad0fada0c89a1d41e570f4587d5d3ffba",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+        },
+        {
+          "id": "3-2b",
+          "image_prompt": "episodes/SH-38/prompts/SH-38_3-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-38/prompts/SH-38_3-2b_v01_motion.txt",
+          "reference_ids": [
+            "ANIMALS",
+            "PASTURE",
+            "OFFICIALS-LATE"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -358,11 +439,11 @@
             "OFFICIALS-LATE",
             "WINTER-GARMENT"
           ],
-          "estimated_duration_seconds": 6,
-          "review_status": "pass",
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_4-1a_v02.png",
           "image_sha256": "3cbc7e0a1cc2810f0b3ee8a9162a4e02b3ff7a459b693bde42f77fb238661c43",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
         }
       ]
     },
@@ -384,11 +465,26 @@
             "SON-BIJANG",
             "SEONGJONG"
           ],
-          "estimated_duration_seconds": 7,
-          "review_status": "pass",
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_4-2a_v01.png",
           "image_sha256": "d17e4c4330ca0503a0baf7d9ec14b9a2a0e20721e198a7b5a1169e2a9b0df46b",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+        },
+        {
+          "id": "4-2b",
+          "image_prompt": "episodes/SH-38/prompts/SH-38_4-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-38/prompts/SH-38_4-2b_v01_motion.txt",
+          "reference_ids": [
+            "PALACE-15C",
+            "OFFICIALS-LATE",
+            "SON-BIJANG",
+            "SEONGJONG"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -408,11 +504,11 @@
             "MONKEY-PEN",
             "WINTER-GARMENT"
           ],
-          "estimated_duration_seconds": 4,
-          "review_status": "pass",
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_4-3a_v01.png",
           "image_sha256": "83e9bf68166b6ab73de9f476a1876c71dc0126e1d62414e790e85184332d9236",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
         }
       ]
     },
@@ -430,14 +526,26 @@
           "image_prompt": "episodes/SH-38/prompts/SH-38_5-1a_v01_image.txt",
           "motion_prompt": "episodes/SH-38/prompts/SH-38_5-1a_v01_motion.txt",
           "reference_ids": [
+            "ANNALS"
+          ],
+          "estimated_duration_seconds": 4.5,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-38/prompts/SH-38_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-38/prompts/SH-38_5-1b_v01_motion.txt",
+          "reference_ids": [
             "COMMONERS",
             "COUNTRY-ROAD"
           ],
-          "estimated_duration_seconds": 7,
-          "review_status": "pass",
-          "image": "episodes/SH-38/images/SH-38_5-1a_v01.png",
+          "estimated_duration_seconds": 7.5,
+          "review_status": "pending",
+          "image": "episodes/SH-38/images/SH-38_5-1b_v01.png",
           "image_sha256": "ef9190ac339cc882b60f96295d296c00abca420495385ee5f9708cce09ac3c62",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
         }
       ]
     },
@@ -455,11 +563,11 @@
             "MONKEY-PEN",
             "WINTER-GARMENT"
           ],
-          "estimated_duration_seconds": 5,
-          "review_status": "pass",
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending",
           "image": "episodes/SH-38/images/SH-38_5-2a_v01.png",
           "image_sha256": "0bef538f05526b75cc3954e815e029b7944a5223d1b0f9e8ba88b1aeafe69dd2",
-          "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
         }
       ]
     }

@@ -1,8 +1,8 @@
 Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (HWIBIN, PALACE-GB), architecture and light direction.
-Primary motion: The gate leaves close slowly behind her; HWIBIN stays still, head bowed.
-Camera: Slow pull-back.
-End state: Gate closed, HWIBIN smaller beside the palanquin.
-Approximate length for external editing: about 10 seconds (estimate).
+Preserve the faces, ages, costumes, props (HWIBIN, EASTPALACE), architecture and light direction.
+Primary motion: HWIBIN turns her head toward the door; the lantern shadow stays outside the door.
+Camera: Slow push-in.
+End state: HWIBIN still, the shadow remains outside the door.
+Approximate length for external editing: about 4 seconds (estimate).
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

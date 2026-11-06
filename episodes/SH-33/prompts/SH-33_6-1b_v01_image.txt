@@ -1,10 +1,10 @@
 Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
-Setting: Crown prince quarters, sunset, early 15th century. Joseon Korea.
-Reference images actually attached (in order): BIN-COSTUME, EASTPALACE. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.
-Reference notes: BIN-COSTUME: Early-15th-century Joseon royal lady: long hip-length silk jacket with symmetric square front collar or tiny ties and side slits, near-straight wide sleeves, over a very full high-waisted multi-panel silk skirt; muted rich colours with subtle woven lotus or cloud patterns; hair parted and coiled loosely on top with a modest added hairpiece, lower part covering the nape, a few gold or jade hairpins. No towering wig, no short late-Joseon jacket, no wonsam or jeogui. EASTPALACE: Newly built crown prince quarters: heated ondol rooms with oiled paper floors, paper-covered lattice doors, wooden maru, plain folding screen, low lacquer-free wooden furniture.
-Create ONE still starting frame: An empty silk floor cushion in a quiet room with a neatly folded crown princess jacket placed on it; a folding screen behind. No people.
-Composition: Low eye-level still life, cushion in lower centre, open space above.
-Lighting and palette: Warm sunset light through paper doors, long soft shadows.
+Setting: Sajeongjeon council hall, Gyeongbokgung, late 1430s CE. Joseon Korea.
+Reference images actually attached (in order): SEJONG, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.
+Reference notes: SEJONG: Korean king in his 40s to early 50s, heavy-set broad frame, full face, neatly trimmed black moustache and chin beard with a few grey strands, calm scholarly gaze; deep crimson narrow-sleeved round-collared royal robe with round gold-embroidered dragon roundels on chest, back and shoulders, black two-tiered ikseongwan cap with two upturned rear wings, jade belt. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.
+Create ONE still starting frame: SEJONG, in a three-quarter medium close-up, sits with downcast eyes and a heavy expression, a closed book in front of him. It continues directly from shot 6-1a in the same room, same robe and same light direction.
+Composition: One step closer than shot 6-1a; face in the lower three-quarters of the frame, closed book at the bottom.
+Lighting and palette: Calm muted amber light, slightly lower and darker than shot 6-1a.
 Keep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.
 Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
 No generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.

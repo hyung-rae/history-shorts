@@ -5,5 +5,5 @@ Preserve the animal's species, body shape, skin and fur colour, every face, age,
 Primary motion: The elephant slowly lowers its head and trunk; small waves lap the shore; the distant boat drifts a little further away.
 Camera: Slow lateral drift from left to right along the shore.
 End state: Head lowered, boat smaller in the distance; elephant stays in place, tear streak unchanged.
-Approximate length for external editing: about 7 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Approximate length for external editing: about 5.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.

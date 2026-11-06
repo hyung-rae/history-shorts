@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-38/images/SH-38_3-1b_v01.png (to be created; update the path and Starting frame after generation)
+Starting frame: PENDING: correct after the image is generated. Intended: two buffalo in profile on the jetty, handler lower left, ship behind.
+Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The two buffalo walk a few slow steps along the jetty, the handler following with the rope.
+Camera: Slow lateral drift following the buffalo.
+End state: Buffalo further along the jetty, ship and clerk unchanged in position.
+Approximate length for external editing: about 5.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.

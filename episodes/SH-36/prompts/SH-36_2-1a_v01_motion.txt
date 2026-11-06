@@ -3,7 +3,7 @@ Selected image: episodes/SH-36/images/SH-36_2-1a_v01.png
 Starting frame: Young Hwang stands near centre in a dark green robe and black samo beneath a ginkgo; he holds a rolled document with both hands at viewer right of his torso.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
 Primary motion: A light breeze stirs a few ginkgo leaves and the robe hem. Both hands keep the document steady.
-Camera: Very slow push-in toward his face, preserving the complete hat and document.
+Camera: Very slow small push-in toward his face, preserving the complete hat and document.
 End state: Same pose with a slightly tighter view; no age change.
-Approximate length for external editing: about 10 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

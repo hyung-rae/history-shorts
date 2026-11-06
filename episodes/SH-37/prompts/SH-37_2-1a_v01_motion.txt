@@ -5,5 +5,5 @@ Preserve identity, visible age, beard, hat geometry, costume, props, architectur
 Primary motion: Only tiny walking figures advance slightly; roofs and mountain stay rigid.
 Camera: Very slow forward aerial drift along the central avenue; keep a fixed camera height and pitch.
 End state: Gate a little closer while both rows of compounds remain visible. No modern objects appear.
-Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

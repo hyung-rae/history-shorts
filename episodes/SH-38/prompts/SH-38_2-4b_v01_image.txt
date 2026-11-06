@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a provincial road at a boundary stone, 1414-1420 CE (early 15th century), Joseon dynasty, Korea.
+Use the attached approved reference sheet ANIMALS (Asian elephant, swamp water buffalo, macaque): keep the same species, body proportions, skin and fur colour, ear and horn shape exactly.
+Reference notes: COUNTRY-ROAD: A 15th-century rural Joseon road: packed-earth track between harvested rice paddies, thatched farmhouses with earthen walls, stone markers, low hills. OFFICIALS-EARLY: Anonymous early Joseon officials 1411-1420: muted dark red, dark green or blue-grey round-collared danryeong robes, black gauze samo hats with small side wings, thin belts, NO rank badges; servants and keepers in plain undyed hemp jeogori and baji with simple headbands; faces small, turned or out of focus.
+Create ONE still starting frame: The lean elephant stands calmly beside a stone boundary marker on a packed-earth road; one keeper hands the rope lead to a fresh keeper of the next county while a clerk in a dark green robe and samo waits with a bundle of fodder. Small groups of waiting clerks and villagers stand along the road ahead, each looking tired and reluctant. No goad, no chain, no beating, no harm to the animal.
+Composition: Foreground: the stone boundary marker at lower left. Midground: the elephant standing, the two keepers exchanging the rope at centre-right. Background: the road winding over low hills with small waiting figures.
+Lighting and palette: Pale autumn daylight, dry straw tones, slightly weary mood.
+Keep natural animal and human anatomy, coherent perspective and scale (an adult Asian elephant stands about 2.5-3 m at the shoulder), believable skin, fur, hemp, silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armour, no copy of present-day restored Gyeongbokgung or Changdeokgung; no rank badges (hyungbae) on any robe.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate animals or people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

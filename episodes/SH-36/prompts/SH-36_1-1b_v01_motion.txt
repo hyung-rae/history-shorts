@@ -1,9 +1,9 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_1-1b_v01.png
-Starting frame: Hwang sits at viewer left in home dress with hands on his lap; a straight wooden staff lies diagonally across the lower foreground, rounded knob at viewer right. The curved low lacquer armrest is in front of him at viewer right; the runner bows in the right doorway.
+Starting frame: Sejong's brush hand hovers over the reply sheet at viewer centre; the folded memorial stack sits at viewer left; the plain screen is blurred behind. (planned composition; Codex corrects this to the actual generated image.)
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
-Primary motion: Hwang tilts his head a little toward the gift with a wry half-smile; keep his hands supported on his lap and the runner in a quiet bow.
-Camera: Very slow push-in toward Hwang and the gift; keep the entire knob and both armrest supports visible.
-End state: Hwang looking down at the same stationary staff and armrest.
-Approximate length for external editing: about 10 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Primary motion: The brush tip makes one slow small stroke of unreadable ink and lifts; nothing else moves.
+Camera: Very slow shallow push-in toward the brush and paper; keep the hand and the whole sheet inside frame.
+End state: Brush lifted just above the paper with one fresh abstract stroke; no face, no readable characters.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

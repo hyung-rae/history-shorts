@@ -1,0 +1,9 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (MANOR (text-directed)), architecture and light direction.
+Primary motion: The light through the paper door slowly dims; the bowls and quilt do not move.
+Camera: Nearly locked camera.
+End state: Slightly dimmer light, objects unmoved.
+Approximate length for external editing: about 3.5 seconds (estimate).
+Short shot; if the platform clip is longer, trim it in the edit.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

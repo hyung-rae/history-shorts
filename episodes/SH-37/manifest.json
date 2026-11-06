@@ -98,10 +98,10 @@
             "CIVIL-SERVANT"
           ],
           "estimated_duration_seconds": 5,
-          "review_status": "pass",
+          "review_status": "pending",
           "image": "episodes/SH-37/images/SH-37_1-1a_v02.png",
           "image_sha256": "94107c835cfc9d2988e53201aa59c75dd27181909ff1611d2d4a3a3c4f0f6a62",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
         },
         {
           "id": "1-1b",
@@ -112,10 +112,10 @@
             "OFFICIALS-15C"
           ],
           "estimated_duration_seconds": 6,
-          "review_status": "pass",
+          "review_status": "pending",
           "image": "episodes/SH-37/images/SH-37_1-1b_v01.png",
           "image_sha256": "a2120543792a65914b10bb2321ea262c12c4f94557b64e55a324accb04a344da",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
         }
       ]
     },
@@ -137,11 +137,24 @@
             "STREET-15C",
             "OFFICIALS-15C"
           ],
-          "estimated_duration_seconds": 8,
-          "review_status": "pass",
+          "estimated_duration_seconds": 6,
+          "review_status": "pending",
           "image": "episodes/SH-37/images/SH-37_2-1a_v01.png",
           "image_sha256": "c4e26ddb56489a8ee93e2daca3594dafb09e3dae9526b927732848276a1daf38",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+        },
+        {
+          "id": "2-1b",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_2-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "STREET-15C",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 4,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -166,38 +179,77 @@
             "STREET-15C",
             "OFFICIALS-15C"
           ],
-          "estimated_duration_seconds": 8,
-          "review_status": "pass",
+          "estimated_duration_seconds": 4,
+          "review_status": "pending",
           "image": "episodes/SH-37/images/SH-37_3-1a_v02.png",
           "image_sha256": "ad4f524169cdbf1fa2ec7da40b346bef0a68b51561f1301204accc7bec2a775a",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
         },
         {
           "id": "3-1b",
           "image_prompt": "episodes/SH-37/prompts/SH-37_3-1b_v01_image.txt",
           "motion_prompt": "episodes/SH-37/prompts/SH-37_3-1b_v01_motion.txt",
           "reference_ids": [
-            "YEJO-DESK",
+            "STREET-15C",
             "OFFICIALS-15C"
           ],
-          "estimated_duration_seconds": 9,
-          "review_status": "pass",
-          "image": "episodes/SH-37/images/SH-37_3-1b_v01.png",
-          "image_sha256": "78e304b45e9cafcc904a1e8d6f6585d487e6682e65e72a50cdb891d351c365c9",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "estimated_duration_seconds": 4,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         },
         {
           "id": "3-1c",
           "image_prompt": "episodes/SH-37/prompts/SH-37_3-1c_v01_image.txt",
           "motion_prompt": "episodes/SH-37/prompts/SH-37_3-1c_v01_motion.txt",
           "reference_ids": [
+            "STREET-15C",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 4,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "3-1d",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_3-1d_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_3-1d_v01_motion.txt",
+          "reference_ids": [
+            "YEJO-DESK",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 4.5,
+          "review_status": "pending",
+          "image": "episodes/SH-37/images/SH-37_3-1d_v01.png",
+          "image_sha256": "78e304b45e9cafcc904a1e8d6f6585d487e6682e65e72a50cdb891d351c365c9",
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+        },
+        {
+          "id": "3-1e",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_3-1e_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_3-1e_v01_motion.txt",
+          "reference_ids": [
+            "YEJO-DESK",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 6,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "3-1f",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_3-1f_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_3-1f_v01_motion.txt",
+          "reference_ids": [
             "MODERN-GWANGHWAMUN"
           ],
           "estimated_duration_seconds": 5,
-          "review_status": "pass",
-          "image": "episodes/SH-37/images/SH-37_3-1c_v01.png",
+          "review_status": "pending",
+          "image": "episodes/SH-37/images/SH-37_3-1f_v01.png",
           "image_sha256": "616422d1ac1c75f3fe1ef5ea42462808b2dc6de07207064ab136fe7783f27a66",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
         }
       ]
     },
@@ -224,11 +276,37 @@
             "STREET-15C",
             "OFFICIALS-15C"
           ],
-          "estimated_duration_seconds": 12,
-          "review_status": "pass",
+          "estimated_duration_seconds": 4.5,
+          "review_status": "pending",
           "image": "episodes/SH-37/images/SH-37_4-1a_v02.png",
           "image_sha256": "8e9acb6f13932b8eb40fa4a1772f403bad0efce38cc06bab7c06ac943f15ded7",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "STREET-15C",
+            "OFFICIALS-15C"
+          ],
+          "estimated_duration_seconds": 4,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "4-1c",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_4-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_4-1c_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "STREET-15C"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     },
@@ -245,29 +323,66 @@
           "image_prompt": "episodes/SH-37/prompts/SH-37_5-1a_v01_image.txt",
           "motion_prompt": "episodes/SH-37/prompts/SH-37_5-1a_v01_motion.txt",
           "reference_ids": [
-            "MODERN-GWANGHWAMUN",
-            "CIVIL-SERVANT"
+            "MODERN-GWANGHWAMUN"
           ],
-          "estimated_duration_seconds": 12,
-          "review_status": "pass",
+          "estimated_duration_seconds": 4,
+          "review_status": "pending",
           "image": "episodes/SH-37/images/SH-37_5-1a_v01.png",
           "image_sha256": "b3100cc63c09a9583837d79a9f2bc0dc9fad8596778310482144978b8355d12e",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
         },
         {
           "id": "5-1b",
           "image_prompt": "episodes/SH-37/prompts/SH-37_5-1b_v01_image.txt",
           "motion_prompt": "episodes/SH-37/prompts/SH-37_5-1b_v01_motion.txt",
           "reference_ids": [
+            "MODERN-GWANGHWAMUN"
+          ],
+          "estimated_duration_seconds": 3.5,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "5-1c",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_5-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_5-1c_v01_motion.txt",
+          "reference_ids": [
+            "MODERN-GWANGHWAMUN",
+            "CIVIL-SERVANT"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
+        },
+        {
+          "id": "5-1d",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_5-1d_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_5-1d_v01_motion.txt",
+          "reference_ids": [
             "OFFICE-NIGHT",
             "CIVIL-SERVANT",
             "MODERN-GWANGHWAMUN"
           ],
-          "estimated_duration_seconds": 11,
-          "review_status": "pass",
-          "image": "episodes/SH-37/images/SH-37_5-1b_v01.png",
+          "estimated_duration_seconds": 4,
+          "review_status": "pending",
+          "image": "episodes/SH-37/images/SH-37_5-1d_v01.png",
           "image_sha256": "c2581520b3acea4d9eccc542f86a90620419ab70e23919573d98ab3814e31f6d",
-          "approval_note": "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+          "approval_note": "2026-11-07 재분할로 재승인 대기(이미지는 2026-11-05 승인본 그대로, 장면표만 변경). 이전 승인: 2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님."
+        },
+        {
+          "id": "5-1e",
+          "image_prompt": "episodes/SH-37/prompts/SH-37_5-1e_v01_image.txt",
+          "motion_prompt": "episodes/SH-37/prompts/SH-37_5-1e_v01_motion.txt",
+          "reference_ids": [
+            "OFFICE-NIGHT",
+            "CIVIL-SERVANT"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending",
+          "image": null,
+          "image_sha256": null
         }
       ]
     }

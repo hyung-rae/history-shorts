@@ -503,5 +503,38 @@
     ],
     "review_status": "pass",
     "approval_note": "2026-11-05 사용자 “이대로 확정할게 수고했어” — 장면 모아 보기 v02 12장 및 B 문구 썸네일 v01 승인 ②. 고지된 연산군 용보 발톱 수 미확인 한계를 남긴 채 현재 세트 확정."
+  },
+  {
+    "shot_id": "2-1b",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_2-1b_v01.png",
+    "image_sha256": "08919ec89655f4729e29ad41b2d766d1271633ca060e6a1281158090afb335c2",
+    "native_path": "episodes/SH-35/images/sources/SH-35_2-1b_v01_native.png",
+    "native_sha256": "0f59ade200fe5298ecc4fc2447a75a9f5d191da80f85294a34a9cd73101222fb",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/prompts/SH-35_2-1b_v01_image.txt",
+    "prompt_sha256": "411ac11435974d0ebe77fc6e16edb253a1616262f80d24f683c6793f76e40ace",
+    "attached_reference_ids": [],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/SH-35_2-1a_v01.png"
+    ],
+    "reference_role": "composition, hall, palette and lighting only; no character reference",
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_2-1b_v01_motion.txt",
+    "generated_at": "2026-11-07T03:51:55+09:00",
+    "reviewer": "Codex",
+    "review_status": "pending",
+    "status": "generated_awaiting_user_confirmation",
+    "visual_check": "Closed chest and intact seal; tied drafts on lid; right-side green sleeve and one resting hand; king small and blurred; top subtitle space clear; no readable text observed. Historical props/architecture remain reconstructions. Motion prompt matches; no changes needed.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained."
   }
 ]

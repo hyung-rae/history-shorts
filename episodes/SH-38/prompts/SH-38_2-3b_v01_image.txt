@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Jangdo, a small island off Suncheon on the south coast, 1413-1414 CE (early 15th century), Joseon dynasty, Korea.
+Use the attached approved reference sheet ANIMALS (Asian elephant, swamp water buffalo, macaque): keep the same species, body proportions, skin and fur colour, ear and horn shape exactly.
+Reference notes: ISLAND-JANGDO: Jangdo, a small island off Suncheon on the south coast: rocky shore and pebble beach, salt-marsh grass and scrub pines, grey sea with distant mainland hills; a single thatched keeper's hut.
+Create ONE still starting frame: A close-up of the same thin elephant's face in side-three-quarter view: sagging skin, hollow temple, head held low, the eye clearly visible with a restrained wet streak running down from it. In the blurred foreground lie untouched piles of cut marsh grass; behind it a grey sea.
+Composition: Close-up. Foreground: blurred untouched grass at lower left. Midground: the thin elephant's head and eye at centre. Background: grey sea and faint mainland hills.
+Lighting and palette: Dull overcast afternoon, desaturated grey-green palette, lonely mood.
+Keep natural animal and human anatomy, coherent perspective and scale (an adult Asian elephant stands about 2.5-3 m at the shoulder), believable skin, fur, hemp, silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armour, no copy of present-day restored Gyeongbokgung or Changdeokgung; no rank badges (hyungbae) on any robe.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate animals or people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

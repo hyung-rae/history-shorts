@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_3-1d_v01.png
+Starting frame: Anonymous rites official (not Hwang) sits at centre. Bronze ritual vessel and protocol are at lower viewer left, sealed cloth document with lacquer box at lower centre, blank examination sheets at lower viewer right. His left hand touches the sheets at viewer right; his right hand holds a brush over a page at viewer left of his torso.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: He lifts the corner of the top blank examination sheet slightly with his left fingertips, then lets it settle; brush hand stays supported, ritual vessel and sealed letter stay in place.
+Camera: Very slow shallow push-in retaining all three separate object groups.
+End state: Sheet settled, all three groups still distinguishable. Do not swap hands, break the seal or reveal readable writing.
+Approximate length for external editing: about 4.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

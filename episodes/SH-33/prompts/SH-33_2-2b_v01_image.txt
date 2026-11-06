@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Outer gate of Gyeongbokgung at dawn, 1429 CE. Joseon Korea.
+Reference images actually attached (in order): HWIBIN, PALACE-GB. Lock their identities, costume construction and material style. Other described secondary characters/props are text-directed period reconstructions, not separate attached approved images.
+Reference notes: HWIBIN: Young woman 16 to 18, delicate anxious face, pale complexion; BIN-COSTUME in dark green jacket over ivory skirt; small embroidered plum-blossom pouch at the waist. PALACE-GB: Early-15th-century Gyeongbokgung: five-bay timber halls on two-tier granite terraces, hipped-gable roofs with grey tiles, restrained green-and-vermilion dancheong, stone-paved courts enclosed by corridors; smaller and sparser than the present 1867 rebuild.
+Create ONE still starting frame: HWIBIN, hairpins removed and hair simply coiled, stands with head bowed beside a plain covered palanquin outside a large wooden palace gate; two attendants wait at a distance.
+Composition: Midground: HWIBIN and palanquin, small within the frame. Background: the tall gate and grey roof, gate leaves half closed.
+Lighting and palette: Cold blue-grey dawn light, mist near the ground, muted palette.
+Keep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.

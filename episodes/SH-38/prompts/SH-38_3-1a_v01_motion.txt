@@ -2,8 +2,8 @@ Use the supplied selected image as the exact starting frame and visual reference
 Selected image: episodes/SH-38/images/SH-38_3-1a_v02.png
 Starting frame: Two horned buffalo descend gangway centre-left, lead buffalo front centre; handler lower left, monk centre-right, plain-robed clerk at right.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The lead buffalo steps fully onto the jetty and swings its head; the second follows one step.
+Primary motion: The lead buffalo steps onto the jetty and swings its head once.
 Camera: Slow pull-back revealing more of the ship.
 End state: Both buffalo on or near the jetty, ship fully visible; people stay in place.
-Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Approximate length for external editing: about 2 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.

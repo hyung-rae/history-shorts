@@ -3,6 +3,6 @@ Preserve the faces, ages, costumes, props (SEJONG, PALACE-GB), architecture and 
 Primary motion: The king closes his eyes briefly and exhales.
 Camera: Slow pull-back.
 End state: King smaller in the empty hall.
-Approximate length for external editing: about 8 seconds (estimate).
+Approximate length for external editing: about 5.5 seconds (estimate).
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

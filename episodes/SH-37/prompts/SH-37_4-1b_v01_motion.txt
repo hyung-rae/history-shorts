@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_4-1b_v01.png
+Starting frame: Official in dark red danryeong seen from behind at viewer left; the row of office gates recedes along viewer right. (Written from the scene plan before the image exists; Codex corrects this line to match the generated image.)
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: The official walks two slow steps forward along the gates, face never turning toward camera.
+Camera: Slow lateral track following him, keeping the full row of gates in frame.
+End state: Official slightly further along the gates, still facing away.
+Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

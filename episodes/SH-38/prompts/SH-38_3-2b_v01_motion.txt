@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-38/images/SH-38_3-2b_v01.png (to be created; update the path and Starting frame after generation)
+Starting frame: PENDING: correct after the image is generated. Intended: buffalo and calf in mud lower left, magistrate receiving the cloth at the fence upper right.
+Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The wallowing buffalo flicks its ear once and its calf noses closer; the magistrate nods slightly.
+Camera: Slow push-in toward the buffalo's face.
+End state: Buffalo face larger in frame, calf beside it; magistrate still at the fence.
+Approximate length for external editing: about 7 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.

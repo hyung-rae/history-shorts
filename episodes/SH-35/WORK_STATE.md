@@ -77,3 +77,22 @@
 - qa/review.json 네 역할의 지문을 갱신하고 근거를 덧붙임. 검수 판단은 다시 하지 않음.
 - `--stage handoff` pass. 새 패키지 deliveries/SH-35_images-v01_ef382db37c8e/. 이전 패키지 deliveries/SH-35_images-v01_44adea04beca와 shots·README 내용이 같음(diff 확인). 아직 외부에 넘긴 패키지가 없어 이전 패키지와 모든 zip은 사용자 결정으로 삭제. 앞으로 zip은 사용자가 직접 만든다.
 - Notion 인계패키지 속성을 새 패키지 폴더 경로로 갱신함(2026-11-05, Claude Code). 4단계 가이드 페이지의 zip 안내도 폴더로 고침.
+
+## Codex 요청 · 2-1b 추가 장면 1장 (2026-11-07 · Claude Code)
+
+- 배경: 사용자 외부 영상 제작 중 “2-1a 대목(13초) 이미지가 너무 모자라다”. 사용자 결정 “3번만 빠르게 추가”: 마지막 줄 “그리고 사초는, 왕조차 볼 수 없게 했습니다.”에 봉인 상자 + 멀리 흐린 왕 장면 1장만 추가.
+- 빠른 추가라 storyboard.csv·manifest·인계 패키지는 고치지 않음(지문 ef382db37c8e 유지, --stage handoff pass). 이 숏은 검수 기록 밖의 보충 컷이다.
+1. 생성: prompts/SH-35_2-1b_v01_image.txt → images/SH-35_2-1b_v01.png(1080×1920). 영상화는 prompts/SH-35_2-1b_v01_motion.txt.
+2. 첨부: 인물 기준 이미지 첨부 없음. images/SH-35_2-1a_v01.png만 구도·빛 참고로 첨부(같은 전각·색감).
+3. 주의: 왕은 작고 흐린 실루엣, 상자는 닫히고 봉인 그대로, 사관은 소매와 손만. 글자·읽히는 문서 없음.
+4. 결과는 images/generation-log.json과 이 파일에 짧게 기록. 사용자 확인 후 사용자가 직접 편집에 넣는다.
+
+## 2-1b 생성 진행 (2026-11-07 · Codex)
+
+- 현재 작업자: 없음 · Codex 보충 컷 생성·확인 완료. 기준 커밋 4cf80f3, 기존 미커밋 변경 보존.
+- 2-1a만 전각·색감·빛 참고로 첨부. manifest·storyboard·기존 인계 패키지는 수정하지 않음.
+
+- built-in image_gen으로 지정 이미지 프롬프트를 그대로 제출, 2-1a만 구도·전각·빛 참고로 첨부. images/SH-35_2-1b_v01.png(1080×1920), 원본 images/sources/SH-35_2-1b_v01_native.png(941×1672) 보존. LANCZOS center-fit 확대, 극소 가장자리 크롭.
+- 실제 이미지 확인(Codex): 닫힌 상자·온전한 봉인·뚜껑 위 묶인 사초, 오른쪽 녹색 소매와 손 1개, 먼 흐린 왕, 상단 자막 여백 확인. 판독 가능한 글자는 보이지 않음. 건축·봉인 소품은 재구성.
+- 약 3초 영상화 프롬프트는 실제 이미지와 맞아 수정 없음. 생성 로그에 경로·해시·점검 기록. 기존 검수 밖 보충 컷이며 사용자 확인 대기. manifest·storyboard·HANDOFF·인계 패키지·Notion 수정 없음. 커밋·푸시 없음.
+- 사용자 요청으로 인계 패키지 deliveries/SH-35_images-v01_ef382db37c8e/shots/03b_추가_2-1b/에 추가_SH-35_2-1b_v01.png·_motion.txt 복사, README 숏 표·‘급히 추가한 컷’ 절 추가(2026-11-07, Claude Code). 패키지 폴더 이름(지문)은 그대로.

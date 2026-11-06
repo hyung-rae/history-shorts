@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Sealed wooden chest with tied drafts sharp in the foreground; the king is a small blurred silhouette far back on the dais; only the historian's sleeve and hand at the edge.
+Preserve the hat/crown geometry, costume, props, architecture, material texture and light direction exactly as shown.
+Primary motion: Almost still. Dust motes drift faintly in the window light; the historian's hand stays resting beside the chest. The seal stays intact and the chest stays closed.
+Camera: Very slow push-in toward the paper seal; the distant king stays blurred and does not come closer.
+End state: The sealed chest and paper seal fill more of the frame; the king remains a small out-of-focus figure behind it.
+Approximate length for external editing: about 3 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No opening the chest, no king walking forward, no face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

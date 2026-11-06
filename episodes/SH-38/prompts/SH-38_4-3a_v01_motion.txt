@@ -5,5 +5,5 @@ Preserve the animal's species, body shape, skin and fur colour, every face, age,
 Primary motion: The monkey tilts its head the other way; snow falls gently.
 Camera: Locked camera with a very slight tilt from the monkey up to the garment.
 End state: Garment centred, monkey still looking up; garment stays on the peg.
-Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.

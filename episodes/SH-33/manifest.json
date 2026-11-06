@@ -184,10 +184,10 @@
             "PALACE-GB",
             "PROP-HUNMIN"
           ],
-          "estimated_duration_seconds": 5.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         },
         {
           "id": "1-1b",
@@ -203,10 +203,10 @@
             "BIN-COSTUME",
             "PALACE-GB"
           ],
-          "estimated_duration_seconds": 5.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         }
       ]
     },
@@ -229,10 +229,10 @@
             "HOCHO",
             "EASTPALACE"
           ],
-          "estimated_duration_seconds": 6.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 6.5,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         },
         {
           "id": "2-1b",
@@ -245,10 +245,10 @@
             "PROP-BOWL",
             "EASTPALACE"
           ],
-          "estimated_duration_seconds": 7.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 7,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         }
       ]
     },
@@ -263,18 +263,33 @@
       "shots": [
         {
           "id": "2-2a",
-          "image": "episodes/SH-33/images/SH-33_2-2a_v01.png",
-          "image_sha256": "ad035ed897e83c1ab0db984236cb1c69d9b5914615145110c3a9f6cb708fa322",
+          "image": null,
+          "image_sha256": null,
           "image_prompt": "episodes/SH-33/prompts/SH-33_2-2a_v01_image.txt",
           "motion_prompt": "episodes/SH-33/prompts/SH-33_2-2a_v01_motion.txt",
           "reference_ids": [
             "HWIBIN",
+            "EASTPALACE",
+            "PROP-POUCH"
+          ],
+          "estimated_duration_seconds": 4,
+          "review_status": "pending",
+          "approval_status": "pending"
+        },
+        {
+          "id": "2-2b",
+          "image": "episodes/SH-33/images/SH-33_2-2b_v01.png",
+          "image_sha256": "ad035ed897e83c1ab0db984236cb1c69d9b5914615145110c3a9f6cb708fa322",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_2-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_2-2b_v01_motion.txt",
+          "reference_ids": [
+            "HWIBIN",
             "PALACE-GB"
           ],
-          "estimated_duration_seconds": 10.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 7,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         }
       ]
     },
@@ -297,10 +312,10 @@
             "MUNJONG-YOUNG",
             "EASTPALACE"
           ],
-          "estimated_duration_seconds": 7.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 5,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         },
         {
           "id": "3-1b",
@@ -313,10 +328,10 @@
             "SUNBIN",
             "PALACE-GB"
           ],
-          "estimated_duration_seconds": 5.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 6.5,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         }
       ]
     },
@@ -341,10 +356,10 @@
             "COURT-LADY",
             "EASTPALACE"
           ],
-          "estimated_duration_seconds": 6.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 6.5,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         },
         {
           "id": "3-2b",
@@ -357,10 +372,24 @@
             "PALACE-GB",
             "PROP-DOC"
           ],
-          "estimated_duration_seconds": 10.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 7,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+        },
+        {
+          "id": "3-2c",
+          "image": null,
+          "image_sha256": null,
+          "image_prompt": "episodes/SH-33/prompts/SH-33_3-2c_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_3-2c_v01_motion.txt",
+          "reference_ids": [
+            "SUNBIN",
+            "PALACE-GB"
+          ],
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
+          "approval_status": "pending"
         }
       ]
     },
@@ -383,10 +412,23 @@
             "SONG",
             "MANOR"
           ],
-          "estimated_duration_seconds": 9.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 7,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+        },
+        {
+          "id": "4-1b",
+          "image": null,
+          "image_sha256": null,
+          "image_prompt": "episodes/SH-33/prompts/SH-33_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "MANOR"
+          ],
+          "estimated_duration_seconds": 3.5,
+          "review_status": "pending",
+          "approval_status": "pending"
         }
       ]
     },
@@ -411,10 +453,10 @@
             "SONG",
             "WALL-GATE"
           ],
-          "estimated_duration_seconds": 7.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 4.5,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         },
         {
           "id": "5-2b",
@@ -427,10 +469,25 @@
             "SONG",
             "WALL-GATE"
           ],
-          "estimated_duration_seconds": 7.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 7,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+        },
+        {
+          "id": "5-2c",
+          "image": null,
+          "image_sha256": null,
+          "image_prompt": "episodes/SH-33/prompts/SH-33_5-2c_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_5-2c_v01_motion.txt",
+          "reference_ids": [
+            "YEONGEUNG",
+            "SONG",
+            "WALL-GATE"
+          ],
+          "estimated_duration_seconds": 5,
+          "review_status": "pending",
+          "approval_status": "pending"
         }
       ]
     },
@@ -452,31 +509,45 @@
             "SEJONG",
             "PALACE-GB"
           ],
-          "estimated_duration_seconds": 8.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         },
         {
           "id": "6-1b",
-          "image": "episodes/SH-33/images/SH-33_6-1b_v01.png",
-          "image_sha256": "2ecb52b1b6d266dfe3e002bd5fcc99a0c4865d9b0afe91f2c5e821e3ce00ef55",
+          "image": null,
+          "image_sha256": null,
           "image_prompt": "episodes/SH-33/prompts/SH-33_6-1b_v01_image.txt",
           "motion_prompt": "episodes/SH-33/prompts/SH-33_6-1b_v01_motion.txt",
+          "reference_ids": [
+            "SEJONG",
+            "PALACE-GB"
+          ],
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending",
+          "approval_status": "pending"
+        },
+        {
+          "id": "6-1c",
+          "image": "episodes/SH-33/images/SH-33_6-1c_v01.png",
+          "image_sha256": "2ecb52b1b6d266dfe3e002bd5fcc99a0c4865d9b0afe91f2c5e821e3ce00ef55",
+          "image_prompt": "episodes/SH-33/prompts/SH-33_6-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-33/prompts/SH-33_6-1c_v01_motion.txt",
           "reference_ids": [
             "BIN-COSTUME",
             "EASTPALACE"
           ],
-          "estimated_duration_seconds": 8.0,
-          "review_status": "pass",
-          "approval_status": "approved",
-          "approval_note": "2026-11-05 사용자: 검수 통과 확인했어"
+          "estimated_duration_seconds": 6,
+          "review_status": "pending",
+          "approval_status": "pending",
+          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
         }
       ]
     }
   ],
   "review_file": "episodes/SH-33/qa/review.json",
   "notion_page_id": "40eaeb6ca5a981a993f9f41f543bfe2b",
-  "workflow_stage": "handoff",
+  "workflow_stage": "draft",
   "thumbnail_asset": "episodes/SH-33/images/SH-33_thumbnail_v02_asset.json"
 }

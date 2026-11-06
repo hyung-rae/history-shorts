@@ -1,0 +1,9 @@
+Use the supplied image as the exact starting frame and visual reference.
+Preserve the faces, ages, costumes, props (YEONGEUNG, SONG, WALL-GATE), architecture and light direction.
+Primary motion: The lantern flame flickers slightly; the two figures stay in place.
+Camera: Slow push-in.
+End state: Both still in the same positions.
+Approximate length for external editing: about 5 seconds (estimate).
+This is an illustrative reconstruction after Sejong's death, not evidence of a specific historical meeting.
+Keep solid objects supported with stable contact shadows.
+No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

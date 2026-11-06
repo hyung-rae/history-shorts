@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-36/images/SH-36_6-1d_v01.png
+Starting frame: Hwang centred, chest up, eyes open, calm smile. (planned composition; Codex corrects this to the actual generated image.)
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: A slow blink and the rueful smile eases slightly; no other movement.
+Camera: Very slow shallow push-in toward his face.
+End state: Same calm smile, eyes open. No deathbed, lying posture, closing of life or apparition.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

@@ -1,9 +1,9 @@
 # SH-38 작업 인계
 
-- 현재 작업자: Claude Code
-- 기준 커밋: 6559ca7
-- 최근 작업: 2단계 장면표 12장·프롬프트·Codex 요청 작성, 장면 구성·썸네일 문구 사용자 확인 (대본 v1.9·사료 검수 pass는 이전 완료)
-- 다음 작업: Codex 요청(아래) 진행 — ANIMALS 기준 시트부터
+- 현재 작업자: Codex
+- 기준 커밋: 0f26b5d
+- 최근 작업: 사용자 승인 ② 기록, 장면 12장·썸네일 v02 및 image·consistency pass. 3단계 완료
+- 다음 작업: 4단계 업로드 정보 작성·인계 검수·패키지 제작
 - Notion 갱신 담당: Claude Code
 
 공통 절차: docs/협업과_Git.md
@@ -31,3 +31,31 @@
    - 모든 장면은 상단 22~33%를 자막 여백으로 비움. 현존 경복궁·창덕궁 복제 금지
 4. 사용자 확인 지점: ANIMALS 기준 시트 / 장면 12장 모아 보기 / 썸네일 생성 문구 철자(문구 자체는 2026-11-05 확정: 라벨 '조선의 코끼리', 헤드라인 '선물로 온 코끼리 / 왜 섬에 갔을까?')
 5. 끝난 뒤 기록: generation-log·images/sources, manifest path·sha256, 실제 이미지에 맞춘 영상화 프롬프트 보정(motion의 Selected image·Starting frame 줄), 모아 보기 이미지, WORK_STATE·HANDOFF, `--stage draft`
+
+## 3단계 기준 이미지 제작 (2026-11-06 · Codex)
+
+- 기준 커밋: 0f26b5d
+- ANIMALS 기준 시트 생성 진행. 사용자 승인① 전이며 장면 생성은 승인 후 진행한다.
+- 라이브러리에 맞는 동물 참조 없음 확인. 기준 이미지는 도구 원본 크기 그대로 보존한다.
+
+- 기준 시트 생성 완료: images/refs/SH-38_REF-ANIMALS_v01.png (1054×1493, 원본 보존).
+- 시각 관찰·한계: qa/reference-review-v01.md. 생성 로그: images/generation-log.json.
+- manifest path·sha256 기록, status=pending 유지. 승인 문구는 미기록.
+
+- 2026-11-06 사용자 “승인”: ANIMALS 기준 시트 v01 승인 ①. 장면 12장·확정 문구 썸네일 제작 시작.
+
+## 장면 제작 완료 · 승인 ② 대기 (2026-11-06 · Codex)
+
+- 선택: 12장 중 2-2a·3-1a·4-1a는 v02, 나머지 v01. 썸네일 v02. 미선택 v01은 생성 로그 rejected와 사유로 구분.
+- 모아 보기: images/SH-38_scene-overview_v01.jpg
+- 점검: qa/image-review-v01.md. 이미지 원본·최종본·해시·실제 제출 프롬프트는 images/generation-log.json과 images/sources/.
+- 주의: 2-2a 작은 침방울 흔적, 4-1a 상단 모자와 자막 여백. 사용자 판단 필요, 검수 생략 없음.
+- 장면·썸네일 승인 전이므로 숏 및 image·consistency pending. 라이브러리 승격 미결정(재사용 계획 확인 전). Notion 제작상태 이미지 작업중 유지.
+
+## 3단계 완료 (2026-11-06 · Codex)
+
+- 2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님.
+- 숏 review_status와 qa/review.json image·consistency pass 기록. 지문은 4단계에서 기록.
+- 라이브러리 승격 없음: 재사용 계획 별도 확인이 없어 편 전용 참조 유지.
+- 이미지 제작 범위 완료. Notion 제작상태는 이미지 작업중 유지하며 인계완료 갱신은 4단계 완료 뒤 수행.
+- 커밋하지 않음.

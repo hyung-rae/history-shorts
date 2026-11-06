@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_4-2a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Son Bi-jang kneeling at lower right, King Seongjong on the dais centre-back.
+Selected image: episodes/SH-38/images/SH-38_4-2a_v01.png
+Starting frame: Young Seongjong centre-left seated in red gold-dragon robe; Son Bi-jang kneels lower right with raised hand; textless landscape screen behind.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: Son Bi-jang lowers his head in a short bow; the king lifts one hand slightly as he answers.
 Camera: Slow push-in past Son Bi-jang toward the king.

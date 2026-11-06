@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_2-1a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Elephant centre, officials leaning back on both sides, king small on the terrace.
+Selected image: episodes/SH-38/images/SH-38_2-1a_v01.png
+Starting frame: Elephant centre facing left, handlers either side, officials at lower corners; king small on rear terrace right.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The elephant slowly curls and lifts its trunk; the nearest officials lean back a little further.
 Camera: Slow low-angle push-in toward the elephant.

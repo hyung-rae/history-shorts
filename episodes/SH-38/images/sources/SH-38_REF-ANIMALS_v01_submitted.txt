@@ -1,0 +1,8 @@
+Use case: historical-scene
+Asset type: SH-38 animal identity reference sheet, visual reconstruction.
+Vertical 9:16 reference sheet in grounded cinematic photorealistic CGI, neutral warm-grey studio background, soft even key light from the left, consistent scale cues.
+Top half: one adult Asian elephant (Elephas maximus), medium-large, grey wrinkled skin with faint pink depigmentation freckles on the ears and trunk base, small rounded ears, twin-domed head, short pale tusks just visible, a plain rope halter only. Show a full side view and a separate three-quarter front view with a clear eye, plus a small inset of the same elephant visibly thinner (sagging skin, visible hip bones).
+Lower left: Asian swamp water buffalo, slate-grey body, wide backward-curving crescent horns, pale chevron on the throat; full side view of an adult and a small lighter-grey calf beside it.
+Lower right: a macaque, stocky, thick grey-brown fur, pinkish-red face, short tail, intelligent wary eyes; one full-body sitting view and one close head-and-shoulders view.
+Natural anatomy and correct leg, toe and horn counts; each animal shown once per view, no humans.
+Production requirements: One portrait reference image at native tool resolution, everything entirely within frame, nothing cropped, no panel borders, no text, labels, logos or watermarks. Historical visual reconstruction for 15th-century Joseon gifts; no saddles, howdahs, decorative cloths, paint or jewellery on any animal.

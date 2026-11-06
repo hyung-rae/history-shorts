@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_2-4a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Elephant and keepers on the road walking toward viewer-left, villagers watching from the wall at lower right.
+Selected image: episodes/SH-38/images/SH-38_2-4a_v01.png
+Starting frame: Lean elephant and two keepers move toward viewer-left, clerk behind at right, villagers at lower right wall.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The elephant and keepers walk a few steps along the road toward viewer-left.
 Camera: Locked camera with a slight pan following the elephant.

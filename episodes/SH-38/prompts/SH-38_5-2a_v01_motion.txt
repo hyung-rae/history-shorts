@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_5-2a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Monkey's face centred between slats looking at camera, garment folded beside.
+Selected image: episodes/SH-38/images/SH-38_5-2a_v01.png
+Starting frame: Macaque centred with both hands on horizontal rail, looking at viewer; folded brown tied vest on straw lower left.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The monkey blinks and slowly tilts its head toward the garment, then back to the viewer.
 Camera: Very slow push-in on the monkey's face.

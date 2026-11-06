@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_3-1a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Lead buffalo stepping off the plank at lower centre, second buffalo on the plank, monk envoy beside.
+Selected image: episodes/SH-38/images/SH-38_3-1a_v02.png
+Starting frame: Two horned buffalo descend gangway centre-left, lead buffalo front centre; handler lower left, monk centre-right, plain-robed clerk at right.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The lead buffalo steps fully onto the jetty and swings its head; the second follows one step.
 Camera: Slow pull-back revealing more of the ship.

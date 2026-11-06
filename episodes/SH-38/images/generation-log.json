@@ -1,0 +1,476 @@
+[
+  {
+    "reference_id": "ANIMALS",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/refs/SH-38_REF-ANIMALS_v01.png",
+    "image_sha256": "d9883a2767dacb91a7f6cb328f08f513566ca7cdd3024edad982edc8dcf1c4b0",
+    "native_size": [
+      1054,
+      1493
+    ],
+    "export": "native unchanged; no upscale or crop",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_REF-ANIMALS_v01_submitted.txt",
+    "prompt_sha256": "d1da9aa9954a12eb710e1f5bd00f90d096401348ff0999549b6f0f1fc0450e89",
+    "authored_prompt_path": "episodes/SH-38/prompts/SH-38_reference-sheet_v01.txt",
+    "generated_at": "2026-11-06T14:32:31+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-d8d998f1-95aa-4565-96c3-28926c1924a4.png",
+    "status": "pass",
+    "approval_note": "2026-11-06 사용자 “승인” — ANIMALS 기준 시트 v01 승인 ①"
+  },
+  {
+    "shot_id": "1-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_1-1a_v01.png",
+    "image_sha256": "d86e6e78d4a2bb0ff447250777936568da72a99c549256c7c3feb58b9d96eefc",
+    "native_path": "episodes/SH-38/images/sources/SH-38_1-1a_v01_native.png",
+    "native_sha256": "9bad9d8b8c3d5310196fef957a25279ae824ea3ce0d93533d0002cd4df9a946a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_1-1a_v01_submitted.txt",
+    "prompt_sha256": "3ecf6240d95fc76b36fc4af510a014f5372901f2bd3cdb84d85f6d459240c792",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-68f53b6c-2731-4b7a-8075-7c322972fdf4.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:24+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "shot_id": "2-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_2-1a_v01.png",
+    "image_sha256": "7dd82441ffa2c4f5a5c0220d5ecebf052fa92d54fe546b560a0a5916402266ef",
+    "native_path": "episodes/SH-38/images/sources/SH-38_2-1a_v01_native.png",
+    "native_sha256": "5e508a175e690233b78685d0a72252c1a3d585030174de109f0e79f4a4ffb100",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_2-1a_v01_submitted.txt",
+    "prompt_sha256": "22d4badb6547cc57d57d0078f0481dc42c61c8be1b2d59931ab8b2d7115c7ed1",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-e5ece34e-dbe6-4da7-9a0f-1939389b94da.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:24+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "shot_id": "2-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_2-2a_v01.png",
+    "image_sha256": "4caba5bf4db6e4c618af4f3ed8ba52e7fd6cbacafc6597b32c5287aa220d8c01",
+    "native_path": "episodes/SH-38/images/sources/SH-38_2-2a_v01_native.png",
+    "native_sha256": "7a61be2777b2d2c89e4b4a9cc47d416cbfb575caaede04b4c14869bc91a70a8f",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_2-2a_v01_submitted.txt",
+    "prompt_sha256": "6dcccd9fffed34592bfbd2bc57fb101c6830079bebf6b728831c296a8da3de2a",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-992519a4-b8d5-47f9-a3d7-4695b0ab6d1d.png",
+    "status": "rejected",
+    "generated_at": "2026-11-06T14:45:24+09:00",
+    "reason": "오른쪽 귀 잘림"
+  },
+  {
+    "shot_id": "2-3a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_2-3a_v01.png",
+    "image_sha256": "1aacad899752ee147ed373650c91d0a1b737eac8c1fcd2f88710c43a3cbe5516",
+    "native_path": "episodes/SH-38/images/sources/SH-38_2-3a_v01_native.png",
+    "native_sha256": "be3e9a844abad0ffab4187fcec9a6bcdd044953c6918c393f5ea33ef1bc67964",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_2-3a_v01_submitted.txt",
+    "prompt_sha256": "009c2b7755a7dcb059b980d3f7523b6b221ec5c02ba359d97acf1c9e797d7e03",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-5de6f449-d399-4784-a4a6-b48647cc3039.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:24+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "shot_id": "2-4a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_2-4a_v01.png",
+    "image_sha256": "7b25cb5a1736cefb3eb007a5d0490317843e1d6b792fdb2b602888bbe060ede7",
+    "native_path": "episodes/SH-38/images/sources/SH-38_2-4a_v01_native.png",
+    "native_sha256": "6ca339710566dc1656cbf2f38d1a72d1e78293c4dcb0354643c7ef51eac1d08f",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_2-4a_v01_submitted.txt",
+    "prompt_sha256": "773e2b84f008557a3c5ade9f244de5ae8894237f62fa5fbc8d6eb2d5b1c47dfa",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-fa5f34d5-0bfd-45a5-ad4b-3f129ab9a7b5.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:24+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "shot_id": "3-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_3-1a_v01.png",
+    "image_sha256": "e6ee3e83910ef2746119c9d8acb3e6921f01d2521df7c380ad290e01ca4a05ae",
+    "native_path": "episodes/SH-38/images/sources/SH-38_3-1a_v01_native.png",
+    "native_sha256": "85ec93b7a4089780a5d6548fcab5b3127b740f4c4932d1ac52c3c5aa1c128751",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_3-1a_v01_submitted.txt",
+    "prompt_sha256": "1b206fc44ac7d746fbc2d9c943f2db37040564399b48295f9e54172473d8d1d7",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-783ba350-3720-467d-816f-468c088a80b7.png",
+    "status": "rejected",
+    "generated_at": "2026-11-06T14:45:24+09:00",
+    "reason": "하급 관원 흉배·후방 물소 뿔 불명확"
+  },
+  {
+    "shot_id": "3-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_3-2a_v01.png",
+    "image_sha256": "568025ebeee1325b7221a3944a24b94ad0fada0c89a1d41e570f4587d5d3ffba",
+    "native_path": "episodes/SH-38/images/sources/SH-38_3-2a_v01_native.png",
+    "native_sha256": "f839587734b67f4c1443422f98c2347f2eacec16c382caab27cdab84ee954439",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_3-2a_v01_submitted.txt",
+    "prompt_sha256": "f325d34229030895de37f62cb81067785c015ec68244aa6290596559ad1e4300",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-770deae1-fb89-4289-953e-047f04ff5abe.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:25+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "shot_id": "4-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_4-1a_v01.png",
+    "image_sha256": "82873f50f40959983e143fb7936ea91ae19197d05e2f882c2930efde28d15c78",
+    "native_path": "episodes/SH-38/images/sources/SH-38_4-1a_v01_native.png",
+    "native_sha256": "bab2af81ce695af3656625e4d142bf59a22d39b74c67024385442938499e20ca",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_4-1a_v01_submitted.txt",
+    "prompt_sha256": "d7bd1860b4299ec168e1091a20f54d74c080d39f43c9e099593668893147fabc",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-b4ff4ab5-7808-4c64-a5ab-21c06412441e.png",
+    "status": "rejected",
+    "generated_at": "2026-11-06T14:45:25+09:00",
+    "reason": "불필요한 코끼리·물소 배경 생성"
+  },
+  {
+    "shot_id": "4-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_4-2a_v01.png",
+    "image_sha256": "d17e4c4330ca0503a0baf7d9ec14b9a2a0e20721e198a7b5a1169e2a9b0df46b",
+    "native_path": "episodes/SH-38/images/sources/SH-38_4-2a_v01_native.png",
+    "native_sha256": "d9a07be977cdd053cc7b8961cb0dfcc2609514f74610792c76883216ccae6eae",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_4-2a_v01_submitted.txt",
+    "prompt_sha256": "fa4d6916283a6be2fc73b42fc9d87937af730d1716935c2ba16d6093b3e577b0",
+    "reference_ids": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-acda3f4d-6e87-4810-a7b3-dfa6eca8e18c.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:25+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "shot_id": "4-3a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_4-3a_v01.png",
+    "image_sha256": "83e9bf68166b6ab73de9f476a1876c71dc0126e1d62414e790e85184332d9236",
+    "native_path": "episodes/SH-38/images/sources/SH-38_4-3a_v01_native.png",
+    "native_sha256": "64d3e204ed7aa9b0ca39d4b08f493fa229c7bb0da90c0032053c301df82a1b93",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_4-3a_v01_submitted.txt",
+    "prompt_sha256": "ec1fd3812553862480d9e2e1e05fce9ffb1167410a92dd08265b6e3cabeca561",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-51aa5864-11c5-46a1-9e65-2657dea6e568.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:25+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "shot_id": "5-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_5-1a_v01.png",
+    "image_sha256": "ef9190ac339cc882b60f96295d296c00abca420495385ee5f9708cce09ac3c62",
+    "native_path": "episodes/SH-38/images/sources/SH-38_5-1a_v01_native.png",
+    "native_sha256": "0e68dc86584cadc309ba73f6a5d342eb5ec9561dc013dd7c961bca1323f9990f",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_5-1a_v01_submitted.txt",
+    "prompt_sha256": "71c4bcd817394da14c1c37a9c3c6f49816fdc040a7e3b2d8e189ceb3abd41a6c",
+    "reference_ids": [],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-d042a31d-0243-4509-8f89-9d32ea5ced01.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:25+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "shot_id": "5-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_5-2a_v01.png",
+    "image_sha256": "0bef538f05526b75cc3954e815e029b7944a5223d1b0f9e8ba88b1aeafe69dd2",
+    "native_path": "episodes/SH-38/images/sources/SH-38_5-2a_v01_native.png",
+    "native_sha256": "25cbc3da98277833be94c74cef8acfe6fdf561cd5fb55ba8813d8907019ac8a3",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement from 941x1672; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_5-2a_v01_submitted.txt",
+    "prompt_sha256": "a662b8f69120b93e554de7788b02d1ca8dd403ffdc7abdb27fc7353fe1e84c59",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-908de819-da06-493f-a3c9-66aae4e20abb.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:45:25+09:00",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_2-2a_v02.png",
+    "image_sha256": "8d2d1169e768545ad9a67a6cc9ee237830d3e086d9e9fe32b8e2fb034c63e060",
+    "native_path": "episodes/SH-38/images/sources/SH-38_2-2a_v02_native.png",
+    "native_sha256": "e9aaf5ae974aa39fc67cf381954ebbfbc9758e4b3a566f2245db3dab11398209",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_2-2a_v02_submitted.txt",
+    "prompt_sha256": "df2bbb1539230ce9bad5a7aa7e8847117b6afc3c3f831be759323c5686fe2917",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-fdb2c4d6-11e6-427b-8825-4c36f81f4395.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:49:09+09:00",
+    "shot_id": "2-2a",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_3-1a_v02.png",
+    "image_sha256": "83870ccb06ec4d89c2eec88241c281e82279f4b7a9a2ca98f53b82ddf363a150",
+    "native_path": "episodes/SH-38/images/sources/SH-38_3-1a_v02_native.png",
+    "native_sha256": "d0e7231f1b26cc870a8de198199eba467c50cf1522eab6f5ed768c3a4c0a397a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_3-1a_v02_submitted.txt",
+    "prompt_sha256": "b1e9d418f904cc2a5c924eb4b56e3c2cae2f3225428920c7497a9d6cb597e4b7",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-3abdcbbb-a484-4b4f-aafa-d9df98c547d3.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:49:09+09:00",
+    "shot_id": "3-1a",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_4-1a_v02.png",
+    "image_sha256": "3cbc7e0a1cc2810f0b3ee8a9162a4e02b3ff7a459b693bde42f77fb238661c43",
+    "native_path": "episodes/SH-38/images/sources/SH-38_4-1a_v02_native.png",
+    "native_sha256": "d66e0cfcc312e8fe1498d2b176994be50deb4c34f411abe8857a995379c010a7",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement; native retained",
+    "prompt_path": "episodes/SH-38/images/sources/SH-38_4-1a_v02_submitted.txt",
+    "prompt_sha256": "88fdc7e5bd1d125fdf3f49fea77399a058df82ce2c3b413f387d5773d5ab4b73",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-98954fab-44a3-467e-90a5-51c8f0a770a2.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:49:09+09:00",
+    "shot_id": "4-1a",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  },
+  {
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_thumbnail_v01_1080x1920.jpg",
+    "image_sha256": "bea0a589b130f6c68d5a173ddd02170f2ccb50af9a19f34c0a40c43179a3e6c2",
+    "native_path": "episodes/SH-38/images/SH-38_thumbnail_v01_source.png",
+    "native_sha256": "7ad551b1f704f524f65e61a07e58c1b0232652df2b217070fe2ae4d83917d8af",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement; native retained",
+    "prompt_path": "episodes/SH-38/images/SH-38_thumbnail_v01_prompt.txt",
+    "prompt_sha256": "4ced772abb8cbcec00653fc7b99fc6568518fd428a31ee87d0f27db3568000da",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-fd260d8e-b660-43a3-8c61-5907b1e04066.png",
+    "status": "rejected",
+    "generated_at": "2026-11-06T14:49:09+09:00",
+    "asset_type": "thumbnail",
+    "reason": "오른쪽 귀 여백 부족"
+  },
+  {
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-38/images/SH-38_thumbnail_v02_1080x1920.jpg",
+    "image_sha256": "1c5d8997d41bd5c026e544d153ac4c8681101264f8437336165bd5ee7b398288",
+    "native_path": "episodes/SH-38/images/SH-38_thumbnail_v02_source.png",
+    "native_sha256": "522135f7c3b424cabe9db44559d5c98e89ac7a334a2770aaac362ec704c22aa8",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; slight enlargement; native retained",
+    "prompt_path": "episodes/SH-38/images/SH-38_thumbnail_v02_prompt.txt",
+    "prompt_sha256": "ca9e9d07ab6b0d03feb86c944b9baa73d82a13dc681ab10ccb299ac2176357b9",
+    "reference_ids": [
+      "ANIMALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1af56-c08c-73b3-baa4-95d328ff8d7e/exec-83181dec-789c-4f1f-860e-02703d77594b.png",
+    "status": "pass",
+    "generated_at": "2026-11-06T14:49:09+09:00",
+    "asset_type": "thumbnail",
+    "approval_note": "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님."
+  }
+]

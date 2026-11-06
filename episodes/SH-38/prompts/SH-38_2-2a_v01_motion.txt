@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_2-2a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Yi U sneering and pointing at lower left, elephant head looming with ears spreading.
+Selected image: episodes/SH-38/images/SH-38_2-2a_v02.png
+Starting frame: Yi U lower left pointing upward with pursed lips; elephant centre-right, ears open, no contact; a tiny saliva spray is visible near Yi U mouth. Do not enlarge or animate the spray.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The elephant's ears flare fully open and it shifts its weight forward onto one front leg; Yi U freezes mid-sneer.
 Camera: Slow low-angle push-in on the elephant's eye.

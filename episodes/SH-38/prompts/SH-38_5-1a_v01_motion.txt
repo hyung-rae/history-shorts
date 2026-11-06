@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_5-1a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Commoners huddled around the fire, mother wrapping her child.
+Selected image: episodes/SH-38/images/SH-38_5-1a_v01.png
+Starting frame: Four commoners around fire lower centre: man and older child left, mother holding younger child at right beside thatched house.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The fire flickers; the mother pulls the blanket a little tighter around the child.
 Camera: Slow push-in toward the fire and hands.

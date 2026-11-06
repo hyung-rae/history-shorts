@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_4-3a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Garment on the peg, monkey sitting below and looking up at it.
+Selected image: episodes/SH-38/images/SH-38_4-3a_v01.png
+Starting frame: Macaque lower left gazes upward-right at brown sleeveless vest hanging on peg on right post.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The monkey tilts its head the other way; snow falls gently.
 Camera: Locked camera with a very slight tilt from the monkey up to the garment.

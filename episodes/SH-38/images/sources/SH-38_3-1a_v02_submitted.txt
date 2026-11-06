@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a southern Joseon harbour, 1461-1462 CE (15th century), Joseon dynasty, Korea.
+Use the attached approved reference sheet ANIMALS (Asian elephant, swamp water buffalo, macaque): keep the same species, body proportions, skin and fur colour, ear and horn shape exactly.
+Reference notes: PORT-15C: A 15th-century southern Joseon harbour: timber jetty and stone breakwater, flat-bottomed Korean boats with mat sails, low tiled warehouse and thatched sheds on shore, green hills behind; one larger foreign sea-going wooden ship with a single tall square mat sail moored at the jetty; no flags with readable emblems. ENVOYS: Anonymous foreign envoy party of the 15th century: Japanese envoys in muted hitatare-style robes and black eboshi caps, one Buddhist monk envoy in a plain grey robe and kesa (1461), Ryukyuan handlers in light wrap robes and cloth headwraps; animal handlers barefoot with rope leads; faces small or turned; no armour, no weapons drawn, no Edo-period kimono or samurai topknots.
+Create ONE still starting frame: A pair of water buffalo, a bull and a cow, are led down a broad plank from a foreign wooden ship onto the jetty; a Buddhist monk envoy in a grey robe stands beside the handlers, and a Joseon harbour clerk waits with a tally board.
+Composition: Foreground: the lead buffalo's horns and head at lower centre. Midground: the second buffalo on the plank, the monk and handlers. Background: ship hull and mat sail, harbour sheds.
+Lighting and palette: Bright clear morning, warm sun on wet planks, fresh blue-green sea.
+Keep natural animal and human anatomy, coherent perspective and scale (an adult Asian elephant stands about 2.5-3 m at the shoulder), believable skin, fur, hemp, silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armour, no copy of present-day restored Gyeongbokgung or Changdeokgung; rank badges only as small indistinct squares where noted.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate animals or people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Critical correction: harbour clerk is low-ranking, robe entirely PLAIN, absolutely NO chest badges, embroidered patches, insignia or rank squares on any person. Both adult buffalo including the cow must show TWO crescent horns, matching reference species. No hornless adult cow.

@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_4-1a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Monkey huddled in the straw at lower centre, official holding the small garment beside the pen.
+Selected image: episodes/SH-38/images/SH-38_4-1a_v02.png
+Starting frame: One macaque lower centre inside pen; green-robed official behind holds a plain brown sleeveless vest with single tie; no other animals.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The monkey's breath fogs and it shivers; a few snowflakes fall.
 Camera: Very slow push-in toward the monkey.

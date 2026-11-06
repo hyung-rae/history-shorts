@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image (planned): episodes/SH-38/images/SH-38_1-1a_v01.png
-Starting frame (planned; adjust to the actual image after generation): Elephant on the jetty, buffalo behind on the gangway, monkey peering from the crate at lower right.
+Selected image: episodes/SH-38/images/SH-38_1-1a_v01.png
+Starting frame: Elephant centre-right stepping from gangway, buffalo behind left; macaque peers through crate at lower right.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The monkey shifts its eyes and presses its face a little closer to the slats; the elephant takes one slow step.
 Camera: Very slow push-in toward the crate and the elephant.

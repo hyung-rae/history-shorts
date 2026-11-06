@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the yard of the royal stable office (Saboksi), 1412 CE (early 15th century), Joseon dynasty, Korea.
+Use the attached approved reference sheet ANIMALS (Asian elephant, swamp water buffalo, macaque): keep the same species, body proportions, skin and fur colour, ear and horn shape exactly.
+Reference notes: STABLE-15C: Yard of the royal stable office (Saboksi): low timber stable sheds with grey tile roofs, earthen walls, straw bedding, wooden feed troughs and water buckets, packed-earth ground. YI-U: Yi U, a middle-aged former official (1412): plump face, thin moustache, sneering expression, dull blue-grey round-collared robe without badge, black samo hat; a one-off character.
+Create ONE still starting frame: Former official Yi U stands close in front of the tethered elephant, leaning forward with a sneer, pointing at its face with one hand, cheeks puffed as if about to spit; the elephant's ears are spreading and its eye has narrowed. No violence, no injury shown.
+Composition: Low angle. Foreground: Yi U in three-quarter back view at lower left, face in profile. Midground: the elephant's head and raised ears looming above him. Background: stable sheds and straw.
+Lighting and palette: Overcast cold daylight, slightly ominous grey-blue tone with a touch of comic tension.
+Keep natural animal and human anatomy, coherent perspective and scale (an adult Asian elephant stands about 2.5-3 m at the shoulder), believable skin, fur, hemp, silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armour, no copy of present-day restored Gyeongbokgung or Changdeokgung; no rank badges (hyungbae) on any robe.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate animals or people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Critical framing correction: step the camera back. Keep BOTH elephant ears and whole head completely inside x8%-92%, and all of its head below y25%. No clipped ear at right edge. Keep Yi U lower left, elephant centre-right, no contact. No writing even on background boards.

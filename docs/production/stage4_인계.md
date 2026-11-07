@@ -7,7 +7,7 @@
 3. `quality_gate.py fingerprint`로 지문을 뽑아 `qa/review.json` 네 역할에 채운다.
    - history·image·consistency는 1·3단계 결과를 그대로 쓴다.
    - **handoff는 담당자 점검이다.** 패키지 파일 목록, 업로드 정보, 미확인 범위 안내를 직접 열어 확인한 뒤 pass로 둔다.
-4. `--stage handoff`를 통과시킨 뒤 `build_handoff.py`로 `deliveries/<ID>_<버전>_<지문12>/` 폴더를 만든다. zip은 만들지 않는다(필요하면 사용자가 직접 압축).
+4. `--stage handoff`를 통과시킨 뒤 `build_handoff.py`로 `deliveries/<ID>_<버전>_<지문12>/` 폴더를 만든다. zip은 만들지 않는다(필요하면 사용자가 직접 압축). 같은 편의 이전 패키지 폴더는 묻지 않고 바로 지우고 `WORK_STATE.md`에 한 줄 남긴다(사용자 결정 2026-11-07 “이전 패키지들은 항상 제거해줘”).
 5. Notion을 인계완료로 바꾸고, 인계패키지 칸에 로컬 패키지 폴더 경로를 적는다. 훅은 handoff 검사 통과와 로컬 패키지 폴더(README.md)가 있는지를 확인한다.
 
 완료 조건 → 5단계: handoff 검사 통과, 로컬 패키지 생성, Notion 인계완료.

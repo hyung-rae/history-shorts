@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-37/images/SH-37_3-1c_v01.png
-Starting frame: A line of hemp-clad workmen supports one long rope-bound timber beam on their shoulders and enters the nearest gate at viewer left; another unmarked open gate lies deeper near centre, distant gate tower at right.
-Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
-Primary motion: The timber carriers advance one small step in a line; supported beams stay balanced on their shoulders.
-Camera: Very slow push-in toward the plain gate deeper in the frame, stopping before it.
-End state: Carriers a little further through the gate, the plain next gate slightly closer and still unmarked.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Workers carry a long wooden beam on their shoulders through the gate on the left; another plain gate stands deeper in the frame.
+Motion: the workers take one slow small step forward; the beam stays steady.
+Camera: very slow push-in toward the far gate.
+Keep faces, clothes, buildings and light unchanged. No text, no new people.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds; use the extra time to hold the same slow motion.

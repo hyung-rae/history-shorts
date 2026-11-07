@@ -855,5 +855,49 @@
       }
     ],
     "note": "과거 생성 로그와 삭제 파일 해시 보존. 참조 정리는 Claude Code 후속 작업."
+  },
+  {
+    "asset_type": "supplemental_scene",
+    "shot_id": "3-1a2",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "generated_at": "2026-11-07T13:32:16.847864+09:00",
+    "image": "episodes/SH-37/images/SH-37_3-1a2_v01.png",
+    "image_sha256": "747f8b38ce51f3053840790764e456f6e56e3238f59de49c4db09b0b51ae790f",
+    "native_path": "episodes/SH-37/images/sources/SH-37_3-1a2_v01_native.png",
+    "native_sha256": "006071378bf1675ebdc8d3e92e8d0d798887aa4b217cdd1d979ec3142a2aab87",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "Full frame retained without crop; LANCZOS resize to 1080x1920; native source retained",
+    "prompt_path": "episodes/SH-37/prompts/SH-37_3-1a2_v01_image.txt",
+    "prompt_sha256": "a960535234cb82a137595d286654eaf5cda1cdba21847643cc12678308df47dc",
+    "submitted_prompt_appendix": "Reference image: attached SH-37_3-1b_v02.png is ONLY a reference for clothing materials, light, and period architecture. Create the new military appointment scene described above; do not copy its judicial petitioner scene or people identities. No Hwang Hui reference.",
+    "reference_paths": [
+      "episodes/SH-37/images/SH-37_3-1b_v02.png"
+    ],
+    "reference_sha256": "7618069e5884c1de3945d642b1ee92358e89adaac2bd262068b0af065c694436",
+    "reference_role": "clothing, light, architecture only; no HWANG reference",
+    "reviewer": "Codex",
+    "visual_check": "직접 열람: 무관 후보 네 명 대기, 오른쪽 암적색 관원과 명부·붓, 뒤 보조 관원 한 명. 흉배 없음, 사모 챙 없음·작은 옆 날개, 창·활은 뒤 거치대에 있고 겨눈 무기 없음. 상단 약 25% 차분한 벽·처마, 판독 가능한 문자 없음. 건축·복식은 재구성. 왼쪽 마지막 후보 일부는 프레임 밖이며 핵심 인물·명부는 프레임 안.",
+    "status": "approved",
+    "scope_note": "검수 기록 밖 추가자료로 현행 인계 패키지 루트에 추가_ 이름의 PNG·motion.txt 추가. 기존 패키지 파일 해시 불변 확인. storyboard·manifest·검수 지문 변경 없음.",
+    "approval_note": "사용자 “응 이걸로 확정” — 3-1a2 병조 보충 컷 v01 확정.",
+    "approved_at": "2026-11-07T13:33:12.072799+09:00",
+    "delivery_files": [
+      {
+        "path": "deliveries/SH-37_images-v02_8b0e544f372f/추가_SH-37_3-1a2_v01.png",
+        "sha256": "747f8b38ce51f3053840790764e456f6e56e3238f59de49c4db09b0b51ae790f"
+      },
+      {
+        "path": "deliveries/SH-37_images-v02_8b0e544f372f/추가_SH-37_3-1a2_v01_motion.txt",
+        "sha256": "94cfd6bcb0d45d730cedd043c985faad23d792323597b04bd2e505845639da28"
+      }
+    ]
   }
 ]

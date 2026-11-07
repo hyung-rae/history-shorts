@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "b93d0a93f0f0852ce8db20baadca74ab0e4910a74ca98143e09bf3f6f19e83ba",
+    "fingerprint": "3bea47dc0d8855fe05ae6d3db05958f783733863b1d9c85ee25810c28774a92c",
     "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -14,12 +14,13 @@
       "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가 (SH-37은 이미 영상화한 1-1a~2-1b 제외). 이미지·장면표·대본 불변, 판단 유지.",
       "2026-11-07 대본 v1.3(사용자 “수정안 B로 갈게”): 육조 업무 단락만 바뀜. 바뀐 문장을 Claude Code가 claims와 재대조 — 업무는 YC02·YC03·YC06·YC07(pass) 범위, 현대 부처 대응은 편집 비유로 근거표에 표시. 새 사실 주장 없음. 작성 세션과 같은 세션의 재확인(독립 검수 아님).",
       "2026-11-07 v1.3 추가 수정(‘지금의’ 반복 정리, 육조 소개 이름 나열): 새 사실 주장 없음. 육조 이름 나열은 YC01, ‘그중 여섯 곳’은 YC18·YC19 범위(Claude Code 재대조).",
-      "2026-11-07 v1.3 황희 단락 삭제: 삭제만 있어 새 주장 없음. HC01~HC07 unused 표시(Claude Code)."
+      "2026-11-07 v1.3 황희 단락 삭제: 삭제만 있어 새 주장 없음. HC01~HC07 unused 표시(Claude Code).",
+      "2026-11-07 “조선의 장관들입니다.” → “조선의 공무원, 관리들입니다.”: 편집 표현, 새 사실 주장 없음. YC12 unused."
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "b93d0a93f0f0852ce8db20baadca74ab0e4910a74ca98143e09bf3f6f19e83ba",
+    "fingerprint": "3bea47dc0d8855fe05ae6d3db05958f783733863b1d9c85ee25810c28774a92c",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-07T06:25:21.299057+09:00",
     "evidence": [
@@ -38,7 +39,7 @@
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "b93d0a93f0f0852ce8db20baadca74ab0e4910a74ca98143e09bf3f6f19e83ba",
+    "fingerprint": "3bea47dc0d8855fe05ae6d3db05958f783733863b1d9c85ee25810c28774a92c",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-07T06:25:21.299057+09:00",
     "evidence": [
@@ -56,7 +57,7 @@
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "b93d0a93f0f0852ce8db20baadca74ab0e4910a74ca98143e09bf3f6f19e83ba",
+    "fingerprint": "3bea47dc0d8855fe05ae6d3db05958f783733863b1d9c85ee25810c28774a92c",
     "reviewer": "Claude Code",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -69,7 +70,9 @@
       "2026-11-07 Claude Code: 대본 v1.3 반영 뒤 HANDOFF(대본 버전·길이)·장면표 직접 확인, 재패키징.",
       "2026-11-07 v1.3 추가 수정 뒤 장면표·manifest·대본 일치 확인, 재패키징.",
       "2026-11-07 황희 단락 삭제 뒤 HANDOFF(15숏·썸네일 v04 진행 중)·업로드 정보 v03 확인, 재패키징. 썸네일 v04는 생성 대기.",
-      "2026-11-07 썸네일 v04 확정 반영(manifest·HANDOFF·업로드 정보 v03 참조), 재패키징."
+      "2026-11-07 썸네일 v04 확정 반영(manifest·HANDOFF·업로드 정보 v03 참조), 재패키징.",
+      "2026-11-07 3-1c 영상화 프롬프트 축약(외부 생성 오류 대응, 동작·카메라·끝 상태 의미 동일), 재패키징.",
+      "2026-11-07 2-1a 내레이션 수정 반영, 재패키징."
     ]
   }
 }

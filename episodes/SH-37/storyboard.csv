@@ -4,7 +4,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 1-1,1-1b,"그런데 600년 전에도,
 이 길로 출근하던 사람들이 있었습니다.
 누구였을까요?",SH-37_1-1b_v01.png,episodes/SH-37/prompts/SH-37_1-1b_v01_image.txt,episodes/SH-37/prompts/SH-37_1-1b_v01_motion.txt,6
-2-1,2-1a,"조선의 장관들입니다.
+2-1,2-1a,"조선의 공무원, 관리들입니다.
 광화문 앞 길 양쪽에 늘어선 관청들, 그중 여섯 곳.",SH-37_2-1a_v01.png,episodes/SH-37/prompts/SH-37_2-1a_v01_image.txt,episodes/SH-37/prompts/SH-37_2-1a_v01_motion.txt,5
 2-1,2-1b,"이조, 호조, 병조, 형조, 공조, 예조. 바로 육조입니다.",SH-37_2-1b_v02.png,episodes/SH-37/prompts/SH-37_2-1b_v02_image.txt,episodes/SH-37/prompts/SH-37_2-1b_v02_motion.txt,5
 3-1,3-1a,"이조는 관리를 뽑고 평가했습니다.

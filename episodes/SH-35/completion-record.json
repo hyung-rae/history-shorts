@@ -1,0 +1,21 @@
+{
+  "project_id": "SH-35",
+  "status": "업로드완료",
+  "final_script": "episodes/SH-35/script-final.txt",
+  "claims_rechecked": true,
+  "script_changes": [
+    {
+      "type": "삭제",
+      "before": "# SH-35 사관 — “위에 하늘이 있습니다” · 확정 대본 v2.4\n\n- 확정: 2026-11-05 사용자 “대본 완료” (v2.4 잠금, 임의 윤문 금지)\n- 원본·문장별 근거표: script-v2.4.md · 근거: claims.json\n- 예상 길이: 약 95초 (낭독 실측 전)\n\n## 내레이션\n",
+      "after": ""
+    },
+    {
+      "type": "추가",
+      "before": "",
+      "after": ""
+    }
+  ],
+  "title": "“위에 하늘이 있습니다” 왕 앞에서 이렇게 말한 사람 #역사쇼츠 #한국사 #백제",
+  "youtube_url": "https://youtube.com/shorts/6k3WrYSgXMY",
+  "date": "2026-11-07"
+}

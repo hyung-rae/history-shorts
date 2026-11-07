@@ -164,3 +164,9 @@
 - deliveries/SH-35_images-v01_ef382db37c8e/shots/에 이미지 10장과 영상화 프롬프트 10개를 `추가_` 이름으로 복사, README 순서·내레이션 배분·한계 안내 갱신. 복사본 20개 바이트 일치 확인.
 - manifest·storyboard·기존 검수·Notion 변경 없음. 현재 작업자 없음. 커밋·푸시 없음.
 - 2026-11-07 Claude Code: 패키지 README ‘급히 추가한 컷’ 절에 보충 10장과 5-1 구간 내레이션 배분(5-1a/5-1n1~n6/대체 5-1b·5-1c/5-1d) 안내 추가. 파일 20개 원본 대조 일치, --stage handoff pass(지문 불변).
+
+## 업로드완료·최종본 회수 (2026-11-07 · Claude Code)
+
+- 사용자 업로드 URL https://youtube.com/shorts/6k3WrYSgXMY (oEmbed 제목 확인: “위에 하늘이 있습니다” 왕 앞에서 이렇게 말한 사람 #역사쇼츠 #한국사 #백제). 게시 제목에 #백제 해시태그가 들어가 있어 사용자 확인 필요(조선 편).
+- 최종 대본은 사용자가 따로 주지 않아 확정 v2.4 내레이션을 script-final.txt로 저장(영상 낭독과 직접 대조하지 않음). completion-record 업로드완료, claims_rechecked=true(대본 변경 없다고 봄), `--stage final` pass. script_changes는 포인터 파일 script.md 대비라 노이즈(도구 한계, SH-32와 같음).
+- publish/youtube-upload_v01.md 게시 줄 기록. Notion 제작상태=업로드완료·게시제목·업로드URL·완료일 갱신. 보충 컷 11장은 장면표 밖 추가 컷으로 영상에 사용.

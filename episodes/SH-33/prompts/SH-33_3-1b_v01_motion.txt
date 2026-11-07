@@ -4,5 +4,6 @@ Primary motion: The lamp moves slowly across the empty bedding.
 Camera: Locked camera, slight rack focus from bedding to background figure.
 End state: Lamp at rest; background figure slightly sharper.
 Approximate length for external editing: about 6.5 seconds (estimate).
+Target clip length: generate about 8.5-9.5 seconds (6.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

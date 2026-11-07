@@ -4,5 +4,6 @@ Primary motion: YEONGEUNG takes one step toward the doorway; SONG and the lanter
 Camera: Locked camera.
 End state: The two closer, framed by the door.
 Approximate length for external editing: about 4.5 seconds (estimate). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
+Target clip length: generate about 6.5-7.5 seconds (4.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

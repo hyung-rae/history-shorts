@@ -6,6 +6,7 @@ Primary motion: The elephant and keepers keep walking slowly along the road towa
 Camera: Locked camera with a slight pan following the elephant.
 End state: Elephant a little further left on the road, villagers still watching; road and hills unchanged.
 Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 10-11 seconds (8 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
 
 For the longer narration, extend this same scene or hold its end state in the external edit; do not introduce a rope handover or a cloth-reward scene.

@@ -4,6 +4,7 @@ Primary motion: The light through the paper door slowly dims; the bowls and quil
 Camera: Nearly locked camera.
 End state: Slightly dimmer light, objects unmoved.
 Approximate length for external editing: about 3.5 seconds (estimate).
+Target clip length: generate about 5.5-6.5 seconds (3.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
 Short shot; if the platform clip is longer, trim it in the edit.
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

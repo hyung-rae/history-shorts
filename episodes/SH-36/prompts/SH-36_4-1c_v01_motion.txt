@@ -6,4 +6,5 @@ Primary motion: Hwang lowers the document a little while glancing toward the bun
 Camera: Very slow push-in toward Hwang and the bundle without crossing the left-right axis.
 End state: Document slightly lower; bundle, staff and armrest stay fixed.
 Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 6-7 seconds (4 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

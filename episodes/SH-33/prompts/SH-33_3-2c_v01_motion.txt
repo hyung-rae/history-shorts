@@ -4,5 +4,6 @@ Primary motion: SUNBIN takes one small step down the stair toward the lower cour
 Camera: Slow push-in following at the same pace.
 End state: SUNBIN smaller near the gate, her face never shown.
 Approximate length for external editing: about 5.5 seconds (estimate).
+Target clip length: generate about 7.5-8.5 seconds (5.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.

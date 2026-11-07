@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "9584fc6d9f47fb3daa793b019e841287a74c74bb4e9f52e60ee1effd18cbc559",
+    "fingerprint": "3067882a2c4303003b9fff1a95bd19c3142bd2daad64711103e1e686f0fd36cf",
     "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -10,12 +10,13 @@
       "v1.9 사용자 결정(2026-11-05): 원숭이 단락을 v1.7 문구로 유지 — 성종의 녹비 정정 생략, '궁에서 기르던' 근거 없음. 인계 안내에 남길 것",
       "지문은 4단계 인계 때 채운다(stage4_인계.md)",
       "지문 기록 2026-11-07 Claude Code: 재분할(12→18숏)·업로드 정보·HANDOFF만 바뀜. 확정 대본 v1.9·claims 변경 없어 기존 판단 유지.",
-      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "9584fc6d9f47fb3daa793b019e841287a74c74bb4e9f52e60ee1effd18cbc559",
+    "fingerprint": "3067882a2c4303003b9fff1a95bd19c3142bd2daad64711103e1e686f0fd36cf",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -24,12 +25,13 @@
       "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님.",
       "지문은 4단계 인계에서 기록",
       "지문 기록 2026-11-07 Claude Code: 사용자 승인 ②(모아 보기 v03) 뒤 HANDOFF·업로드 정보만 추가(이미지·프롬프트·장면표 불변).",
-      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
     ]
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "9584fc6d9f47fb3daa793b019e841287a74c74bb4e9f52e60ee1effd18cbc559",
+    "fingerprint": "3067882a2c4303003b9fff1a95bd19c3142bd2daad64711103e1e686f0fd36cf",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -38,12 +40,13 @@
       "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님.",
       "지문은 4단계 인계에서 기록",
       "지문 기록 2026-11-07 Claude Code: 사용자 승인 ②(모아 보기 v03) 뒤 HANDOFF·업로드 정보만 추가(이미지·프롬프트·장면표 불변).",
-      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "9584fc6d9f47fb3daa793b019e841287a74c74bb4e9f52e60ee1effd18cbc559",
+    "fingerprint": "3067882a2c4303003b9fff1a95bd19c3142bd2daad64711103e1e686f0fd36cf",
     "reviewer": "Claude Code",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -51,7 +54,8 @@
       "HANDOFF.md 직접 갱신·열람: 18숏 인계 상태, 업로드 정보 경로, 미확인 범위(시각 재구성, 녹비 정정 생략·‘궁에서 기르던’ 근거 없음, 긴 숏 홀드) 기재",
       "manifest 18숏 이미지·image/motion 프롬프트 존재, 미생성 0(직접 점검)",
       "사용자 지시 2026-11-07: “sh-38 도 작업 완료된듯 ! 그거부터 마무리하고 이어가자”",
-      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
     ]
   }
 }

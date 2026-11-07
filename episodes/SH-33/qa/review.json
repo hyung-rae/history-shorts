@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "waived",
-    "fingerprint": "751958bc3094bf503241c76c92e6b36f2e6248224acf67fc4a74694e758149d1",
+    "fingerprint": "d441d4c7b19946fb49c3eba472725f7ee3efcb378e585e8c410f27f8786c2c8d",
     "reviewer": "사용자(우형래) 결정 · Claude Code 기록",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -10,12 +10,13 @@
       "fingerprint는 handoff 직전 최종 입력 기준으로 갱신",
       "지문 갱신 2026-11-05 Claude Code(사용자 결정 “고치고 재검수·재패키징”): 폴더 정리로 경로 문자열만 바뀜(standards/channel-v1.1.json, HANDOFF.md, manifest.json(files.script), script.md(옛 script-v1-draft.md, 상태 줄의 v1.2 원본 경로)). 내레이션·claims·이미지·프롬프트 변경 없음을 git diff로 확인. 이전 지문 ebd6f9908bc3 → 9c1b85204363. 검수 판단 자체는 다시 하지 않았다.",
       "지문 갱신 2026-11-07 Claude Code: 재분할(14→18숏)로 장면표·manifest·프롬프트만 바뀜. 확정 대본 v1.3·claims는 그대로라 기존 waived 판단 유지.",
-      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "751958bc3094bf503241c76c92e6b36f2e6248224acf67fc4a74694e758149d1",
+    "fingerprint": "d441d4c7b19946fb49c3eba472725f7ee3efcb378e585e8c410f27f8786c2c8d",
     "reviewer": "사용자(우형래) · Codex 기록",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -25,24 +26,26 @@
       "images/SH-33_scene-overview_v05.jpg: 승인된 18장만 다시 배열",
       "현재 승인 기록은 이미지에 한정. 지문은 별도 handoff 전 최종 입력에 맞춰 기록.",
       "지문 기록 2026-11-07 Claude Code: 승인 18장 해시가 manifest와 일치(qa/user-image-approval-v03.json).",
-      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
     ]
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "751958bc3094bf503241c76c92e6b36f2e6248224acf67fc4a74694e758149d1",
+    "fingerprint": "d441d4c7b19946fb49c3eba472725f7ee3efcb378e585e8c410f27f8786c2c8d",
     "reviewer": "Claude Code",
     "reviewed_at": "2026-11-07",
     "evidence": [
       "전체 보기 images/SH-33_scene-overview_v05.jpg(18장)를 직접 열어 확인: 세종(1-1a·3-2b·6-1a·6-1b) 홍포·익선관·얼굴, 휘빈(2-1a·2-2a) 녹색 저고리, 봉씨(3-1a·3-1b·3-2a·3-2c) 자주 저고리·분홍 치마, 송씨(4-1a·5-2a·5-2b)·영응대군(5-2a·5-2b) 복식이 장면 간 일치. 새 4장(2-2a·3-2c·4-1b·6-1b)은 인접 장면과 빛·팔레트 연결.",
       "한계: 모아 보기 축소본 기준. 원본끼리 얼굴 세부를 개별 대조하지 않음(HANDOFF 미확인 범위에 기재).",
       "이전: 14장 세트는 사용자 결정으로 waived(2026-11-04). 재분할 18장 세트는 이번 점검으로 대체.",
-      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "751958bc3094bf503241c76c92e6b36f2e6248224acf67fc4a74694e758149d1",
+    "fingerprint": "d441d4c7b19946fb49c3eba472725f7ee3efcb378e585e8c410f27f8786c2c8d",
     "reviewer": "Claude Code",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -50,7 +53,8 @@
       "publish/youtube-upload_v01.md 존재·썸네일 v02 경로 확인(대본 변경 없어 v01 유지)",
       "manifest 18숏 이미지·image/motion 프롬프트 존재·sha256 일치(직접 점검)",
       "사용자 지시 2026-11-07: “sh-33 는 완료된거 같아 이거 다시 패키징 해주고, 노션 상태도 변경 부탁해”",
-      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
     ]
   }
 }

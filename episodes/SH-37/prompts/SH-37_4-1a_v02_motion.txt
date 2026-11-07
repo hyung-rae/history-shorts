@@ -6,4 +6,5 @@ Primary motion: Hwang makes only a minimal eye and head turn of a few degrees to
 Camera: Very slow shallow push-in retaining his complete hat, folded document and both juniors.
 End state: Calm three-quarter face a little nearer camera, same around-50 age; no greying into the elderly sheet versions.
 Approximate length for external editing: about 4.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 6.5-7.5 seconds (4.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

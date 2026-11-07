@@ -6,4 +6,5 @@ Primary motion: He lifts the corner of the top blank examination sheet slightly 
 Camera: Very slow shallow push-in retaining all three separate object groups.
 End state: Sheet settled, all three groups still distinguishable. Do not swap hands, break the seal or reveal readable writing.
 Approximate length for external editing: about 4.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 6.5-7.5 seconds (4.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

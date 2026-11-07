@@ -116,7 +116,7 @@
   "cuts": [
     {
       "id": "1-1",
-      "narration": "일흔 살 정승이 사직서를 냈습니다.\n늙으면 물러나는 게, 나라의 법이라면서요.\n왕의 답장.\n“경은 아직, 여든 아흔도 안 되지 않았소.”\n닷새 뒤엔 선물까지 보냅니다.\n지팡이와, 기대앉는 안석이었습니다.\n힘을 다해 계속 도우라는 말과 함께요.\n이 정승의 이름은 황희입니다.\n왕은, 세종이구요.",
+      "narration": "일흔 살 정승이 사직서를 냈습니다.\n늙으면 물러나는 게, 나라의 법이라면서요.\n왕의 답장.\n“경은 아직, 여든 아흔도 안 되지 않았소.”\n닷새 뒤엔 선물까지 보냅니다.\n지팡이와, 기대앉는 안석이었습니다.\n이 정승의 이름은 황희입니다.\n왕은, 세종이구요.",
       "claim_ids": [
         "C15",
         "C17",
@@ -149,7 +149,7 @@
             "GIFT",
             "RUNNER"
           ],
-          "estimated_duration_seconds": 6,
+          "estimated_duration_seconds": 4,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_1-1c_v01.png",
           "image_sha256": "24ed13877ced6089a4d1bc3bf732948754fc957297b85f918c9c459dff66fbfe",
@@ -174,7 +174,7 @@
     },
     {
       "id": "2-1",
-      "narration": "그런데 황희는, 원래 고려 사람이었습니다.\n열네 살에 첫 벼슬을 받고,\n고려의 과거에도 붙었죠.\n조선이 세워지기 16년 전부터 관리였던 셈입니다.\n태종 때는 세자 문제로 왕과 어긋나\n남원까지 쫓겨났지만,\n4년 뒤, 세종 때 다시 조정으로 불려 옵니다.",
+      "narration": "그런데 황희는, 원래 고려 사람이었습니다.\n열네 살에 첫 벼슬을 받고,\n고려의 과거에도 붙었죠.\n조선이 세워지기 16년 전부터 관리였던 셈입니다.\n태종 때는 세자 양녕대군 편을 들다가,\n남원까지 쫓겨났습니다.\n그사이 세자 자리는 동생 충녕대군에게 갔죠.\n바로, 세종입니다.\n고려에서 시작한 벼슬살이는, 세종 때도 계속됩니다.",
       "claim_ids": [
         "C01",
         "C03",
@@ -182,7 +182,8 @@
         "C07",
         "C08",
         "C09",
-        "C10"
+        "C10",
+        "C46"
       ],
       "shots": [
         {
@@ -214,6 +215,20 @@
           "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
         },
         {
+          "id": "2-1c",
+          "image_prompt": "episodes/SH-36/prompts/SH-36_2-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-36/prompts/SH-36_2-1c_v01_motion.txt",
+          "reference_ids": [
+            "HWANG",
+            "NAMWON"
+          ],
+          "estimated_duration_seconds": 8,
+          "review_status": "pass",
+          "image": "episodes/SH-36/images/SH-36_2-1c_v01.png",
+          "image_sha256": "d7894c72118ddde2fdb7c7e8fcd31456c12542fba72f520b907d9d49ea19db7f",
+          "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님. 대본 v1.3에서 다시 사용(이미지 불변, 해시 동일)."
+        },
+        {
           "id": "2-1d",
           "image_prompt": "episodes/SH-36/prompts/SH-36_2-1d_v01_image.txt",
           "motion_prompt": "episodes/SH-36/prompts/SH-36_2-1d_v01_motion.txt",
@@ -222,7 +237,7 @@
             "NAMWON",
             "RUNNER"
           ],
-          "estimated_duration_seconds": 9,
+          "estimated_duration_seconds": 4,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_2-1d_v01.png",
           "image_sha256": "c687f0891a8867ce276b2102f85433fb7747d2c0a131eb58b0117a3432cc7b35",
@@ -319,7 +334,7 @@
     },
     {
       "id": "4-1",
-      "narration": "일흔일곱, 황희는 이런 시까지 지어 보냅니다.\n“하는 일 없이 밥만 축내니, 얼마나 뻔뻔한 얼굴인가.”\n세종이 신하에게 묻습니다. 정말 정신이 흐려진 거냐.\n귀는 어둡지만, 정신은 멀쩡하다는 대답이 돌아옵니다.\n그러자 세종이 내놓은 해결책은, 재택근무였습니다.\n몇 년 뒤엔 아침 조회도, 한 달에 두 번만 나오게 해 줍니다.\n일은 줄여 줘도, 놓아주지는 않은 거죠.",
+      "narration": "일흔일곱, 황희는 이런 시까지 지어 보냅니다.\n“하는 일 없이 밥만 축내니, 얼마나 뻔뻔한 얼굴인가.”\n세종이 내놓은 해결책은, 재택근무였습니다.\n몇 년 뒤엔 아침 조회도, 한 달에 두 번만 나오게 해 줍니다.\n일은 줄여 줘도, 놓아주지는 않은 거죠.",
       "claim_ids": [
         "C25",
         "C26",
@@ -340,21 +355,6 @@
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_4-1a_v01.png",
           "image_sha256": "8e9e52124bafffeb68abf355a9a7c933f2d66b0eeccdfb3bb2cf9134986b7744",
-          "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
-        },
-        {
-          "id": "4-1b",
-          "image_prompt": "episodes/SH-36/prompts/SH-36_4-1b_v01_image.txt",
-          "motion_prompt": "episodes/SH-36/prompts/SH-36_4-1b_v01_motion.txt",
-          "reference_ids": [
-            "SEJONG",
-            "HALL",
-            "RUNNER"
-          ],
-          "estimated_duration_seconds": 6,
-          "review_status": "pass",
-          "image": "episodes/SH-36/images/SH-36_4-1b_v01.png",
-          "image_sha256": "135567217378827c9e889b4a70794c9ed1ce3debb49681cbdf243b9823446758",
           "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
         },
         {
@@ -390,7 +390,7 @@
     },
     {
       "id": "5-1",
-      "narration": "일흔 넘어서 낸 사직서만, 열 번이 넘습니다.\n그리고 여든일곱.\n나이가 아흔에 가깝다는 사직서도, 거절.\n그해 가을, 마침내 허락이 떨어집니다.\n일흔의 그 사직서로부터, 17년이 지난 뒤였습니다.\n영의정 자리에만, 18년이었습니다.",
+      "narration": "일흔 넘어서 낸 사직서만, 열 번이 넘습니다.\n그리고 여든일곱.\n나이가 아흔에 가깝다는 사직서도, 거절.\n그해 가을, 마침내 허락이 떨어집니다.\n영의정 자리에만, 18년이었습니다.",
       "claim_ids": [
         "C32",
         "C33",
@@ -423,7 +423,7 @@
             "GATE",
             "GIFT"
           ],
-          "estimated_duration_seconds": 8,
+          "estimated_duration_seconds": 5,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_5-1c_v02.png",
           "image_sha256": "cf4878641e04b1030256bf0af462246a157d9017875eccb63ba61847d6fa5783",
@@ -433,28 +433,14 @@
     },
     {
       "id": "6-1",
-      "narration": "그럼 이제는 쉬었을까요?\n세종이 세상을 떠난 뒤에도,\n다음 왕 문종은 나랏일이 생기면 황희의 집으로 사람을 보냈습니다.\n그리고 1452년, 아흔의 나이로 눈을 감습니다.\n일흔에 그만두겠다던 신하를,\n나라는 아흔까지 놓아주지 않았습니다.\n일 잘하는 사람에게 은퇴란, 원래 이렇게 어려운 걸까요?",
+      "narration": "형 편을 들었던 신하를, 여든일곱까지 붙잡아 둔 왕.\n설마… 은퇴 금지는, 세종의 복수였을까요?\n하지만 실록에 남은 세종의 말은 이랬죠.\n그럼 나는, 누굴 믿으라고?",
       "claim_ids": [
-        "C02",
-        "C35"
+        "C07",
+        "C32",
+        "C33",
+        "C20"
       ],
       "shots": [
-        {
-          "id": "6-1a",
-          "image_prompt": "episodes/SH-36/prompts/SH-36_6-1a_v01_image.txt",
-          "motion_prompt": "episodes/SH-36/prompts/SH-36_6-1a_v01_motion.txt",
-          "reference_ids": [
-            "HWANG",
-            "HOME",
-            "GIFT",
-            "RUNNER"
-          ],
-          "estimated_duration_seconds": 9,
-          "review_status": "pass",
-          "image": "episodes/SH-36/images/SH-36_6-1a_v01.png",
-          "image_sha256": "31846dd8f0ce55b5010f7e4b6ecf14e6ebcb4a7cfdcc386c99ff5be748954522",
-          "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
-        },
         {
           "id": "6-1c",
           "image_prompt": "episodes/SH-36/prompts/SH-36_6-1c_v01_image.txt",
@@ -464,7 +450,7 @@
             "GIFT",
             "MEMORIAL"
           ],
-          "estimated_duration_seconds": 5,
+          "estimated_duration_seconds": 6,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_6-1c_v01.png",
           "image_sha256": "68686c28dd298971536fe04049b52f5a10db8f2132561317711d933f5f48add2",
@@ -478,7 +464,7 @@
             "HWANG",
             "HOME"
           ],
-          "estimated_duration_seconds": 6,
+          "estimated_duration_seconds": 5,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_6-1d_v01.png",
           "image_sha256": "159d001fcd3395341b8f1fe1c19ca3987b8fc6aff86a5d30ddcb58d4644b357f",

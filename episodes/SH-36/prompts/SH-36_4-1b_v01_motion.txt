@@ -1,6 +1,0 @@
-Use the supplied image as the exact starting frame.
-The green-robed courtier kneels in the lower-left foreground, entirely back-facing, head already bowed.
-Motion: Sejong gives one small slow nod, preserving his already lifted palm; the courtier holds the existing bowed pose.
-Camera: very slow shallow push-in on the courtier's back toward Sejong.
-Keep faces, age, clothes, the room and light unchanged. No text, no new people.
-Approximate length: about 6 seconds. Target clip length: about 8-9 seconds; use the extra time to hold the same slow motion.

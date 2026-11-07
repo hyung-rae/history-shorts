@@ -100,3 +100,15 @@
 - 사용자 업로드 확인: https://youtube.com/shorts/K1UNtZgk-ag (oEmbed 제목 일치). completion-record 업로드완료로 재생성(--refresh), claims_rechecked 재표시, `--stage final` pass. publish/youtube-upload_v01.md 게시 줄 기록.
 - Notion: 제작상태=업로드완료, 게시제목·업로드URL·완료일(2026-11-07)·대본버전·다음작업 갱신. 커밋 안 함.
 - 2026-11-07 인계 패키지 deliveries/SH-32_images-v01_cc27d1f9d633/ 삭제. 사용자 지시: “다시 작업하는 편들 deliveries 패키징한거 다 삭제해주고 (이미 완료된 두편도 제거해줘)” · Claude Code.
+
+## 썸네일 문구 추가본 v03 (2026-11-07 · Codex)
+
+- 사용자 요청 “왜 편지 안태웠냐?”를 원문 그대로 반영. 두 줄 `왜 편지 / 안태웠냐?`, 상단 정조 유지.
+- 기존 v02를 편집 대상으로 첨부, built-in image_gen으로 1장 생성. 이미지 실제 열람으로 철자·관 여백·인물·소품·색감 확인.
+- images/SH-32_thumbnail_v03_1080x1920.jpg 저장, 원본(941×1672)·프롬프트·asset.json·생성 로그 보존. 기존 썸네일의 추가 선택지, 사용자 이미지 확인 대기.
+- manifest·기존 확정본·게시 정보·Notion 변경 없음. 커밋·푸시 없음.
+
+## 썸네일 v03 확정·옛 버전 삭제 (2026-11-07 · Claude Code)
+
+- 사용자 “정조도 확정하고” — v03(“왜 편지 / 안태웠냐?”) 최종 확정, asset.json approval 기록. 사용자 “썸네일 버전이 너무 여러개인데 그냥 다 지우고 최종버전 하나만 남겨줘”에 따라 v01·v02 파일(jpg·source·prompt·asset) 삭제.
+- project-settings thumbnail_asset·HANDOFF 썸네일 줄을 v03로 갱신, 업로드 정보 publish/youtube-upload_v02.md(썸네일 문구만 변경, 게시 줄 유지). 게시된 영상 썸네일 교체는 사용자가 YouTube에서 직접. `--stage final` pass.

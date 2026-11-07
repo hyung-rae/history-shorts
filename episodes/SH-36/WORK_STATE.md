@@ -112,3 +112,25 @@
 - HANDOFF.md 현재 상태 문구를 재인계로 갱신. 지문 94179b54bf13로 qa/review.json 네 역할 기록: history pass 유지(대본·claims 변경 없음), image·consistency pass(승인 뒤 HANDOFF 문구만 바뀜), handoff pass(담당자 점검).
 - `--stage handoff` pass. 패키지 deliveries/SH-36_images-v01_94179b54bf13/ (README + shots/ 24폴더, 각 png+motion, 5-1b는 v03·5-1c는 v02).
 - Notion: 제작상태=인계완료, 인계패키지·인계일(2026-11-07)·이미지버전·다음작업 갱신. 커밋 안 함.
+
+## Codex 요청 · 썸네일 문구 교체 v02 (2026-11-07 · Claude Code)
+
+- 사용자: 정조 v03(“왜 편지 / 안태웠냐?”)처럼 짧고 살짝 자극적인 문구로 교체. 지정 문구 “일흔인데 / 퇴사 금지?”(원문 그대로, 띄어쓰기 포함).
+1. 생성: images/SH-36_thumbnail_v02_prompt.txt 전문으로, 기존 images/SH-36_thumbnail_v01_1080x1920.jpg를 편집 대상으로 첨부해 문구만 교체. 선택본 images/SH-36_thumbnail_v02_1080x1920.jpg, 원본 _source.png, _asset.json(문구·라벨·해시·검수 메모), generation-log.
+2. 점검: 철자·띄어쓰기를 직접 읽어 확인, 얼굴·관(머리)·라벨 “황희” 유지, 문구가 눈·관을 가리지 않음, 아래 12% 여백.
+3. 업로드 정보는 publish/youtube-upload_v02.md(썸네일 문구·경로만 바뀜)를 쓴다. 썸네일은 검수 지문·인계 패키지 밖이라 패키지 재생성 없음.
+4. 사용자 확인 후 asset.json approval_note 기록. 커밋은 사용자 확인 뒤.
+
+## 2026-11-07 · 썸네일 문구 교체 v02 · 사용자 승인 대기 (Codex)
+
+- 기준 HEAD 531c70f, 지정 프롬프트 전문 + 하단 12% 무문자 조건으로 기존 v01를 built-in image_gen 편집. 새 문구: “일흔인데 / 퇴사 금지?”, 라벨 “황희”.
+- 저장: images/SH-36_thumbnail_v02_1080x1920.jpg, SH-36_thumbnail_v02_source.png, SH-36_thumbnail_v02_asset.json. generation-log에 원본·선택본·입력·프롬프트 해시 및 점검 기록. 전체 프레임 크롭 없이 1080×1920 리샘플링, 도구 원본 보존.
+- 생성자 직접 열람: 철자·띄어쓰기·색상·라벨, 얼굴·관 가림/잘림 없음, 하단 12% 문구 없음 확인. 생성 편집의 미세 질감 차이 가능.
+- 네 장 모아 보기로 사용자 승인 대기. approval_status=pending. 승인 전 최종본으로 확정하지 않음. 이전 버전 삭제·manifest/HANDOFF 참조 변경·패키지 재생성·커밋·Notion 변경 없음.
+
+## 2026-11-07 · 썸네일 문구 재수정 v03 · 사용자 승인 대기 (Codex)
+
+- 사용자 “황희 '퇴사할께요' 로” 요청: 기존 “일흔인데 / 퇴사 금지?” 두 줄을 “퇴사할께요” 골드 한 줄로 교체. 지정 철자 께 그대로 유지. 라벨 “황희” 유지.
+- built-in image_gen으로 v02 편집. images/SH-36_thumbnail_v03_prompt.txt 전문, _source.png 원본, _1080x1920.jpg, _asset.json 및 generation-log에 해시·점검 기록 저장.
+- 직접 열람: 문구·라벨, 얼굴·관 가림/잘림 없음, 아래 12% 여백 확인. 결과 승인 대기(pending). SH-33·SH-37·SH-38 변경 없음.
+- 이전 버전 삭제·manifest/HANDOFF 갱신·패키지 재생성·커밋·Notion 변경 없음.

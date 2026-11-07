@@ -1,0 +1,36 @@
+{
+  "episode_id": "SH-32",
+  "asset_type": "thumbnail_variant",
+  "version": "v03",
+  "tool": "built-in image_gen",
+  "text": {
+    "label": "정조",
+    "headline": [
+      "왜 편지",
+      "안태웠냐?"
+    ]
+  },
+  "text_approval": "2026-11-07 사용자 지정: 왜 편지 안태웠냐?",
+  "revision_of": "episodes/SH-32/images/SH-32_thumbnail_v02_1080x1920.jpg",
+  "revision_reason": "사용자 요청 문구만 수정한 추가본 1장",
+  "source": "episodes/SH-32/images/SH-32_thumbnail_v03_source.png",
+  "source_sha256": "0abfb396954b9e9cc7fd09516b2c8f76cb73fa172b3369aacf898ca11ee9371f",
+  "native_size": [
+    941,
+    1672
+  ],
+  "selected": "episodes/SH-32/images/SH-32_thumbnail_v03_1080x1920.jpg",
+  "sha256": "ba737b9db6a97a3ac26caed35fecbaad608f896728bc221569f525dfce760583",
+  "size": [
+    1080,
+    1920
+  ],
+  "export": "LANCZOS center-fit; native retained, enlarged with negligible edge crop",
+  "prompt_path": "episodes/SH-32/images/SH-32_thumbnail_v03_prompt.txt",
+  "prompt_sha256": "0bbdb5756ba8b3fdf0377848250b65dc57aa35051fa833b5f32e5ff9d3e41acd",
+  "reviewer": "Codex",
+  "visual_check": "정조 / 왜 편지 / 안태웠냐? 철자 실제 확인. 관 전체와 위쪽 여백, 인물·편지·촛불·배경·기존 색감 유지 확인. 생성 편집으로 미세 질감 차이는 가능.",
+  "approval_status": "approved",
+  "scope_note": "최종 썸네일. 업로드된 영상의 썸네일 교체는 사용자가 YouTube에서 직접 한다.",
+  "approval_note": "2026-11-07 사용자 “정조도 확정하고” — v03을 최종 썸네일로 확정. 이전 v01·v02는 사용자 지시(최종 버전 하나만 남김)로 삭제."
+}

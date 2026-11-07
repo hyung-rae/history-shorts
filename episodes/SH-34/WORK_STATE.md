@@ -79,3 +79,4 @@
 - 사료 claims C1~C6은 2026-11-05 사용자 결정으로 waived. final 검사가 waived를 막아 사용자 결정(“waived 허용”)으로 quality_gate final 규칙을 handoff와 같게 고침(history 역할 waived일 때만 항목 waived 인정). `--stage final` pass. 미확인 범위: 사료 검수 생략.
 - Notion: 제작상태=업로드완료, 게시제목·업로드URL·완료일(2026-11-07)·다음작업 갱신. 커밋 안 함.
 - 2026-11-07 인계 패키지 deliveries/SH-34_images-v01_44cf24d71310/ 삭제. 사용자 지시: “다시 작업하는 편들 deliveries 패키징한거 다 삭제해주고 (이미 완료된 두편도 제거해줘)” · Claude Code.
+- 2026-11-07 Claude Code: 사용자 지시 “썸네일 … 최종버전 하나만 남겨줘”로 현행보다 옛 썸네일 버전 파일 삭제(현행 버전은 유지). 

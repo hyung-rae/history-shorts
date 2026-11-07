@@ -1,0 +1,16 @@
+{
+  "project_id": "SH-37",
+  "status": "업로드완료",
+  "final_script": "episodes/SH-37/script-final.txt",
+  "claims_rechecked": true,
+  "script_changes": [
+    {
+      "type": "삭제",
+      "before": "# SH-37 육조 — 600년째 같은 길로 출근하는 사람들 · 확정 대본 v1.3\n\n- 확정: 2026-11-07 사용자 “수정안 B로 갈게” (v1.3 잠금, 임의 윤문 금지) · 같은 날 판서 소개 한 줄 추가(“판서 소개형”)·2-1a 둘째 줄 연결 수정(“출근길 잇기”) · 이전 v1.2 2026-11-05\n- 원본·문장별 근거표: script-v1.3.md · 근거: claims.json\n- 예상 길이: 약 70초 (낭독 실측 전)\n\n## 내레이션\n",
+      "after": ""
+    }
+  ],
+  "title": "600년 째 같은 출근길, 광화문 앞 육조거리 #역사쇼츠 #한국사 #광화문",
+  "youtube_url": "https://youtube.com/shorts/UZzK-CLjHM8",
+  "date": "2026-11-07"
+}

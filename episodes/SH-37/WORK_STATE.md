@@ -173,3 +173,9 @@
 - 2026-11-07 Claude Code(같은 v1.3 추가): 사용자 “좀만 더 짧고 간결하게 (그리고 앞에 문맥하고 잘이어지게)” → 2-1b 추가 문장을 “나랏일을 나눠 맡았고, 우두머리는 판서였죠.”로 축약(“나눠 맡았고형” 선택). storyboard 2-1b 8초 유지.
 - 2026-11-07 Claude Code: 사용자 “그렇게 해줘” → 남은 긴 영상화 프롬프트 9개(3-1a·3-1b·3-1e·3-1f·5-1a~5-1e)를 짧은 형식(500~600자)으로 변환, 원문 images/sources/*-before-short.txt. 01~04는 이미 영상화돼 그대로. 규칙(stage2·history-video-prompts)을 짧은 형식 기본으로 변경.
 - 2026-11-07 Claude Code: 재패키징 때 빠진 병조 보충 컷을 현행 패키지 deliveries/SH-37_images-v02_ea62a93f8948/shots/05b_추가_3-1a2/에 다시 넣고 README 숏 표·안내 추가. (재패키징하면 다시 넣어야 함)
+
+## 게시·회수 (2026-11-07 · Claude Code)
+
+- 사용자 “육조도 동영상 업로드 완료했어” + URL https://youtube.com/shorts/UZzK-CLjHM8. 제목은 YouTube oEmbed로 확인.
+- 최종 대본: 사용자가 이 세션에서 확정한 로컬 v1.3 내레이션(Notion 본문은 2-1a·2-1b 최종 수정 전이라 로컬을 원본으로 함)을 script-final.txt로 저장. 인계 대본과 내레이션 동일(머리말만 차이) → 재대조할 새 주장 없음, claims_rechecked true.
+- completion-record 업로드완료, --stage final pass, 업로드 정보 v03 게시 줄 기록, Notion 업로드완료·게시제목·업로드URL·완료일·대본 본문 갱신.

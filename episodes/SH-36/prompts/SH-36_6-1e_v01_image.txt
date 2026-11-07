@@ -1,3 +1,5 @@
+REUSED IMAGE - do not regenerate: episodes/SH-36/images/SH-36_6-1e_v01.png is a byte-identical copy of the approved SH-36_3-1e_v01.png (moved to the ending in script v1.4). Original generation prompt below.
+
 Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
 Setting: interior of a modest Joseon council hall, 1435-1438 CE (15th century), cool season. Korea.
 Attach approved reference images (in order): SEJONG. Lock their identities, costume construction and material style. Other described elements are text-directed period reconstructions, not attached images.

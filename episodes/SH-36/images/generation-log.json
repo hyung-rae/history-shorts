@@ -958,5 +958,75 @@
       }
     ],
     "note": "과거 생성 로그와 삭제 파일 해시 보존. 참조 정리는 Claude Code 후속 작업."
+  },
+  {
+    "asset_type": "scene",
+    "shot_id": "2-1c2",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "generated_at": "2026-11-07T19:06:29.999705+09:00",
+    "image": "episodes/SH-36/images/SH-36_2-1c2_v01.png",
+    "image_sha256": "044a2f4dfc20823f3ee00173b7d7f641855b5d3c0ce8ea67363b2c2bdba45cfc",
+    "native_path": "episodes/SH-36/images/sources/SH-36_2-1c2_v01_source.png",
+    "native_sha256": "bc8bac8a2d858a68e4767b108690aa04d29e12406672f8debdba6cee4702e5d2",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS resize, full frame retained without crop; native source preserved",
+    "prompt_path": "episodes/SH-36/prompts/SH-36_2-1c2_v01_image.txt",
+    "prompt_sha256": "807d57542123f29d7bf368149015ee35bf008f82532cb085c34606cea1372f7d",
+    "submitted_prompt_appendix": null,
+    "reference_paths": [
+      "library/refs/joseon-15c/LIB-J15-SEJONG_v01.png"
+    ],
+    "reference_sha256": {
+      "library/refs/joseon-15c/LIB-J15-SEJONG_v01.png": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d"
+    },
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b576-2eb6-76f0-b58c-f4151ab4849c/exec-a63112fc-856c-4ff5-ab72-25195fa685d5.png",
+    "status": "approved",
+    "reviewer": "Codex",
+    "visual_check": "Young face, short black beard, dark robe without dragon roundels, two small bowing officials, subtitle space. Age and dress are reconstructions.",
+    "approved_at": "2026-11-07T19:07:48.658820+09:00",
+    "approval_note": "2026-11-07 사용자 “이걸로 확정하자” — v1.4 새 장면 2-1c2·3-1b2 및 이웃 장면 비교 모아 보기 승인 ②. Codex 직접 열람, 재구성·소품 세부 한계 유지."
+  },
+  {
+    "asset_type": "scene",
+    "shot_id": "3-1b2",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "generated_at": "2026-11-07T19:06:29.999705+09:00",
+    "image": "episodes/SH-36/images/SH-36_3-1b2_v01.png",
+    "image_sha256": "d2e60db32bd50d8fa5603fec52942c353a3181b8c84306036c5d727ab03ec326",
+    "native_path": "episodes/SH-36/images/sources/SH-36_3-1b2_v01_source.png",
+    "native_sha256": "66e1e11ea88b7614ede7ec66ee2a97d7b5688586f36ea400820dcfb811c1858b",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS resize, full frame retained without crop; native source preserved",
+    "prompt_path": "episodes/SH-36/prompts/SH-36_3-1b2_v01_image.txt",
+    "prompt_sha256": "4b198d7b0dc90c530a750e22c71c12b4d93ce3d24e7478809c93d479483b5d46",
+    "submitted_prompt_appendix": null,
+    "reference_paths": [
+      "library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "reference_sha256": {
+      "library/refs/joseon-15c/LIB-J15-HWANG_v01.png": "6caa0dc388c2e9803e3a38fd7d4bfdc868549afcea2643bbc1fab55e099f839f"
+    },
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b576-2eb6-76f0-b58c-f4151ab4849c/exec-7161e428-bc03-4669-88e9-2215f3f25877.png",
+    "status": "approved",
+    "reviewer": "Codex",
+    "visual_check": "Full standing figure in courtyard, right hand on staff, left hand at back, memorial under left arm, staff touching ground, weary expression, subtitle space. Staff carving may differ from earlier scenes.",
+    "approved_at": "2026-11-07T19:07:48.658820+09:00",
+    "approval_note": "2026-11-07 사용자 “이걸로 확정하자” — v1.4 새 장면 2-1c2·3-1b2 및 이웃 장면 비교 모아 보기 승인 ②. Codex 직접 열람, 재구성·소품 세부 한계 유지."
   }
 ]

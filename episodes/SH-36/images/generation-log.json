@@ -465,5 +465,393 @@
     "status": "pass",
     "approval_note": "2026-11-05 사용자 “응 확정할게” — 장면 모아 보기 v01의 12장(5-1b는 v02) 및 문구 A 썸네일 v01 승인 ②. 점검표에 기록한 재구성·판독 한계 유지, 검수 생략 결정 아님.",
     "asset_type": "thumbnail"
+  },
+  {
+    "shot_id": "1-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_1-1b_v01.png",
+    "image_sha256": "bfb5142511b6777f237e56e440cd49c1dace1d9dac7d36cd89e917c8927f765b",
+    "native_path": "episodes/SH-36/images/sources/SH-36_1-1b_v01_resplit_native.png",
+    "native_sha256": "9168c2c90d3d82e571793d49923e935c4dca9fd8eebd799b1b37d6e0d5dae2f8",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_1-1b_v01_resplit_submitted.txt",
+    "prompt_sha256": "a7aabf69ce2c5df595e3209237216c915a3ea48bc92ca12ef9c17ffa4da7092d",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-SEJONG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_1-1a_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_1-1c_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:32:47.104196+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-0222256b-fd94-49ab-a45d-44dd164eb7e3.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "1-1d",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_1-1d_v01.png",
+    "image_sha256": "b4f3efae99738d7c35e02cf0a3139e3b04cca786893de32d6c586de916a8780d",
+    "native_path": "episodes/SH-36/images/sources/SH-36_1-1d_v01_resplit_native.png",
+    "native_sha256": "8b887b1da27b7640b58c548475e1e3ea6ab9254dd372713a127c7da55c52457e",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_1-1d_v01_resplit_submitted.txt",
+    "prompt_sha256": "284e215dbd15f013248f7388d98f1e75cc708fc41af9061b3c6ebb19fda34691",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-HWANG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-SEJONG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_1-1a_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:34:25.495511+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-cdb93171-cc50-4158-adc5-73ced57afb40.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "2-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_2-1b_v01.png",
+    "image_sha256": "9c22308325632720ac5059d1a38ed9fe2b17bbf67240dda6c1def1961a9a88a5",
+    "native_path": "episodes/SH-36/images/sources/SH-36_2-1b_v01_resplit_native.png",
+    "native_sha256": "dbd13c620505ddbcb5b52bfb427fc98176ac5f6d56957473781282eb136b63b0",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_2-1b_v01_resplit_submitted.txt",
+    "prompt_sha256": "9767def43e169ef5aca21fbce06f25019831bb6431b3acf60c52431a5b2b2e25",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_2-1a_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:35:09.617541+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-9764c6ec-68c4-4f5c-8cbb-30843dd8f299.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "2-1d",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_2-1d_v01.png",
+    "image_sha256": "c687f0891a8867ce276b2102f85433fb7747d2c0a131eb58b0117a3432cc7b35",
+    "native_path": "episodes/SH-36/images/sources/SH-36_2-1d_v01_resplit_native.png",
+    "native_sha256": "832ac92fa17384d5e8a64b72cf21be258264f7f6438b978237690e53fc97efdf",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_2-1d_v01_resplit_submitted.txt",
+    "prompt_sha256": "f670462f0a5e00d11261c1d515c4ee1843b78b6444704eca32c8f4c271ff184d",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_2-1c_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:35:51.166800+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-2ff85a36-e401-46f8-8d88-330430912fcf.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "3-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_3-1b_v01.png",
+    "image_sha256": "9100fb60147b988cf7627f3f5c40a3cb7f2340207de9a4d2c5b7a34f2374cfa6",
+    "native_path": "episodes/SH-36/images/sources/SH-36_3-1b_v01_resplit_native.png",
+    "native_sha256": "825eecec367d6dc5b9e8703d0f31be84172642dbdde1aa9284f18c89c367ce92",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_3-1b_v01_resplit_submitted.txt",
+    "prompt_sha256": "db8f2638df611b6d4f2311cfcc1a27b4d5d7ba7e2e30ab6238e2859524affd82",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_3-1a_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:36:38.301430+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-4bc12742-e224-42d8-a438-bec293082740.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "3-1c",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_3-1c_v01.png",
+    "image_sha256": "9e136ecfb9d6b9f18716ab33de7a2068ad74f0b6cb88caa93cbc7c102c6b6f1e",
+    "native_path": "episodes/SH-36/images/sources/SH-36_3-1c_v01_resplit_native.png",
+    "native_sha256": "c42d78abab091b989954207ff347f0734d9d8ce1a42b072ba62947ced0ead463",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_3-1c_v01_resplit_submitted.txt",
+    "prompt_sha256": "6be3585448fa0aa76f3c7069a3f4d21e4e5f69d8f94de38cb30482f057654a73",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-SEJONG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_3-1e_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:37:22.862851+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-c5f5807e-e4d5-419b-b4b7-f7878bf6a1e0.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "3-1d",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_3-1d_v01.png",
+    "image_sha256": "2c09e32df9164374b8b9c0fd752855a032f829d99ce4bc37f0d428a57c6ecbce",
+    "native_path": "episodes/SH-36/images/sources/SH-36_3-1d_v01_resplit_native.png",
+    "native_sha256": "acd8f26a86895be974aa809115e1a27d9f33d82dafa12b67bc79ff3a4317f1a7",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_3-1d_v01_resplit_submitted.txt",
+    "prompt_sha256": "64c006ca85399563b6c64f1d96bddaac6cab196d29a1b1c6edba2ce3d8c45e33",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_3-1a_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:38:06.330371+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-e612e9c9-9445-4965-9236-f70a6531b715.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "4-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_4-1b_v01.png",
+    "image_sha256": "135567217378827c9e889b4a70794c9ed1ce3debb49681cbdf243b9823446758",
+    "native_path": "episodes/SH-36/images/sources/SH-36_4-1b_v01_resplit_native.png",
+    "native_sha256": "37abb9b8964286453a9b09fed70c97a3932de689700d80b4f1f3934d60382aca",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_4-1b_v01_resplit_submitted.txt",
+    "prompt_sha256": "06114f8e2af787ea248acc922e021e4fbf18a3602ef3802fb7b81addd6d2c07e",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-SEJONG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_4-1a_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:38:53.992926+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-729f6704-96b7-4f23-98b7-e1675899c853.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "4-1d",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/sources/SH-36_4-1d_v01_resplit_attempt01_rejected.png",
+    "image_sha256": "6bccfc57f0f78efefdae8b117f296598c16e69959adbb4bc75d1b81bf9c0a43b",
+    "native_path": "episodes/SH-36/images/sources/SH-36_4-1d_v01_resplit_native.png",
+    "native_sha256": "dae072bdf050aee2537e24c9ac1c6518cff71c4a08ec4fda630c216594e67af0",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_4-1d_v01_resplit_submitted.txt",
+    "prompt_sha256": "0f3378f19188a8a3ff7e3efddb766f486ab4dccc163d471c685a99c8c5c40d9a",
+    "reference_paths": [],
+    "continuity_reference_paths": [],
+    "generated_at": "2026-11-07T04:39:37.014536+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-66a4708c-c641-410f-92e5-41b630ca806c.png",
+    "status": "rejected",
+    "approval_note": "2026-11-07 재분할 v02 사용자 승인 대기",
+    "rejection_reason": "빈 한 자리가 중앙 통로와 구분되지 않음"
+  },
+  {
+    "shot_id": "5-1b",
+    "version": "v03",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_5-1b_v03.png",
+    "image_sha256": "b9cc18bb4abc5ca16ed845a3db4cb785a7011173bdb5d1d8bcadddb28cd68ced",
+    "native_path": "episodes/SH-36/images/sources/SH-36_5-1b_v03_resplit_native.png",
+    "native_sha256": "fb6667e502e454e230a8388ee988473a1ccfe4889ac742e71e8203e0d835f508",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_5-1b_v03_resplit_submitted.txt",
+    "prompt_sha256": "e1ec9b0be6c8de0610c7ff8079c73e62210fcb5242333dddcc1de90d767d570e",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_5-1a_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_5-1c_v02.png"
+    ],
+    "generated_at": "2026-11-07T04:40:12.028409+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-6750ec08-2d92-47ba-a945-d816c95caad9.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "6-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_6-1b_v01.png",
+    "image_sha256": "195b97791bfc96ddc754d3ea8f97dafbba918f84008c3eca50c5d42425420a21",
+    "native_path": "episodes/SH-36/images/sources/SH-36_6-1b_v01_resplit_native.png",
+    "native_sha256": "c194a18e5d6c98696b055ae7a8a06898af0717cd2d23a4253c6bb9d84b711033",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_6-1b_v01_resplit_submitted.txt",
+    "prompt_sha256": "4e1229b8f1273b93efad88cec7086b985eb7fc46520a6cdc9bdfb45072d4cfc7",
+    "reference_paths": [],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_6-1a_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_6-1c_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:40:45.973533+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-6459a1a4-b4e1-48c9-ae6a-15ef53758a5e.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "6-1d",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_6-1d_v01.png",
+    "image_sha256": "159d001fcd3395341b8f1fe1c19ca3987b8fc6aff86a5d30ddcb58d4644b357f",
+    "native_path": "episodes/SH-36/images/sources/SH-36_6-1d_v01_resplit_native.png",
+    "native_sha256": "4d6b17d7746fff22dcdc6dfedddcc737a44016bd311d63d2d6a50b8c22914595",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_6-1d_v01_resplit_submitted.txt",
+    "prompt_sha256": "3fe84117af5061dd544b1427f69ee1f2bcd5f751c97ec02b64e8a8ac88d68a5c",
+    "reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/library/refs/joseon-15c/LIB-J15-HWANG_v01.png"
+    ],
+    "continuity_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-36/images/SH-36_6-1c_v01.png"
+    ],
+    "generated_at": "2026-11-07T04:41:15.449712+09:00",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-c90a9f3a-3eee-4652-a70a-0de1096ca9e9.png",
+    "status": "pass",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+  },
+  {
+    "shot_id": "4-1d",
+    "version": "v01",
+    "attempt": 2,
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-36/images/SH-36_4-1d_v01.png",
+    "image_sha256": "2565e12505599baedb75b3d307892974e8a38902faa6a8803a16bb8df71addda",
+    "native_path": "episodes/SH-36/images/sources/SH-36_4-1d_v01_resplit_attempt02_native.png",
+    "native_sha256": "da1daefe5fb203eea261de56706591d5a3101fe797860a27b3178fb4974495ca",
+    "native_size": [
+      916,
+      1717
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; source aspect differs slightly, centred vertical crop",
+    "prompt_path": "episodes/SH-36/images/sources/SH-36_4-1d_v01_resplit_attempt02_submitted.txt",
+    "prompt_sha256": "8c98048ba3ad07436e1ca19d8bec0888a42a2bf737f4f0a58dc2add9bb3565c4",
+    "reference_paths": [
+      "episodes/SH-36/images/SH-36_4-1d_v01.png"
+    ],
+    "input_image_sha256": "6bccfc57f0f78efefdae8b117f296598c16e69959adbb4bc75d1b81bf9c0a43b",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b258-10dc-73b1-8326-a44f85f68748/exec-40688ed7-62f4-46ce-ac78-90f3ced6f3ef.png",
+    "status": "pass",
+    "generated_at": "2026-11-07T04:42:24.546962+09:00",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
   }
 ]

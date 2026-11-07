@@ -1,0 +1,9 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_2-1b_v02.png
+Starting frame: Near-frontal view across the broad empty earth avenue at a continuous single-storey office frontage with repeated blank-plaque gates; tiny anonymous officials stand at the thresholds. Quiet sky above; no close soldiers or work props.
+Preserve anonymous people, visible age, hat geometry, costume, architecture, props, support, light direction and material textures as shown. This is a visual summary of ministry functions, not a claim that distinct ministries shared one room or courtyard.
+Primary motion: One tiny official at the central doorway makes a small supported paper adjustment; all other people remain nearly still.
+Camera: Very slow shallow push-in on the central office frontage, keeping the visible gate arrangement unchanged.
+End state: Same frontal gate grouping, no invented extra gates and no attempt to transform the visible count into exactly six.
+Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep contact shadows and supported objects stable. Preserve viewer-left/viewer-right positions and upper subtitle space. All writing remains abstract and unreadable. No face morphing, extra fingers or limbs, floating props, new people, building deformation, scene transformation, captions, signs, flags, logos or watermarks.

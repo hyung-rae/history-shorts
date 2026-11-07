@@ -1,8 +1,0 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Starting frame (planned; adjust to the actual image after generation): Hwang Hui in three-quarter view facing the row of gates, face in calm profile.
-Preserve the face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: Hwang Hui slowly turns his head from the gates toward the camera with a quiet, steady expression; the junior officials stay still.
-Camera: Very slow push-in toward him.
-End state: He looks toward the camera, face and samo hat fully in frame; gates still visible behind.
-Approximate length for external editing: about 12 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

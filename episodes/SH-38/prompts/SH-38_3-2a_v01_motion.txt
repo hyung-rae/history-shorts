@@ -5,5 +5,7 @@ Preserve the animal's species, body shape, skin and fur colour, every face, age,
 Primary motion: The wallowing buffalo slowly sinks a little deeper and flicks its ear; the nearest calf subtly nuzzles the adult, while other calves remain in place.
 Camera: Slow lateral drift across the herd toward the magistrate at viewer-left.
 End state: Magistrate more central in frame, herd unchanged in number.
-Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Approximate length for external editing: about 13 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
 Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+
+For the longer narration, extend this same scene or hold its end state in the external edit; do not introduce a rope handover or a cloth-reward scene.

@@ -2,7 +2,7 @@
 
 - 현재 작업자: Codex
 - 기준 커밋: 0f26b5d
-- 최근 작업: 사용자 승인 ② 기록, 장면 12장·썸네일 v02 및 image·consistency pass. 3단계 완료
+- 최근 작업: 전체 18장 모아 보기 v03 사용자 승인 ② 및 image·consistency pass. 3단계 완료
 - 다음 작업: 4단계 업로드 정보 작성·인계 검수·패키지 제작
 - Notion 갱신 담당: Claude Code
 
@@ -87,3 +87,36 @@
    - 모든 장면 상단 22~33% 자막 여백, 현존 경복궁·창덕궁 복제 금지
 4. 사용자 확인 지점: 새 장면 포함 전체 장면(20숏) 모아 보기 v02 새로 만들기(images/SH-38_scene-overview_v02.jpg) → 사용자 승인. 승인 전까지 숏 review_status는 pending 유지.
 5. 끝난 뒤 기록: 새 이미지 generation-log·images/sources, manifest 8숏의 image·sha256, 실제 이미지에 맞춘 영상화 프롬프트 보정(motion의 Selected image 경로 표기·Starting frame의 PENDING 문구), 모아 보기 v02, 승인 후 기존 12장 포함 review_status·approval_note·qa/review.json 갱신(재검수), WORK_STATE·HANDOFF, `--stage draft`
+
+## 새 숏 제작 완료 · 전체 20장 승인 대기 (2026-11-07 · Codex)
+
+- 기준: 4cf80f3 이후 재분할 작업트리 및 위 Codex 요청. 지정 8숏만 생성, 기존 12장·ANIMALS·썸네일 사전 해시 대조 결과 변경 0건.
+- 새 8장 선택본 1080×1920, 도구 원본 941×1672 보존. 2-2b 모자·귀 및 2-3b 눈물에 각 1회 보정, 미선택 사유·원본·제출 프롬프트는 generation-log 및 sources에 기록.
+- 새 실록 5-1a 소스는 `_resplit` 이름으로 옛 동명 5-1a 소스와 구분. 옛 이미지의 현행 이름 5-1b 및 과거 로그 보존.
+- 모아 보기: images/SH-38_scene-overview_v02.jpg (전체 20장, 새 8장 NEW 표시). 점검: qa/image-review-v02.md.
+- 주의: 2-2b 눈 클로즈업보다 넓은 정면 구도·자막 상단 약 20% 이내 권장. 3-2b 새끼는 얕은 진흙에 서 있음. 기존 2-2a 침방울·4-1a 모자 여백 주의 유지.
+- manifest 8숏 이미지·해시 연결, 새 8숏 motion Selected image·Starting frame 및 실제 위치·보존 조건 보정.
+- 전체 숏 pending 유지. qa/review.json image·consistency도 20장 사용자 재승인 pending. 이전 12장 승인은 qa/review-pre-20shots-v01.json과 image-review-v01.md에 보존.
+- `--stage draft` pass. 사용자 승인 전이며 검수 생략 없음. Notion 상태 변경·커밋 없음.
+
+## 2장 제외 반영 (2026-11-07 · Codex)
+
+- 사용자 “2-4b , 3-2b 는 제거해도 될듯” 반영. 현행 20→18장, 두 생성 이미지는 미선택 기록으로 보존.
+- 대본 원문·cut narration 변경 없음. 장면표의 해당 문장을 2-4a·3-2a로 연결, 예상 길이 각각 8초·13초 및 motion 갱신. 전체 길이 동일.
+- 현행 모아 보기 images/SH-38_scene-overview_v03.jpg, 점검 qa/image-review-v03.md. 기존 v02는 수정 이력으로 보존.
+- manifest·storyboard 이미지 경로 동기화. 전체 18숏 및 image·consistency pending 유지. 최종 승인 대기, 커밋 없음.
+
+## 18장 승인 완료 (2026-11-07 · Codex)
+
+- 2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님.
+- 전체 18숏 review_status·approval_note 및 qa/review.json image·consistency pass 갱신. 선택 이미지 크기·해시 재확인.
+- 썸네일 v02 이전 승인 유지. 제외한 2-4b·3-2b 미선택 유지. 라이브러리 승격 없음, 편 전용 ANIMALS 유지.
+- 3단계 완료. 지문은 4단계에서 기록. Notion 제작상태 이미지 작업중 유지, 인계완료 갱신은 4단계 완료 뒤. 커밋하지 않음.
+
+## 2026-11-07 · 4단계 인계 (Claude Code)
+
+- 사용자: “sh-38 도 작업 완료된듯 ! 그거부터 마무리하고 이어가자”. Codex 생성 + 사용자 승인 ②(모아 보기 v03, 2-4b·3-2b 제외 18장) 확인, 미생성 0.
+- 업로드 정보 publish/youtube-upload_v01.md 새로 작성(비어 있었음). 고정 댓글은 짧은 버전, ‘궁에서 기르던’ 표현 배제.
+- HANDOFF.md에 현재 상태·업로드 정보 경로·미확인 범위 절 추가. 지문 1dd5f1e062b3로 qa/review.json 네 역할 기록(history·image·consistency 기존 판단 유지, handoff pass 담당자 점검).
+- `--stage handoff` pass. 패키지 deliveries/SH-38_draft-01_1dd5f1e062b3/ (README + shots/ 18폴더, 각 png+motion).
+- Notion: 제작상태=인계완료, 인계패키지·인계일(2026-11-07)·이미지버전·다음작업 갱신. 커밋 안 함.

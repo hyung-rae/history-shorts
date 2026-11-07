@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-37/images/SH-37_5-1b_v01.png
-Starting frame: Low-angle view of several differently shaped government buildings behind street trees, anonymous pedestrians tiny at the bottom. (Written from the scene plan before the image exists; Codex corrects this line to match the generated image.)
+Starting frame: Low-angle daytime view: pale grid tower at far left, stepped stone block at centre-left, glass-fronted block behind centre-right, trees below and at upper left; tiny anonymous backs at bottom, sky open at upper centre/right.
 Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
 Primary motion: Leaves move slightly in a light breeze; distant pedestrians stay tiny and anonymous.
 Camera: Very slow lateral track toward viewer left along the building line, without bending any facade or inventing an unseen roof.

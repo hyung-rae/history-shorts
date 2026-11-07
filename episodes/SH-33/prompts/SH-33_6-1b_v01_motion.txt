@@ -1,4 +1,4 @@
-Use the supplied image as the exact starting frame and visual reference.
+Use the supplied image as the exact starting frame: SEJONG sits in three-quarter medium close-up with lowered eyes, hands beside a closed blank book and warm window light from frame right.
 Preserve the faces, ages, costumes, props (SEJONG, PALACE-GB), architecture and light direction.
 Primary motion: The king closes his eyes slowly once and opens them.
 Camera: Nearly locked camera or a very slight push-in.
@@ -6,3 +6,4 @@ End state: King's gaze lowered, expression unchanged.
 Approximate length for external editing: about 5.5 seconds (estimate).
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Keep the book closed and blank throughout; preserve the cap wings and dragon embroidery.

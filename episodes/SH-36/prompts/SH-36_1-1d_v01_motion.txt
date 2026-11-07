@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_1-1d_v01.png
-Starting frame: Hwang stands at viewer left, hands folded; Sejong sits on the dais at viewer right. (planned composition; Codex corrects this to the actual generated image.)
+Starting frame: Hwang stands full figure at lower viewer left in muted red formal robes, hands folded at his waist, facing Sejong at upper right. Sejong sits behind the low desk holding an opened sheet; both faces and hats are visible, with the plain screen behind.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
 Primary motion: Hwang makes a slow small bow of the head toward the king; Sejong stays still.
 Camera: Very slow shallow push-in along the diagonal; retain both hats and the dais.

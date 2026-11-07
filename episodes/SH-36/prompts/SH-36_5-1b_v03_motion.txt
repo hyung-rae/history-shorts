@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_5-1b_v03.png
-Starting frame: The old hand rests flat on the stack at viewer centre; the staff leans at viewer right; background blurred. (planned composition; Codex corrects this to the actual generated image.)
+Starting frame: A thin age-spotted hand enters from viewer left and rests flat across the tied memorial stack at lower centre. The bulb-headed wooden staff leans diagonally against the desk at viewer right, its knob fully visible above the hand; a soft lattice-window grid fills the background.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
 Primary motion: The fingers close very slightly on the stack and relax; nothing else moves.
 Camera: Very slow shallow push-in toward the hand; keep the staff knob in frame.

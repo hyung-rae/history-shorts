@@ -185,9 +185,9 @@
             "PROP-HUNMIN"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "1-1b",
@@ -204,9 +204,9 @@
             "PALACE-GB"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         }
       ]
     },
@@ -230,9 +230,9 @@
             "EASTPALACE"
           ],
           "estimated_duration_seconds": 6.5,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "2-1b",
@@ -246,9 +246,9 @@
             "EASTPALACE"
           ],
           "estimated_duration_seconds": 7,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         }
       ]
     },
@@ -263,8 +263,8 @@
       "shots": [
         {
           "id": "2-2a",
-          "image": null,
-          "image_sha256": null,
+          "image": "episodes/SH-33/images/SH-33_2-2a_v01.png",
+          "image_sha256": "6089b4d190879fc3cd6d436a521ddd1117da4f6248209f86149ecbf785384270",
           "image_prompt": "episodes/SH-33/prompts/SH-33_2-2a_v01_image.txt",
           "motion_prompt": "episodes/SH-33/prompts/SH-33_2-2a_v01_motion.txt",
           "reference_ids": [
@@ -273,8 +273,9 @@
             "PROP-POUCH"
           ],
           "estimated_duration_seconds": 4,
-          "review_status": "pending",
-          "approval_status": "pending"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "2-2b",
@@ -287,9 +288,9 @@
             "PALACE-GB"
           ],
           "estimated_duration_seconds": 7,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         }
       ]
     },
@@ -313,9 +314,9 @@
             "EASTPALACE"
           ],
           "estimated_duration_seconds": 5,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "3-1b",
@@ -329,9 +330,9 @@
             "PALACE-GB"
           ],
           "estimated_duration_seconds": 6.5,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         }
       ]
     },
@@ -357,9 +358,9 @@
             "EASTPALACE"
           ],
           "estimated_duration_seconds": 6.5,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "3-2b",
@@ -373,14 +374,14 @@
             "PROP-DOC"
           ],
           "estimated_duration_seconds": 7,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "3-2c",
-          "image": null,
-          "image_sha256": null,
+          "image": "episodes/SH-33/images/SH-33_3-2c_v01.png",
+          "image_sha256": "f76c4ca194861cb3e5844e77a6b28c11aa352b126ae0e205e0bbf94e38a169e6",
           "image_prompt": "episodes/SH-33/prompts/SH-33_3-2c_v01_image.txt",
           "motion_prompt": "episodes/SH-33/prompts/SH-33_3-2c_v01_motion.txt",
           "reference_ids": [
@@ -388,8 +389,9 @@
             "PALACE-GB"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
-          "approval_status": "pending"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         }
       ]
     },
@@ -413,22 +415,23 @@
             "MANOR"
           ],
           "estimated_duration_seconds": 7,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "4-1b",
-          "image": null,
-          "image_sha256": null,
+          "image": "episodes/SH-33/images/SH-33_4-1b_v01.png",
+          "image_sha256": "c8f5265939328e8e98bfbafb25c48b6a629ca4046851a955572dc1537b51c17c",
           "image_prompt": "episodes/SH-33/prompts/SH-33_4-1b_v01_image.txt",
           "motion_prompt": "episodes/SH-33/prompts/SH-33_4-1b_v01_motion.txt",
           "reference_ids": [
             "MANOR"
           ],
           "estimated_duration_seconds": 3.5,
-          "review_status": "pending",
-          "approval_status": "pending"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         }
       ]
     },
@@ -454,9 +457,9 @@
             "WALL-GATE"
           ],
           "estimated_duration_seconds": 4.5,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "5-2b",
@@ -469,25 +472,10 @@
             "SONG",
             "WALL-GATE"
           ],
-          "estimated_duration_seconds": 7,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
-        },
-        {
-          "id": "5-2c",
-          "image": null,
-          "image_sha256": null,
-          "image_prompt": "episodes/SH-33/prompts/SH-33_5-2c_v01_image.txt",
-          "motion_prompt": "episodes/SH-33/prompts/SH-33_5-2c_v01_motion.txt",
-          "reference_ids": [
-            "YEONGEUNG",
-            "SONG",
-            "WALL-GATE"
-          ],
-          "estimated_duration_seconds": 5,
-          "review_status": "pending",
-          "approval_status": "pending"
+          "estimated_duration_seconds": 12,
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         }
       ]
     },
@@ -510,14 +498,14 @@
             "PALACE-GB"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "6-1b",
-          "image": null,
-          "image_sha256": null,
+          "image": "episodes/SH-33/images/SH-33_6-1b_v01.png",
+          "image_sha256": "bce5940bac49e4020aeb583b904e78d7df7287342fccc40d14aa0d50782bae20",
           "image_prompt": "episodes/SH-33/prompts/SH-33_6-1b_v01_image.txt",
           "motion_prompt": "episodes/SH-33/prompts/SH-33_6-1b_v01_motion.txt",
           "reference_ids": [
@@ -525,8 +513,9 @@
             "PALACE-GB"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
-          "approval_status": "pending"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         },
         {
           "id": "6-1c",
@@ -539,9 +528,9 @@
             "EASTPALACE"
           ],
           "estimated_duration_seconds": 6,
-          "review_status": "pending",
-          "approval_status": "pending",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 (이전 승인: 2026-11-05 검수 통과 확인했어)"
+          "review_status": "pass",
+          "approval_status": "approved",
+          "approval_note": "2026-11-07 사용자: “5-2c 만 제거하고 나머지는 승인!” · v04에서 5-2c 제외한 18장 승인"
         }
       ]
     }

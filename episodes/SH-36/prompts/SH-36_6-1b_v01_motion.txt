@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_6-1b_v01.png
-Starting frame: The official walks along the lane from viewer left toward the gate at viewer right, bundle held to his chest. (planned composition; Codex corrects this to the actual generated image.)
+Starting frame: The single green-robed official is in three-quarter back view at lower left, holding a pale cloth-wrapped bundle before his torso and stepping diagonally away from camera toward the open brushwood gate at centre-right. Mud walls and a tiled house remain behind; Hwang is absent.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
 Primary motion: The official takes a few brisk steps toward the gate and stays outside it.
 Camera: Locked camera.

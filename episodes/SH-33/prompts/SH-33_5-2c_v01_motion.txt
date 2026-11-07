@@ -1,8 +1,8 @@
-Use the supplied image as the exact starting frame and visual reference.
+Use the supplied image as the exact starting frame: SONG's connected right-side arm and hand hold the sharp foreground lantern; YEONGEUNG stands blurred on the left and SONG on the right, apart.
 Preserve the faces, ages, costumes, props (YEONGEUNG, SONG, WALL-GATE), architecture and light direction.
 Primary motion: The lantern flame flickers slightly; the two figures stay in place.
-Camera: Slow push-in.
-End state: Both still in the same positions.
+Camera: Nearly locked; preserve the full hand and handle, and add no lower crop.
+End state: Both still in the same positions, not touching; keep the arm connected and both background faces softly out of focus.
 Approximate length for external editing: about 5 seconds (estimate).
 This is an illustrative reconstruction after Sejong's death, not evidence of a specific historical meeting.
 Keep solid objects supported with stable contact shadows.

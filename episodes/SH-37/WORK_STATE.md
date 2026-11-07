@@ -1,9 +1,9 @@
 # SH-37 작업 인계
 
-- 현재 작업자: 없음 · 4단계 인계완료(2026-11-05, Claude Code)
+- 현재 작업자: 없음 · 3단계 이미지 18장 승인 ② 완료(2026-11-07, Codex)
 - 기준 커밋: f9b9e7f (main)
-- 최근 작업: 4단계 인계 — publish/youtube-upload_v01.md, HANDOFF.md 인계본·미확인 범위, manifest version prompts-v01 → images-v01, review.json 네 역할 지문 2054a3ef4cb2(history는 script·claims 불변 확인 후 기록, 판단 변경 없음), handoff 담당자 점검 pass, 패키지 deliveries/SH-37_images-v01_2054a3ef4cb2/(로컬 폴더), Notion 인계완료
-- 다음 작업: 외부 영상 제작·업로드(사용자) → Notion 업로드완료 직접 기록. 로컬 회수는 요청 시(stage5)
+- 이전 작업: 4단계 인계 — publish/youtube-upload_v01.md, HANDOFF.md 인계본·미확인 범위, manifest version prompts-v01 → images-v01, review.json 네 역할 지문 2054a3ef4cb2(history는 script·claims 불변 확인 후 기록, 판단 변경 없음), handoff 담당자 점검 pass, 패키지 deliveries/SH-37_images-v01_2054a3ef4cb2/(로컬 폴더), Notion 인계완료
+- 다음 작업: 4단계 인계 — 업로드 정보·담당자 점검 → 지문 갱신 → handoff 검사 → 패키지 재생성 → Notion 이정표 갱신
 - Notion 갱신 담당: 작업자(이정표에서만)
 - 참고: 황희 전체 조사(SH-36과 공유 가능)는 research/topics/2026-11-05_황희_사료조사.json. SH-36 파일은 다른 세션 작업 중이라 건드리지 않음.
 
@@ -58,3 +58,43 @@
    - 모든 장면 상단 22~33% 자막 여백, 문서 글씨는 판독 불가 획.
 4. 사용자 확인 지점: 새 장면 포함 **전체 18장 모아 보기**(images/SH-37_scene-overview_v02.jpg 새로 만들기, 기존 v01은 옛 9장이라 대체) → 사용자 승인. 승인 전 manifest review_status를 pass로 바꾸지 않는다(재사용 숏도 재승인 대기).
 5. 끝난 뒤 기록: generation-log·images/sources(새 9장만 추가), manifest 새 숏 image·sha256·review_status, 실제 이미지에 맞춘 영상화 프롬프트 보정(새 숏 motion의 Starting frame 줄), 전체 모아 보기 이미지, WORK_STATE·HANDOFF(숏 18개 반영), `--stage draft`
+
+
+## Codex 실행 결과 (2026-11-07 · 18숏 모아 보기 v02 승인 대기)
+
+- 기본 제공 image_gen으로 요청 순서 2-1b → 3-1b → 3-1c → 3-1e → 4-1b → 4-1c → 5-1b → 5-1c → 5-1e의 새 9장만 생성. 기준·기존 9장·썸네일 재생성 없음. 기존 파일 10개 해시 불변 확인.
+- HWANG 시트는 신규 4-1c에만 첨부(좌하단 약 50세 얼굴); 다른 첨부는 요청된 인접 장면의 구도·빛 참조이며 인물 복제 지시 없음. 2-1b 사모, 4-1c 가슴 위 구도 각각 1회 보정, 미선택본·원본·제출 프롬프트 보존.
+- 신규 선택본 images/SH-37_<숏>_v01.png, 1080×1920. 원본 941×1672, 크롭 없이 LANCZOS 확대·미세 비율 보정. images/generation-log.json은 새 기록만 추가, 과거 재번호 전 기록은 유지.
+- manifest 새 image·sha256, storyboard 파일명, 신규 motion 9개 Starting frame을 실제 배치로 보정. 5-1e는 뚜껑 있는 컵이라 김 동작 삭제. project-settings·HANDOFF 18숏 현황 반영.
+- 전체 모아 보기: images/SH-37_scene-overview_v02.jpg. 실제 점검 qa/image-review-v02.md, 선택본 해시·보존 확인 qa/image-assets-v02.json.
+- 차이: 3-1b 법전은 두루마리보다 책 묶음, 3-1c 가까운 문은 왼쪽, 5-1e 손목 주변 소매 일부가 보임. 건축·산·현대 청사는 재구성, 기존 북향 대응쌍의 정문 높이·배율 차이는 그대로.
+- 전체 18장 사용자 승인 ② 대기. 모든 숏 pending 유지; 현행 review.json image·consistency·handoff도 pending. 과거 9숏 pass·승인 기록은 qa/review-pre-resplit-v01.json에 보존. 사료 원문·기존 지문은 새 승인으로 바꾸지 않음.
+- 커밋·푸시·Notion 갱신·인계 패키지 생성 없음.
+- 최종 공정 검사: `python3 scripts/quality_gate.py validate episodes/SH-37/manifest.json --stage draft` pass(errors 0, 초안 구조 검사 안내만). 18장 규격·manifest 해시·기존 10개 파일 보존 확인. 사용자 승인과 구분.
+
+
+## Codex 피드백 반영 (2026-11-07 · 세 숏 구분 개선)
+
+- 사용자: “2-1b , 3-1a, 3-1b … 이미지가 다 같아보여 좀 명확하게 구분”. 대본·주장·숏 수·순서 변경 없이 이미지 3장과 짝 프롬프트만 수정.
+- 2-1b v02: 대문 거리 원근 대신 관청 정면을 넓게 본 건축 전경. 3-1a v03: 인사 명부·기다리는 관원 왼쪽 / 쌀가마·곡물 되·재정 장부 오른쪽 실내. 3-1b v02: 군사 왼쪽 / 법전·재판 관원·청원인 오른쪽 마당.
+- 기본 제공 image_gen, 기준 이미지·인접 장면 첨부 없음. 다른 15장·썸네일 재생성 없음 및 해시 불변. 새 3장 원본 보존, 최종 1080×1920.
+- manifest·storyboard·project-settings·HANDOFF·generation-log 갱신. 새 버전 image/motion 프롬프트 작성 및 실제 배치 반영. 사용자 승인 전이므로 옛 선택본은 보존.
+- images/SH-37_scene-overview_v03.jpg 전체 18장 / images/SH-37_revision-comparison_v03.jpg 수정 3장. qa/image-review-v03.md·qa/image-assets-v03.json.
+- 업무를 한 프레임에 압축한 재구성이며 실제 관청 공간 공유를 뜻하지 않음. 3-1b 군사는 재판 경비로도 읽힐 수 있어 외부 자막을 병조(왼쪽)·형조(오른쪽)에 맞춤.
+- 전체 사용자 승인 대기, 모든 숏 및 image·consistency·handoff pending. 커밋·푸시·Notion 갱신·패키징 없음.
+
+## 사용자 승인 ② 확정 (2026-11-07)
+
+- 사용자 “이걸로 확정하자!” — 모아 보기 v03 전체 18장 확정. 2-1b v02·3-1a v03·3-1b v02 포함, 그 외 15장·기존 승인 썸네일 v02 유지.
+- manifest images-v02, 숏 18개 review_status pass. qa/review.json image·consistency pass(Codex 점검 + 사용자 승인), handoff pending. 사료 검수 원문 보존, 현행 인계 지문은 4단계에서 갱신.
+- 승인 증거 qa/user-image-approval-v03.json, 점검표 qa/image-review-v03.md, 모아 보기 images/SH-37_scene-overview_v03.jpg.
+- 현행 manifest에 없는 옛 image/motion 프롬프트 정리(상세 승인 JSON). 이미지·생성 원본·실패본·기준·모아 보기 보존. 대본 변경 없음, 대본 학습 기록 작업 없음.
+- 신규 라이브러리 승격 없음: 기존 LIB-J15-HWANG 재사용, 새 기준 이미지 없음. 현재 작업자 해제.
+- 커밋·푸시·Notion 쓰기·인계 패키지 생성 없음. 3단계 승인 완료와 4단계 인계완료를 구분.
+
+## 2026-11-07 · 재인계 (Claude Code)
+
+- 사용자: “sh-37 도 완료된거 같아”. Codex 생성·피드백 반영 + 사용자 승인 ②(모아 보기 v03, “이걸로 확정하자!”) 확인, 18숏 이미지 미생성 0.
+- HANDOFF.md 현재 상태 문구를 재인계로 갱신. 지문 e0da3a7197df로 qa/review.json 네 역할 기록: history pass 유지(대본·claims 변경 없음), image·consistency pass(승인 뒤 HANDOFF 문구만 바뀜), handoff pass(담당자 점검).
+- `--stage handoff` pass. 패키지 deliveries/SH-37_images-v02_e0da3a7197df/ (README + shots/ 18폴더, 각 png+motion).
+- Notion: 제작상태=인계완료, 인계패키지·인계일(2026-11-07)·이미지버전·다음작업 갱신. 커밋 안 함.

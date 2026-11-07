@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Min In-saeng kneels upright in mid-chest close-up, holding the brush and blank paper at chest height; the hall doorway and the small seated king are blurred behind him. (Planned composition; adjust to the generated image.)
+Preserve the face, age, light moustache, samo hat geometry, dark green robe, brush, paper, architecture, material texture and light direction exactly as shown.
+Primary motion: Min lifts his gaze very slightly and settles it steadily; his hands and brush stay still.
+Camera: Very slow push-in toward his face.
+End state: Min's calm, steady face fills a little more of the frame; the king stays blurred in the background.
+Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep the paper blank or abstract and unreadable. No speaking mouth movement, no face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

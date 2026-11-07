@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-07",
+  "reviewer": "Codex",
+  "scope": "new five stills generator visual check and 19-shot overview, not independent image QA",
+  "approval_status": "pending",
+  "overview": "episodes/SH-33/images/SH-33_scene-overview_v04.jpg",
+  "overview_sha256": "73f7ac3e4c3c9f9540818825b84184e746becddaa0fdc072224defd4c5f92d61",
+  "existing_image_files_unchanged": true,
+  "checks": [
+    {
+      "shot_id": "2-2a",
+      "image": "episodes/SH-33/images/SH-33_2-2a_v01.png",
+      "sha256": "6089b4d190879fc3cd6d436a521ddd1117da4f6248209f86149ecbf785384270",
+      "visual_note": "휘빈 얼굴·녹색 복식, 가슴의 갈색 무장식 신 조각, 문밖 실루엣 1명 확인. 상단 여백 확보."
+    },
+    {
+      "shot_id": "3-2c",
+      "image": "episodes/SH-33/images/SH-33_3-2c_v01.png",
+      "sha256": "f76c4ca194861cb3e5844e77a6b28c11aa352b126ae0e205e0bbf94e38a169e6",
+      "visual_note": "인디고 계열 저고리·연분홍 치마 뒷모습, 보따리 시녀, 내려가는 계단·해질녘·가마 없음 확인. 첫 시도는 오르막 구도로 제외하고 1회 보정."
+    },
+    {
+      "shot_id": "4-1b",
+      "image": "episodes/SH-33/images/SH-33_4-1b_v01.png",
+      "sha256": "c8f5265939328e8e98bfbafb25c48b6a629ca4046851a955572dc1537b51c17c",
+      "visual_note": "인물·문자 없이 무늬 없는 청자 계열 사발 2개, 접은 이불, 회색 낮빛. 왼쪽 사발 위 엷은 김 한 가닥."
+    },
+    {
+      "shot_id": "5-2c",
+      "image": "episodes/SH-33/images/SH-33_5-2c_v01.png",
+      "sha256": "c8bd47fa4c3ce580db64fb66e00c74a8cd6fc79886baa4d9f56effc37b6b53fd",
+      "visual_note": "등불·손 하단 전경, 영응대군 왼쪽·송씨 오른쪽 두 인물만 흐림, 접촉 없음. 등불 몸체 아래는 프레임 밖으로 이어지는 의도적 근접 구도이므로 추가 하단 크롭 금지. 재회는 추정 재구성."
+    },
+    {
+      "shot_id": "6-1b",
+      "image": "episodes/SH-33/images/SH-33_6-1b_v01.png",
+      "sha256": "bce5940bac49e4020aeb583b904e78d7df7287342fccc40d14aa0d50782bae20",
+      "visual_note": "세종 얼굴·관·홍포 기준 대조, 6-1a와 같은 오른쪽 창의 따뜻한 빛, 3/4 미디엄 클로즈업·내리깐 눈·닫힌 무문자 책 확인."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": "2054a3ef4cb222a41db7280db758ed981c9667b04b0a0a3240a36517e16f03a8",
+    "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-37/qa/history-review-v1.2.md",
+      "실록 임명 기사 6건·태종 5년 관제 기사·백과사전·우리역사넷·국가유산청·서울시 자료 재열람 대조, 대본 연결 claim 19개 pass(주의 3: YC02·YC21·YC23), 나머지 24개 unused",
+      "지문은 4단계 인계 때 채운다(stage4_인계.md)",
+      "지문 기록 2026-11-05 Claude Code(4단계 인계): 검수 뒤 바뀐 입력은 manifest·storyboard·project-settings·프롬프트·이미지·HANDOFF.md뿐이고 script.md·claims.json은 f9b9e7f 이후 불변(git diff 확인). 지문 2054a3ef4cb2. 사료 판단은 다시 하지 않았다."
+    ]
+  },
+  "image": {
+    "status": "pass",
+    "fingerprint": "2054a3ef4cb222a41db7280db758ed981c9667b04b0a0a3240a36517e16f03a8",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-05T18:47:03+09:00",
+    "evidence": [
+      "episodes/SH-37/qa/image-review-v01.md",
+      "episodes/SH-37/images/SH-37_scene-overview_v01.jpg",
+      "episodes/SH-37/images/SH-37_thumbnail_v02_asset.json",
+      "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+      "지문 갱신 2026-11-05 Claude Code(4단계 인계): 승인 ② 뒤 바뀐 것은 HANDOFF.md 인계본과 manifest version(prompts-v01 → images-v01)뿐, 이미지·프롬프트 불변. 21e2486a228b → 2054a3ef4cb2. 판단은 다시 하지 않았다."
+    ]
+  },
+  "consistency": {
+    "status": "pass",
+    "fingerprint": "2054a3ef4cb222a41db7280db758ed981c9667b04b0a0a3240a36517e16f03a8",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-05T18:47:03+09:00",
+    "evidence": [
+      "episodes/SH-37/qa/image-review-v01.md",
+      "episodes/SH-37/images/SH-37_scene-overview_v01.jpg",
+      "episodes/SH-37/images/SH-37_thumbnail_v02_asset.json",
+      "2026-11-05 사용자 “이걸로 하자 고생했어!” — 장면9장(1-1a·3-1a·4-1a v02, 나머지 v01)과 썸네일 v02 승인 ②. 고지한 높은 시점 대응쌍의 정문 높이·크기 차이 유지, 컷 전환 권장. 검수 생략 아님.",
+      "지문 갱신 2026-11-05 Claude Code(4단계 인계): 승인 ② 뒤 바뀐 것은 HANDOFF.md 인계본과 manifest version(prompts-v01 → images-v01)뿐, 이미지·프롬프트 불변. 21e2486a228b → 2054a3ef4cb2. 판단은 다시 하지 않았다."
+    ]
+  },
+  "handoff": {
+    "status": "pass",
+    "fingerprint": "2054a3ef4cb222a41db7280db758ed981c9667b04b0a0a3240a36517e16f03a8",
+    "reviewer": "Claude Code(4단계 작업자)",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "담당자 점검: 장면 모아 보기 v01과 썸네일 v02 1080x1920을 직접 열어 9장 순서·현대/조선 대응 구도·썸네일 철자(육조판서 황희 / 600년 전에도 / 여기로 출근했다) 확인",
+      "publish/youtube-upload_v01.md 작성·사실 표현 점검(YC21·YC23 예조 터 ‘자리 일대’, YC02 이조-과거 비연결), HANDOFF.md 미확인 범위(재구성 고증·예조 터 근거 수준·제3자 이미지 검수 없음) 확인",
+      "패키지 대상: manifest 선택본 9장(1-1a·3-1a·4-1a v02)과 짝 motion 9개, 생성 뒤 deliveries 폴더 목록 대조"
+    ]
+  }
+}

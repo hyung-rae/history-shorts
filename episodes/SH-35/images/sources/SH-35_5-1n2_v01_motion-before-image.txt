@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: High three-quarter view down into a deep open wooden archive chest packed with stacks of thread-bound annal volumes, layer upon layer: the uppermost covers fresh and pale, the lower layers progressively darker, worn and aged, suggesting centuries of reigns stacked together. (Planned composition; adjust to the generated image.)
+Preserve faces, costumes, hats, props, architecture, material texture and light direction exactly as shown.
+Primary motion: Floating dust drifts slowly in the light; the volumes stay still.
+Camera: Slow tilt down along the stacks from fresh covers to aged ones.
+End state: The darker, older lower layers fill more of the frame.
+Approximate length for external editing: about 3.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

@@ -1,0 +1,45 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": null,
+    "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
+    "reviewed_at": "2026-11-05",
+    "evidence": [
+      "episodes/SH-38/qa/history-review-v1.7.md",
+      "실록 기사 10건 재열람 대조, 대본 연결 claim 10개 pass(주의 EC06·MC01·MC02), unused 3개(EC02·EC07·MC03)",
+      "v1.9 사용자 결정(2026-11-05): 원숭이 단락을 v1.7 문구로 유지 — 성종의 녹비 정정 생략, '궁에서 기르던' 근거 없음. 인계 안내에 남길 것",
+      "지문은 4단계 인계 때 채운다(stage4_인계.md)"
+    ]
+  },
+  "image": {
+    "status": "pass",
+    "fingerprint": null,
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-06T14:52:27+09:00",
+    "evidence": [
+      "episodes/SH-38/qa/image-review-v01.md",
+      "episodes/SH-38/images/SH-38_scene-overview_v01.jpg",
+      "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님.",
+      "지문은 4단계 인계에서 기록"
+    ]
+  },
+  "consistency": {
+    "status": "pass",
+    "fingerprint": null,
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-06T14:52:27+09:00",
+    "evidence": [
+      "episodes/SH-38/qa/image-review-v01.md",
+      "episodes/SH-38/images/SH-38_scene-overview_v01.jpg",
+      "2026-11-06 사용자 “승인” — 장면 모아 보기 v01의 12장(2-2a·3-1a·4-1a는 v02) 및 썸네일 v02 승인 ②. 공개한 2-2a 작은 침방울 흔적·4-1a 자막 여백 주의 포함 승인, 검수 생략 아님.",
+      "지문은 4단계 인계에서 기록"
+    ]
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

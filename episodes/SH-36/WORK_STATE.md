@@ -87,3 +87,28 @@
    - 흉배 없음(1454 이전). 모든 문서 글자는 판독 불가 획. 상단 22~33% 자막 여백. 같은 편 기존 소품(지팡이·안석 GIFT) 모양 유지
 4. 사용자 확인 지점: 새 장면을 포함한 전체 24장 장면 모아 보기를 v02로 새로 만들어(images/SH-36_scene-overview_v02.jpg) 사용자 승인. 썸네일은 다시 만들지 않는다.
 5. 끝난 뒤 기록: images/generation-log.json·images/sources(새 12장), manifest 새 숏 image·image_sha256, 새 이미지(및 재사용 숏) 실제 열람 뒤 review_status·점검표 갱신(재사용 숏도 새 장면표 기준 재승인), 실제 이미지에 맞춘 새 숏 12개 `_motion.txt` 보정(시작 프레임 서술), 장면 모아 보기 v02, WORK_STATE·HANDOFF, `--stage draft`
+
+## Codex 실행 결과 (2026-11-07 · 24숏 재분할)
+
+- 작업자 Codex, 시작 HEAD 14ab056. WORK_STATE 맨 아래 2026-11-07 요청과 현재 storyboard 순서로 새 12숏만 생성: 1-1b → 1-1d → 2-1b → 2-1d → 3-1b → 3-1c → 3-1d → 4-1b → 4-1d → 5-1b(v03) → 6-1b → 6-1d. 기본 제공 image_gen 사용, 승인 HWANG·SEJONG만 인물 기준으로 첨부하고 인접 기존 숏은 빛·공간·소품 연속성 참고로 첨부했다. 4-1d는 글 참조만으로 최초 생성.
+- 4-1d의 빈 한 자리 구별이 약해 최초 12장 생성 뒤 해당 새 숏만 1회 보정. 첫 결과는 sources/*attempt01_rejected.png에 보존, 선택본은 요청 파일명 v01 유지. 나머지 재생성 없음. 기존 12장·썸네일·기준 이미지는 재생성·삭제·바이트 수정 없음(생성 전후 SHA256 대조).
+- 새 선택본 12장 images/SH-36_<숏ID>_v01.png(5-1b만 v03), 총 선택본 24장 모두 1080×1920. 최초 원본 941×1672, 4-1d 보정 원본 916×1717. 중앙 fit/LANCZOS 출력, 네이티브 원본·제출 프롬프트는 images/sources/*resplit*로 보존. images/generation-log.json에 새 실행만 추가(기존 2026-11-05 기록·옛 ID는 불변).
+- manifest 새 숏 image·image_sha256 기록. 새 motion 12개 시작 상태·좌우·소품 보정(1-1b 문서 더미 우하, 3-1b 열린 문서, 3-1c 더미 좌하, 4-1b 기존 들어 올린 손 유지, 6-1b 사립문 방향 등). 영상 생성 없음.
+- 전체 모아 보기: images/SH-36_scene-overview_v02.jpg(24장, storyboard 순서, NEW/REUSE 표기). 사전 점검: qa/image-review-v02.md, 이미지 해시·보존 확인: qa/image-assets-v02.json. 새 생성 결과와 기존 12장을 새 모아 보기에서 실제 열람했다. 고증 재조사·원본 전수 확대 검수는 하지 않았다.
+- 사용자 승인 ② 대기: 모든 숏 review_status pending 유지, review.json image·consistency·handoff도 pending. 이전 승인·지문은 qa/review-pre-resplit-v01.json에 보존. history 기존 검수는 보존하되 입력 지문은 아직 갱신하지 않음. 승인·인계 재검수 전 패키지 생성 없음.
+- 한계: 2-1a 나이 성숙, 2-1b·2-1c·5-1c 얼굴 확인 제한, 2-1d 흰머리로 연령 높게 보일 여지, 5-1b는 손만·지팡이 근접 원근, 용보 발톱 수 미판독, 4-1d 빈 자리 배치는 재구성. qa/image-review-v02.md 참조.
+- Notion 단계 변경 없음(이미지 작업중 유지). 커밋·푸시 없음. 다음: 사용자 모아 보기 v02 승인 또는 지정 숏 수정.
+- draft 검사 pass(오류 0, 초안 구조 검사로 실제 이미지·사료·일관성 승인과 구분). 현 입력 지문 28672e32401f4811498b1eaccb60c1852b978d3f384b5cc4b2903cb817be672c. 승인 대기 상태로 종료.
+
+## 사용자 승인 ② 완료 (2026-11-07 · 모아 보기 v02)
+
+- 사용자 “응 이걸로 승인할게!” — 재사용 12장과 새 12장을 합친 전체 24장 장면 모아 보기 v02 승인 ②. 모든 숏 review_status pass, qa/review.json image·consistency pass로 확정. 점검표의 재구성·판독 한계 유지, 검수 생략 아님.
+- 기준 HWANG·SEJONG은 기존 library 승인·승격 상태 유지, 추가 승격 없음. 썸네일은 2026-11-05 승인본 그대로. 이미지 바이트·모아 보기 파일은 변경하지 않음(모아 보기 상단 approval pending은 제출 시점 표기).
+- 3단계 이미지 승인 완료. history 기존 검수 기록 보존, handoff는 재검수 전 pending. 새 인계 패키지 생성·Notion 이정표 갱신·커밋·푸시 없음. 다음 작업은 4단계 인계 재검수.
+
+## 2026-11-07 · 재인계 (Claude Code)
+
+- 사용자: “sh 36도 다된거 같아 확인해봐”. Codex 생성 12장 + 사용자 승인 ②(모아 보기 v02) 확인, 24숏 이미지 미생성 0.
+- HANDOFF.md 현재 상태 문구를 재인계로 갱신. 지문 94179b54bf13로 qa/review.json 네 역할 기록: history pass 유지(대본·claims 변경 없음), image·consistency pass(승인 뒤 HANDOFF 문구만 바뀜), handoff pass(담당자 점검).
+- `--stage handoff` pass. 패키지 deliveries/SH-36_images-v01_94179b54bf13/ (README + shots/ 24폴더, 각 png+motion, 5-1b는 v03·5-1c는 v02).
+- Notion: 제작상태=인계완료, 인계패키지·인계일(2026-11-07)·이미지버전·다음작업 갱신. 커밋 안 함.

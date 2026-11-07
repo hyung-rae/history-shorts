@@ -1,13 +1,13 @@
 # SH-33 작업 상태
 
-- 현재 작업자: 없음 · 인계완료(2026-11-05, 맨 아래 절)
-- 현재 공정: draft-04 · 대본 v1.3 기준 14숏(5-1a·5-1b 제외, 5-2b 추가), 장면 14장 사용자 이미지 검수 통과
+- 현재 작업자: Codex · 2026-11-07 5-2c 제외 및 나머지 18장 사용자 승인 반영 완료
+- 현재 공정: draft · 대본 v1.3, 현행 18숏 이미지 사용자 승인. 별도 검수·재인계 전
 - 대본: v1.3(2026-11-05 Notion 댓글 반영, 사용자 문구 확인 대기). v1.2 원본 history/script-v1.2.md. 실제 영상 제작·편집·음성은 실행하지 않음
 - 기준 이미지: 9종 사용자 승인(“이 기준대로 진행해줘 !”). 나머지 13종은 2026-11-04 규칙 변경(docs/production/02)으로 글 참조(kind: text)로 전환 — 장면 이미지를 기준 이미지로 역등록하지 않음. 라이브러리 승격은 이미지 검수 통과 후
 - 선택본: images/SH-33_<숏ID>_v01.png, 1080×1920. 생성 원본·탈락 시도·정확한 프롬프트는 images/sources/ 및 images/generation-log.json
 - 수정: 2-1b 꽃신 장식을 수수한 신 조각으로 교정. 실제 이미지에 맞춰 영상화 프롬프트 조정
 - 검토: qa/image-review-v01.md. 생성자 육안 검토 및 사용자 장면 14장 검수 통과. 나머지 역할은 qa/review.json 참조
-- 다음 작업: 사용자 외부 영상 제작 → 5단계 회수(docs/production/stage5_게시.md)
+- 다음 작업: 별도 image-qa·handoff 재검수·재인계
 - Notion: 2026-11-05 Codex가 제작상태=이미지 검수, 이미지목표수=14, 이미지버전=v02(draft-04), 다음작업 갱신 및 생성 도구 차단사유 해제. 대본·기존 상태/역할/영상 속성은 보존.
 - 자동 검사: qa/draft-validation-v01.json 참조. 초안 구조 통과와 최종 인계 승인은 별개
 
@@ -140,3 +140,30 @@ history/manifest.draft-03.json·history/storyboard.v1.3-13shots.csv·기존 모�
    - 공통: 판독 가능한 글자, 잔혹·사망 묘사 금지. 상단 1/4 저정보 여백. 얼굴·복식은 승인 기준과 맞출 것.
 4. 사용자 확인 지점: 새 5장 포함 전체 19장 모아 보기 images/SH-33_scene-overview_v04.jpg를 새로 만들어 보인 뒤, 사용자 승인(재분할로 기존 14장도 재승인 대기). 기존 v01~v03은 보존.
 5. 끝난 뒤 기록: generation-log·images/sources, manifest의 새 5숏 image 경로·image_sha256, 실제 이미지에 맞춘 새 5숏 영상화 프롬프트 보정(첫 줄은 이미지 기준으로 확인), 모아 보기 v04, WORK_STATE·HANDOFF 갱신, `python3 scripts/quality_gate.py validate episodes/SH-33/manifest.json --stage draft`. 승인 뒤 재검수(image-qa)와 handoff는 별도.
+
+## 2026-11-07 · 신규 5숏 생성 완료 · v04 승인 대기 (Codex)
+
+- 시작 HEAD 14ab056. 맨 아래 Codex 요청에 따라 2-2a → 3-2c → 4-1b → 5-2c → 6-1b 순서로 built-in image_gen 사용. 선택본 5장만 추가. 기존 14장·기준 이미지·썸네일·v01~v03 전체 보기의 파일 해시 보존 확인.
+- 선택본: images/SH-33_<숏ID>_v01.png, 1080×1920. 원본(941×1672)은 images/sources/SH-33_<숏ID>_v01_2026-11-07_native.png. 과거 재번호 전 원본과 충돌하지 않는 이름 사용. 3-2c 첫 시도는 계단 오르막 구도로 제외, 1회 보정 후 내리막 선택; 제외 원본·프롬프트도 sources에 보존. 총 6회 생성, 납품 선택본 5장.
+- 실제 제출 프롬프트 전문은 prompts/SH-33_<숏ID>_v01_image.txt 한 곳. generation-log에 파일·프롬프트·원본 해시와 첨부 기준/인접 숏 경로 기록. 5-2c는 요청 절 기준으로 PALACE-GB를 첨부하지 않고 YEONGEUNG·SONG 및 기존 5-2a·5-2b만 첨부; 한 송씨의 팔·손이 연결되도록 구체화.
+- manifest 신규 5숏 image·image_sha256 채움. 신규 5숏 영상화 프롬프트 첫 줄을 실제 시작 프레임으로 보정, 3-2c 길이 5.5초 정합, 5-2c는 하단 등불 추가 크롭 없이 고정 카메라. storyboard 신규 이미지 상태 갱신. 대본 문구 변경 없음.
+- 생성자 육안 점검: qa/image-generation-v04.md·json. 5-2c의 등불 하단은 의도적 근접 프레임 밖이며 추가 하단 크롭 금지. 실제 역사적 만남을 증명하는 이미지가 아닌 재구성임을 유지.
+- 승인용 전체 보기: images/SH-33_scene-overview_v04.jpg, 장면표 순서 19장(NEW 금색 표시). 실제 열람 확인.
+- 자동 검사: qa/draft-validation-v1.3-19shots-v04.json, draft pass(오류 없음, 초안 구조 검사가 승인 아님을 알리는 경고 1개).
+- 현재 19장 전체 approval/review pending 유지. qa/review.json의 과거 승인·waived 지문은 갱신하지 않았고 새 5장으로 확대하지 않음. 다음은 사용자 v04 전체 승인. 그 뒤 image-qa·handoff는 별도. Notion·인계 패키지·커밋 실행 안 함.
+
+## 2026-11-07 · 5-2c 제외 · 나머지 18장 사용자 승인 (Codex)
+
+- 사용자 결정: “5-2c 만 제거하고 나머지는 승인!”
+- manifest·storyboard에서 5-2c 제외. 원본·선택본·프롬프트·과거 v04·로그는 이력으로 보존. 기존 이미지·썸네일 재생성·변경 없음.
+- 대본 문구는 그대로. 제외 숏의 마지막 2줄은 5-2b 이미지 유지로 연결, 예상 길이 7+5=12초(전체 길이 동일, 실측 전). 모션의 최종 상태 유지 안내 갱신.
+- 현행 18장 review_status=pass, approval_status=approved. 파일 SHA256과 승인 문구: qa/user-image-approval-v03.json. qa/review.json image 역할만 현행 승인 기록으로 교체, 지문은 별도 인계 전 확정. 사료·일관성·인계의 과거 지문·판정은 새 완료로 확대하지 않음.
+- 전체 보기 images/SH-33_scene-overview_v05.jpg는 승인된 18장만 재배열(추가 생성 없음). v04는 제외 전 19장 이력.
+- draft 검사 결과: qa/draft-validation-v1.3-18shots-v05.json. 별도 image-qa·handoff·패키지·Notion·커밋은 실행 안 함.
+
+## 2026-11-07 · 재인계 (Claude Code)
+
+- 사용자: “sh-33 는 완료된거 같아 이거 다시 패키징 해주고, 노션 상태도 변경 부탁해”.
+- HANDOFF.md 현재 상태·일관성 범위 갱신. 지문 7da3d5d36b8c로 qa/review.json 네 역할 기록: history waived 유지(대본·claims 변경 없음), image pass(사용자 승인 v03), consistency pass(Claude Code가 전체 보기 v05 18장 직접 열람, 원본 개별 대조 없음 — 이전 14장 waived 대체), handoff pass(담당자 점검).
+- `--stage handoff` pass. 패키지 deliveries/SH-33_draft-04_7da3d5d36b8c/ (README + shots/ 18폴더, 각 png+motion).
+- Notion: 제작상태=인계완료, 인계패키지·인계일(2026-11-07)·이미지버전·다음작업 갱신. 커밋 안 함.

@@ -184,10 +184,10 @@
             "ENVOYS"
           ],
           "estimated_duration_seconds": 7.5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_1-1a_v01.png",
           "image_sha256": "d86e6e78d4a2bb0ff447250777936568da72a99c549256c7c3feb58b9d96eefc",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         },
         {
           "id": "1-1b",
@@ -198,9 +198,10 @@
             "PORT-15C"
           ],
           "estimated_duration_seconds": 3.5,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-38/images/SH-38_1-1b_v01.png",
+          "image_sha256": "e26c0f0309c0f91fb68d57324461968cdb2a2c5f4a41bfcf687b27946845df73",
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -223,10 +224,10 @@
             "TAEJONG"
           ],
           "estimated_duration_seconds": 5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_2-1a_v01.png",
           "image_sha256": "7dd82441ffa2c4f5a5c0220d5ecebf052fa92d54fe546b560a0a5916402266ef",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -247,10 +248,10 @@
             "YI-U"
           ],
           "estimated_duration_seconds": 4.5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_2-2a_v02.png",
           "image_sha256": "8d2d1169e768545ad9a67a6cc9ee237830d3e086d9e9fe32b8e2fb034c63e060",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         },
         {
           "id": "2-2b",
@@ -261,9 +262,10 @@
             "STABLE-15C"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-38/images/SH-38_2-2b_v01.png",
+          "image_sha256": "f0d263487e1e8cf984d883d4c37b413777dbe2162d0876696a26e479e913eb8e",
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -285,10 +287,10 @@
             "OFFICIALS-EARLY"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_2-3a_v01.png",
           "image_sha256": "1aacad899752ee147ed373650c91d0a1b737eac8c1fcd2f88710c43a3cbe5516",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         },
         {
           "id": "2-3b",
@@ -299,9 +301,10 @@
             "ISLAND-JANGDO"
           ],
           "estimated_duration_seconds": 5.0,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-38/images/SH-38_2-3b_v01.png",
+          "image_sha256": "b87d3ceb0db4103d65048bc3f82ad8fd49316b451a8d80094e445323bf1bcc88",
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -322,25 +325,11 @@
             "COUNTRY-ROAD",
             "OFFICIALS-EARLY"
           ],
-          "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
+          "estimated_duration_seconds": 8.0,
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_2-4a_v01.png",
           "image_sha256": "7b25cb5a1736cefb3eb007a5d0490317843e1d6b792fdb2b602888bbe060ede7",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
-        },
-        {
-          "id": "2-4b",
-          "image_prompt": "episodes/SH-38/prompts/SH-38_2-4b_v01_image.txt",
-          "motion_prompt": "episodes/SH-38/prompts/SH-38_2-4b_v01_motion.txt",
-          "reference_ids": [
-            "ANIMALS",
-            "COUNTRY-ROAD",
-            "OFFICIALS-EARLY"
-          ],
-          "estimated_duration_seconds": 2.5,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -362,10 +351,10 @@
             "ENVOYS"
           ],
           "estimated_duration_seconds": 2.0,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_3-1a_v02.png",
           "image_sha256": "83870ccb06ec4d89c2eec88241c281e82279f4b7a9a2ca98f53b82ddf363a150",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         },
         {
           "id": "3-1b",
@@ -377,9 +366,10 @@
             "ENVOYS"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-38/images/SH-38_3-1b_v01.png",
+          "image_sha256": "157750aa0c7824b78aad1330bc3bb505d5364bd1aebe80df4d279e6e1cdac69c",
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -399,25 +389,11 @@
             "PASTURE",
             "OFFICIALS-LATE"
           ],
-          "estimated_duration_seconds": 6.0,
-          "review_status": "pending",
+          "estimated_duration_seconds": 13.0,
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_3-2a_v01.png",
           "image_sha256": "568025ebeee1325b7221a3944a24b94ad0fada0c89a1d41e570f4587d5d3ffba",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
-        },
-        {
-          "id": "3-2b",
-          "image_prompt": "episodes/SH-38/prompts/SH-38_3-2b_v01_image.txt",
-          "motion_prompt": "episodes/SH-38/prompts/SH-38_3-2b_v01_motion.txt",
-          "reference_ids": [
-            "ANIMALS",
-            "PASTURE",
-            "OFFICIALS-LATE"
-          ],
-          "estimated_duration_seconds": 7.0,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -440,10 +416,10 @@
             "WINTER-GARMENT"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_4-1a_v02.png",
           "image_sha256": "3cbc7e0a1cc2810f0b3ee8a9162a4e02b3ff7a459b693bde42f77fb238661c43",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -466,10 +442,10 @@
             "SEONGJONG"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_4-2a_v01.png",
           "image_sha256": "d17e4c4330ca0503a0baf7d9ec14b9a2a0e20721e198a7b5a1169e2a9b0df46b",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         },
         {
           "id": "4-2b",
@@ -482,9 +458,10 @@
             "SEONGJONG"
           ],
           "estimated_duration_seconds": 5.0,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-38/images/SH-38_4-2b_v01.png",
+          "image_sha256": "15660f9bfc1558aa56a78d2485556689a103c683051372b153fa59456e307317",
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -505,10 +482,10 @@
             "WINTER-GARMENT"
           ],
           "estimated_duration_seconds": 5.0,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_4-3a_v01.png",
           "image_sha256": "83e9bf68166b6ab73de9f476a1876c71dc0126e1d62414e790e85184332d9236",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -529,9 +506,10 @@
             "ANNALS"
           ],
           "estimated_duration_seconds": 4.5,
-          "review_status": "pending",
-          "image": null,
-          "image_sha256": null
+          "review_status": "pass",
+          "image": "episodes/SH-38/images/SH-38_5-1a_v01.png",
+          "image_sha256": "0c3643d7fd983dcad913dff3663f4930a1aa5af307cbda4f18312f29e739f1ab",
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         },
         {
           "id": "5-1b",
@@ -542,10 +520,10 @@
             "COUNTRY-ROAD"
           ],
           "estimated_duration_seconds": 7.5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_5-1b_v01.png",
           "image_sha256": "ef9190ac339cc882b60f96295d296c00abca420495385ee5f9708cce09ac3c62",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     },
@@ -564,10 +542,10 @@
             "WINTER-GARMENT"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-38/images/SH-38_5-2a_v01.png",
           "image_sha256": "0bef538f05526b75cc3954e815e029b7944a5223d1b0f9e8ba88b1aeafe69dd2",
-          "approval_note": "2026-11-07 재분할로 재승인 대기 — 이전 승인(2026-11-06 ②)은 12장 장면표 기준. 이미지·sha256은 그대로이며 장면표가 바뀌어 사용자 재확인 필요."
+          "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님."
         }
       ]
     }

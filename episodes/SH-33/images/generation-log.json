@@ -507,5 +507,178 @@
     "prompt_sha256": "e8759777d9c3fa511d35d5d45d07e2a92be7b450cddea1fe7176364bd15aeb0b",
     "metadata_path": "episodes/SH-33/images/SH-33_thumbnail_v02_asset.json",
     "review_status": "approved"
+  },
+  {
+    "shot_id": "2-2a",
+    "date": "2026-11-07",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-33/images/SH-33_2-2a_v01.png",
+    "image_sha256": "6089b4d190879fc3cd6d436a521ddd1117da4f6248209f86149ecbf785384270",
+    "native_path": "episodes/SH-33/images/sources/SH-33_2-2a_v01_2026-11-07_native.png",
+    "native_sha256": "1c3ce6f2c6d3dd9d4765051691fc259099e41ca1258461a5eddabf14951ae29d",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS center fit to 9:16; negligible edge crop; native preserved",
+    "prompt_path": "episodes/SH-33/prompts/SH-33_2-2a_v01_image.txt",
+    "prompt_sha256": "76e4322eb7fdc600396a5c4c989ae73f9a76c52a6da7a7dc285034434cb20888",
+    "attached_reference_ids": [
+      "HWIBIN",
+      "EASTPALACE"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/refs/SH-33_REF-HWIBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/refs/SH-33_REF-EASTPALACE_v02.png"
+    ],
+    "supporting_scene_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/SH-33_2-1b_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/SH-33_2-1a_v01.png"
+    ],
+    "review_status": "pending",
+    "generation_note": "휘빈 얼굴·녹색 복식, 가슴의 갈색 무장식 신 조각, 문밖 실루엣 1명 확인. 상단 여백 확보."
+  },
+  {
+    "shot_id": "3-2c",
+    "date": "2026-11-07",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-33/images/SH-33_3-2c_v01.png",
+    "image_sha256": "f76c4ca194861cb3e5844e77a6b28c11aa352b126ae0e205e0bbf94e38a169e6",
+    "native_path": "episodes/SH-33/images/sources/SH-33_3-2c_v01_2026-11-07_native.png",
+    "native_sha256": "83d6219748b29d46a83e8478dfe9247f70d5e9aa823c20ec87d112298815e13c",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS center fit to 9:16; negligible edge crop; native preserved",
+    "prompt_path": "episodes/SH-33/prompts/SH-33_3-2c_v01_image.txt",
+    "prompt_sha256": "ca3f9a04f5401385bed649d337cde504a98f47b5e440b10f7bd79ee443cd3dae",
+    "attached_reference_ids": [
+      "SUNBIN",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/refs/SH-33_REF-SUNBIN_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "supporting_scene_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/SH-33_2-2b_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/SH-33_3-2b_v01.png"
+    ],
+    "review_status": "pending",
+    "generation_note": "인디고 계열 저고리·연분홍 치마 뒷모습, 보따리 시녀, 내려가는 계단·해질녘·가마 없음 확인. 첫 시도는 오르막 구도로 제외하고 1회 보정."
+  },
+  {
+    "shot_id": "3-2c",
+    "date": "2026-11-07",
+    "tool": "built-in image_gen",
+    "native_path": "episodes/SH-33/images/sources/SH-33_3-2c_v01_2026-11-07_attempt01_rejected.png",
+    "native_sha256": "fdfde27a5b913f498048680008e8a7c2478c5c2a842fb9e363d39a77412e3a2a",
+    "prompt_path": "episodes/SH-33/images/sources/SH-33_3-2c_v01_2026-11-07_attempt01_prompt.txt",
+    "prompt_sha256": "5282cf04ba59cae5eda816740698540c1f0bd482f95096cff76349647259638e",
+    "review_status": "rejected",
+    "reason": "계단을 올라가는 구도. 1회 보정한 선택본과 구별해 보존."
+  },
+  {
+    "shot_id": "4-1b",
+    "date": "2026-11-07",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-33/images/SH-33_4-1b_v01.png",
+    "image_sha256": "c8f5265939328e8e98bfbafb25c48b6a629ca4046851a955572dc1537b51c17c",
+    "native_path": "episodes/SH-33/images/sources/SH-33_4-1b_v01_2026-11-07_native.png",
+    "native_sha256": "eed47fdf6844276bb37a7ecbada720c1dd4c39099f8d71f105d5a7688918f97f",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS center fit to 9:16; negligible edge crop; native preserved",
+    "prompt_path": "episodes/SH-33/prompts/SH-33_4-1b_v01_image.txt",
+    "prompt_sha256": "241f8f1155f020f345dd05cff98cc1b739ac180537e47b876073c601795c7e93",
+    "attached_reference_ids": [],
+    "attached_reference_paths": [],
+    "supporting_scene_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/SH-33_4-1a_v01.png"
+    ],
+    "review_status": "pending",
+    "generation_note": "인물·문자 없이 무늬 없는 청자 계열 사발 2개, 접은 이불, 회색 낮빛. 왼쪽 사발 위 엷은 김 한 가닥."
+  },
+  {
+    "shot_id": "5-2c",
+    "date": "2026-11-07",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-33/images/SH-33_5-2c_v01.png",
+    "image_sha256": "c8bd47fa4c3ce580db64fb66e00c74a8cd6fc79886baa4d9f56effc37b6b53fd",
+    "native_path": "episodes/SH-33/images/sources/SH-33_5-2c_v01_2026-11-07_native.png",
+    "native_sha256": "98a8c13e7a61b9601e0a54752bb73d41d80187b73e34bd7bf0eb9f60b138aecd",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS center fit to 9:16; negligible edge crop; native preserved",
+    "prompt_path": "episodes/SH-33/prompts/SH-33_5-2c_v01_image.txt",
+    "prompt_sha256": "db9790b321c7579490821ece602b3f486c4edfa0ae4fa2b0d561fd849411ff40",
+    "attached_reference_ids": [
+      "YEONGEUNG",
+      "SONG"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/refs/SH-33_REF-YEONGEUNG_v02.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/refs/SH-33_REF-SONG_v02.png"
+    ],
+    "supporting_scene_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/SH-33_5-2a_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/SH-33_5-2b_v01.png"
+    ],
+    "review_status": "pending",
+    "generation_note": "등불·손 하단 전경, 영응대군 왼쪽·송씨 오른쪽 두 인물만 흐림, 접촉 없음. 등불 몸체 아래는 프레임 밖으로 이어지는 의도적 근접 구도이므로 추가 하단 크롭 금지. 재회는 추정 재구성."
+  },
+  {
+    "shot_id": "6-1b",
+    "date": "2026-11-07",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-33/images/SH-33_6-1b_v01.png",
+    "image_sha256": "bce5940bac49e4020aeb583b904e78d7df7287342fccc40d14aa0d50782bae20",
+    "native_path": "episodes/SH-33/images/sources/SH-33_6-1b_v01_2026-11-07_native.png",
+    "native_sha256": "f697207756f29a974b2a5f4caf5f3e7142383c5e2293438324567a2698322a77",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS center fit to 9:16; negligible edge crop; native preserved",
+    "prompt_path": "episodes/SH-33/prompts/SH-33_6-1b_v01_image.txt",
+    "prompt_sha256": "a0def2fbb904da2bcfd4fb528aa496764ede144ef30d0ec8a159002f9be01520",
+    "attached_reference_ids": [
+      "SEJONG",
+      "PALACE-GB"
+    ],
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/refs/SH-33_REF-SEJONG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/refs/SH-33_REF-PALACE-GB_v01.png"
+    ],
+    "supporting_scene_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-33/images/SH-33_6-1a_v01.png"
+    ],
+    "review_status": "pending",
+    "generation_note": "세종 얼굴·관·홍포 기준 대조, 6-1a와 같은 오른쪽 창의 따뜻한 빛, 3/4 미디엄 클로즈업·내리깐 눈·닫힌 무문자 책 확인."
   }
 ]

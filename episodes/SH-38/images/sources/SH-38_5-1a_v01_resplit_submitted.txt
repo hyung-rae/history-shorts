@@ -1,0 +1,13 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a quiet record room of an early Joseon palace in the evening, 15th century CE, Korea.
+Reference notes: ANNALS: A thread-bound Joseon annals volume opened on a low desk with an oil lamp; writing only as abstract unreadable brush strokes.
+Create ONE still starting frame: A thread-bound annals volume lies open on a low wooden desk beside a small oil lamp; the pages show only abstract unreadable brush strokes; the lamp throws a warm glow over the pages while a cold blue dusk shows at a paper window behind.
+Composition: Close-up from above at a slight angle. Foreground: the open pages and thread binding. Midground: the lamp and brush rest. Background: a paper window in blue dusk, out of focus.
+Lighting and palette: Deep blue winter dusk from the paper window with warm orange oil-lamp light on the pages, matching the winter evening of the following scene.
+Keep natural animal and human anatomy, coherent perspective and scale (an adult Asian elephant stands about 2.5-3 m at the shoulder), believable skin, fur, hemp, silk, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable strokes. No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armour, no copy of present-day restored Gyeongbokgung or Changdeokgung; no rank badges (hyungbae) on any robe.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate animals or people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Reference role: image 1 ONLY winter dusk blue / amber firelight palette and cinematic materials. Do NOT reproduce people or exterior. New quiet interior book close-up. Annals writing MUST be nonlinguistic broken abstract brush marks, no decipherable Hangul, Hanja, Chinese, Latin, numerals or text. Oil lamp at viewer right, blue window behind. Top quarter soft low-detail negative space.

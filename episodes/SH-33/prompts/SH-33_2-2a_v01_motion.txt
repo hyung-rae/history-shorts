@@ -1,4 +1,4 @@
-Use the supplied image as the exact starting frame and visual reference.
+Use the supplied image as the exact starting frame: HWIBIN holds the cloth-wrapped plain brown shoe pieces at her chest; one faceless lantern silhouette remains outside the paper door.
 Preserve the faces, ages, costumes, props (HWIBIN, EASTPALACE), architecture and light direction.
 Primary motion: HWIBIN turns her head toward the door; the lantern shadow stays outside the door.
 Camera: Slow push-in.

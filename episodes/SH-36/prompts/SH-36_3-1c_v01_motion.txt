@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_3-1c_v01.png
-Starting frame: Sejong in profile facing viewer left, holding the open memorial; desk stack at viewer right. (planned composition; Codex corrects this to the actual generated image.)
+Starting frame: Sejong occupies centre-right in left-facing side view, holding an already opened accordion memorial with both hands. A tied memorial stack sits in the lower-left foreground; the cold-lit lattice window is at left and the plain screen behind him.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
 Primary motion: Sejong's eyes move along the memorial and his dry smile deepens slightly; hands steady.
 Camera: Very slow shallow push-in on his profile; keep the memorial and both hands in frame.

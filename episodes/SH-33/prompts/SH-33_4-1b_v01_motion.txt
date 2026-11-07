@@ -1,5 +1,5 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (MANOR (text-directed)), architecture and light direction.
+Use the supplied image as the exact starting frame: two plain celadon bowls on a low wooden tray beside a folded quilt in an empty grey-lit room.
+Preserve the two bowls, tray, folded quilt, closed paper doors and grey daylight. Keep the room empty; at most one faint thread of steam.
 Primary motion: The light through the paper door slowly dims; the bowls and quilt do not move.
 Camera: Nearly locked camera.
 End state: Slightly dimmer light, objects unmoved.

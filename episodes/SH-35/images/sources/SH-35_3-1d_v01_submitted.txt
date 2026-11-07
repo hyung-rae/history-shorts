@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a dim palace document room at dusk, Joseon dynasty, Korea; a quiet transition image between the light-hearted 1404 hunting episode and the dark 1498 throne-hall scene. Attach images/SH-35_4-1a_v01.png only as a palette and lighting guide for the coming night scene; no character reference images attached.
+Reference notes: SILLOK: Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.
+Create ONE still starting frame: Close view of a low wooden desk. A cord-tied bundle of draft sheets lies beside a closed wooden chest with iron fittings. A single candle burns low at frame left; the last warm daylight fades from the paper lattice behind, and cold blue shadow is creeping across the desk from the right toward the papers. No people in frame.
+Composition: Foreground: tied draft sheets and chest edge, sharp. Background: dim lattice window, red-brown pillar in shadow.
+Lighting and palette: Shift from warm amber (left, candle) to cold dim night blue (right), foreshadowing the 1498 throne hall; deep shadows.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep hands, brush and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; documents show only abstract unreadable brush strokes (no hangul-like or legible marks). No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no Japanese armor, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.

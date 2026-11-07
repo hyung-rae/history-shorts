@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Close view over the SAGWAN's shoulder: he keeps writing steadily on the paper at his low desk. (Planned composition; adjust to the generated image.)
+Preserve faces, costumes, hats, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The brush keeps moving in one short steady stroke; the blurred king stays in place.
+Camera: Slight slow push-in toward the paper.
+End state: The page and steady brush fill more of the frame; the king remains blurred behind.
+Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

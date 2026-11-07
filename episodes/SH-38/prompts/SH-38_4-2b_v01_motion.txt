@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_4-2b_v01.png (to be created; update the path and Starting frame after generation)
-Starting frame: PENDING: correct after the image is generated. Intended: king centre with one hand slightly raised, Son Bi-jang's blurred shoulder lower right, textless screen behind.
+Selected image: episodes/SH-38/images/SH-38_4-2b_v01.png
+Starting frame: Same young king centred with crimson gold-dragon robe and black ikseongwan, thin moustache, one hand lifted at viewer-left; blurred red-robed Son shoulder and head at lower right; textless landscape screen and warm light behind.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The king's raised hand moves a little as he speaks; Son Bi-jang remains still.
 Camera: Very slow push-in toward the king.

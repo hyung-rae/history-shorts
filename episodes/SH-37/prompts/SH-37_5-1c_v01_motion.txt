@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-37/images/SH-37_5-1c_v01.png
-Starting frame: Anonymous commuters walk away from the camera toward the gate at lower viewer left and right. (Written from the scene plan before the image exists; Codex corrects this line to match the generated image.)
+Starting frame: Two anonymous commuters seen from behind walk north: bag carrier at lower viewer left, plain lidded cup carrier at lower right; restored gate and mountain central, pale tower at left, soft morning light from right.
 Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
 Primary motion: The commuters take one small step toward the gate; coats move slightly.
 Camera: Very slow straight push-in on the north-facing axis, same gentle speed as the opening scene.

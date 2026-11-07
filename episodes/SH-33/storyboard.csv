@@ -1,37 +1,36 @@
 cut_id,shot_id,narration,expected_image_filename,image_status,image_prompt,motion_prompt,estimated_seconds,timing_note
 1-1,1-1a,"한글을 만든 성군, 세종대왕.
-그런데 그 집 며느리로 사는 건 어땠을까요?",SH-33_1-1a_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_1-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_1-1a_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
+그런데 그 집 며느리로 사는 건 어땠을까요?",SH-33_1-1a_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_1-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_1-1a_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
 1-1,1-1b,"세종은 며느리를, 넷이나 내보냈습니다.
-대체 무슨 일이 있었던 걸까요?",SH-33_1-1b_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_1-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_1-1b_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
+대체 무슨 일이 있었던 걸까요?",SH-33_1-1b_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_1-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_1-1b_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
 2-1,2-1a,"첫 번째는 문종의 세자빈, 휘빈 김씨.
-문종의 사랑을 얻고 싶었던 그녀는, 시녀에게 비법을 묻습니다.",SH-33_2-1a_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_2-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_2-1a_v01_motion.txt,6.5,음절 수 기준 가안·낭독 실측 전
+문종의 사랑을 얻고 싶었던 그녀는, 시녀에게 비법을 묻습니다.",SH-33_2-1a_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_2-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_2-1a_v01_motion.txt,6.5,음절 수 기준 가안·낭독 실측 전
 2-1,2-1b,"남편이 아끼는 여인의 신을 태워, 그 가루를 술에 타 먹이라.
-뱀의 정기를 닦은 수건을, 몸에 지니라.",SH-33_2-1b_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_2-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_2-1b_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
-2-2,2-2a,"몰래 신을 잘라 품었지만, 써보기도 전에 들키고 맙니다.",SH-33_2-2a_v01.png,미생성 · Codex 요청 (2026-11-07 재분할 신규),episodes/SH-33/prompts/SH-33_2-2a_v01_image.txt,episodes/SH-33/prompts/SH-33_2-2a_v01_motion.txt,4,음절 수 기준 가안·낭독 실측 전
+뱀의 정기를 닦은 수건을, 몸에 지니라.",SH-33_2-1b_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_2-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_2-1b_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
+2-2,2-2a,"몰래 신을 잘라 품었지만, 써보기도 전에 들키고 맙니다.",SH-33_2-2a_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_2-2a_v01_image.txt,episodes/SH-33/prompts/SH-33_2-2a_v01_motion.txt,4,음절 수 기준 가안·낭독 실측 전
 2-2,2-2b,"세자빈이 된 지 2년 만에 그녀는 궁 밖으로 쫓겨나고,
-비법을 알려준 시녀는 목숨을 잃었습니다.",SH-33_2-2b_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_2-2b_v01_image.txt,episodes/SH-33/prompts/SH-33_2-2b_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
+비법을 알려준 시녀는 목숨을 잃었습니다.",SH-33_2-2b_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_2-2b_v01_image.txt,episodes/SH-33/prompts/SH-33_2-2b_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
 3-1,3-1a,"두 번째 세자빈, 순빈 봉씨.
-문종과의 사이는 몇 해째 차가웠습니다.",SH-33_3-1a_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_3-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_3-1a_v01_motion.txt,5,음절 수 기준 가안·낭독 실측 전
+문종과의 사이는 몇 해째 차가웠습니다.",SH-33_3-1a_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_3-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_3-1a_v01_motion.txt,5,음절 수 기준 가안·낭독 실측 전
 3-1,3-1b,"후궁이 먼저 아이를 갖자, 봉씨는 자신도 아이를 가졌다고 말합니다.
-하지만, 거짓이었죠.",SH-33_3-1b_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_3-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_3-1b_v01_motion.txt,6.5,음절 수 기준 가안·낭독 실측 전
+하지만, 거짓이었죠.",SH-33_3-1b_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_3-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_3-1b_v01_motion.txt,6.5,음절 수 기준 가안·낭독 실측 전
 3-2,3-2a,"방에 술을 두고 큰 그릇으로 마셨고,
-궁녀들에겐 남자를 그리는 노래를 부르게 했습니다.",SH-33_3-2a_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_3-2a_v01_image.txt,episodes/SH-33/prompts/SH-33_3-2a_v01_motion.txt,6.5,음절 수 기준 가안·낭독 실측 전
+궁녀들에겐 남자를 그리는 노래를 부르게 했습니다.",SH-33_3-2a_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_3-2a_v01_image.txt,episodes/SH-33/prompts/SH-33_3-2a_v01_motion.txt,6.5,음절 수 기준 가안·낭독 실측 전
 3-2,3-2b,"그리고 세종이 끝내 교지에 적지 못한 일.
-궁녀 소쌍과, 늘 잠자리를 함께했다는 증언이었습니다.",SH-33_3-2b_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_3-2b_v01_image.txt,episodes/SH-33/prompts/SH-33_3-2b_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
+궁녀 소쌍과, 늘 잠자리를 함께했다는 증언이었습니다.",SH-33_3-2b_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_3-2b_v01_image.txt,episodes/SH-33/prompts/SH-33_3-2b_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
 3-2,3-2c,"“이 일은 너무 추잡해서, 교지에 적을 수 없다.”
-봉씨 역시, 궁을 떠납니다.",SH-33_3-2c_v01.png,미생성 · Codex 요청 (2026-11-07 재분할 신규),episodes/SH-33/prompts/SH-33_3-2c_v01_image.txt,episodes/SH-33/prompts/SH-33_3-2c_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
+봉씨 역시, 궁을 떠납니다.",SH-33_3-2c_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_3-2c_v01_image.txt,episodes/SH-33/prompts/SH-33_3-2c_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
 4-1,4-1a,"쫓겨난 건 세자빈만이 아니었습니다.
-임영대군의 부인 남씨, 그리고 영응대군의 부인 송씨.",SH-33_4-1a_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_4-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_4-1a_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
-4-1,4-1b,둘 다 병을 이유로 내보내졌습니다.,SH-33_4-1b_v01.png,미생성 · Codex 요청 (2026-11-07 재분할 신규),episodes/SH-33/prompts/SH-33_4-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_4-1b_v01_motion.txt,3.5,음절 수 기준 가안·낭독 실측 전
+임영대군의 부인 남씨, 그리고 영응대군의 부인 송씨.",SH-33_4-1a_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_4-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_4-1a_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
+4-1,4-1b,둘 다 병을 이유로 내보내졌습니다.,SH-33_4-1b_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_4-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_4-1b_v01_motion.txt,3.5,음절 수 기준 가안·낭독 실측 전
 5-2,5-2a,"그런데 영응대군이,
-아버지가 떠난 뒤 다시 만난 사람.",SH-33_5-2a_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_5-2a_v01_image.txt,episodes/SH-33/prompts/SH-33_5-2a_v01_motion.txt,4.5,음절 수 기준 가안·낭독 실측 전
+아버지가 떠난 뒤 다시 만난 사람.",SH-33_5-2a_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_5-2a_v01_image.txt,episodes/SH-33/prompts/SH-33_5-2a_v01_motion.txt,4.5,음절 수 기준 가안·낭독 실측 전
 5-2,5-2b,"병을 이유로 내보냈던 바로 그 며느리, 송씨였습니다.
-그렇다면 송씨는, 왜 쫓겨나야 했을까요?",SH-33_5-2b_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_5-2b_v01_image.txt,episodes/SH-33/prompts/SH-33_5-2b_v01_motion.txt,7,음절 수 기준 가안·낭독 실측 전
-5-2,5-2c,"아버지가 갈라놓은 두 사람.
-그 마음까지는, 갈라놓지 못했던 거죠.",SH-33_5-2c_v01.png,미생성 · Codex 요청 (2026-11-07 재분할 신규),episodes/SH-33/prompts/SH-33_5-2c_v01_image.txt,episodes/SH-33/prompts/SH-33_5-2c_v01_motion.txt,5,음절 수 기준 가안·낭독 실측 전
+그렇다면 송씨는, 왜 쫓겨나야 했을까요?\n아버지가 갈라놓은 두 사람.
+그 마음까지는, 갈라놓지 못했던 거죠.",SH-33_5-2b_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_5-2b_v01_image.txt,episodes/SH-33/prompts/SH-33_5-2b_v01_motion.txt,12,5-2c 이미지 제외로 마지막 2줄도 5-2b에서 유지 · 낭독 실측 전
 6-1,6-1a,"성군 세종, 정말 까다로운 시아버지였을까요?
-세종은 이렇게 말했습니다.",SH-33_6-1a_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_6-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_6-1a_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
+세종은 이렇게 말했습니다.",SH-33_6-1a_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_6-1a_v01_image.txt,episodes/SH-33/prompts/SH-33_6-1a_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
 6-1,6-1b,"“나와 문종이, 집안을 바로 다스리지 못한 탓이다.”
-백성에겐 성군이었던 왕.",SH-33_6-1b_v01.png,미생성 · Codex 요청 (2026-11-07 재분할 신규),episodes/SH-33/prompts/SH-33_6-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_6-1b_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
+백성에겐 성군이었던 왕.",SH-33_6-1b_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_6-1b_v01_image.txt,episodes/SH-33/prompts/SH-33_6-1b_v01_motion.txt,5.5,음절 수 기준 가안·낭독 실측 전
 6-1,6-1c,"그 궁궐에서 가장 버티기 힘든 자리는,
-어쩌면 며느리의 자리 아니었을까요?",SH-33_6-1c_v01.png,기존 이미지 재사용 · 2026-11-07 재분할로 재승인 대기,episodes/SH-33/prompts/SH-33_6-1c_v01_image.txt,episodes/SH-33/prompts/SH-33_6-1c_v01_motion.txt,6,음절 수 기준 가안·낭독 실측 전
+어쩌면 며느리의 자리 아니었을까요?",SH-33_6-1c_v01.png,사용자 승인 · 2026-11-07 v04 중 5-2c 제외,episodes/SH-33/prompts/SH-33_6-1c_v01_image.txt,episodes/SH-33/prompts/SH-33_6-1c_v01_motion.txt,6,음절 수 기준 가안·낭독 실측 전

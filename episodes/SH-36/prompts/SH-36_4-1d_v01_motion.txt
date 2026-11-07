@@ -1,8 +1,8 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_4-1d_v01.png
-Starting frame: Officials stand in rows in back view; one empty place at the front of the row; dais far ahead. (planned composition; Codex corrects this to the actual generated image.)
+Starting frame: Back-facing officials form two ranks beside a separate central aisle. The left rank starts one person-position behind the right rank, leaving the front-left place vacant. The distant raised dais has a low desk and screen but no visible king. Cool dawn haze and warm side light remain fixed.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
-Primary motion: A faint dawn glow brightens the doors and the officials' sleeves shift minimally; everyone stays in place.
+Primary motion: A faint dawn haze drifts slowly; every official stays still and the front-left place remains empty.
 Camera: Very slow shallow push-in toward the empty place at the front.
 End state: Same rows, slightly closer to the empty place; no one fills it.
 Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.

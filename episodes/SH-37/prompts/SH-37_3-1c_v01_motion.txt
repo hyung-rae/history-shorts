@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-37/images/SH-37_3-1c_v01.png
-Starting frame: Workmen carry timber beams through the nearest gate at viewer left; a plain open gate is visible deeper at centre-right. (Written from the scene plan before the image exists; Codex corrects this line to match the generated image.)
+Starting frame: A line of hemp-clad workmen supports one long rope-bound timber beam on their shoulders and enters the nearest gate at viewer left; another unmarked open gate lies deeper near centre, distant gate tower at right.
 Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
 Primary motion: The timber carriers advance one small step in a line; supported beams stay balanced on their shoulders.
 Camera: Very slow push-in toward the plain gate deeper in the frame, stopping before it.

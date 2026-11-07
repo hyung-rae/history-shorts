@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Tied draft sheets lie in the lower foreground, a closed iron-bound chest at right, stacked books behind at left and a low candle at far left. Amber candlelight meets cold blue shadow from frame right; no people.
+Preserve the papers, chest, candle, architecture, material texture and light direction exactly as shown.
+Primary motion: The candle flame flickers once and dims slightly while the cold shadow slowly spreads further over the papers.
+Camera: Very slow push-in toward the tied drafts.
+End state: The papers sit half in cold shadow; the room is darker, matching the night palette of the next scene.
+Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No fire spreading, no burning papers, no new people, no scene transformations, generated captions, logos or watermarks.

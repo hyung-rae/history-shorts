@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: High three-quarter view into an open wooden chest filling the lower frame. Three stacks of thread-bound volumes have pale newer covers above darker worn layers. Lattice daylight and dust enter from upper left; no people.
+Preserve faces, costumes, hats, props, architecture, material texture and light direction exactly as shown.
+Primary motion: Floating dust drifts slowly in the light; the volumes stay still.
+Camera: Slow tilt down along the stacks from fresh covers to aged ones.
+End state: The darker, older lower layers fill more of the frame.
+Approximate length for external editing: about 3.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

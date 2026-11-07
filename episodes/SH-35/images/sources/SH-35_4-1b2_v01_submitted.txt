@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a hillside family grave in the southern provinces, late summer 1498 CE, heavy overcast before rain. Joseon dynasty, Korea. No character reference images attached; all elements are text-directed period reconstructions. Attach images/SH-35_4-1c_v01.png only as a palette and weather guide (the next shot).
+Create ONE still starting frame: A low, grass-covered round Joseon burial mound with a small plain stone table in front, on a pine-dotted hillside. Three laborers in plain hemp clothes and topknots, seen from behind and side, have just begun cutting into the side of the mound with long wooden-handled iron spades; fresh dark earth is piled beside them. Two minor officials in plain dark round-collared robes and black samo hats stand a few steps back under the grey sky, faces shadowed, overseeing. Only turf and soil are disturbed; nothing inside the grave is visible.
+Composition: Foreground: spade blade biting into the grass of the mound, sharp. Midground: laborers' backs and the mound. Background: the two officials, pines and low grey sky.
+Lighting and palette: Blue-grey overcast, desaturated, cold and heavy, matching the rainy 4-1c.
+Keep natural anatomy, coherent perspective, believable hemp, silk, wood, iron, soil and grass, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep the spade, hands and mound away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; no inscription carved on any stone. No coffin, bones, body or remains shown, no opened grave interior, no blood, no violence to people. No late-Joseon oversized gache wigs, wide late-period heungnip brims, Qing or Ming costume copies; no rank badges.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+CRITICAL COSTUME CORRECTION: The two supervising officials MUST wear black SAMO official caps with a tall rounded gauze crown and TWO SHORT HORIZONTAL SIDE WINGS. Absolutely NO gat, NO circular brim, NO translucent brim, NO cylindrical gat crown. Keep three laborers, two officials, intact closed mound with superficial turf cuts only.

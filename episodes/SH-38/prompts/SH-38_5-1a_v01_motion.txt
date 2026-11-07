@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_5-1a_v01.png (to be created; update the path and Starting frame after generation)
-Starting frame: PENDING: correct after the image is generated. Intended: open annals pages lower centre, lamp at right, blue paper window behind.
+Selected image: episodes/SH-38/images/SH-38_5-1a_v01.png
+Starting frame: Open thread-bound annals volume fills lower half with nonlinguistic broken ink marks; oil lamp on viewer-right, brush and rest above book at left, cool blue paper window in upper background; warm orange light on pages.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The lamp flame flickers gently and the light moves slowly across the pages.
 Camera: Slow push-in toward the open pages.

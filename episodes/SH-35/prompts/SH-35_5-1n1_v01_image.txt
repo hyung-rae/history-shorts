@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the same palace office veranda as 4-1c, just after the rain, early morning 1498 CE. Attach images/SH-35_4-1c_v01.png as the continuity guide for the veranda, desk and wet light.
+Reference notes: SAGWAN: Anonymous Joseon court historian in a plain dark green round-collared robe without rank badge and a black samo hat; face small, turned away or out of focus; clearly not the same person as Min In-saeng. SILLOK: Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.
+Create ONE still starting frame: At the same low desk under the eaves where the brush had fallen, a different, younger anonymous SAGWAN kneels and picks the fallen brush up from the ink-stained paper, laying a fresh blank sheet beside it. Seen from the side and slightly behind; his face is not shown. Water still drips from the eaves; the courtyard stones are wet and bright.
+Composition: Foreground: hand lifting the brush and the fresh sheet, sharp. Midground: desk and kneeling historian. Background: dripping eaves and wet courtyard.
+Lighting and palette: Cool after-rain light turning softly warmer, washed and quiet; continuation of 4-1c's palette.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, emblems or watermarks; documents show only abstract unreadable brush strokes (no hangul-like or legible marks). No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.

@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: An anonymous historian is seen from behind at frame left. His right hand and brush write on the desk in the sharp lower foreground; Taejong sits blurred at center beyond the desk, finger to lips, horse to his left. Distant attendants and another distant anonymous historian remain fixed.
+Preserve the king's face, beard, hunting hat geometry, costume, the historian's robe and hat, props, landscape, material texture and light direction exactly as shown.
+Primary motion: The brush completes one more short stroke and lifts slightly; the blurred king stays still.
+Camera: Very slow rack of attention toward the paper with a slight push-in; the king stays out of focus.
+End state: The freshly written abstract strokes and brush tip fill more of the frame; ink remains unreadable.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

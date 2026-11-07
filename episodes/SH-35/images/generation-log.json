@@ -536,5 +536,336 @@
     "status": "generated_awaiting_user_confirmation",
     "visual_check": "Closed chest and intact seal; tied drafts on lid; right-side green sleeve and one resting hand; king small and blurred; top subtitle space clear; no readable text observed. Historical props/architecture remain reconstructions. Motion prompt matches; no changes needed.",
     "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained."
+  },
+  {
+    "shot_id": "1-1c",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_1-1c_v01.png",
+    "image_sha256": "50a964b2d27308726985d1ac4f3ae9270edd3ef1035d377f4163a1bf27ebe492",
+    "native_path": "episodes/SH-35/images/sources/SH-35_1-1c_v01_native.png",
+    "native_sha256": "e469f8923f404456ee22a91d0dcc4ceeb1d0c7b6370552e61194491df3519a30",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_1-1c_v01_submitted.txt",
+    "prompt_sha256": "289d068353af3091ce3146ac26c7109c7f3b306414a1e9dcbe12ecc855a1c54a",
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-MININ_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/SH-35_1-1b_v01.png"
+    ],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_1-1c_v01_motion.txt",
+    "motion_prompt_sha256": "97b5abf8140eabfcde8ea3158191364c072bff954142a868757ee3bc63f66638",
+    "generated_at": "2026-11-07T10:29:16.521376+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "Face, light moustache, green badge-free robe and small-wing samo compared with MININ; blank paper and small blurred king observed. Kneeling is outside this chest-up crop.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
+  },
+  {
+    "shot_id": "3-1c",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_3-1c_v01.png",
+    "image_sha256": "d1035c788bf5a6535447668809162b9c3a543541eec0e7507dc74d1394e81481",
+    "native_path": "episodes/SH-35/images/sources/SH-35_3-1c_v01_native.png",
+    "native_sha256": "2ffd6ab487cf9ea3149b4d038746504c9c9ee8579f502768ccd60b2e41f48123",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_3-1c_v01_submitted.txt",
+    "prompt_sha256": "fa0a068b90dce0c6eaeccd7f346838fae5e2d160ff1b2cd63c6c423e709a0430",
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/refs/SH-35_REF-TAEJONG_v01.png",
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/SH-35_3-1b_v01.png"
+    ],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_3-1c_v01_motion.txt",
+    "motion_prompt_sha256": "c1a25a518feacb646628f9578b481e71ecfb213766f8eb0f651325e8effd1eb7",
+    "generated_at": "2026-11-07T10:29:16.666162+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "Anonymous historian seen from behind; brush and hand foreground, blurred hunting king with finger to lips. Ink marks appear as cursive abstract strokes; no specific readable phrase identified. Background includes another distant historian from continuity scene.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
+  },
+  {
+    "shot_id": "3-1d",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_3-1d_v01.png",
+    "image_sha256": "78f275b944b661b257ef00e0b9d5e568c636e3a9dbf312c72e3338a4fd5ca289",
+    "native_path": "episodes/SH-35/images/sources/SH-35_3-1d_v01_native.png",
+    "native_sha256": "2f1d5ff4ac1b38bb991ff0f4903a748ccfa0f4eb5c1e02fdfce1d0d75b55c624",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_3-1d_v01_submitted.txt",
+    "prompt_sha256": "cf64c224d50a8be2c321ed58148ab93092fcda926fa8ca337ef2958eb9927785",
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/SH-35_4-1a_v01.png"
+    ],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_3-1d_v01_motion.txt",
+    "motion_prompt_sha256": "d6f6ba49d3301b885b5dc3cdad77dd56def2d908b1231fbcd2cb22ec1f09e191",
+    "generated_at": "2026-11-07T10:29:16.819942+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "No people; candle left, closed chest right, cord-tied drafts; warm-to-blue transition. No burning or spreading fire. Marks remain unreadable at inspection.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
+  },
+  {
+    "shot_id": "4-1b2",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_4-1b2_v01.png",
+    "image_sha256": "35dca2819f55970850d0254c661a5e0040af839abfc39a313423ac9448ae64a0",
+    "native_path": "episodes/SH-35/images/sources/SH-35_4-1b2_v01_native.png",
+    "native_sha256": "e32407e18862d3c60d45275e5cb2af5b8dcd22a7994d7e352cc71790c4dc6829",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_4-1b2_v01_submitted.txt",
+    "prompt_sha256": "400e048bbeaf6075d333249149f8e5f84b3ab93589a1e482d4dc8257a63676e3",
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/SH-35_4-1c_v01.png"
+    ],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_4-1b2_v01_motion.txt",
+    "motion_prompt_sha256": "bd559714151a6f84de44d572e3ea887980387e954254fa398ccd0f7cba536148",
+    "generated_at": "2026-11-07T10:29:16.952381+09:00",
+    "reviewer": "Codex",
+    "review_status": "waived",
+    "status": "selected",
+    "visual_check": "Three laborers, two officials, surface soil cuts, plain stone table; no coffin, remains or open grave interior. One correction attempted for official hats; residual brim-like geometry remains and strict samo conformity is NOT passed. Grave location and appearance are reconstruction.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "rejected_attempt": {
+      "path": "episodes/SH-35/images/sources/SH-35_4-1b2_v01_attempt01_rejected.png",
+      "sha256": "ac04c19f7da96f222c28a1f77df11963e68ff0a81bcf899679de628861cd8acc",
+      "reason": "Officials wore gat rather than requested samo",
+      "prompt_path": "episodes/SH-35/images/sources/SH-35_4-1b2_v01_attempt01_submitted.txt",
+      "prompt_sha256": "7adfa86f470dd157230e44cca0719cdff3367a3ecba8639ef5799ae0d6d25cce"
+    },
+    "remaining_issue": "Official hat geometry still needs user review; one automatic regeneration exhausted.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님.",
+    "waiver_note": "사용자 결정으로 엄밀한 사모 형태 일치만 면제. 고지된 한계를 보존."
+  },
+  {
+    "shot_id": "5-1n1",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1n1_v01.png",
+    "image_sha256": "f31f9a8c0029610436078e2f0c219e8dfcf3cd8449ac6e3f7ab4d9d0623f5561",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1n1_v01_native.png",
+    "native_sha256": "7471a7d9aba341aabc7a587d95f58a2c3551587cc5bf8849cccf59d697078a56",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1n1_v01_submitted.txt",
+    "prompt_sha256": "a1bcba14135838e685b666347b2e93f02737ea57ec7caf348dec13703b14b16b",
+    "attached_reference_paths": [
+      "/Users/hyung-rae/Documents/ChatGPT/history-shorts/episodes/SH-35/images/SH-35_4-1c_v01.png"
+    ],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_5-1n1_v01_motion.txt",
+    "motion_prompt_sha256": "18c47560b140b7d6e105059ff77163a39aff514db4210b2dc21adb6ae303eed7",
+    "generated_at": "2026-11-07T10:29:17.091188+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "Historian face hidden; brush recovered, blank fresh sheet and wet veranda match continuity. No claim of same individual as MININ.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
+  },
+  {
+    "shot_id": "5-1n2",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1n2_v01.png",
+    "image_sha256": "40ede81a019a3bf4a2349327476473f9b6c845a54cf1d28348ae90412460ff04",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1n2_v01_native.png",
+    "native_sha256": "bf9697ff1b7971a3ae5011980f23d06f26df8232393b364c0a05c929e0a9787a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1n2_v01_submitted.txt",
+    "prompt_sha256": "eeb42fec269caac2aca54be36a498d56b35ca158193291e09f23c691af28c37c",
+    "attached_reference_paths": [],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_5-1n2_v01_motion.txt",
+    "motion_prompt_sha256": "1ce917739d7ae6e5d973b5cfd9231123cff6be3459900d69e7f0be47ecceaf71",
+    "generated_at": "2026-11-07T10:29:17.223042+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "Open chest, layered pale-to-aged thread-bound volumes, no people; title-like ink marks unreadable. Exact historical archive arrangement reconstructed.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
+  },
+  {
+    "shot_id": "5-1n3",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1n3_v01.png",
+    "image_sha256": "8eb7173608eda59260c3d095da74b8bef2fae337434f47ce0856a0812fe49f48",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1n3_v01_native.png",
+    "native_sha256": "a30ad0ce63388f603bab3a051275a0922fc86a12e93234fd2274b7c02c05729a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1n3_v01_submitted.txt",
+    "prompt_sha256": "cacc48f1cafeba481d0281669292ddf5aed9c67b0e2420c22fbd6af7ccb4b473",
+    "attached_reference_paths": [],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_5-1n3_v01_motion.txt",
+    "motion_prompt_sha256": "1f5dbaaa69e034148c3d462de0350313cd8494a00029e60f56436ac522029260",
+    "generated_at": "2026-11-07T10:29:17.371844+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "Receding dark-green historians with backs turned and varied builds/grey hair; symbolic composite, no clearly exposed faces.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
+  },
+  {
+    "shot_id": "5-1n4",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1n4_v01.png",
+    "image_sha256": "ff4e21fd982f1217843f6d3e7f61833869785351c97e7cefcc439fea6aaff640",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1n4_v01_native.png",
+    "native_sha256": "5953ec09eed564a207eaeed661f87e21690d189f8b783e079f6d67add31991e5",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1n4_v01_submitted.txt",
+    "prompt_sha256": "12f14c64d747d86be75eda9aea8e0e624548bf641bb670947f2a2d60ba6f1b59",
+    "attached_reference_paths": [],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_5-1n4_v01_motion.txt",
+    "motion_prompt_sha256": "718f8055f7108c24d36eee0343a1f6c5927e864477e5252d7adf9500fe60835a",
+    "generated_at": "2026-11-07T10:29:17.500168+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "Two archive buildings, snow and mist; no plaques, signs or UNESCO logo. Architecture is reconstruction, not identification of a specific real site.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
+  },
+  {
+    "shot_id": "5-1n5",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1n5_v01.png",
+    "image_sha256": "b2d0b4d988158fd5a458f054fef905d98b75c57a6db42dc6b7210460ebead790",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1n5_v01_native.png",
+    "native_sha256": "8c887798c7555aa09d6ccc5fc711deb19a68b5f861ff74f8fc7685c6aec3bdca",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1n5_v01_submitted.txt",
+    "prompt_sha256": "a9d5a01eb34f5725c1b9cf8d0d19b6f7a3026266507ef9ed6de66dd60e9dc19c",
+    "attached_reference_paths": [],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_5-1n5_v01_motion.txt",
+    "motion_prompt_sha256": "a923c16d3c3a305a1dd82ccdbe83bfc3eb505a974eb2a8e09ff77e5e57f98f28",
+    "generated_at": "2026-11-07T10:29:17.657324+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "Anonymous historian back, supported writing hand, blurred crimson king; specific royal identity not assigned. No readable phrase identified.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
+  },
+  {
+    "shot_id": "5-1n6",
+    "version": "v01",
+    "asset_type": "supplemental_scene",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-35/images/SH-35_5-1n6_v01.png",
+    "image_sha256": "c890280d87bfa71286f88f14b029c524c82ae19b07f229f440e6683c730377bc",
+    "native_path": "episodes/SH-35/images/sources/SH-35_5-1n6_v01_native.png",
+    "native_sha256": "883d5367c40a3cad372b2aa13a24ae7ec26200e7ee37b0be0e67564d51d0718a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; negligible edge crop; original retained; native enlarged",
+    "prompt_path": "episodes/SH-35/images/sources/SH-35_5-1n6_v01_submitted.txt",
+    "prompt_sha256": "8cd7da1ff6877ad8eba2af7b0a7aadf321c750b07875699b94165c74be238f08",
+    "attached_reference_paths": [],
+    "motion_prompt_path": "episodes/SH-35/prompts/SH-35_5-1n6_v01_motion.txt",
+    "motion_prompt_sha256": "ffb9445b9f4a4dd80e6bf24195f3ae9c186ca557a97b9766043512d77c605fd9",
+    "generated_at": "2026-11-07T10:29:17.805328+09:00",
+    "reviewer": "Codex",
+    "review_status": "pass",
+    "status": "selected",
+    "visual_check": "Modern visitor from behind, low glass case and open volumes, faint reflection; no labels, screens or logos. Ink marks unreadable; exhibit is reconstruction.",
+    "scope_note": "Supplemental cut outside manifest, storyboard, existing QA and handoff package. Existing fingerprint retained.",
+    "approval_note": "2026-11-07 사용자 “좋아 이걸로 확정할게!” — 보충 컷 10장 현 상태 확정. 고지된 4-1b2 모자의 테두리 형태 한계를 수용한 사용 승인이며, 엄밀한 사모 일치가 검증됐다는 뜻은 아님."
   }
 ]

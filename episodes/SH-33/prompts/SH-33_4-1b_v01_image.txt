@@ -10,3 +10,5 @@ Keep the upper 22-33% of the frame calm and low in detail for later subtitles; k
 No generated text, readable characters, question marks, logos, watermarks, rank badges or late-Joseon costume details.
 
 OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Absolutely no letters, writing, calligraphy, marks resembling words, labels, signatures or text; books/paper blank. Reserve upper quarter as softly lit low-detail background, all faces below it. Match approved faces and clothes, not generic TV-drama costumes. Fully clothed, nonsexual historical storytelling. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+ATTACHMENT ROLES: Image 1: existing shot 4-1a for lighting/continuity only, not an edit target. Generate ONLY this one new still, never a montage or contact sheet.

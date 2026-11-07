@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a long palace corridor office, Joseon period (symbolic composite across generations). No character reference images attached.
+Reference notes: SAGWAN: Anonymous Joseon court historian in a plain dark green round-collared robe without rank badge and a black samo hat; face small, turned away or out of focus; clearly not the same person as Min In-saeng.
+Create ONE still starting frame: A long receding row of low writing desks along an open timber corridor; at each desk an anonymous SAGWAN in the same dark green robe and samo kneels writing, all seen from behind or in lost profile, of visibly different builds and ages (young to grey-haired), repeating into the distance like a line through time. No faces shown clearly.
+Composition: Foreground: nearest historian's back and brush hand. Background: the row of desks and historians fading into soft haze.
+Lighting and palette: Even soft daylight along the corridor, gentle haze toward the far end.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, emblems or watermarks; documents show only abstract unreadable brush strokes (no hangul-like or legible marks). No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.

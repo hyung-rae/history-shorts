@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the early-Joseon audience hall interior, symbolic (no specific king). No character reference images attached; the king is an anonymous blurred figure, not Taejong or Yeonsangun.
+Reference notes: SAGWAN: Anonymous Joseon court historian in a plain dark green round-collared robe without rank badge and a black samo hat; face small, turned away or out of focus; clearly not the same person as Min In-saeng. SILLOK: Loose draft sheets tied with cord, thread-bound annal volumes with plain hemp-coloured covers, and a wooden storage chest with iron fittings and a paper seal; all writing shown only as abstract unreadable brush strokes.
+Create ONE still starting frame: Close view over the SAGWAN's shoulder: he keeps writing steadily on the paper at his low desk. Behind him, large but completely out of focus, a king in a crimson royal robe and winged cap leans slightly toward the page with a displeased posture; the historian does not stop or cover the page.
+Composition: Foreground: brush, paper and the historian's hand, sharp. Background: the blurred crimson king looming.
+Lighting and palette: Warm interior light on the desk, darker shadow around the looming king.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, emblems or watermarks; documents show only abstract unreadable brush strokes (no hangul-like or legible marks). No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.

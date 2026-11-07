@@ -1,0 +1,133 @@
+{
+  "reviewer": "Codex",
+  "checked_at": "2026-11-07",
+  "scope": "24장 사용자 승인 ② 완료(2026-11-07); 자동 검사는 시각 검수를 대체하지 않음",
+  "original_file_count": 47,
+  "changed_existing_files": [
+    "episodes/SH-36/images/generation-log.json"
+  ],
+  "existing_image_bytes_unchanged": true,
+  "shots": [
+    {
+      "id": "1-1a",
+      "image": "episodes/SH-36/images/SH-36_1-1a_v01.png",
+      "sha256": "2202c0568e7b664484614452c464d1e66a900639d043a60c8e5ffe9ef450ff53"
+    },
+    {
+      "id": "1-1b",
+      "image": "episodes/SH-36/images/SH-36_1-1b_v01.png",
+      "sha256": "bfb5142511b6777f237e56e440cd49c1dace1d9dac7d36cd89e917c8927f765b"
+    },
+    {
+      "id": "1-1c",
+      "image": "episodes/SH-36/images/SH-36_1-1c_v01.png",
+      "sha256": "24ed13877ced6089a4d1bc3bf732948754fc957297b85f918c9c459dff66fbfe"
+    },
+    {
+      "id": "1-1d",
+      "image": "episodes/SH-36/images/SH-36_1-1d_v01.png",
+      "sha256": "b4f3efae99738d7c35e02cf0a3139e3b04cca786893de32d6c586de916a8780d"
+    },
+    {
+      "id": "2-1a",
+      "image": "episodes/SH-36/images/SH-36_2-1a_v01.png",
+      "sha256": "8d640e1f59e3e64108220fbebc42127632ebccc115659d89cbbdf16ac315721b"
+    },
+    {
+      "id": "2-1b",
+      "image": "episodes/SH-36/images/SH-36_2-1b_v01.png",
+      "sha256": "9c22308325632720ac5059d1a38ed9fe2b17bbf67240dda6c1def1961a9a88a5"
+    },
+    {
+      "id": "2-1c",
+      "image": "episodes/SH-36/images/SH-36_2-1c_v01.png",
+      "sha256": "d7894c72118ddde2fdb7c7e8fcd31456c12542fba72f520b907d9d49ea19db7f"
+    },
+    {
+      "id": "2-1d",
+      "image": "episodes/SH-36/images/SH-36_2-1d_v01.png",
+      "sha256": "c687f0891a8867ce276b2102f85433fb7747d2c0a131eb58b0117a3432cc7b35"
+    },
+    {
+      "id": "3-1a",
+      "image": "episodes/SH-36/images/SH-36_3-1a_v01.png",
+      "sha256": "77cc919fe1a0b84a011222ceb407f3e4219513baad7f2e2cc8980970a70d1f47"
+    },
+    {
+      "id": "3-1b",
+      "image": "episodes/SH-36/images/SH-36_3-1b_v01.png",
+      "sha256": "9100fb60147b988cf7627f3f5c40a3cb7f2340207de9a4d2c5b7a34f2374cfa6"
+    },
+    {
+      "id": "3-1c",
+      "image": "episodes/SH-36/images/SH-36_3-1c_v01.png",
+      "sha256": "9e136ecfb9d6b9f18716ab33de7a2068ad74f0b6cb88caa93cbc7c102c6b6f1e"
+    },
+    {
+      "id": "3-1d",
+      "image": "episodes/SH-36/images/SH-36_3-1d_v01.png",
+      "sha256": "2c09e32df9164374b8b9c0fd752855a032f829d99ce4bc37f0d428a57c6ecbce"
+    },
+    {
+      "id": "3-1e",
+      "image": "episodes/SH-36/images/SH-36_3-1e_v01.png",
+      "sha256": "1125e385b0ef104828f21481e73ac0c65af06d18e72abcf01d697a1d386f90cd"
+    },
+    {
+      "id": "4-1a",
+      "image": "episodes/SH-36/images/SH-36_4-1a_v01.png",
+      "sha256": "8e9e52124bafffeb68abf355a9a7c933f2d66b0eeccdfb3bb2cf9134986b7744"
+    },
+    {
+      "id": "4-1b",
+      "image": "episodes/SH-36/images/SH-36_4-1b_v01.png",
+      "sha256": "135567217378827c9e889b4a70794c9ed1ce3debb49681cbdf243b9823446758"
+    },
+    {
+      "id": "4-1c",
+      "image": "episodes/SH-36/images/SH-36_4-1c_v01.png",
+      "sha256": "bfc3427989c66e25ff02f8e076b21d77f0f5dbd4dd2824b39c3262c01f1f697c"
+    },
+    {
+      "id": "4-1d",
+      "image": "episodes/SH-36/images/SH-36_4-1d_v01.png",
+      "sha256": "2565e12505599baedb75b3d307892974e8a38902faa6a8803a16bb8df71addda"
+    },
+    {
+      "id": "5-1a",
+      "image": "episodes/SH-36/images/SH-36_5-1a_v01.png",
+      "sha256": "e1666a90478fa51f486c3ae4ba6d0a231e1661281de4f866668da0880dd80588"
+    },
+    {
+      "id": "5-1b",
+      "image": "episodes/SH-36/images/SH-36_5-1b_v03.png",
+      "sha256": "b9cc18bb4abc5ca16ed845a3db4cb785a7011173bdb5d1d8bcadddb28cd68ced"
+    },
+    {
+      "id": "5-1c",
+      "image": "episodes/SH-36/images/SH-36_5-1c_v02.png",
+      "sha256": "cf4878641e04b1030256bf0af462246a157d9017875eccb63ba61847d6fa5783"
+    },
+    {
+      "id": "6-1a",
+      "image": "episodes/SH-36/images/SH-36_6-1a_v01.png",
+      "sha256": "31846dd8f0ce55b5010f7e4b6ecf14e6ebcb4a7cfdcc386c99ff5be748954522"
+    },
+    {
+      "id": "6-1b",
+      "image": "episodes/SH-36/images/SH-36_6-1b_v01.png",
+      "sha256": "195b97791bfc96ddc754d3ea8f97dafbba918f84008c3eca50c5d42425420a21"
+    },
+    {
+      "id": "6-1c",
+      "image": "episodes/SH-36/images/SH-36_6-1c_v01.png",
+      "sha256": "68686c28dd298971536fe04049b52f5a10db8f2132561317711d933f5f48add2"
+    },
+    {
+      "id": "6-1d",
+      "image": "episodes/SH-36/images/SH-36_6-1d_v01.png",
+      "sha256": "159d001fcd3395341b8f1fe1c19ca3987b8fc6aff86a5d30ddcb58d4644b357f"
+    }
+  ],
+  "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
+}

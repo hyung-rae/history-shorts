@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-37/images/SH-37_3-1e_v01.png
-Starting frame: Wide hall with three clerks at three separate desks: vessels at viewer left, sealed letter at centre, examination sheets at viewer right. (Written from the scene plan before the image exists; Codex corrects this line to match the generated image.)
+Starting frame: Wide wooden-floor hall: green-robed clerk and bronze vessels at lower viewer left, red-robed clerk and sealed cloth-wrapped letter at rear centre, blue-robed clerk and examination sheets at lower right; warm window light from left.
 Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
 Primary motion: Each clerk makes one small supported hand movement at his own desk; all objects stay in place.
 Camera: Very slow shallow push-in keeping all three desks in frame.

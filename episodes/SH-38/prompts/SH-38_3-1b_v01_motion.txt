@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_3-1b_v01.png (to be created; update the path and Starting frame after generation)
-Starting frame: PENDING: correct after the image is generated. Intended: two buffalo in profile on the jetty, handler lower left, ship behind.
+Selected image: episodes/SH-38/images/SH-38_3-1b_v01.png
+Starting frame: Two slate-grey buffalo in side profile facing viewer-left on a level wet jetty, each with two curved horns; barefoot handlers in pale wrap clothing and headwraps lead them, another handler seen from behind lower left; moored mat-sail ship left and clerk with board upper right.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The two buffalo walk a few slow steps along the jetty, the handler following with the rope.
 Camera: Slow lateral drift following the buffalo.

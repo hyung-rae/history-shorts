@@ -1,8 +1,8 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-37/images/SH-37_5-1e_v01.png
-Starting frame: Warm desk lamp lights folded documents and a plain cup at centre; a hand rests on the papers at viewer left. (Written from the scene plan before the image exists; Codex corrects this line to match the generated image.)
+Starting frame: One hand enters from lower viewer left and rests on an open folded document stack; plain LIDDED paper cup at centre-right, warm metal desk lamp at upper right, dark-blue window behind. No face or torso; document texture unreadable.
 Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
-Primary motion: The resting hand lifts one fingertip and settles; steam from the cup drifts slightly.
+Primary motion: The resting hand lifts one fingertip and settles; the lidded cup stays closed and still, with no steam.
 Camera: Very slow shallow push-in on the desk, staying inside the original view.
 End state: Hand settled, lamp steady, distant lit windows unchanged. No readable print appears.
 Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.

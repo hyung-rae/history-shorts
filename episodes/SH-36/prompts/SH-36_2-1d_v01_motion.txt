@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_2-1d_v01.png
-Starting frame: Hwang stands at viewer left at the gate receiving the bundle from the official at viewer right; road and mountains behind. (planned composition; Codex corrects this to the actual generated image.)
+Starting frame: Hwang stands at viewer left in light plain home robes and a manggeon, facing the back-turned green-robed official at right. Both support the same partly cloth-wrapped document bundle between them at waist level; the brushwood gate, thatched house, paddies and mountains remain behind. No king appears.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
 Primary motion: Hwang's hands close slowly around the bundle he receives; the official stays in a quiet bow.
 Camera: Locked camera.

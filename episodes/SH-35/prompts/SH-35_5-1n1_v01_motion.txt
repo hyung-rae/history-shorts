@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: An anonymous historian kneels at frame right, seen from behind with face hidden. His right hand holds the recovered brush diagonally, tip touching the ink-stained sheet; his left rests on a fresh blank sheet at lower left. Closed chest at left, wet veranda and dripping eaves behind.
+Preserve faces, costumes, hats, props, architecture, material texture and light direction exactly as shown.
+Primary motion: The historian's hand lifts the brush fully upright and holds it above the fresh sheet.
+Camera: Slow push-in toward the brush and fresh paper.
+End state: Brush poised above the blank sheet; water droplets still falling from the eaves.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_3-1d_v01.png
-Starting frame: Hwang sits centred, his right hand cupped at his ear, leaning slightly toward viewer left. (planned composition; Codex corrects this to the actual generated image.)
+Starting frame: Hwang leans forward at the desk, his right hand cupped behind his right ear on viewer left; his other hand rests on the desk at lower viewer right. He looks toward viewer right with raised brows and a puzzled open mouth. The inkstone is at lower left and folded documents at lower right.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
 Primary motion: Hwang leans a little further forward with his hand at his ear and a puzzled blink; nothing else moves.
 Camera: Very slow shallow push-in; keep the cupped hand and face in frame.

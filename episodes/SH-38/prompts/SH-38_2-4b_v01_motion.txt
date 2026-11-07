@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_2-4b_v01.png (to be created; update the path and Starting frame after generation)
-Starting frame: PENDING: correct after the image is generated. Intended: elephant centre, rope handover between two keepers right of it, boundary marker lower left.
+Selected image: episodes/SH-38/images/SH-38_2-4b_v01.png
+Starting frame: Lean elephant stationary viewer-left, two hemp-clad keepers exchange its rope at centre-right; blank weathered boundary marker lower left, dark green badge-free clerk holds fodder at right; waiting figures along the road behind.
 Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
 Primary motion: The outgoing keeper passes the rope lead to the new keeper; the elephant waits calmly and turns its head slightly toward the road ahead.
 Camera: Locked camera with a slight drift to the right along the road.

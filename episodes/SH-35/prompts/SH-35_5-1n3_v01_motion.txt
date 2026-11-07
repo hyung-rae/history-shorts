@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: A row of anonymous dark-green-robed historians kneels at low desks receding toward frame right into a timber corridor. All are seen from behind; nearest brush hand is in the lower center, with a grey-haired historian immediately beyond.
+Preserve faces, costumes, hats, props, architecture, material texture and light direction exactly as shown.
+Primary motion: Only the nearest historian's brush moves a single small stroke; the others stay still.
+Camera: Slow lateral dolly along the row.
+End state: More of the receding row is visible; nearest historian still writing.
+Approximate length for external editing: about 3.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

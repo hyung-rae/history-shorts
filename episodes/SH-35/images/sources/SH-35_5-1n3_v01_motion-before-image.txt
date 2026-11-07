@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: A long receding row of low writing desks along an open timber corridor; at each desk an anonymous SAGWAN in the same dark green robe and samo kneels writing, all seen from behind or in lost profile, of visibly different builds and ages (young to grey-haired), repeating into the distance like a line through time. (Planned composition; adjust to the generated image.)
+Preserve faces, costumes, hats, props, architecture, material texture and light direction exactly as shown.
+Primary motion: Only the nearest historian's brush moves a single small stroke; the others stay still.
+Camera: Slow lateral dolly along the row.
+End state: More of the receding row is visible; nearest historian still writing.
+Approximate length for external editing: about 3.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

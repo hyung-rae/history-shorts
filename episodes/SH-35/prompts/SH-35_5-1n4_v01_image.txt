@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a Joseon mountain archive (sago) site in a forested mountain valley, present-day preserved appearance, early winter morning. No character reference images attached.
+Reference notes: SAGO: Joseon mountain archive (sago): two-storey timber archive pavilions behind a low stone wall in a mountain valley; inside, tall wooden shelves and lacquered chests holding long rows of thread-bound annal volumes.
+Create ONE still starting frame: Wide view of two modest two-storey timber archive pavilions behind a low stone wall, nestled among bare trees and pines on a mountain slope, a thin layer of early snow on the roofs and ground, mist in the valley below. Dignified, protected, enduring. No people, no signboards, no plaques with text.
+Composition: Foreground: snowy stone wall edge. Midground: the two pavilions. Background: misty mountain ridges.
+Lighting and palette: Cool clean winter morning light, soft mist, quiet and solemn.
+Keep natural anatomy, coherent perspective, believable silk, paper, wood and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos, emblems or watermarks; documents show only abstract unreadable brush strokes (no hangul-like or legible marks). No late-Joseon oversized gache wigs, wonsam or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung; rank badges only where stated.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Fully clothed, non-graphic historical storytelling, no blood, no execution or corpse shown. Generate 1080 x 1920 if supported; preserve portrait 9:16.

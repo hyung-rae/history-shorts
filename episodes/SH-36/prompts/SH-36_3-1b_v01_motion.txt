@@ -1,6 +1,6 @@
 Use the supplied selected image as the exact starting frame and visual reference.
 Selected image: episodes/SH-36/images/SH-36_3-1b_v01.png
-Starting frame: Hwang sits at viewer left holding the returned memorial in both hands; the official bows at the right doorway. (planned composition; Codex corrects this to the actual generated image.)
+Starting frame: Hwang sits centre-left at the low desk holding an already opened accordion memorial in both hands and looking down with a rueful smile. The junior official bows at the rear-right doorway holding a cloth bundle; a tied memorial stack sits at lower right.
 Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
 Primary motion: Hwang lowers his eyes to the returned memorial with a wry small smile; the official stays bowed.
 Camera: Very slow shallow push-in toward Hwang and the memorial.

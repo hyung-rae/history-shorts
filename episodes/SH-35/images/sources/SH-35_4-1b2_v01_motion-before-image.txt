@@ -1,0 +1,8 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Starting frame: Laborers cut into the side of a grass burial mound with spades while two officials watch under a grey sky. (Planned composition; adjust to the generated image.)
+Preserve the mound, costumes, hats, tools, landscape, material texture and light direction exactly as shown.
+Primary motion: One spade pushes a little deeper into the turf and a small clod of earth falls; everyone else stays still.
+Camera: Slow, slightly low push-in toward the cut in the mound.
+End state: The spade and the fresh cut in the mound fill more of the frame; nothing inside the grave is revealed.
+Approximate length for external editing: about 3 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Keep supported objects and contact shadows stable. Preserve left/right positions. No coffin, bones or remains, no opened grave interior, no face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

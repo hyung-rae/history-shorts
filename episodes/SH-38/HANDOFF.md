@@ -5,11 +5,11 @@
 - 장면 모아 보기: images/SH-38_scene-overview_v03.jpg
 - 선택본·원본·해시·프롬프트: manifest.json, images/generation-log.json, storyboard.csv
 - 점검표·주의: qa/image-review-v03.md(이전 기록: qa/image-review-v01.md). 2-2a 작은 침방울 흔적은 확대·추가 분사 금지, 4-1a 자막은 상단 18% 안 또는 모자를 피해서 배치.
-- 썸네일: images/SH-38_thumbnail_v02_1080x1920.jpg, 문구·검수 메모는 _asset.json.
+- 썸네일: images/SH-38_thumbnail_v03_1080x1920.jpg, 문구 ‘조선의 코끼리 / 코끼리한테 / 침 뱉으면?’(사용자 확정 2026-11-07, 이전 버전은 사용자 지시로 삭제). 기록: images/SH-38_thumbnail_v03_asset.json. 업로드 정보 publish/youtube-upload_v02.md.
 - 도구 원본 941×1672 보존, 최종 장면·썸네일은 1080×1920으로 소폭 확대. 영상·음성 생성 없음.
 - 이미지 종·복식·장소·외형은 근거에 따른 재구성. 1-1a 동시 도착·원숭이 옷 위치 변화는 편집 연출.
 - 사료 검수의 기존 주의: 사용자 확정 대본 v1.9는 성종의 녹비 정정 생략, ‘궁에서 기르던’ 직접 근거 없음(qa/review.json history).
-- 유튜브 업로드 정보: publish/youtube-upload_v01.md
+- 유튜브 업로드 정보: publish/youtube-upload_v02.md
 - 라이브러리 승격 없음: 이번에는 편 전용 동물 기준 시트 유지.
 
 - 새 2-2b는 눈 클로즈업 의도보다 넓은 정면 구도이며 자막 상단 약 20% 이내 권장. 공개한 주의 포함 사용자 승인.

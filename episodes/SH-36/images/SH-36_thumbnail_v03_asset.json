@@ -1,0 +1,76 @@
+{
+  "episode_id": "SH-36",
+  "asset_type": "thumbnail_variant",
+  "version": "v03",
+  "tool": "built-in image_gen",
+  "generated_at": "2026-11-07T11:42:07.172332+09:00",
+  "text": {
+    "label": "황희",
+    "headline": [
+      "퇴사할께요"
+    ]
+  },
+  "text_approval": "2026-11-07 사용자: 황희 \"퇴사할께요\" 로",
+  "revision_of": "episodes/SH-36/images/SH-36_thumbnail_v02_1080x1920.jpg",
+  "revision_of_sha256": "d424f854dde88c5bc48d6c10a9c62a650255711ad6d93d4aed1685e5c61480b3",
+  "source": "episodes/SH-36/images/SH-36_thumbnail_v03_source.png",
+  "source_sha256": "0255ce6d668dc9c489ffb864fd07fc4ce57c99373b61018d7f1315dce16532ea",
+  "native_size": [
+    941,
+    1672
+  ],
+  "selected": "episodes/SH-36/images/SH-36_thumbnail_v03_1080x1920.jpg",
+  "sha256": "c4ee0e1b83d6c78164e295f6f3dc40c6d090727fa87def57333b594e1b2867d6",
+  "size": [
+    1080,
+    1920
+  ],
+  "export": "LANCZOS resize to 1080x1920, full frame retained without crop; native source retained",
+  "prompt_path": "episodes/SH-36/images/SH-36_thumbnail_v03_prompt.txt",
+  "prompt_sha256": "cfcbf7f91121464f5b306f66a6170145135b3def5f619aa64cdc1e5eb28a63a6",
+  "reviewer": "Codex",
+  "visual_check": "생성본 직접 열람: 황희 / 퇴사할께요 철자 확인(께 원문 유지). 기존 두 줄 제거, 골드 한 줄로 교체. 황희 라벨, 얼굴·사모·문서·배경 유지, 얼굴·관 가림/잘림 없음. 하단 12% 무문자 여백 확인. 생성 편집의 미세 질감 차이 가능.",
+  "review_status": "generator_checked",
+  "approval_status": "approved",
+  "approval_note": "2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.",
+  "scope_note": "최종 썸네일 승인 및 구버전 삭제 완료. manifest·HANDOFF·인계 패키지·Notion·커밋 변경 없음.",
+  "approved_at": "2026-11-07T11:43:11.590694+09:00",
+  "cleanup": {
+    "authorized_by": "사용자",
+    "note": "최종 세트(JPG·원본 PNG·프롬프트·asset.json)만 보존, 이전 버전 삭제. manifest·HANDOFF 참조 정리는 앞선 지시대로 Claude Code 후속 작업.",
+    "removed_files": [
+      {
+        "path": "episodes/SH-36/images/SH-36_thumbnail_v01_1080x1920.jpg",
+        "sha256": "be57e1d2a6d5bdc2851a46df63ad27d14d7a105f2cf3e0c02406901d1ded2ba8"
+      },
+      {
+        "path": "episodes/SH-36/images/SH-36_thumbnail_v01_asset.json",
+        "sha256": "f1a0182a49c6b75b25dcd1e212cb12961693141ed828015f67c9859227df87c0"
+      },
+      {
+        "path": "episodes/SH-36/images/SH-36_thumbnail_v01_prompt.txt",
+        "sha256": "22759b35446ec855d9d4667343a77121a74c1473ecbd1b17103793be94f9b184"
+      },
+      {
+        "path": "episodes/SH-36/images/SH-36_thumbnail_v01_source.png",
+        "sha256": "8cec1ee1d186ae363934701221d373d5ab3a1af4f9f9aaaf624dfd104ca1d891"
+      },
+      {
+        "path": "episodes/SH-36/images/SH-36_thumbnail_v02_1080x1920.jpg",
+        "sha256": "d424f854dde88c5bc48d6c10a9c62a650255711ad6d93d4aed1685e5c61480b3"
+      },
+      {
+        "path": "episodes/SH-36/images/SH-36_thumbnail_v02_asset.json",
+        "sha256": "84dbe617301f92b8a2532b74adde0bc308b3dcf67dcc79a13a6a8729475106a2"
+      },
+      {
+        "path": "episodes/SH-36/images/SH-36_thumbnail_v02_prompt.txt",
+        "sha256": "15c966a664bd78b23ddfeadb0d5ca97d096ae1be62c2e28f8e0e732e86b632ef"
+      },
+      {
+        "path": "episodes/SH-36/images/SH-36_thumbnail_v02_source.png",
+        "sha256": "2c5dd0a2f8290a8c09f4680b4bcd4fa4fe97a44ae032adc5d3195ef7b528bcd9"
+      }
+    ]
+  }
+}

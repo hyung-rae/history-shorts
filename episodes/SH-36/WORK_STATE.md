@@ -134,3 +134,11 @@
 - built-in image_gen으로 v02 편집. images/SH-36_thumbnail_v03_prompt.txt 전문, _source.png 원본, _1080x1920.jpg, _asset.json 및 generation-log에 해시·점검 기록 저장.
 - 직접 열람: 문구·라벨, 얼굴·관 가림/잘림 없음, 아래 12% 여백 확인. 결과 승인 대기(pending). SH-33·SH-37·SH-38 변경 없음.
 - 이전 버전 삭제·manifest/HANDOFF 갱신·패키지 재생성·커밋·Notion 변경 없음.
+
+## 2026-11-07 · 썸네일 v03 최종 승인·구버전 정리 (Codex)
+
+- 2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.
+- 최종: images/SH-36_thumbnail_v03_1080x1920.jpg 및 같은 버전 _source.png·_prompt.txt·_asset.json만 보존. asset.json approval_status=approved, 승인 문구·시각 기록. generation-log 승인·삭제 파일 경로/해시 기록.
+- 사용자 지시로 구버전 8개 파일 삭제: SH-36_thumbnail_v01_1080x1920.jpg, SH-36_thumbnail_v01_asset.json, SH-36_thumbnail_v01_prompt.txt, SH-36_thumbnail_v01_source.png, SH-36_thumbnail_v02_1080x1920.jpg, SH-36_thumbnail_v02_asset.json, SH-36_thumbnail_v02_prompt.txt, SH-36_thumbnail_v02_source.png.
+- manifest·HANDOFF·업로드 정보의 옛 썸네일 참조 정리는 앞선 사용자 지시대로 Claude Code 후속 작업. 본 작업에서는 참조 변경·인계 패키지 재생성·Notion 변경·커밋 없음.
+- 2026-11-07 Claude Code: 최종 썸네일 v03로 manifest·HANDOFF·업로드 정보 v02 참조 갱신, review.json 네 역할 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-36_images-v01_cd40384c9396/ 재생성(shots는 이전 패키지와 동일, README의 썸네일·업로드 정보 경로만 변경), Notion 인계패키지·이미지버전 갱신.

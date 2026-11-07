@@ -2,8 +2,8 @@
 
 현재: **2026-11-07 재분할 18숏 재인계.** 사용자 “5-2c 만 제거하고 나머지는 승인!”에 따라 5-2c만 현행 목록에서 제외한 18장(승인 지문 qa/user-image-approval-v03.json)으로 인계 패키지를 다시 만든다. 기존 이미지·기준·썸네일은 그대로 보존.
 
-- 썸네일: images/SH-33_thumbnail_v02_1080x1920.jpg (문구 “세종” / “며느리 넷을” / “내보낸 성군?”, 사용자 승인 2026-11-05). 기록: images/SH-33_thumbnail_v02_asset.json
-- 유튜브 업로드 정보: publish/youtube-upload_v01.md
+- 썸네일: images/SH-33_thumbnail_v03_1080x1920.jpg, 문구 “세종” / “성군이” / “며느리를 넷이나?”(사용자 확정 2026-11-07, 이전 버전은 사용자 지시로 삭제). 기록: images/SH-33_thumbnail_v03_asset.json. 업로드 정보 publish/youtube-upload_v02.md.
+- 유튜브 업로드 정보: publish/youtube-upload_v02.md
 - **미확인 범위**(사용자 결정으로 생략, 외부 제작 전 참고)
   - 사료: v1.2 독립 검수 이후 바뀐 v1.3 문장(송씨 대목 등)은 재검수하지 않음(waived 2026-11-05).
   - 일관성: 2026-11-07 Claude Code가 전체 보기 v05(18장)로 인물·복식·색을 훑어 확인(이상 없음). 원본끼리 얼굴을 하나하나 대조하지는 않음.

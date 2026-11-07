@@ -399,6 +399,6 @@
   "review_file": "episodes/SH-37/qa/review.json",
   "notion_page_id": "40faeb6ca5a98189ace1f121dd8d8d10",
   "workflow_stage": "draft",
-  "thumbnail_prompt": "episodes/SH-37/images/SH-37_thumbnail_v02_prompt.txt",
-  "thumbnail_asset": "episodes/SH-37/images/SH-37_thumbnail_v02_asset.json"
+  "thumbnail_prompt": "episodes/SH-37/images/SH-37_thumbnail_v03_prompt.txt",
+  "thumbnail_asset": "episodes/SH-37/images/SH-37_thumbnail_v03_asset.json"
 }

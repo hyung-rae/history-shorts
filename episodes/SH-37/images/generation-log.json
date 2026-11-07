@@ -796,5 +796,64 @@
     "reason": "사용자 요청: 2-1b·3-1a·3-1b의 기능·구도 차이를 명확히 구분",
     "approval_note": "2026-11-07 사용자 “이걸로 확정하자!” — 모아 보기 v03 전체 18장 승인 ②. 2-1b v02·3-1a v03·3-1b v02 포함, 나머지 15장·기존 승인 썸네일 v02 유지. 고지한 재구성 범위 유지. 검수 생략 아님.",
     "approved_at": "2026-11-07T06:25:21.299057+09:00"
+  },
+  {
+    "asset_type": "thumbnail",
+    "version": "v03",
+    "tool": "built-in image_gen",
+    "generated_at": "2026-11-07T11:40:19.445141+09:00",
+    "image": "episodes/SH-37/images/SH-37_thumbnail_v03_1080x1920.jpg",
+    "image_sha256": "1d55e3341295d986963559927bbc037b44339644a11a3aeb01a805e43decbcd9",
+    "native_path": "episodes/SH-37/images/SH-37_thumbnail_v03_source.png",
+    "native_sha256": "c7806739d553705d4d13f6cdd1db576fd6d441bf987c81fb6aef35079435a210",
+    "native_size": [
+      916,
+      1717
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS resize to 1080x1920, full frame retained without crop; native source retained",
+    "prompt_path": "episodes/SH-37/images/SH-37_thumbnail_v03_prompt.txt",
+    "prompt_sha256": "2e0623cedf010356a495e48f1e22373dfaac8aca9501797cbf118e4c28fa2649",
+    "submitted_prompt_appendix": "Additional output constraint: leave the bottom 12% completely free of headline text. Only replace the lower headline; preserve the input image framing and every other element.",
+    "reference_paths": [
+      "episodes/SH-37/images/SH-37_thumbnail_v02_1080x1920.jpg"
+    ],
+    "input_image_sha256": "4f190f3ede31089d69893e024a66d408ec30d69fae74e2cbd6117e905ca30ce8",
+    "asset_path": "episodes/SH-37/images/SH-37_thumbnail_v03_asset.json",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b3de-00c5-74a3-9623-7260ec7d15b1/exec-4e3d3c50-8477-43f5-8bf7-9dd832b5ef89.png",
+    "status": "approved",
+    "visual_check": "육조판서 황희 / 600년 째 / 같은 출근길 — 원본과 생성본 직접 열람, 지정 철자·띄어쓰기 확인. 1줄 아이보리·2줄 골드 및 라벨 유지. 얼굴·관(코끼리는 머리·귀·코) 가림·잘림 없음. 하단 12%에 문구 없음. 생성 편집에 따른 미세 질감 차이는 있음.",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.",
+    "approved_at": "2026-11-07T11:43:11.590694+09:00"
+  },
+  {
+    "event": "thumbnail_final_approval_and_cleanup",
+    "version": "v03",
+    "recorded_at": "2026-11-07T11:43:11.590694+09:00",
+    "asset_path": "episodes/SH-37/images/SH-37_thumbnail_v03_asset.json",
+    "final_image_sha256": "1d55e3341295d986963559927bbc037b44339644a11a3aeb01a805e43decbcd9",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.",
+    "deleted_files": [
+      {
+        "path": "episodes/SH-37/images/SH-37_thumbnail_v02_1080x1920.jpg",
+        "sha256": "4f190f3ede31089d69893e024a66d408ec30d69fae74e2cbd6117e905ca30ce8"
+      },
+      {
+        "path": "episodes/SH-37/images/SH-37_thumbnail_v02_asset.json",
+        "sha256": "2b39ff10fa9b5a772aa74affe72687b3d0ff452cda75a563a205ca18524b951c"
+      },
+      {
+        "path": "episodes/SH-37/images/SH-37_thumbnail_v02_prompt.txt",
+        "sha256": "fdbceea2d6f6bc110baf09587ff869ad6b4877cc773a56e5d475e4662a92e9c5"
+      },
+      {
+        "path": "episodes/SH-37/images/SH-37_thumbnail_v02_source.png",
+        "sha256": "1b386c5a5880fe16ba2f6b91f0f36bd80c6995cbf73cc8f3f281673ad3649a1d"
+      }
+    ],
+    "note": "과거 생성 로그와 삭제 파일 해시 보존. 참조 정리는 Claude Code 후속 작업."
   }
 ]

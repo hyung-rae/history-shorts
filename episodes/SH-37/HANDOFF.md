@@ -6,7 +6,7 @@
 - 현행 선택본: manifest.json이 가리키는 18장. 2-1b v02·3-1a v03·3-1b v02로 교체했고 나머지 15장·썸네일은 v02 세트와 동일. 선택 이미지·원본은 보존하고 비현행 image/motion 프롬프트는 확정 후 정리했다.
 - 확인용: images/SH-37_scene-overview_v03.jpg(18장), images/SH-37_revision-comparison_v03.jpg(수정 3장). qa/image-review-v03.md 및 qa/image-assets-v03.json.
 - 전체 18장 사용자 승인 ② 완료(2026-11-07 “이걸로 확정하자!”), 모든 숏·image·consistency pass. handoff는 2026-11-07 Claude Code 담당자 점검 pass, 인계 패키지는 deliveries/의 SH-37 폴더.
-- 썸네일: images/SH-37_thumbnail_v02_1080x1920.jpg, 문구 ‘육조판서 황희 / 600년 전에도 / 여기로 출근했다’. 업로드 정보 publish/youtube-upload_v01.md.
+- 썸네일: images/SH-37_thumbnail_v03_1080x1920.jpg, 문구 ‘육조판서 황희 / 600년 째 / 같은 출근길’(사용자 확정 2026-11-07, 이전 버전은 사용자 지시로 삭제). 기록: images/SH-37_thumbnail_v03_asset.json. 업로드 정보 publish/youtube-upload_v02.md.
 - 영상화: 숏마다 작은 동작·카메라 1개. 현대↔조선 대응 장면(1-1a↔1-1b, 2-1a↔5-1a)은 같은 북향 축이지만 정문 높이·배율이 달라 픽셀 겹침 전환이 아니라 컷 전환을 권장한다. 한 클립 안에서 시대가 바뀌는 변신 연출은 하지 않는다.
 - 설명·자막에서 정부서울청사를 “예조 자리”로 단정하지 않고 “예조가 있던 자리 일대”로 쓴다(사료 검수 주의 YC21·YC23).
 

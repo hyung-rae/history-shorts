@@ -40,7 +40,7 @@
 같은 출근길
 
 인물명 라벨: 육조판서 황희
-선택 썸네일: images/SH-37_thumbnail_v03_1080x1920.jpg (문구 사용자 지정 2026-11-07, Codex 생성·사용자 확인 대기. 이전 v02는 보존)
+선택 썸네일: images/SH-37_thumbnail_v03_1080x1920.jpg (문구 사용자 지정·이미지 사용자 확정 2026-11-07, images/SH-37_thumbnail_v03_asset.json)
 
 ## 태그 입력란용
 

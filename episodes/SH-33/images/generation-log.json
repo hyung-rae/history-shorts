@@ -680,5 +680,64 @@
     ],
     "review_status": "pending",
     "generation_note": "세종 얼굴·관·홍포 기준 대조, 6-1a와 같은 오른쪽 창의 따뜻한 빛, 3/4 미디엄 클로즈업·내리깐 눈·닫힌 무문자 책 확인."
+  },
+  {
+    "asset_type": "thumbnail",
+    "version": "v03",
+    "tool": "built-in image_gen",
+    "generated_at": "2026-11-07T11:40:19.445141+09:00",
+    "image": "episodes/SH-33/images/SH-33_thumbnail_v03_1080x1920.jpg",
+    "image_sha256": "b8b97f50d1489caf2c9995413e45fc9dc25bdc8bce6aedcde95fd8a95b2e3502",
+    "native_path": "episodes/SH-33/images/SH-33_thumbnail_v03_source.png",
+    "native_sha256": "cf04d24e3c343ad3d7fe98920e4b1f803cf2a2511842aa1f0c45dfa6f8174054",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS resize to 1080x1920, full frame retained without crop; native source retained",
+    "prompt_path": "episodes/SH-33/images/SH-33_thumbnail_v03_prompt.txt",
+    "prompt_sha256": "3eaf892e55918b1a67b3a3aa15b8a00af8d8c50e815644fd91fd50ae80b37ff0",
+    "submitted_prompt_appendix": "Additional output constraint: leave the bottom 12% completely free of headline text. Only replace the lower headline; preserve the input image framing and every other element.",
+    "reference_paths": [
+      "episodes/SH-33/images/SH-33_thumbnail_v02_1080x1920.jpg"
+    ],
+    "input_image_sha256": "1f91648ccffe7471966301d3af00c068a598e66e9e1694be903b9736126c5add",
+    "asset_path": "episodes/SH-33/images/SH-33_thumbnail_v03_asset.json",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b3de-00c5-74a3-9623-7260ec7d15b1/exec-cf723873-84fe-405b-88b6-9308c1a234ed.png",
+    "status": "approved",
+    "visual_check": "세종 / 성군이 / 며느리를 넷이나? — 원본과 생성본 직접 열람, 지정 철자·띄어쓰기 확인. 1줄 아이보리·2줄 골드 및 라벨 유지. 얼굴·관(코끼리는 머리·귀·코) 가림·잘림 없음. 하단 12%에 문구 없음. 생성 편집에 따른 미세 질감 차이는 있음.",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.",
+    "approved_at": "2026-11-07T11:43:11.590694+09:00"
+  },
+  {
+    "event": "thumbnail_final_approval_and_cleanup",
+    "version": "v03",
+    "recorded_at": "2026-11-07T11:43:11.590694+09:00",
+    "asset_path": "episodes/SH-33/images/SH-33_thumbnail_v03_asset.json",
+    "final_image_sha256": "b8b97f50d1489caf2c9995413e45fc9dc25bdc8bce6aedcde95fd8a95b2e3502",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.",
+    "deleted_files": [
+      {
+        "path": "episodes/SH-33/images/SH-33_thumbnail_v02_1080x1920.jpg",
+        "sha256": "1f91648ccffe7471966301d3af00c068a598e66e9e1694be903b9736126c5add"
+      },
+      {
+        "path": "episodes/SH-33/images/SH-33_thumbnail_v02_asset.json",
+        "sha256": "413ed2b0c771a5603cdc2e1f8e815254f6132a4980bccb7f33ed2626f5140a28"
+      },
+      {
+        "path": "episodes/SH-33/images/SH-33_thumbnail_v02_prompt.txt",
+        "sha256": "e8759777d9c3fa511d35d5d45d07e2a92be7b450cddea1fe7176364bd15aeb0b"
+      },
+      {
+        "path": "episodes/SH-33/images/SH-33_thumbnail_v02_source.png",
+        "sha256": "0a8e4033ff2180700a199c779f614e4405c9b0e08851febd1d3a43041255ff25"
+      }
+    ],
+    "note": "과거 생성 로그와 삭제 파일 해시 보존. 참조 정리는 Claude Code 후속 작업."
   }
 ]

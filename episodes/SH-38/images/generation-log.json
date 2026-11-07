@@ -744,5 +744,64 @@
     "approval_note": "2026-11-07 사용자 “응 승인해줘” — 2-4b·3-2b를 제외한 전체 18장 모아 보기 v03 승인 ②. 2-2b 넓은 정면 구도·상단 약 20% 자막 여백 및 기존 2-2a 침방울·4-1a 모자 여백 주의 포함. 검수 생략 아님.",
     "image": "episodes/SH-38/images/SH-38_2-3b_v01.png",
     "image_sha256": "b87d3ceb0db4103d65048bc3f82ad8fd49316b451a8d80094e445323bf1bcc88"
+  },
+  {
+    "asset_type": "thumbnail",
+    "version": "v03",
+    "tool": "built-in image_gen",
+    "generated_at": "2026-11-07T11:40:19.445141+09:00",
+    "image": "episodes/SH-38/images/SH-38_thumbnail_v03_1080x1920.jpg",
+    "image_sha256": "c6f8262b1847e1e454463b09c67bc62eeb8a86bad9a4bdf2db964a013ced703c",
+    "native_path": "episodes/SH-38/images/SH-38_thumbnail_v03_source.png",
+    "native_sha256": "db6a61a46d5c17d8c78f9cd304eb97372935dc38db717b699b19bb47c5a1924c",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "LANCZOS resize to 1080x1920, full frame retained without crop; native source retained",
+    "prompt_path": "episodes/SH-38/images/SH-38_thumbnail_v03_prompt.txt",
+    "prompt_sha256": "3f855f01fca8ff770cca238fe30b4b384c26490ce360d8c914a1e98092e28d4a",
+    "submitted_prompt_appendix": "Additional output constraint: leave the bottom 12% completely free of headline text. Only replace the lower headline; preserve the input image framing and every other element.",
+    "reference_paths": [
+      "episodes/SH-38/images/SH-38_thumbnail_v02_1080x1920.jpg"
+    ],
+    "input_image_sha256": "1c5d8997d41bd5c026e544d153ac4c8681101264f8437336165bd5ee7b398288",
+    "asset_path": "episodes/SH-38/images/SH-38_thumbnail_v03_asset.json",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1b3de-00c5-74a3-9623-7260ec7d15b1/exec-ecd774ff-bd7c-4e5a-b812-60e64a64a987.png",
+    "status": "approved",
+    "visual_check": "조선의 코끼리 / 코끼리한테 / 침 뱉으면? — 원본과 생성본 직접 열람, 지정 철자·띄어쓰기 확인. 1줄 아이보리·2줄 골드 및 라벨 유지. 얼굴·관(코끼리는 머리·귀·코) 가림·잘림 없음. 하단 12%에 문구 없음. 생성 편집에 따른 미세 질감 차이는 있음.",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.",
+    "approved_at": "2026-11-07T11:43:11.590694+09:00"
+  },
+  {
+    "event": "thumbnail_final_approval_and_cleanup",
+    "version": "v03",
+    "recorded_at": "2026-11-07T11:43:11.590694+09:00",
+    "asset_path": "episodes/SH-38/images/SH-38_thumbnail_v03_asset.json",
+    "final_image_sha256": "c6f8262b1847e1e454463b09c67bc62eeb8a86bad9a4bdf2db964a013ced703c",
+    "approval_note": "2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.",
+    "deleted_files": [
+      {
+        "path": "episodes/SH-38/images/SH-38_thumbnail_v02_1080x1920.jpg",
+        "sha256": "1c5d8997d41bd5c026e544d153ac4c8681101264f8437336165bd5ee7b398288"
+      },
+      {
+        "path": "episodes/SH-38/images/SH-38_thumbnail_v02_asset.json",
+        "sha256": "a736a1daa31271ff61afb1dc9616d9d5736bde27828bdc528eeb488e4f692a45"
+      },
+      {
+        "path": "episodes/SH-38/images/SH-38_thumbnail_v02_prompt.txt",
+        "sha256": "ca9e9d07ab6b0d03feb86c944b9baa73d82a13dc681ab10ccb299ac2176357b9"
+      },
+      {
+        "path": "episodes/SH-38/images/SH-38_thumbnail_v02_source.png",
+        "sha256": "522135f7c3b424cabe9db44559d5c98e89ac7a334a2770aaac362ec704c22aa8"
+      }
+    ],
+    "note": "과거 생성 로그와 삭제 파일 해시 보존. 참조 정리는 Claude Code 후속 작업."
   }
 ]

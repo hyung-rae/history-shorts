@@ -1,0 +1,61 @@
+{
+  "episode_id": "SH-33",
+  "asset_type": "thumbnail_variant",
+  "version": "v03",
+  "tool": "built-in image_gen",
+  "generated_at": "2026-11-07T11:40:19.445141+09:00",
+  "text": {
+    "label": "세종",
+    "headline": [
+      "성군이",
+      "며느리를 넷이나?"
+    ]
+  },
+  "revision_of": "episodes/SH-33/images/SH-33_thumbnail_v02_1080x1920.jpg",
+  "revision_of_sha256": "1f91648ccffe7471966301d3af00c068a598e66e9e1694be903b9736126c5add",
+  "source": "episodes/SH-33/images/SH-33_thumbnail_v03_source.png",
+  "source_sha256": "cf04d24e3c343ad3d7fe98920e4b1f803cf2a2511842aa1f0c45dfa6f8174054",
+  "native_size": [
+    941,
+    1672
+  ],
+  "selected": "episodes/SH-33/images/SH-33_thumbnail_v03_1080x1920.jpg",
+  "sha256": "b8b97f50d1489caf2c9995413e45fc9dc25bdc8bce6aedcde95fd8a95b2e3502",
+  "size": [
+    1080,
+    1920
+  ],
+  "export": "LANCZOS resize to 1080x1920, full frame retained without crop; native source retained",
+  "prompt_path": "episodes/SH-33/images/SH-33_thumbnail_v03_prompt.txt",
+  "prompt_sha256": "3eaf892e55918b1a67b3a3aa15b8a00af8d8c50e815644fd91fd50ae80b37ff0",
+  "submitted_prompt_appendix": "Additional output constraint: leave the bottom 12% completely free of headline text. Only replace the lower headline; preserve the input image framing and every other element.",
+  "reviewer": "Codex",
+  "visual_check": "세종 / 성군이 / 며느리를 넷이나? — 원본과 생성본 직접 열람, 지정 철자·띄어쓰기 확인. 1줄 아이보리·2줄 골드 및 라벨 유지. 얼굴·관(코끼리는 머리·귀·코) 가림·잘림 없음. 하단 12%에 문구 없음. 생성 편집에 따른 미세 질감 차이는 있음.",
+  "review_status": "generator_checked",
+  "approval_status": "approved",
+  "approval_note": "2026-11-07 사용자 “응 이걸로 확정 / 썸네일 최종버전들만 남기고 나머지들은 다 제거해줘” — SH-36 v03 및 수정 없는 SH-33·SH-37·SH-38 v03 최종 확정.",
+  "scope_note": "최종 썸네일 승인 및 구버전 삭제 완료. manifest·HANDOFF·인계 패키지·Notion·커밋 변경 없음.",
+  "approved_at": "2026-11-07T11:43:11.590694+09:00",
+  "cleanup": {
+    "authorized_by": "사용자",
+    "note": "최종 세트(JPG·원본 PNG·프롬프트·asset.json)만 보존, 이전 버전 삭제. manifest·HANDOFF 참조 정리는 앞선 지시대로 Claude Code 후속 작업.",
+    "removed_files": [
+      {
+        "path": "episodes/SH-33/images/SH-33_thumbnail_v02_1080x1920.jpg",
+        "sha256": "1f91648ccffe7471966301d3af00c068a598e66e9e1694be903b9736126c5add"
+      },
+      {
+        "path": "episodes/SH-33/images/SH-33_thumbnail_v02_asset.json",
+        "sha256": "413ed2b0c771a5603cdc2e1f8e815254f6132a4980bccb7f33ed2626f5140a28"
+      },
+      {
+        "path": "episodes/SH-33/images/SH-33_thumbnail_v02_prompt.txt",
+        "sha256": "e8759777d9c3fa511d35d5d45d07e2a92be7b450cddea1fe7176364bd15aeb0b"
+      },
+      {
+        "path": "episodes/SH-33/images/SH-33_thumbnail_v02_source.png",
+        "sha256": "0a8e4033ff2180700a199c779f614e4405c9b0e08851febd1d3a43041255ff25"
+      }
+    ]
+  }
+}

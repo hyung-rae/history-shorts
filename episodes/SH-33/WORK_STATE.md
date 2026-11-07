@@ -191,3 +191,4 @@ history/manifest.draft-03.json·history/storyboard.v1.3-13shots.csv·기존 모�
 - 사용자 지시로 구버전 4개 파일 삭제: SH-33_thumbnail_v02_1080x1920.jpg, SH-33_thumbnail_v02_asset.json, SH-33_thumbnail_v02_prompt.txt, SH-33_thumbnail_v02_source.png.
 - manifest·HANDOFF·업로드 정보의 옛 썸네일 참조 정리는 앞선 사용자 지시대로 Claude Code 후속 작업. 본 작업에서는 참조 변경·인계 패키지 재생성·Notion 변경·커밋 없음.
 - 2026-11-07 Claude Code: 최종 썸네일 v03로 manifest·HANDOFF·업로드 정보 v02 참조 갱신, review.json 네 역할 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-33_draft-04_751958bc3094/ 재생성(shots는 이전 패키지와 동일, README의 썸네일·업로드 정보 경로만 변경), Notion 인계패키지·이미지버전 갱신.
+- 2026-11-07 인계 패키지 deliveries/SH-33_draft-04_7da3d5d36b8c/ 삭제. 사용자 지시: “옛 패키지 4개랑 SH-35 패키지 지워줘” · Claude Code.

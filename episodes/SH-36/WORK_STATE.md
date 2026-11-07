@@ -142,3 +142,4 @@
 - 사용자 지시로 구버전 8개 파일 삭제: SH-36_thumbnail_v01_1080x1920.jpg, SH-36_thumbnail_v01_asset.json, SH-36_thumbnail_v01_prompt.txt, SH-36_thumbnail_v01_source.png, SH-36_thumbnail_v02_1080x1920.jpg, SH-36_thumbnail_v02_asset.json, SH-36_thumbnail_v02_prompt.txt, SH-36_thumbnail_v02_source.png.
 - manifest·HANDOFF·업로드 정보의 옛 썸네일 참조 정리는 앞선 사용자 지시대로 Claude Code 후속 작업. 본 작업에서는 참조 변경·인계 패키지 재생성·Notion 변경·커밋 없음.
 - 2026-11-07 Claude Code: 최종 썸네일 v03로 manifest·HANDOFF·업로드 정보 v02 참조 갱신, review.json 네 역할 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-36_images-v01_cd40384c9396/ 재생성(shots는 이전 패키지와 동일, README의 썸네일·업로드 정보 경로만 변경), Notion 인계패키지·이미지버전 갱신.
+- 2026-11-07 인계 패키지 deliveries/SH-36_images-v01_94179b54bf13/ 삭제. 사용자 지시: “옛 패키지 4개랑 SH-35 패키지 지워줘” · Claude Code.

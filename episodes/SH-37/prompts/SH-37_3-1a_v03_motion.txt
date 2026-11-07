@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-37/images/SH-37_3-1a_v03.png
-Starting frame: Personnel work at lower viewer left: green-robed clerk viewed from behind holds brush above an open register and faces a seated blue-robed official with folded appointment papers. At viewer right, a treasury clerk writes in a ledger beside grounded straw rice sacks and a filled wooden grain measure. Blank plaster wall above, window light from left.
-Preserve anonymous people, visible age, hat geometry, costume, architecture, props, support, light direction and material textures as shown. This is a visual summary of ministry functions, not a claim that distinct ministries shared one room or courtyard.
-Primary motion: The foreground personnel clerk makes one small brush movement above the register; the waiting official, treasury clerk, grain measure and sacks remain still.
-Camera: Very slow shallow push-in between the personnel register at left and grain measure at right; retain both work areas.
-End state: Register, waiting official and treasury supplies remain distinct, without adding examination papers or a new person.
-Approximate length for external editing: about 8 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 10-11 seconds (8 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep contact shadows and supported objects stable. Preserve viewer-left/viewer-right positions and upper subtitle space. All writing remains abstract and unreadable. No face morphing, extra fingers or limbs, floating props, new people, building deformation, scene transformation, captions, signs, flags, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Clerks work in a government office: on the left a clerk writes in a register in front of a seated official; on the right a clerk writes in a ledger beside rice sacks and a grain measure.
+Motion: the left clerk makes one small brush stroke; everyone else stays still.
+Camera: very slow push-in, keeping both work areas in view.
+Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Approximate length: about 8 seconds. Target clip length: about 10-11 seconds; use the extra time to hold the same slow motion.

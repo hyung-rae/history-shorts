@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-37/images/SH-37_5-1e_v01.png
-Starting frame: One hand enters from lower viewer left and rests on an open folded document stack; plain LIDDED paper cup at centre-right, warm metal desk lamp at upper right, dark-blue window behind. No face or torso; document texture unreadable.
-Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
-Primary motion: The resting hand lifts one fingertip and settles; the lidded cup stays closed and still, with no steam.
-Camera: Very slow shallow push-in on the desk, staying inside the original view.
-End state: Hand settled, lamp steady, distant lit windows unchanged. No readable print appears.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Close-up of a hand resting on a folded document stack on a desk, a lidded paper cup and a warm desk lamp, dark blue window behind.
+Motion: one fingertip lifts slightly and settles; the cup stays still.
+Camera: very slow push-in on the desk.
+Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds; use the extra time to hold the same slow motion.

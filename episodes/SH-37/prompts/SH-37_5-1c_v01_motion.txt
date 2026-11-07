@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-37/images/SH-37_5-1c_v01.png
-Starting frame: Two anonymous commuters seen from behind walk north: bag carrier at lower viewer left, plain lidded cup carrier at lower right; restored gate and mountain central, pale tower at left, soft morning light from right.
-Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
-Primary motion: The commuters take one small step toward the gate; coats move slightly.
-Camera: Very slow straight push-in on the north-facing axis, same gentle speed as the opening scene.
-End state: Commuters slightly further away, gate central and steady; no signs or faces appear.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Two commuters seen from behind walk toward the old palace gate in the morning, one with a bag, one with a lidded cup; mountain behind the gate.
+Motion: the two commuters take one slow step toward the gate.
+Camera: very slow straight push-in toward the gate.
+Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds; use the extra time to hold the same slow motion.

@@ -7,7 +7,8 @@ description: 생성할 이미지의 시작 장면과 외부 플랫폼에서 영�
 
 2단계 담당(흐름·완료 조건은 docs/production/stage2_프롬프트.md).
 - 장면표 먼저: 내레이션 1~2줄 = 1장(약 4~7초), 8초 초과·장소/사건 변화면 분리. 토큰 절약용으로 숏을 합치지 않는다.
-- 영상화 프롬프트 길이: `Approximate length ... about N seconds` 다음 줄에 `Target clip length: generate about N+2-N+3 seconds (N s narration estimate + 2-3 s editing margin)`. 늘어난 시간에 새 동작을 넣지 않는다.
+- 영상화 숏은 한 편 20개 안쪽(목표 15~18, 숏당 약 18크레딧). 3초 이하·움직임 없는 숏은 정지 숏(`STILL SHOT — do not generate video …` 첫 줄, 편집 줌·팬)으로 돌리고 상한에 세지 않는다. 장면 구성 확인 때 영상화/정지 숏 수와 예상 크레딧을 보인다.
+- 영상화 프롬프트는 짧은 형식(약 6줄·600자, stage2_프롬프트 3번 양식): 시작 장면 한 문장, Motion 1개, Camera 1개, Keep 한 줄, Approximate length N초 + Target clip length N+2~N+3초. 긴 금지 목록·경로·좌표는 넣지 않는다(외부 툴 오류).
 - 프롬프트 뒤 `--stage draft` → 숏별 장면 구성 표를 사용자에게 보여 OK → WORK_STATE.md `## Codex 요청` 절(stage2_프롬프트 양식).
 
 본문 양식은 docs/production/stage2_프롬프트.md, 참조 규칙은 common_시각기준.md.

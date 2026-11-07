@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-37/images/SH-37_5-1a_v01.png
-Starting frame: Elevated north-facing modern boulevard: central stone plaza leads to restored gate near the middle, Government Complex Seoul tower is at viewer left; small buses and cars line the flanking road, tiny commuters occupy the plaza.
-Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
-Primary motion: Tiny commuters advance slightly across the plaza; the buses stay nearly still.
-Camera: Very slow forward aerial drift on the same central north-facing axis as 2-1a, fixed camera height and pitch.
-End state: Gate a little closer and still central, left-side tower retained. No era morph or new signs appear.
-Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 6-7 seconds (4 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.
+Use the supplied image as the exact starting frame.
+High view down a modern boulevard: a stone plaza leads to the old palace gate in the middle, a tall office building on the left, buses and cars on the road, tiny people on the plaza.
+Motion: tiny people walk slowly across the plaza; vehicles stay nearly still.
+Camera: very slow forward drift toward the gate at the same height.
+Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Approximate length: about 4 seconds. Target clip length: about 6-7 seconds; use the extra time to hold the same slow motion.

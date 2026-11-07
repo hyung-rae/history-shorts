@@ -1,0 +1,10 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_3-1f_v01.png
+Starting frame: Low-angle facade view: pale rectangular government office tower fills the left and centre, repetitive window grid, trees in foreground, anonymous pedestrians seen from behind at bottom; vehicles at far viewer right.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: Leaves move slightly in a light breeze; pedestrians stay distant and anonymous.
+Camera: Very slight upward tilt along the stable facade, without bending the building or inventing an unseen roof.
+End state: Upper facade slightly more prominent with calm sky above; no names, flags or signs appear.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

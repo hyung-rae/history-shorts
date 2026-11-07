@@ -15,7 +15,20 @@
    - 내레이션 1~2줄을 이미지 1장으로 잡는다. 한 장은 약 4~7초, 100초 편이면 15~17장이다(업로드된 SH-32·SH-34 기준).
    - 8초를 넘거나 장소·사건이 바뀌면 나눈다. 토큰을 아끼려고 숏을 합치지 않는다(사용자 결정 2026-11-07: 합친 편은 영상 품질이 떨어짐).
    - 숏 하나에는 장소 1개, 주요 동작 1개, 카메라 이동 1개를 둔다.
-   - 영상화 프롬프트에는 `Approximate length ... about N seconds`(내레이션 예상 초) 다음 줄에 `Target clip length: generate about N+2-N+3 seconds`를 넣는다. 편집 여유로 2~3초 길게 뽑고, 늘어난 시간은 같은 작은 동작을 천천히 잇거나 끝 상태를 유지한다(사용자 결정 2026-11-07).
+   - **영상 크레딧 상한**(사용자 결정 2026-11-07): 외부 영상 생성은 숏 1개에 약 18크레딧이라, 한 편의 **영상화 숏은 20개 안쪽**으로 잡는다(목표 15~18).
+     - 20개를 넘으면 먼저 내용이 이어지는 짧은 숏끼리 같은 장면으로 묶거나(같은 장소·같은 인물, 8초 이하), 아래 정지 숏으로 돌린다.
+     - **정지 숏**: 3초 이하이거나 움직일 것이 거의 없는 숏(문서·소품 클로즈업, 전환용 풍경 등)은 영상으로 만들지 않고 이미지에 편집 줌·팬만 준다. 영상화 프롬프트 첫 줄을 `STILL SHOT — do not generate video; use the image with a slow zoom or pan in the edit.`로 쓰고, 장면 구성 확인 표에 ‘정지’로 표시한다. 정지 숏은 상한 20개에 세지 않는다.
+     - 장면 구성 확인(6번) 때 영상화 숏 수·정지 숏 수·예상 크레딧(영상화 숏 × 18)을 함께 보인다.
+   - 영상화 프롬프트는 **짧은 형식**(약 6줄·600자 안팎)으로 쓴다. 긴 금지 목록·파일 경로·세부 좌표를 넣으면 외부 영상 툴에서 생성 오류가 잦았다(사용자 결정 2026-11-07, SH-37).
+     ```
+     Use the supplied image as the exact starting frame.
+     <시작 장면 한 문장: 누가·어디서·무엇과>
+     Motion: <작은 동작 1개>
+     Camera: <느린 카메라 이동 1개>
+     Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+     Approximate length: about N seconds. Target clip length: about N+2-N+3 seconds; use the extra time to hold the same slow motion.
+     ```
+     - 편 특유의 꼭 지킬 금지(예: 잔혹 묘사 금지, 얼굴 비공개)만 Keep 줄에 짧게 덧붙인다. 편집 여유 2~3초는 Target clip length로 준다.
 4. **프롬프트**: 아래 양식으로 쓴다.
    - 기준 이미지: `prompts/<ID>_reference-sheet_vNN.txt`
    - 장면 이미지와 영상화: 숏마다 한 쌍

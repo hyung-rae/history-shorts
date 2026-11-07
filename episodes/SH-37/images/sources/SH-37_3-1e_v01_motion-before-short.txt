@@ -1,0 +1,10 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-37/images/SH-37_3-1e_v01.png
+Starting frame: Wide wooden-floor hall: green-robed clerk and bronze vessels at lower viewer left, red-robed clerk and sealed cloth-wrapped letter at rear centre, blue-robed clerk and examination sheets at lower right; warm window light from left.
+Preserve identity, visible age, beard, hat geometry, costume, props, architecture, material texture, light direction and modern anonymity exactly as shown.
+Primary motion: Each clerk makes one small supported hand movement at his own desk; all objects stay in place.
+Camera: Very slow shallow push-in keeping all three desks in frame.
+End state: All three groups still distinguishable; no new people, no readable writing.
+Approximate length for external editing: about 3 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 5-6 seconds (3 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, building deformation, scene transformations, new people, generated captions, signs, flags, logos or watermarks.

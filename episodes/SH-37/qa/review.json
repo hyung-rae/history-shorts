@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "3bea47dc0d8855fe05ae6d3db05958f783733863b1d9c85ee25810c28774a92c",
+    "fingerprint": "ea62a93f89480bb9649feb82f58d8405d27448281eb8617eee40910ff466f6f1",
     "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -20,7 +20,7 @@
   },
   "image": {
     "status": "pass",
-    "fingerprint": "3bea47dc0d8855fe05ae6d3db05958f783733863b1d9c85ee25810c28774a92c",
+    "fingerprint": "ea62a93f89480bb9649feb82f58d8405d27448281eb8617eee40910ff466f6f1",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-07T06:25:21.299057+09:00",
     "evidence": [
@@ -39,7 +39,7 @@
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "3bea47dc0d8855fe05ae6d3db05958f783733863b1d9c85ee25810c28774a92c",
+    "fingerprint": "ea62a93f89480bb9649feb82f58d8405d27448281eb8617eee40910ff466f6f1",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-07T06:25:21.299057+09:00",
     "evidence": [
@@ -57,7 +57,7 @@
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "3bea47dc0d8855fe05ae6d3db05958f783733863b1d9c85ee25810c28774a92c",
+    "fingerprint": "ea62a93f89480bb9649feb82f58d8405d27448281eb8617eee40910ff466f6f1",
     "reviewer": "Claude Code",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -72,7 +72,9 @@
       "2026-11-07 황희 단락 삭제 뒤 HANDOFF(15숏·썸네일 v04 진행 중)·업로드 정보 v03 확인, 재패키징. 썸네일 v04는 생성 대기.",
       "2026-11-07 썸네일 v04 확정 반영(manifest·HANDOFF·업로드 정보 v03 참조), 재패키징.",
       "2026-11-07 3-1c 영상화 프롬프트 축약(외부 생성 오류 대응, 동작·카메라·끝 상태 의미 동일), 재패키징.",
-      "2026-11-07 2-1a 내레이션 수정 반영, 재패키징."
+      "2026-11-07 2-1a 내레이션 수정 반영, 재패키징.",
+      "2026-11-07 3-1d 영상화 프롬프트 축약(동작·카메라·끝 상태 의미 동일), 재패키징.",
+      "2026-11-07 영상화 프롬프트 9개 짧은 형식 변환(동작·카메라·길이 의미 유지, 세부 금지 목록 축약), 재패키징."
     ]
   }
 }

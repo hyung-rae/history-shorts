@@ -621,7 +621,7 @@
       ],
       "quote": "以黃喜爲刑曹判書 / 황희(黃喜)로 형조 판서(刑曹判書)를",
       "note": "음력 태종 9년 12월 6일. 양력으로는 1410년 초일 수 있음(환산 미확인). · 2026-11-05 독립 사료 검수 pass, qa/history-review-v1.2.md",
-      "review_status": "pass"
+      "review_status": "unused"
     },
     {
       "id": "HC02",
@@ -632,7 +632,7 @@
       ],
       "quote": "以朴訔爲司憲府大司憲, 黃喜兵曹判書。 / 황희(黃喜)로 병조 판서를 삼았는데",
       "note": "음력 태종 11년 7월 20일. · 2026-11-05 독립 사료 검수 pass, qa/history-review-v1.2.md",
-      "review_status": "pass"
+      "review_status": "unused"
     },
     {
       "id": "HC03",
@@ -644,7 +644,7 @@
       ],
       "quote": "黃喜禮曹判書 / 황희(黃喜)로 예조 판서를 (태종 13.4.7); 黃喜禮曹判書 / 황희(黃喜)로 예조 판서 (세종 5.5.27)",
       "note": "음력. · 2026-11-05 독립 사료 검수 pass, qa/history-review-v1.2.md",
-      "review_status": "pass"
+      "review_status": "unused"
     },
     {
       "id": "HC04",
@@ -655,7 +655,7 @@
       ],
       "quote": "黃喜吏曹判書 / 황희(黃喜)를 이조 판서로",
       "note": "음력 태종 15년 5월 17일. 같은 해 6월 노비 송사 처리로 파직(검색결과 제목 kca_11506019_002로만 확인, 본문 미열람). 백과사전은 1426년 이조판서 재임도 적었으나 실록 기사 미확인. · 2026-11-05 독립 사료 검수 pass, qa/history-review-v1.2.md",
-      "review_status": "pass"
+      "review_status": "unused"
     },
     {
       "id": "HC05",
@@ -666,7 +666,7 @@
       ],
       "quote": "黃喜戶曹判書 / 황희(黃喜)를 호조 판서(戶曹判書)로",
       "note": "음력 태종 15년 12월 28일. 양력으로는 1416년 초일 수 있음(환산 미확인). · 2026-11-05 독립 사료 검수 pass, qa/history-review-v1.2.md",
-      "review_status": "pass"
+      "review_status": "unused"
     },
     {
       "id": "HC06",
@@ -678,7 +678,7 @@
       ],
       "quote": "黃喜工曹判書 / 황희(黃喜)를 공조 판서(工曹判書)로; 졸기: 크게 성내어 점점 멀리 하여서 공조 판서(工曹判書)에 임명하였다가",
       "note": "음력 태종 16년 11월 2일. 졸기는 이 공조판서 임명을 세자 비호 발언에 대한 태종의 노여움으로 '멀리한' 결과로 서술. · 2026-11-05 독립 사료 검수 pass, qa/history-review-v1.2.md",
-      "review_status": "pass"
+      "review_status": "unused"
     },
     {
       "id": "HC07",
@@ -694,7 +694,7 @@
       ],
       "quote": "刑曹判書(태종9) / 兵曹判書(태종11) / 禮曹判書(태종13) / 吏曹判書(태종15.5) / 戶曹判書(태종15.12) / 工曹判書(태종16)",
       "note": "6개 판서 모두 태종 대(1409~1416)에 거침. 판서 연도는 모두 음력 연도 기준. · 2026-11-05 독립 사료 검수 pass, qa/history-review-v1.2.md",
-      "review_status": "pass"
+      "review_status": "unused"
     },
     {
       "id": "HC08",

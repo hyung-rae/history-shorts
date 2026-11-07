@@ -124,3 +124,21 @@
 - 2026-11-07 Claude Code: 최종 썸네일 v03로 manifest·HANDOFF·업로드 정보 v02 참조 갱신, review.json 네 역할 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-37_images-v02_1bccdaaa275c/ 재생성(shots는 이전 패키지와 동일, README의 썸네일·업로드 정보 경로만 변경), Notion 인계패키지·이미지버전 갱신.
 - 2026-11-07 인계 패키지 deliveries/SH-37_images-v02_e0da3a7197df/ 삭제. 사용자 지시: “옛 패키지 4개랑 SH-35 패키지 지워줘” · Claude Code.
 - 2026-11-07 Claude Code: 사용자 지시 “모션 프롬프트에 영상 길이를 2-3초씩만 더 여유롭게”로 영상화 프롬프트에 Target clip length 줄 추가(이미 영상화한 1-1a~2-1b 제외). review.json 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-37_images-v02_0ce9d7cfc138/로 교체(이전 패키지 삭제, 이미지 동일).
+
+## 대본 v1.3 (2026-11-07 · Claude Code)
+
+- 사용자: “각 조마다 내용을 균등하게” → 수정안 A·B 제시 → “수정안 B로 갈게 영상, 이미지 수정은 필요 없어”. 육조 업무 단락 12줄 → 14줄(여섯 조 모두 하는 일 + 지금으로 치면).
+- script-v1.3.md(근거표 갱신)·script.md·manifest 3-1 컷 내레이션·storyboard 줄 배분(3-1a 4줄 8초, 3-1b 4줄 8초, 3-1c 2줄 5초, 3-1d 1줄 4초, 3-1e 1줄 3초, 3-1f 그대로)·3-1a~e 영상화 길이(Approximate·Target) 갱신. 이미지 변경 없음.
+- 바뀐 문장 claims 재대조(YC02·03·06·07, 현대 부처는 편집 비유), docs/production/대본_수정_학습.md 기록 후 script-v1.2.md 삭제(Git 40d27db에 보존).
+- review.json 지문 갱신, `--stage handoff` pass, 패키지 deliveries/SH-37_images-v02_2a9d7f884417/로 교체(01~04 그대로). Notion 대본 본문·대본버전·인계패키지·다음작업 갱신.
+- 업로드 정보 v02 설명의 예조 문장(‘학교’ 포함)은 사료 범위 안이라 그대로 둠.
+- 2026-11-07 추가(같은 v1.3): 사용자 수정 2건 반영 — ‘지금의’ 반복 정리(3-1a~3-1c), 육조 소개 4줄 → 2줄 이름 나열(안 C, 2-1a·2-1b 각 5초). 사용자 “앞 구간은 C로 함 그리고 이거 수정한걸로 반영했어!”. 01~04 영상화 프롬프트는 이미 영상화돼 그대로 둠. 대본 수정 학습 기록 갱신.
+- 2026-11-07 추가(같은 v1.3): 사용자 “이 황희부분은 통째로 날릴꺼야 / 썸네일도 그래서 수정필요해”. 4-1 컷(4-1a~c) 삭제 → 15숏, expected_cut_ids에서 4-1 제거, 4-1 image/motion 프롬프트 삭제(이미지 파일은 로컬 보존). HC01~HC07 unused. 업로드 정보 v03(황희 문구·태그 제거, 썸네일 v04). 썸네일은 사용자 선택 “육조거리 풍경”.
+
+## Codex 요청 · 썸네일 v04 육조거리 풍경 (2026-11-07 · Claude Code)
+
+1. 생성: images/SH-37_thumbnail_v04_prompt.txt 전문으로 새로 생성(문구 교체가 아닌 새 그림). 첨부는 images/SH-37_2-1a_v01.png·images/SH-37_2-1b_v02.png(시대 건축·색감 참고만). 황희·특정 인물 얼굴 없음.
+2. 문구: 라벨 ‘육조거리’, 헤드라인 ‘600년 째 / 같은 출근길’(띄어쓰기 그대로). 철자 직접 확인, 아래 12% 여백, 현판·간판 글자 금지, 문은 단층 문루 하나(현대 2층 광화문 금지).
+3. 저장: images/SH-37_thumbnail_v04_1080x1920.jpg, _source.png, _asset.json, generation-log. 사용자에게 보여 승인받고 asset.json에 기록.
+4. 승인 뒤 v03(황희 얼굴) 파일 삭제와 manifest·HANDOFF 참조 갱신·재패키징은 Claude Code가 한다. 커밋·Notion 변경 없음.
+- 2026-11-07 Claude Code: 썸네일 v04(육조거리) 확정 확인·직접 열람, 사용자 지시로 v03(황희 얼굴) 파일 삭제, manifest·HANDOFF·project-settings·업로드 정보 v03 참조를 v04로 정리.

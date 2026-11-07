@@ -5,27 +5,22 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 이 길로 출근하던 사람들이 있었습니다.
 누구였을까요?",SH-37_1-1b_v01.png,episodes/SH-37/prompts/SH-37_1-1b_v01_image.txt,episodes/SH-37/prompts/SH-37_1-1b_v01_motion.txt,6
 2-1,2-1a,"조선의 장관들입니다.
-광화문 앞 넓은 길 양쪽으로,
-나랏일을 하는 관청이 줄지어 서 있었죠.",SH-37_2-1a_v01.png,episodes/SH-37/prompts/SH-37_2-1a_v01_image.txt,episodes/SH-37/prompts/SH-37_2-1a_v01_motion.txt,6
-2-1,2-1b,"그 가운데 여섯 곳.
-이걸 육조라고 불렀습니다.",SH-37_2-1b_v02.png,episodes/SH-37/prompts/SH-37_2-1b_v02_image.txt,episodes/SH-37/prompts/SH-37_2-1b_v02_motion.txt,4
-3-1,3-1a,"이조는 사람을 뽑고,
-호조는 나라 살림을,",SH-37_3-1a_v03.png,episodes/SH-37/prompts/SH-37_3-1a_v03_image.txt,episodes/SH-37/prompts/SH-37_3-1a_v03_motion.txt,4
-3-1,3-1b,"병조는 군사를,
-형조는 법과 재판을,",SH-37_3-1b_v02.png,episodes/SH-37/prompts/SH-37_3-1b_v02_image.txt,episodes/SH-37/prompts/SH-37_3-1b_v02_motion.txt,4
-3-1,3-1c,"공조는 건물과 공사를 맡았습니다.
-그런데 예조.",SH-37_3-1c_v01.png,episodes/SH-37/prompts/SH-37_3-1c_v01_image.txt,episodes/SH-37/prompts/SH-37_3-1c_v01_motion.txt,4
-3-1,3-1d,"나라 제사에, 외국 사신 맞이에,
-학교와 과거 시험까지.",SH-37_3-1d_v01.png,episodes/SH-37/prompts/SH-37_3-1d_v01_image.txt,episodes/SH-37/prompts/SH-37_3-1d_v01_motion.txt,4.5
-3-1,3-1e,"지금으로 치면 외교부, 교육부, 문화 쪽 일까지
-한 곳에서 다 한 셈입니다.",SH-37_3-1e_v01.png,episodes/SH-37/prompts/SH-37_3-1e_v01_image.txt,episodes/SH-37/prompts/SH-37_3-1e_v01_motion.txt,6
+광화문 앞 길 양쪽에 늘어선 관청들, 그중 여섯 곳.",SH-37_2-1a_v01.png,episodes/SH-37/prompts/SH-37_2-1a_v01_image.txt,episodes/SH-37/prompts/SH-37_2-1a_v01_motion.txt,5
+2-1,2-1b,"이조, 호조, 병조, 형조, 공조, 예조. 바로 육조입니다.",SH-37_2-1b_v02.png,episodes/SH-37/prompts/SH-37_2-1b_v02_image.txt,episodes/SH-37/prompts/SH-37_2-1b_v02_motion.txt,5
+3-1,3-1a,"이조는 관리를 뽑고 평가했습니다.
+지금으로 치면 인사혁신처죠.
+호조는 인구와 세금, 나라 곳간을 챙겼고요.
+기획재정부 역할입니다.",SH-37_3-1a_v03.png,episodes/SH-37/prompts/SH-37_3-1a_v03_image.txt,episodes/SH-37/prompts/SH-37_3-1a_v03_motion.txt,8
+3-1,3-1b,"병조는 군사와 무관 인사를 맡았습니다.
+국방부가 하는 일이죠.
+형조는 법과 재판을 맡았고,
+법무부에 해당합니다.",SH-37_3-1b_v02.png,episodes/SH-37/prompts/SH-37_3-1b_v02_image.txt,episodes/SH-37/prompts/SH-37_3-1b_v02_motion.txt,8
+3-1,3-1c,"공조는 건물과 공사, 장인들의 일을 맡았죠.
+국토교통부쯤 됩니다.",SH-37_3-1c_v01.png,episodes/SH-37/prompts/SH-37_3-1c_v01_image.txt,episodes/SH-37/prompts/SH-37_3-1c_v01_motion.txt,5
+3-1,3-1d,"그리고 예조는 나라 제사와 외교, 과거 시험까지.",SH-37_3-1d_v01.png,episodes/SH-37/prompts/SH-37_3-1d_v01_image.txt,episodes/SH-37/prompts/SH-37_3-1d_v01_motion.txt,4
+3-1,3-1e,외교부에 교육부를 합친 셈이었죠.,SH-37_3-1e_v01.png,episodes/SH-37/prompts/SH-37_3-1e_v01_image.txt,episodes/SH-37/prompts/SH-37_3-1e_v01_motion.txt,3
 3-1,3-1f,"그 예조가 있던 자리 일대.
 지금은 정부서울청사가 서 있습니다.",SH-37_3-1f_v01.png,episodes/SH-37/prompts/SH-37_3-1f_v01_image.txt,episodes/SH-37/prompts/SH-37_3-1f_v01_motion.txt,5
-4-1,4-1a,"이 여섯 곳의 장관을 판서라고 했는데요.
-여섯 곳 판서를 모두 지낸 사람이 있습니다.",SH-37_4-1a_v02.png,episodes/SH-37/prompts/SH-37_4-1a_v02_image.txt,episodes/SH-37/prompts/SH-37_4-1a_v02_motion.txt,4.5
-4-1,4-1b,"형조, 병조, 예조, 이조, 호조, 공조.",SH-37_4-1b_v01.png,episodes/SH-37/prompts/SH-37_4-1b_v01_image.txt,episodes/SH-37/prompts/SH-37_4-1b_v01_motion.txt,4
-4-1,4-1c,"칠 년 사이에 여섯 곳을 다 거친 사람.
-황희입니다.",SH-37_4-1c_v01.png,episodes/SH-37/prompts/SH-37_4-1c_v01_image.txt,episodes/SH-37/prompts/SH-37_4-1c_v01_motion.txt,5
 5-1,5-1a,"다시, 지금의 광화문.
 육조라는 이름은 이제 없습니다.",SH-37_5-1a_v01.png,episodes/SH-37/prompts/SH-37_5-1a_v01_image.txt,episodes/SH-37/prompts/SH-37_5-1a_v01_motion.txt,4
 5-1,5-1b,그 일들은 여러 부처가 나눠 맡고 있죠.,SH-37_5-1b_v01.png,episodes/SH-37/prompts/SH-37_5-1b_v01_image.txt,episodes/SH-37/prompts/SH-37_5-1b_v01_motion.txt,3.5

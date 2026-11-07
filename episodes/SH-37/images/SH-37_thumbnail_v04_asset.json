@@ -1,0 +1,48 @@
+{
+  "episode_id": "SH-37",
+  "asset_type": "thumbnail",
+  "version": "v04",
+  "tool": "built-in image_gen",
+  "text": {
+    "label": "육조거리",
+    "headline": [
+      "600년 째",
+      "같은 출근길"
+    ]
+  },
+  "source": "episodes/SH-37/images/SH-37_thumbnail_v04_source.png",
+  "source_sha256": "fb1a1a7fe5bdd3d402fb4717a6423cb29dc8fe92665951ce460f303da2469c1c",
+  "native_size": [
+    941,
+    1672
+  ],
+  "selected": "episodes/SH-37/images/SH-37_thumbnail_v04_1080x1920.jpg",
+  "sha256": "bbde4c67cf790604b25d6f8faf23d3e49abfc406df36dab3f84714641e470791",
+  "size": [
+    1080,
+    1920
+  ],
+  "export": "LANCZOS resize to 1080x1920, full frame retained without crop; native source retained",
+  "prompt_path": "episodes/SH-37/images/SH-37_thumbnail_v04_prompt.txt",
+  "prompt_sha256": "4941faad647dd5ca17a248f81a410718aad0e1e39d92f63f2cbaeb4a7d40431f",
+  "submitted_prompt": "Prompt file used in full, no appendix.",
+  "references": [
+    {
+      "path": "episodes/SH-37/images/SH-37_2-1a_v01.png",
+      "sha256": "c4e26ddb56489a8ee93e2daca3594dafb09e3dae9526b927732848276a1daf38",
+      "role": "period architecture and color palette only; no person reference"
+    },
+    {
+      "path": "episodes/SH-37/images/SH-37_2-1b_v02.png",
+      "sha256": "bcb0fa03ba2778f1d23a065b05f2ef874163242b88aaf9d1fda08b27b66c386b",
+      "role": "period architecture and color palette only; no person reference"
+    }
+  ],
+  "reviewer": "Codex",
+  "visual_check": "생성 이미지 직접 열람. 육조거리 / 600년 째 / 같은 출근길 지정 철자·띄어쓰기 확인. 황희·특정 인물 얼굴 없음, 익명 관원 뒷모습. 단층 목조 문루 지붕, 무문자 현판, 하단 12% 문구 없음 확인. 1줄 아이보리·2줄 골드.",
+  "review_status": "generator_checked",
+  "approval_status": "approved",
+  "approval_note": "사용자 “응 이걸로 할게” — 이 대화에서 제시한 SH-37 썸네일 v04 승인.",
+  "approved_at": "2026-11-07T13:19:33.930519+09:00",
+  "scope_note": "사용자 지시에 따라 승인 기록은 이 asset.json에만 작성. 옛 썸네일 삭제·참조 정리·generation-log·WORK_STATE·manifest·HANDOFF·재패키징·Notion·커밋 변경 없음. 건축은 재구성이며 썸네일 시각 승인과 사료·고증 승인은 별개."
+}

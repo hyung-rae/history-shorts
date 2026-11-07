@@ -133,25 +133,10 @@
             "HALL",
             "MEMORIAL"
           ],
-          "estimated_duration_seconds": 5,
+          "estimated_duration_seconds": 10,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_1-1a_v01.png",
           "image_sha256": "2202c0568e7b664484614452c464d1e66a900639d043a60c8e5ffe9ef450ff53",
-          "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
-        },
-        {
-          "id": "1-1b",
-          "image_prompt": "episodes/SH-36/prompts/SH-36_1-1b_v01_image.txt",
-          "motion_prompt": "episodes/SH-36/prompts/SH-36_1-1b_v01_motion.txt",
-          "reference_ids": [
-            "SEJONG",
-            "HALL",
-            "MEMORIAL"
-          ],
-          "estimated_duration_seconds": 5,
-          "review_status": "pass",
-          "image": "episodes/SH-36/images/SH-36_1-1b_v01.png",
-          "image_sha256": "bfb5142511b6777f237e56e440cd49c1dace1d9dac7d36cd89e917c8927f765b",
           "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
         },
         {
@@ -229,20 +214,6 @@
           "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
         },
         {
-          "id": "2-1c",
-          "image_prompt": "episodes/SH-36/prompts/SH-36_2-1c_v01_image.txt",
-          "motion_prompt": "episodes/SH-36/prompts/SH-36_2-1c_v01_motion.txt",
-          "reference_ids": [
-            "HWANG",
-            "NAMWON"
-          ],
-          "estimated_duration_seconds": 5,
-          "review_status": "pass",
-          "image": "episodes/SH-36/images/SH-36_2-1c_v01.png",
-          "image_sha256": "d7894c72118ddde2fdb7c7e8fcd31456c12542fba72f520b907d9d49ea19db7f",
-          "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
-        },
-        {
           "id": "2-1d",
           "image_prompt": "episodes/SH-36/prompts/SH-36_2-1d_v01_image.txt",
           "motion_prompt": "episodes/SH-36/prompts/SH-36_2-1d_v01_motion.txt",
@@ -251,7 +222,7 @@
             "NAMWON",
             "RUNNER"
           ],
-          "estimated_duration_seconds": 4,
+          "estimated_duration_seconds": 9,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_2-1d_v01.png",
           "image_sha256": "c687f0891a8867ce276b2102f85433fb7747d2c0a131eb58b0117a3432cc7b35",
@@ -437,26 +408,10 @@
             "MEMORIAL",
             "GIFT"
           ],
-          "estimated_duration_seconds": 4,
+          "estimated_duration_seconds": 7,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_5-1a_v01.png",
           "image_sha256": "e1666a90478fa51f486c3ae4ba6d0a231e1661281de4f866668da0880dd80588",
-          "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
-        },
-        {
-          "id": "5-1b",
-          "image_prompt": "episodes/SH-36/prompts/SH-36_5-1b_v03_image.txt",
-          "motion_prompt": "episodes/SH-36/prompts/SH-36_5-1b_v03_motion.txt",
-          "reference_ids": [
-            "HWANG",
-            "HOME",
-            "MEMORIAL",
-            "GIFT"
-          ],
-          "estimated_duration_seconds": 3,
-          "review_status": "pass",
-          "image": "episodes/SH-36/images/SH-36_5-1b_v03.png",
-          "image_sha256": "b9cc18bb4abc5ca16ed845a3db4cb785a7011173bdb5d1d8bcadddb28cd68ced",
           "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
         },
         {
@@ -494,24 +449,10 @@
             "GIFT",
             "RUNNER"
           ],
-          "estimated_duration_seconds": 5,
+          "estimated_duration_seconds": 9,
           "review_status": "pass",
           "image": "episodes/SH-36/images/SH-36_6-1a_v01.png",
           "image_sha256": "31846dd8f0ce55b5010f7e4b6ecf14e6ebcb4a7cfdcc386c99ff5be748954522",
-          "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
-        },
-        {
-          "id": "6-1b",
-          "image_prompt": "episodes/SH-36/prompts/SH-36_6-1b_v01_image.txt",
-          "motion_prompt": "episodes/SH-36/prompts/SH-36_6-1b_v01_motion.txt",
-          "reference_ids": [
-            "RUNNER",
-            "HOME"
-          ],
-          "estimated_duration_seconds": 4,
-          "review_status": "pass",
-          "image": "episodes/SH-36/images/SH-36_6-1b_v01.png",
-          "image_sha256": "195b97791bfc96ddc754d3ea8f97dafbba918f84008c3eca50c5d42425420a21",
           "approval_note": "2026-11-07 사용자 “응 이걸로 승인할게!” — 전체 24장 장면 모아 보기 v02 승인 ②. 기존 점검표의 재구성·판독 한계 유지, 검수 생략 아님."
         },
         {

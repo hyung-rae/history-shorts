@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-36/images/SH-36_2-1d_v01.png
-Starting frame: Hwang stands at viewer left in light plain home robes and a manggeon, facing the back-turned green-robed official at right. Both support the same partly cloth-wrapped document bundle between them at waist level; the brushwood gate, thatched house, paddies and mountains remain behind. No king appears.
-Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
-Primary motion: Hwang's hands close slowly around the bundle he receives; the official stays in a quiet bow.
-Camera: Locked camera.
-End state: Hwang holds the bundle; official unchanged. Do not reveal a royal sender or add a king.
-Approximate length for external editing: about 4 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 6-7 seconds (4 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+At a brushwood gate in the countryside, Hwang in plain home clothes and a green-robed official hold a cloth-wrapped bundle of documents between them; thatched house and mountains behind.
+Motion: Hwang stands quietly for a moment, then slowly takes the bundle into his hands as the official steps back a little.
+Camera: very slow push-in toward Hwang.
+Keep faces, age, clothes, the room and light unchanged. No text, no new people.
+Approximate length: about 9 seconds. Target clip length: about 11-12 seconds; use the extra time to hold the same slow motion.

@@ -1,8 +1,8 @@
 cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 1-1,1-1a,"일흔 살 정승이 사직서를 냈습니다.
-늙으면 물러나는 게, 나라의 법이라면서요.",SH-36_1-1a_v01.png,episodes/SH-36/prompts/SH-36_1-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_1-1a_v01_motion.txt,5
-1-1,1-1b,"왕의 답장.
-“경은 아직, 여든 아흔도 안 되지 않았소.”",SH-36_1-1b_v01.png,episodes/SH-36/prompts/SH-36_1-1b_v01_image.txt,episodes/SH-36/prompts/SH-36_1-1b_v01_motion.txt,5
+늙으면 물러나는 게, 나라의 법이라면서요.
+왕의 답장.
+“경은 아직, 여든 아흔도 안 되지 않았소.”",SH-36_1-1a_v01.png,episodes/SH-36/prompts/SH-36_1-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_1-1a_v01_motion.txt,10
 1-1,1-1c,"닷새 뒤엔 선물까지 보냅니다.
 지팡이와, 기대앉는 안석이었습니다.
 힘을 다해 계속 도우라는 말과 함께요.",SH-36_1-1c_v01.png,episodes/SH-36/prompts/SH-36_1-1c_v01_image.txt,episodes/SH-36/prompts/SH-36_1-1c_v01_motion.txt,6
@@ -12,9 +12,9 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 열네 살에 첫 벼슬을 받고,",SH-36_2-1a_v01.png,episodes/SH-36/prompts/SH-36_2-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_2-1a_v01_motion.txt,5
 2-1,2-1b,"고려의 과거에도 붙었죠.
 조선이 세워지기 16년 전부터 관리였던 셈입니다.",SH-36_2-1b_v01.png,episodes/SH-36/prompts/SH-36_2-1b_v01_image.txt,episodes/SH-36/prompts/SH-36_2-1b_v01_motion.txt,5
-2-1,2-1c,"태종 때는 세자 문제로 왕과 어긋나
-남원까지 쫓겨났지만,",SH-36_2-1c_v01.png,episodes/SH-36/prompts/SH-36_2-1c_v01_image.txt,episodes/SH-36/prompts/SH-36_2-1c_v01_motion.txt,5
-2-1,2-1d,"4년 뒤, 세종 때 다시 조정으로 불려 옵니다.",SH-36_2-1d_v01.png,episodes/SH-36/prompts/SH-36_2-1d_v01_image.txt,episodes/SH-36/prompts/SH-36_2-1d_v01_motion.txt,4
+2-1,2-1d,"태종 때는 세자 문제로 왕과 어긋나
+남원까지 쫓겨났지만,
+4년 뒤, 세종 때 다시 조정으로 불려 옵니다.",SH-36_2-1d_v01.png,episodes/SH-36/prompts/SH-36_2-1d_v01_image.txt,episodes/SH-36/prompts/SH-36_2-1d_v01_motion.txt,9
 3-1,3-1a,"그리고 시작된, 사직서 행진.
 겨울인데 날이 따뜻해 물이 얼지 않습니다.",SH-36_3-1a_v01.png,episodes/SH-36/prompts/SH-36_3-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_3-1a_v01_motion.txt,5
 3-1,3-1b,나라에 이변이 생겼으니 물러나겠습니다. 세종은 거절합니다.,SH-36_3-1b_v01.png,episodes/SH-36/prompts/SH-36_3-1b_v01_image.txt,episodes/SH-36/prompts/SH-36_3-1b_v01_motion.txt,4
@@ -31,14 +31,14 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 4-1,4-1d,"몇 년 뒤엔 아침 조회도, 한 달에 두 번만 나오게 해 줍니다.
 일은 줄여 줘도, 놓아주지는 않은 거죠.",SH-36_4-1d_v01.png,episodes/SH-36/prompts/SH-36_4-1d_v01_image.txt,episodes/SH-36/prompts/SH-36_4-1d_v01_motion.txt,6
 5-1,5-1a,"일흔 넘어서 낸 사직서만, 열 번이 넘습니다.
-그리고 여든일곱.",SH-36_5-1a_v01.png,episodes/SH-36/prompts/SH-36_5-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_5-1a_v01_motion.txt,4
-5-1,5-1b,"나이가 아흔에 가깝다는 사직서도, 거절.",SH-36_5-1b_v03.png,episodes/SH-36/prompts/SH-36_5-1b_v03_image.txt,episodes/SH-36/prompts/SH-36_5-1b_v03_motion.txt,3
+그리고 여든일곱.
+나이가 아흔에 가깝다는 사직서도, 거절.",SH-36_5-1a_v01.png,episodes/SH-36/prompts/SH-36_5-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_5-1a_v01_motion.txt,7
 5-1,5-1c,"그해 가을, 마침내 허락이 떨어집니다.
 일흔의 그 사직서로부터, 17년이 지난 뒤였습니다.
 영의정 자리에만, 18년이었습니다.",SH-36_5-1c_v02.png,episodes/SH-36/prompts/SH-36_5-1c_v02_image.txt,episodes/SH-36/prompts/SH-36_5-1c_v02_motion.txt,8
 6-1,6-1a,"그럼 이제는 쉬었을까요?
-세종이 세상을 떠난 뒤에도,",SH-36_6-1a_v01.png,episodes/SH-36/prompts/SH-36_6-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_6-1a_v01_motion.txt,5
-6-1,6-1b,다음 왕 문종은 나랏일이 생기면 황희의 집으로 사람을 보냈습니다.,SH-36_6-1b_v01.png,episodes/SH-36/prompts/SH-36_6-1b_v01_image.txt,episodes/SH-36/prompts/SH-36_6-1b_v01_motion.txt,4
+세종이 세상을 떠난 뒤에도,
+다음 왕 문종은 나랏일이 생기면 황희의 집으로 사람을 보냈습니다.",SH-36_6-1a_v01.png,episodes/SH-36/prompts/SH-36_6-1a_v01_image.txt,episodes/SH-36/prompts/SH-36_6-1a_v01_motion.txt,9
 6-1,6-1c,"그리고 1452년, 아흔의 나이로 눈을 감습니다.
 일흔에 그만두겠다던 신하를,",SH-36_6-1c_v01.png,episodes/SH-36/prompts/SH-36_6-1c_v01_image.txt,episodes/SH-36/prompts/SH-36_6-1c_v01_motion.txt,5
 6-1,6-1d,"나라는 아흔까지 놓아주지 않았습니다.

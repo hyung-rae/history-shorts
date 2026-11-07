@@ -1,0 +1,10 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-36/images/SH-36_3-1c_v01.png
+Starting frame: Sejong occupies centre-right in left-facing side view, holding an already opened accordion memorial with both hands. A tied memorial stack sits in the lower-left foreground; the cold-lit lattice window is at left and the plain screen behind him.
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: Sejong's eyes move along the memorial and his dry smile deepens slightly; hands steady.
+Camera: Very slow shallow push-in on his profile; keep the memorial and both hands in frame.
+End state: Sejong with a dry smile, memorial still in hand.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 8-9 seconds (6 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

@@ -144,3 +144,9 @@
 - 2026-11-07 Claude Code: 최종 썸네일 v03로 manifest·HANDOFF·업로드 정보 v02 참조 갱신, review.json 네 역할 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-36_images-v01_cd40384c9396/ 재생성(shots는 이전 패키지와 동일, README의 썸네일·업로드 정보 경로만 변경), Notion 인계패키지·이미지버전 갱신.
 - 2026-11-07 인계 패키지 deliveries/SH-36_images-v01_94179b54bf13/ 삭제. 사용자 지시: “옛 패키지 4개랑 SH-35 패키지 지워줘” · Claude Code.
 - 2026-11-07 Claude Code: 사용자 지시 “모션 프롬프트에 영상 길이를 2-3초씩만 더 여유롭게”로 영상화 프롬프트에 Target clip length 줄 추가. review.json 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-36_images-v01_3a261b0e1885/로 교체(이전 패키지 삭제, 이미지 동일).
+
+## 영상 크레딧 상한 맞춤: 24숏 → 20숏 (2026-11-07 · Claude Code)
+
+- 사용자: 정지 숏 대신 “합치거나 추가 모션으로 길이를 조절” → 4쌍 합침(이미지 재생성 없음, 승인본 그대로): 1-1b→1-1a(10초), 2-1c→2-1d(9초), 5-1b→5-1a(7초), 6-1b→6-1a(9초). 합친 숏 영상화에 동작 하나 추가.
+- 장면표·manifest에서 4숏 제거(이미지 파일은 로컬 보존, 프롬프트 삭제). 남은 20숏 영상화 프롬프트를 짧은 형식으로 변환(원문 images/sources/*-before-short.txt). 예상 크레딧 20×18=360.
+- 규칙: 20개 초과 시 합치기 우선, 정지 숏은 마지막 수단(stage2·history-video-prompts).

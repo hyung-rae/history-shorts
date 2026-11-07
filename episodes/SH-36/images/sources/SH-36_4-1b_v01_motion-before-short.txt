@@ -1,0 +1,10 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-36/images/SH-36_4-1b_v01.png
+Starting frame: The green-robed courtier kneels in the lower-left foreground, entirely back-facing, head already bowed. Sejong sits above and to viewer right behind the low desk, one palm already lifted toward the courtier, with a concerned expression; screen behind.
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: Sejong gives one small slow nod, preserving his already lifted palm; the courtier holds the existing bowed pose.
+Camera: Very slow shallow push-in on the courtier's back toward Sejong.
+End state: Courtier unchanged in bowed back view; Sejong finishes the small nod with palm and desk objects unchanged.
+Approximate length for external editing: about 6 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 8-9 seconds (6 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

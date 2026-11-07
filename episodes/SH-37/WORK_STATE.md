@@ -168,5 +168,6 @@
 - 두 추가 파일 원본 해시 일치 및 기존 패키지 파일 해시 불변 확인. 검수 기록 밖 보충 자료이며 storyboard·manifest·HANDOFF·검수 지문 변경, 재패키징, Notion·커밋 없음.
 - 2026-11-07 Claude Code: 사용자 안 A 반영 — “조선의 장관들입니다.” → “조선의 공무원, 관리들입니다.”(2-1a). YC12 unused, 대본 수정 학습 기록.
 - 2026-11-07 Claude Code: 사용자 요청으로 3-1d motion도 짧은 형식(약 500자)으로 축약. 원문 images/sources/SH-37_3-1d_v01_motion-before-short.txt.
+- 2026-11-07 Claude Code(같은 v1.3 추가): 사용자 “육조에 대한 간단설명으로 한문장 정도 추가” → 안 3개 중 “판서 소개형” 선택. 2-1b에 “나랏일을 여섯 갈래로 나눠 맡았고, 각 조의 우두머리는 판서였습니다.” 추가(script·script-v1.3 근거표·storyboard 2-1b 8초·manifest 2-1 narration·claim YC12 pass 재연결·HANDOFF). 2-1b 이미지·영상화 프롬프트는 이미 영상화돼 그대로 둠. 대본 수정 학습 기록 갱신.
 - 2026-11-07 Claude Code: 사용자 “그렇게 해줘” → 남은 긴 영상화 프롬프트 9개(3-1a·3-1b·3-1e·3-1f·5-1a~5-1e)를 짧은 형식(500~600자)으로 변환, 원문 images/sources/*-before-short.txt. 01~04는 이미 영상화돼 그대로. 규칙(stage2·history-video-prompts)을 짧은 형식 기본으로 변경.
 - 2026-11-07 Claude Code: 재패키징 때 빠진 병조 보충 컷을 현행 패키지 deliveries/SH-37_images-v02_ea62a93f8948/shots/05b_추가_3-1a2/에 다시 넣고 README 숏 표·안내 추가. (재패키징하면 다시 넣어야 함)

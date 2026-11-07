@@ -1,0 +1,10 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-36/images/SH-36_6-1a_v01.png
+Starting frame: Late-80s Hwang sits at viewer left on the veranda with the round fan already resting across his lap; staff leans at far viewer left, low armrest supports him. At the rear viewer right, the junior official bows while holding a wrapped document bundle.
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: Hwang makes a small upward glance with a tired half-smile; the official stays still holding the bundle. The fan stays supported on his lap.
+Camera: Very slow push-in toward Hwang; keep his hatless topknot, staff and both hands within frame.
+End state: Official still holding bundle, Hwang half-smiling and glancing up; fan remains on lap.
+Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

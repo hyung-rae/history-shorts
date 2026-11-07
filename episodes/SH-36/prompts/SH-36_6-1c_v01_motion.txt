@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-36/images/SH-36_6-1c_v01.png
-Starting frame: Empty study: the tied memorial stack is on the low desk at lower centre-right. Cushion and curved armrest sit on the floor at mid-right; staff leans behind them slightly left of centre. The sunlit lattice doors are at viewer left. No people are present.
-Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
-Primary motion: Dawn light brightens subtly through the left doors; all paper, furniture and the staff remain still.
-Camera: Very slow small push-in toward the memorial stack, retaining the armrest and staff.
-End state: Same empty room, slightly brighter stack. No people, silhouette, body, deathbed or apparition appears.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Empty study: the tied memorial stack is on the low desk at lower centre-right.
+Motion: dawn light brightens subtly through the left doors; all paper, furniture and the staff remain still.
+Camera: very slow small push-in toward the memorial stack, retaining the armrest and staff.
+Keep faces, age, clothes, the room and light unchanged. No text, no new people.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds; use the extra time to hold the same slow motion.

@@ -1,0 +1,10 @@
+Use the supplied selected image as the exact starting frame and visual reference.
+Selected image: episodes/SH-36/images/SH-36_4-1a_v01.png
+Starting frame: Hwang is centred in formal dress; his right hand at viewer left holds chopsticks with a small bite of rice near his chest. The meal tray is below, the folded poem sheet rests at lower viewer right.
+Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
+Primary motion: He pauses with the rice held steady and gives a tiny rueful smile; no bite or swallowing action.
+Camera: Very slow shallow push-in retaining the meal tray and poem sheet.
+End state: Rice still held near his chest, smile held. No king or recipient enters; the poem is not presented to the king.
+Approximate length for external editing: about 7 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
+Target clip length: generate about 9-10 seconds (7 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
+Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.

@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "3a261b0e188583267d4836afdc1cfda8d3e78b757eef5384f2933d829a15cd2c",
+    "fingerprint": "47c54e2fc07c95750ccdbaa4727c9f009d4cfd069ad42893c6e3ff9b0941ccf1",
     "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
     "reviewed_at": "2026-11-05",
     "evidence": [
@@ -17,7 +17,7 @@
   },
   "image": {
     "status": "pass",
-    "fingerprint": "3a261b0e188583267d4836afdc1cfda8d3e78b757eef5384f2933d829a15cd2c",
+    "fingerprint": "47c54e2fc07c95750ccdbaa4727c9f009d4cfd069ad42893c6e3ff9b0941ccf1",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -28,12 +28,13 @@
       "2026-11-05 승인·지문은 qa/review-pre-resplit-v01.json에 보존. 현 인계 검수는 별도 pending.",
       "지문 갱신 2026-11-07 Claude Code: 승인 뒤 HANDOFF.md 문구만 바뀜(이미지·프롬프트·장면표 불변).",
       "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
-      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지.",
+      "2026-11-07 영상 크레딧 상한으로 24→20숏(1-1b·2-1c·5-1b·6-1b를 이웃 숏에 합침, 사용자 “응 진행해줘”). 남은 20장은 승인본 그대로, 판단 유지."
     ]
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "3a261b0e188583267d4836afdc1cfda8d3e78b757eef5384f2933d829a15cd2c",
+    "fingerprint": "47c54e2fc07c95750ccdbaa4727c9f009d4cfd069ad42893c6e3ff9b0941ccf1",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -44,12 +45,13 @@
       "2026-11-05 승인·지문은 qa/review-pre-resplit-v01.json에 보존. 현 인계 검수는 별도 pending.",
       "지문 갱신 2026-11-07 Claude Code: 승인 뒤 HANDOFF.md 문구만 바뀜(이미지·프롬프트·장면표 불변).",
       "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
-      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지.",
+      "2026-11-07 영상 크레딧 상한으로 24→20숏(1-1b·2-1c·5-1b·6-1b를 이웃 숏에 합침, 사용자 “응 진행해줘”). 남은 20장은 승인본 그대로, 판단 유지."
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "3a261b0e188583267d4836afdc1cfda8d3e78b757eef5384f2933d829a15cd2c",
+    "fingerprint": "47c54e2fc07c95750ccdbaa4727c9f009d4cfd069ad42893c6e3ff9b0941ccf1",
     "reviewer": "Claude Code",
     "reviewed_at": "2026-11-07",
     "evidence": [
@@ -58,7 +60,8 @@
       "manifest 24숏 이미지·image/motion 프롬프트 존재, 이미지 미생성 0(직접 점검)",
       "사용자 지시 2026-11-07: “sh 36도 다된거 같아 확인해봐”",
       "지문 갱신 2026-11-07 Claude Code: 썸네일 최종본 교체로 manifest thumbnail 참조·HANDOFF 썸네일/업로드 정보 줄만 바뀜(장면 이미지·프롬프트·장면표·대본 불변). 판단 유지.",
-      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지."
+      "지문 갱신 2026-11-07 Claude Code: 사용자 지시로 영상화 프롬프트에 “Target clip length”(예상 초+2~3초 편집 여유) 한 줄만 추가. 이미지·장면표·대본 불변, 판단 유지.",
+      "2026-11-07 20숏 합치기·영상화 프롬프트 짧은 형식 반영, 장면표·manifest 일치·HANDOFF 확인, 재패키징."
     ]
   }
 }

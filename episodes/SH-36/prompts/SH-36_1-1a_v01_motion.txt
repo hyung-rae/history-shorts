@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-36/images/SH-36_1-1a_v01.png
-Starting frame: Hwang kneels in the lower viewer left, raising a folded memorial with both hands; Sejong sits on the dais at viewer right, holding an opened memorial. Both faces are visible on a diagonal.
-Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
-Primary motion: Hwang slowly lifts the folded memorial a little higher in both hands; Sejong stays still holding the opened memorial.
-Camera: Very slow shallow push-in along the diagonal toward Hwang; retain both hats, hands and memorials inside frame.
-End state: Hwang's folded memorial slightly raised, still kneeling; Sejong unchanged.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Hwang kneels at the lower left raising a folded resignation letter with both hands; King Sejong sits on the dais at the right holding an opened letter.
+Motion: Hwang raises the letter a little higher and holds still; then Sejong looks up from the letter with a slight smile.
+Camera: very slow move from Hwang toward Sejong.
+Keep faces, age, clothes, the room and light unchanged. No text, no new people.
+Approximate length: about 10 seconds. Target clip length: about 12-13 seconds; use the extra time to hold the same slow motion.

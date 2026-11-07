@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-36/images/SH-36_2-1b_v01.png
-Starting frame: Young Hwang stands full figure near lower centre, seen from behind in a dark green robe and black samo. A rolled certificate is visible by his viewer-right side; his hands are partly hidden by body and sleeves. Other officials face away in rows, with the ginkgo at left and academy halls behind.
-Preserve the identity, visible age, beard, hat geometry, costume, prop geometry, architecture, material texture and light direction exactly as shown. For an empty room preserve the absence of people.
-Primary motion: A light breeze moves the fog and the hem of the robes; Hwang and the other officials stay still.
-Camera: Very slow shallow push-in toward Hwang's back; keep his full hat and the certificate in frame.
-End state: Same group, slightly tighter view; Hwang's face stays hidden.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep writing abstract and unreadable. No face morphing, extra fingers or limbs, floating props, scene transformations, new people, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Young Hwang stands full figure near lower centre, seen from behind in a dark green robe and black samo.
+Motion: a light breeze moves the fog and the hem of the robes; Hwang and the other officials stay still.
+Camera: very slow shallow push-in toward Hwang's back; keep his full hat and the certificate in frame.
+Keep faces, age, clothes, the room and light unchanged. No text, no new people.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds; use the extra time to hold the same slow motion.

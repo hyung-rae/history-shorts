@@ -112,3 +112,4 @@
 
 - 사용자 “정조도 확정하고” — v03(“왜 편지 / 안태웠냐?”) 최종 확정, asset.json approval 기록. 사용자 “썸네일 버전이 너무 여러개인데 그냥 다 지우고 최종버전 하나만 남겨줘”에 따라 v01·v02 파일(jpg·source·prompt·asset) 삭제.
 - project-settings thumbnail_asset·HANDOFF 썸네일 줄을 v03로 갱신, 업로드 정보 publish/youtube-upload_v02.md(썸네일 문구만 변경, 게시 줄 유지). 게시된 영상 썸네일 교체는 사용자가 YouTube에서 직접. `--stage final` pass.
+- 2026-11-07 Claude Code: 사용자가 고정 댓글을 한 줄(“비밀 편지를 받은 사람이 하필 반대편의 심환지였던 이유, 여러분은 뭐라고 생각하시나요?”)로 게시 → publish/youtube-upload_v03.md. Notion 본문 대본을 최종 영상 대본으로 갱신, 이미지버전(썸네일 v03)·인계패키지(삭제된 경로 비움) 정리.

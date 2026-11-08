@@ -1,9 +1,6 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (SEJONG, PALACE-GB, PROP-HUNMIN), architecture and light direction.
-Primary motion: The king slowly turns his already raised gaze toward the window on frame left; subtle breathing.
-Camera: Slow push-in from medium to medium close-up.
-End state: King looking toward the window, book still open, framing tighter.
-Approximate length for external editing: about 5 seconds (estimate).
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+King Sejong sits facing the camera at a low desk in a warm palace hall, one hand resting on an open book.
+Motion: Very small, calm movements only: slow breathing, a natural blink, his fingertips settling lightly on the page.
+Camera: Very slow push-in, stopping at waist-up.
+Keep the king's black two-tiered ikseongwan exactly as in the frame: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, never changing shape. Keep faces, clothes, book, buildings and light unchanged. No text, no new people.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds (max 8); use the extra time to hold the same slow motion.

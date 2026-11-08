@@ -204,3 +204,4 @@ history/manifest.draft-03.json·history/storyboard.v1.3-13shots.csv·기존 모�
 - script-final.txt 저장(원문 그대로), completion-record 최종본 반영(줄 변경 9곳: 훅·연결·2-1b 설명체·5-2a 세종 승하 명시·결말 교체, 교지 인용·송씨 질문·까다로운 시아버지 3줄 삭제), 바뀐 줄 claims 대조 → 새 사실 주장 없음(‘세종이 세상을 떠난 뒤’는 C23 世宗昇遐, 나머지는 편집 해석), claims_rechecked true, --stage returned pass.
 - 검토 의견(문구 유지): 6-1a(세종 눈 감는 컷)에 실릴 줄이 모두 빠짐, 3-2c는 인용이 빠져 “봉씨 역시, 궁을 떠납니다.”만 남음 — 편집에서 컷 길이 확인.
 - 업로드 정보 v03(설명 첫 두 줄·대체 제목을 새 훅·결말로, 고정 댓글 새 형식 C13 근거), 학습 기록(대본_수정_학습 SH-33 최종본 절)·사용자_대본_스타일 규칙 3건(중간 질문 금지, 결말은 훅 대사를 가볍게 비틀기, 명령형 인용 설명체) 반영. Notion은 갱신하지 않음.
+- 2026-11-08 Claude Code: 사용자 “세종편도 업로드 완료했어 https://youtube.com/shorts/xgo-_Du3fsQ” → completion-record 업로드완료(제목 ‘훈민정음보다 며느리 걱정이 더 많았을(?) 세종대왕’, 2026-11-08, 재확인 표시 유지), 업로드 정보 v03 게시 줄, --stage final pass. Notion은 사용자 직접 갱신(stage5), 현행 인계 패키지는 지시 전까지 유지.

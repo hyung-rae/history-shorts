@@ -1,0 +1,41 @@
+{
+  "project_id": "SH-36",
+  "status": "업로드완료",
+  "final_script": "episodes/SH-36/script-final.txt",
+  "claims_rechecked": true,
+  "script_changes": [
+    {
+      "type": "삭제",
+      "before": "# SH-36 황희 — 사직서를 내도 내도 안 받아준 세종 · 확정 대본 v1.4\n\n- 확정: 2026-11-07 사용자 영상 편집 중 최종본 “최종 본이야” (v1.4 잠금, 임의 윤문 금지) · 이전 v1.3 같은 날, v1.2 2026-11-05\n- 원본·문장별 근거표: script-v1.4.md · 근거: claims.json\n- 예상 길이: 약 92초 (장면표 합계, 낭독 실측 전)\n\n## 내레이션\n\n**1 · 일흔의 사직서**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**2 · 고려 사람 황희**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**3 · 사직서 행진**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**4 · 놓아주지 않는 왕**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**5 · 여든일곱**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**6 · 설마, 복수?**",
+      "after": ""
+    }
+  ],
+  "title": "세종의 해결책은 재택근무? 황희의 은퇴 도전기 #한국사 #황희정승 #육조 #퇴사할게요",
+  "youtube_url": "https://youtube.com/shorts/OQt04UnZoAI",
+  "date": "2026-11-08"
+}

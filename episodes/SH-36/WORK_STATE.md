@@ -203,3 +203,11 @@
 - 2026-11-07 인계 패키지 deliveries/SH-36_images-v01_fae7925b29b2/(v1.3 구성) 삭제. 사용자 지시: “이전 패키지들 정리해줘” · Claude Code. 현행 deliveries/SH-36_images-v01_45bc9f538b90/.
 - 2026-11-07 Claude Code: 사용자 규칙 “앞으로 쇼츠하나 최대 길이는 8초야”(숏 하나의 영상 클립 최대 8초) → stage2_프롬프트·common_외부영상_지침·history-video-prompts 스킬 반영. SH-36에도 적용(사용자 선택): 1-1a·4-1a·4-1d·6-1c Target clip length를 8초로(1-1a는 내레이션 약 10초라 편집에서 끝 프레임 유지). 지문 갱신, --stage handoff pass, 패키지 deliveries/SH-36_images-v01_07d0033b1673/, Notion 인계패키지 갱신. 이전 패키지 45bc9f538b90은 사용자 지시 전까지 보존.
 - 2026-11-07 인계 패키지 deliveries/SH-36_images-v01_45bc9f538b90/ 삭제. 사용자 지시: “이전 패키지들은 항상 제거해줘”(규칙으로 AGENTS·stage4·stage5 반영) · Claude Code. 현행 deliveries/SH-36_images-v01_07d0033b1673/.
+
+## 게시·회수 (2026-11-08 · Claude Code)
+
+- 사용자 “업로드 완료!” + URL https://youtube.com/shorts/OQt04UnZoAI. 제목은 YouTube oEmbed로 확인.
+- 최종 대본: Notion 본문과 로컬 v1.4 내레이션이 같아 그대로 script-final.txt로 저장(소제목·머리말만 차이) → 재대조할 새 주장 없음, claims_rechecked true.
+- completion-record 업로드완료, --stage final pass, 업로드 정보 v03(게시 줄·사용자 최종 고정 댓글), Notion 업로드완료·게시제목·업로드URL·완료일·다음작업 갱신.
+- 같은 날 영상 작업 중 수정: 1-1d(고개 숙임 제거)·5-1a(사모 모양 고정) 영상화 프롬프트, 현행 패키지 07d0033b1673 해당 파일도 덮어씀(지문 불일치로 --stage handoff는 실패 상태, 재인계 계획 없음).
+- 2026-11-08 인계 패키지 deliveries/SH-36_images-v01_07d0033b1673/ 삭제. 사용자 지시: deliveries 정리 중 SH-36 패키지 선택(업로드완료 편) · Claude Code.

@@ -1,9 +1,6 @@
-Use the supplied image as the exact starting frame: rear views of SUNBIN and one bundle-carrying attendant descend the stone stair into the lower courtyard at dusk.
-Preserve the faces, ages, costumes, props (SUNBIN, PALACE-GB), architecture and light direction.
-Primary motion: SUNBIN takes one small step down the stair toward the lower courtyard with the attendant following; her back stays to the camera.
-Camera: Slow push-in following at the same pace.
-End state: SUNBIN smaller near the gate, her face never shown.
-Approximate length for external editing: about 5.5 seconds (estimate).
-Target clip length: generate about 7.5-8.5 seconds (5.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Seen from behind, Sunbin and one bundle-carrying attendant walk down a stone stair toward a palace gate at dusk.
+Motion: Both take one or two slow steps down the stair; their backs stay to the camera.
+Camera: Slow push-in at the same pace.
+Keep their faces never shown, hairstyles and clothes unchanged. Keep buildings and light unchanged. No text, no new people.
+Approximate length: about 5.5 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.

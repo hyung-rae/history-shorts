@@ -1,9 +1,6 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (SONG, MANOR), architecture and light direction.
-Primary motion: She turns her face forward and takes one slow step toward the palanquin.
-Camera: Slight pull-back.
-End state: Woman outside the gate, facing the palanquin.
-Approximate length for external editing: about 7 seconds (estimate).
-Target clip length: generate about 9-10 seconds (7 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+Lady Song steps out through a manor gate toward a waiting palanquin on an overcast day.
+Motion: She takes one slow step forward over the threshold, eyes lowered.
+Camera: Slight slow pull-back.
+Keep faces, hairstyle, clothes, gate, palanquin and light unchanged. No text, no new people.
+Approximate length: about 7 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.

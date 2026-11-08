@@ -1,9 +1,6 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (YEONGEUNG, SONG, WALL-GATE), architecture and light direction.
-Primary motion: YEONGEUNG takes one step toward the doorway; SONG and the lantern stay still.
+Use the supplied image as the exact starting frame.
+A quiet moonlit evening by a stone wall gate: a young man in a grey robe stands at left, a young woman in a rose jacket holds a glowing lantern at right.
+Motion: The young man takes one slow step forward; the woman stays still and the lantern flame flickers softly.
 Camera: Locked camera.
-End state: The two closer, framed by the door.
-Approximate length for external editing: about 4.5 seconds (estimate). If the platform clip is shorter, keep the move slow and hold the end state in the edit.
-Target clip length: generate about 6.5-7.5 seconds (4.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Keep faces, hairstyles, clothes, lantern, wall and moonlight unchanged. No text, no new people.
+Approximate length: about 4.5 seconds. Target clip length: about 7 seconds (max 8); use the extra time to hold the same slow motion.

@@ -1,10 +1,6 @@
-Use the supplied image as the exact starting frame: SEJONG sits in three-quarter medium close-up with lowered eyes, hands beside a closed blank book and warm window light from frame right.
-Preserve the faces, ages, costumes, props (SEJONG, PALACE-GB), architecture and light direction.
-Primary motion: The king closes his eyes slowly once and opens them.
-Camera: Nearly locked camera or a very slight push-in.
-End state: King's gaze lowered, expression unchanged.
-Approximate length for external editing: about 5.5 seconds (estimate).
-Target clip length: generate about 7.5-8.5 seconds (5.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
-Keep the book closed and blank throughout; preserve the cap wings and dragon embroidery.
+Use the supplied image as the exact starting frame.
+King Sejong in medium close-up with lowered eyes, hands beside a closed blank book, warm window light from frame right.
+Motion: Very small, calm movements only: slow breathing; he closes his eyes once and opens them.
+Camera: Nearly locked camera.
+Keep the king's black two-tiered ikseongwan exactly as in the frame: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, never changing shape. Keep the book closed and blank. Keep faces, dragon embroidery, clothes and light unchanged. No text, no new people.
+Approximate length: about 5.5 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.

@@ -1,9 +1,6 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (BIN-COSTUME, EASTPALACE), architecture and light direction.
-Primary motion: Sunset light slowly fades across the folded jacket.
+Use the supplied image as the exact starting frame.
+An empty palace room at sunset: a folded purple jacket rests on a cushion before a low table and a folding screen.
+Motion: Sunset light slowly fades across the folded jacket.
 Camera: Imperceptible push-in.
-End state: Light lower and dimmer; objects unmoved.
-Approximate length for external editing: about 6 seconds (estimate).
-Target clip length: generate about 8-9 seconds (6 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Keep the room empty and every object unmoved. No text, no people.
+Approximate length: about 6 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.

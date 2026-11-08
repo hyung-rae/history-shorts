@@ -1,11 +1,6 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, hairstyle, costumes, pendant, lantern, doorway, wall and light direction of YEONGEUNG and SONG.
-Primary motion: SONG's expression softens very slightly while both maintain their gaze; bodies, hands and lantern remain still.
+Use the supplied image as the exact starting frame.
+A quiet moonlit evening: a young man in a grey robe at left and a young woman holding a glowing lantern at right stand facing each other.
+Motion: Very small, calm movements only: slow breathing, a natural blink, the woman's expression softens slightly.
 Camera: Locked camera.
-End state: The same quiet two-shot, with a slightly softer expression on SONG's face.
-Approximate length for external editing: about 12 seconds (estimate). If the platform clip is shorter, hold the final state in the edit.
-Target clip length: generate about 14-15 seconds (12 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Continue directly from shot 5-2a in the same place and night. This is an illustrative reconstruction after Sejong's death, not evidence of a specific historical meeting.
-Keep the lantern firmly held and supported; preserve its existing crop at the lower edge and stable light/shadows.
-No face morphing, extra limbs, floating props, kissing, embracing, hand-holding, tears, magical transformations, new characters, generated captions, logos or watermarks.
-The final two narration lines formerly assigned to removed shot 5-2c continue over this same image; hold the final state rather than add new action.
+Keep faces, hairstyles, clothes, pendant, lantern and light unchanged. No text, no new people.
+Approximate length: about 12 seconds. Target clip length: about 8 seconds (max 8); hold the end frame in the edit for the rest.

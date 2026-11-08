@@ -1,9 +1,6 @@
-Use the supplied image as the exact starting frame and visual reference.
-Preserve the faces, ages, costumes, props (SEJONG, PALACE-GB, PROP-DOC), architecture and light direction.
-Primary motion: The king slowly moves the paused brush away from the sheet toward the ink stone; add no further ink marks.
-Camera: Slow push-in.
-End state: Brush held above the ink stone, king looking down at the unchanged paper.
-Approximate length for external editing: about 7 seconds (estimate).
-Target clip length: generate about 9-10 seconds (7 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep solid objects supported with stable contact shadows.
-No face morphing, extra limbs, floating props, magical scene transformations, new characters, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+King Sejong sits at a desk in a dim hall, brush paused above a sheet of paper beside an ink stone.
+Motion: Very small, calm movements only: slow breathing; the brush lifts a little off the paper and rests in the air.
+Camera: Very slow push-in, stopping at waist-up.
+Keep the king's black two-tiered ikseongwan exactly as in the frame: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, never changing shape. Keep the paper unchanged with no new ink marks. Keep faces, clothes, buildings and light unchanged. No text, no new people.
+Approximate length: about 7 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.

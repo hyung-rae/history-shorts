@@ -1,6 +1,6 @@
 {
   "project_id": "SH-38",
-  "status": "최종본 반영",
+  "status": "업로드완료",
   "final_script": "episodes/SH-38/script-final.txt",
   "claims_rechecked": true,
   "script_changes": [
@@ -44,5 +44,8 @@
       "before": "근데…여러분이라면, 그 원숭이에게 옷을 입혔을까요?",
       "after": ""
     }
-  ]
+  ],
+  "title": "선물로 온 코끼리는 왜 섬으로 갔을까?  #조선왕조실록 #코끼리 #원숭이 #물소",
+  "youtube_url": "https://youtube.com/shorts/WmG28dxm8oA",
+  "date": "2026-11-08"
 }

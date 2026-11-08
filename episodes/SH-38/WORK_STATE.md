@@ -154,3 +154,9 @@
 - script-final.txt 저장(원문 그대로), completion-record 최종본 반영(줄 변경 8곳: 질문 3줄·안내 줄 2개·전라도 순번 삭제, 코끼리 장면 문장 교체, ‘조정에서는’), 바뀐 줄 claims 대조 → 새 사실 주장 없음, claims_rechecked true, --stage returned pass.
 - 검토 의견(문구 유지): “일본에서,”가 빠져 “세조, 1461년. / 이듬해엔 유구…에서도”의 기준 사건(WC01 1461 일본 물소)이 문장에 없음. “그 즉시”는 EC03 원문에 없는 편집 강조.
 - 업로드 정보 v03(고정 댓글 새 형식, EC02 근거), 학습 기록(대본_수정_학습 SH-38 최종본 절)·사용자_대본_스타일 규칙 2건 반영. Notion 제작상태 최종본 반영·대본 본문·대본버전·다음작업 갱신.
+
+## 게시 (2026-11-08 · Claude Code)
+
+- 사용자 “업로드완료” + URL https://youtube.com/shorts/WmG28dxm8oA. 제목은 YouTube oEmbed로 확인(원문 그대로, 공백 포함).
+- completion-record 업로드완료(--refresh 후 claims_rechecked true 재표시), --stage final pass, 업로드 정보 v03 게시 줄, Notion 업로드완료·게시제목·업로드URL·완료일.
+- 2026-11-08 인계 패키지 deliveries/SH-38_draft-01_8b13a70beefe/ 삭제. 사용자 지시: “딜리버리 폴더에서 제거 필요” · Claude Code.

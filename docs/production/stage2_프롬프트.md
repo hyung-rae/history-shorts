@@ -29,6 +29,7 @@
      Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
      Approximate length: about N seconds. Target clip length: about N+2-N+3 seconds (max 8); use the extra time to hold the same slow motion.
      ```
+     - **관·모자 보존**(사용자 결정 2026-11-08, SH-36 5-1a): 영상화 중 관 모양이 섞여 깨진 적이 있다(사모 + 갓 챙·높은 대우가 합쳐짐). 인물이 관·모자를 쓰면 Keep 줄 앞에 그 관 이름과 모양을 한 문장으로 고정한다. 예: `Keep his black gauze samo cap exactly as in the frame: one rigid rounded cap with small side wings, no brim, no tall crown, never changing shape.` 관이 잘 보이는 숏은 크게 숙이기·고개 돌리기·얼굴 클로즈업 푸시인을 피하고, 시선·손·작은 고개 끄덕임과 상반신까지의 푸시인으로 쓴다.
      - 편 특유의 꼭 지킬 금지(예: 잔혹 묘사 금지, 얼굴 비공개)만 Keep 줄에 짧게 덧붙인다. 편집 여유 2~3초는 Target clip length로 주되 **최대 8초**다(N이 6초 이상이면 `about 8 seconds`, N이 8초를 넘으면 `about 8 seconds` + 편집에서 끝 프레임 유지).
 4. **프롬프트**: 아래 양식으로 쓴다.
    - 기준 이미지: `prompts/<ID>_reference-sheet_vNN.txt`

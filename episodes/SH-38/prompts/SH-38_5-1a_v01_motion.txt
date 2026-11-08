@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_5-1a_v01.png
-Starting frame: Open thread-bound annals volume fills lower half with nonlinguistic broken ink marks; oil lamp on viewer-right, brush and rest above book at left, cool blue paper window in upper background; warm orange light on pages.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The lamp flame flickers gently and the light moves slowly across the pages.
+Use the supplied image as the exact starting frame.
+An open thread-bound book fills the lower half beside an oil lamp at right, under a cool blue paper window; warm lamplight on the pages.
+Motion: The lamp flame flickers gently and the light moves slowly across the pages.
 Camera: Slow push-in toward the open pages.
-End state: Pages larger in frame, lamp still lit at the edge; no page turns.
-Approximate length for external editing: about 4.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 6.5-7.5 seconds (4.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+No page turns; the writing stays abstract and unreadable. Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 4.5 seconds. Target clip length: about 6.5-7.5 seconds; use the extra time to hold the same slow motion.

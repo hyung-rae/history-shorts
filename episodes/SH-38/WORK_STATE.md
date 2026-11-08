@@ -146,3 +146,4 @@
 - 2026-11-07 Claude Code: 최종 썸네일 v03로 manifest·HANDOFF·업로드 정보 v02 참조 갱신, review.json 네 역할 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-38_draft-01_9584fc6d9f47/ 재생성(shots는 이전 패키지와 동일, README의 썸네일·업로드 정보 경로만 변경), Notion 인계패키지·이미지버전 갱신.
 - 2026-11-07 인계 패키지 deliveries/SH-38_draft-01_1dd5f1e062b3/ 삭제. 사용자 지시: “옛 패키지 4개랑 SH-35 패키지 지워줘” · Claude Code.
 - 2026-11-07 Claude Code: 사용자 지시 “모션 프롬프트에 영상 길이를 2-3초씩만 더 여유롭게”로 영상화 프롬프트에 Target clip length 줄 추가. review.json 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-38_draft-01_3067882a2c43/로 교체(이전 패키지 삭제, 이미지 동일).
+- 2026-11-08 Claude Code: 사용자 선택 “프롬프트 새 규칙으로 변환” → 영상화 프롬프트 18개를 짧은 형식·클립 최대 8초(3-2a 13초·2-4a 8초는 8초 생성 + 편집에서 끝 프레임 유지)·사모/익선관 모양 고정 문장으로 교체, 4-2a 고개 동작 제거. 원문은 Git 기록으로만 남김(백업 파일 정리, 사용자 지시 “예전 버전은 그냥 정리해주고”). review.json 지문 갱신(판단 유지), --stage handoff pass, 패키지 deliveries/SH-38_draft-01_8b13a70beefe/로 교체, 이전 패키지 3067882a2c43 삭제(재패키징 규칙).

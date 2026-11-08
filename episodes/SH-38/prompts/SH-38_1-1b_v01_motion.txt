@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_1-1b_v01.png
-Starting frame: Elephant viewer-left and buffalo centre seen from behind on the timber jetty; barefoot handler right of buffalo, macaque face in closed slat crate lower right; tiled shore warehouses and green hills across water, pale sky above.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The elephant's ear and the buffalo's tail move slightly; the macaque makes a small head movement within the crate opening without changing its visibility; thin smoke rises from the far sheds.
+Use the supplied image as the exact starting frame.
+Seen from behind, an elephant at left and a buffalo at centre stand at the end of a timber jetty facing the shore, a handler beside them and a macaque in a closed crate at lower right.
+Motion: The elephant's ear and the buffalo's tail move slightly; thin smoke rises from the far sheds.
 Camera: Very slow push-in along the jetty toward the shore.
-End state: Animals slightly larger in frame, still at the jetty end facing the shore; crate unchanged.
-Approximate length for external editing: about 3.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 5.5-6.5 seconds (3.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 3.5 seconds. Target clip length: about 5.5-6.5 seconds; use the extra time to hold the same slow motion.

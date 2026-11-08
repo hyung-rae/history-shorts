@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_2-1a_v01.png
-Starting frame: Elephant centre facing left, handlers either side, officials at lower corners; king small on rear terrace right.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The elephant slowly curls and lifts its trunk; the nearest officials lean back a little further.
+Use the supplied image as the exact starting frame.
+An elephant stands in a palace courtyard facing left, handlers on either side, officials watching from the lower corners and the king small on the rear terrace at right.
+Motion: The elephant slowly curls and lifts its trunk; the nearest officials lean back a little.
 Camera: Slow low-angle push-in toward the elephant.
-End state: Trunk raised mid-height, elephant still in place; king and hall unchanged.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Keep every black samo cap exactly as in the frame: one rigid cap with its two side wings, no brim, no tall crown, never changing shape. Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds; use the extra time to hold the same slow motion.

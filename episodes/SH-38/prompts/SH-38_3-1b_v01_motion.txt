@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_3-1b_v01.png
-Starting frame: Two slate-grey buffalo in side profile facing viewer-left on a level wet jetty, each with two curved horns; barefoot handlers in pale wrap clothing and headwraps lead them, another handler seen from behind lower left; moored mat-sail ship left and clerk with board upper right.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The two buffalo walk a few slow steps along the jetty, the handler following with the rope.
+Use the supplied image as the exact starting frame.
+Two slate-grey buffalo walk in side profile toward viewer-left along a wet jetty, led by barefoot handlers, a moored ship at left and a clerk at upper right.
+Motion: The two buffalo walk a few slow steps along the jetty, the handlers following with the ropes.
 Camera: Slow lateral drift following the buffalo.
-End state: Buffalo further along the jetty, ship and clerk unchanged in position.
-Approximate length for external editing: about 5.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7.5-8.5 seconds (5.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 5.5 seconds. Target clip length: about 7.5-8 seconds; use the extra time to hold the same slow motion.

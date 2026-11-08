@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_4-3a_v01.png
-Starting frame: Macaque lower left gazes upward-right at brown sleeveless vest hanging on peg on right post.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The monkey tilts its head the other way; snow falls gently.
-Camera: Locked camera with a very slight tilt from the monkey up to the garment.
-End state: Garment centred, monkey still looking up; garment stays on the peg.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+A macaque at lower left gazes up toward a brown sleeveless vest hanging on a peg on the right post; light snow.
+Motion: The monkey tilts its head a little; snow falls gently.
+Camera: Locked camera with a very slight tilt from the monkey up to the vest.
+The vest stays on the peg. Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds; use the extra time to hold the same slow motion.

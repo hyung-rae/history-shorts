@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_2-3a_v01.png
-Starting frame: Thin elephant centre-left facing left; untouched grass lower left, hut behind left, boat with two keepers at upper right on sea; restrained wet eye streak.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The elephant slowly lowers its head and trunk; small waves lap the shore; the distant boat drifts a little further away.
+Use the supplied image as the exact starting frame.
+A thin elephant stands on a lonely shore at centre-left facing left, untouched grass at lower left, a hut behind and a small boat with two keepers out at sea at upper right.
+Motion: The elephant slowly lowers its head and trunk; small waves lap the shore; the boat drifts a little further away.
 Camera: Slow lateral drift from left to right along the shore.
-End state: Head lowered, boat smaller in the distance; elephant stays in place, tear streak unchanged.
-Approximate length for external editing: about 5.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7.5-8.5 seconds (5.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Keep the tear streak unchanged. Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 5.5 seconds. Target clip length: about 7.5-8 seconds; use the extra time to hold the same slow motion.

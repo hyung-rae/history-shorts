@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_4-2b_v01.png
-Starting frame: Same young king centred with crimson gold-dragon robe and black ikseongwan, thin moustache, one hand lifted at viewer-left; blurred red-robed Son shoulder and head at lower right; textless landscape screen and warm light behind.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The king's raised hand moves a little as he speaks; Son Bi-jang remains still.
-Camera: Very slow push-in toward the king.
-End state: King slightly larger and central, hand slightly raised; Son Bi-jang's shoulder still blurred at lower right.
-Approximate length for external editing: about 5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 7-8 seconds (5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+The young king sits at centre in his crimson dragon robe with one hand lifted; the kneeling official's shoulder is blurred at lower right.
+Motion: The king's raised hand moves a little as he speaks, his head staying still; the official stays still.
+Camera: Very slow push-in toward the king's upper body.
+Keep the king's black two-tiered ikseongwan and the official's black samo exactly as in the frame: rigid shapes, no brim, never changing. Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 5 seconds. Target clip length: about 7-8 seconds; use the extra time to hold the same slow motion.

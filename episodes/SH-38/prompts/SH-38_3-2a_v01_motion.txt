@@ -1,12 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_3-2a_v01.png
-Starting frame: Wallowing buffalo lower left and calf nuzzling at right; herd of three standing adults and five additional calves behind; magistrate and farmer at upper left fence.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The wallowing buffalo slowly sinks a little deeper and flicks its ear; the nearest calf subtly nuzzles the adult, while other calves remain in place.
+Use the supplied image as the exact starting frame.
+A buffalo wallows in mud at lower left with a calf nuzzling it at right; a small herd with calves grazes behind; a magistrate and a farmer stand at the fence at upper left.
+Motion: The wallowing buffalo sinks a little deeper and flicks its ear; the nearest calf nuzzles the adult.
 Camera: Slow lateral drift across the herd toward the magistrate at viewer-left.
-End state: Magistrate more central in frame, herd unchanged in number.
-Approximate length for external editing: about 13 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 15-16 seconds (13 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
-
-For the longer narration, extend this same scene or hold its end state in the external edit; do not introduce a rope handover or a cloth-reward scene.
+Keep every black samo cap exactly as in the frame: one rigid cap with its two side wings, no brim, no tall crown, never changing shape. Keep the number of buffalo and calves unchanged. Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 13 seconds. Target clip length: about 8 seconds (max 8); hold the same slow motion. If the narration is longer, hold the end state in the edit.

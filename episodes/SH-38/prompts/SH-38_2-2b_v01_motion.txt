@@ -1,11 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_2-2b_v01.png
-Starting frame: Front-facing elephant centred, full head, both spread ears and forefeet inside frame; small soft-focus black two-winged samo on earth lower left, rope tied to post at right and stable sheds behind; no person or saliva. This selected image is wider than the intended eye close-up.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The elephant blinks once and its ears settle a little; its trunk tip curls and uncurls slowly.
-Camera: Very slow restrained push-in toward the elephant face; keep both ear edges and hat inside frame.
-End state: Face slightly larger in frame, ears still spread, hat unchanged on the ground; no person appears.
-Approximate length for external editing: about 7 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 9-10 seconds (7 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
-Keep the mouth and trunk dry; no saliva or new person.
+Use the supplied image as the exact starting frame.
+A front-facing elephant stands at centre with both ears spread; a dropped black samo cap lies on the ground at lower left; no person.
+Motion: The elephant blinks once and its ears settle a little; its trunk tip curls and uncurls slowly.
+Camera: Very slow push-in toward the elephant's face, keeping both ears and the cap in frame.
+Keep the dropped samo cap unchanged on the ground: one rigid cap with its two side wings, no brim. No saliva, no person. Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 7 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.

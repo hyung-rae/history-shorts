@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_2-2a_v02.png
-Starting frame: Yi U lower left pointing upward with pursed lips; elephant centre-right, ears open, no contact; a tiny saliva spray is visible near Yi U mouth. Do not enlarge or animate the spray.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The elephant's ears flare slowly fully open; Yi U freezes mid-sneer.
-Camera: Slow low-angle push-in on the elephant's eye.
-End state: Ears fully spread, Yi U still frozen; no contact, no injury, cut before anything happens.
-Approximate length for external editing: about 4.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 6.5-7.5 seconds (4.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Use the supplied image as the exact starting frame.
+An official at lower left points up at an elephant with pursed lips; the elephant stands at centre-right with ears open, with no contact between them.
+Motion: The elephant's ears slowly flare fully open; the official freezes mid-sneer.
+Camera: Slow low-angle push-in toward the elephant's eye.
+Keep every black samo cap exactly as in the frame: one rigid cap with its two side wings, no brim, no tall crown, never changing shape. Do not enlarge or animate the tiny spray near his mouth; no contact, no injury. Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 4.5 seconds. Target clip length: about 6.5-7.5 seconds; use the extra time to hold the same slow motion.

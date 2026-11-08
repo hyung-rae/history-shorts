@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_5-1b_v01.png
-Starting frame: Four commoners around fire lower centre: man and older child left, mother holding younger child at right beside thatched house.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The fire flickers; the mother pulls the blanket a little tighter around the child.
+Use the supplied image as the exact starting frame.
+A poor family huddles around a small fire beside a thatched house at dusk: a man and an older child at left, a mother holding a younger child at right.
+Motion: The fire flickers; the mother pulls the blanket a little tighter around the child.
 Camera: Slow push-in toward the fire and hands.
-End state: Hands and fire larger in frame; people stay in place.
-Approximate length for external editing: about 7.5 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 9.5-10.5 seconds (7.5 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 7.5 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.

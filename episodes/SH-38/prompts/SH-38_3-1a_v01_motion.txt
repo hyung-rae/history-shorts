@@ -1,10 +1,6 @@
-Use the supplied selected image as the exact starting frame and visual reference.
-Selected image: episodes/SH-38/images/SH-38_3-1a_v02.png
-Starting frame: Two horned buffalo descend gangway centre-left, lead buffalo front centre; handler lower left, monk centre-right, plain-robed clerk at right.
-Preserve the animal's species, body shape, skin and fur colour, every face, age, beard, hat geometry, costume, props, architecture, material texture and light direction exactly as shown.
-Primary motion: The lead buffalo steps onto the jetty and swings its head once.
+Use the supplied image as the exact starting frame.
+Two horned buffalo come down a gangway onto a jetty at centre-left, a handler at lower left, a monk at centre-right and a clerk at right.
+Motion: The lead buffalo steps onto the jetty and swings its head once.
 Camera: Slow pull-back revealing more of the ship.
-End state: Both buffalo on or near the jetty, ship fully visible; people stay in place.
-Approximate length for external editing: about 2 seconds (script estimate, not measured). If the platform clip is shorter, hold the same end state in the edit.
-Target clip length: generate about 4-5 seconds (2 s narration estimate + 2-3 s editing margin). Use the extra time to continue the same small motion slowly or to hold the end state; do not add new actions, cuts or camera moves.
-Keep supported objects and contact shadows stable. Preserve viewer-left/viewer-right positions. Keep all writing abstract and unreadable. No face morphing, extra legs, fingers or limbs, extra trunks or tails, floating props, scene transformations, new animals or people, violence or injury, generated captions, logos or watermarks.
+Keep animals, faces, clothes, hats, buildings and light unchanged. No text, no new people or animals.
+Approximate length: about 2 seconds. Target clip length: about 4-5 seconds; use the extra time to hold the same slow motion.

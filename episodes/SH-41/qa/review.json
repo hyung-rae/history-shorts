@@ -1,10 +1,16 @@
 {
   "history": {
-    "status": "pending",
+    "status": "pass",
     "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
+    "reviewed_at": "2026-11-09",
+    "evidence": [
+      "episodes/SH-41/qa/history-review-v1.4.md",
+      "확정 v1.4 대본 연결 claim 18개 pass(주의 C02·C04·C06·C07·C09·C11·C13·C14·C15 실록 부재·C16·C17), unused 3개(C08·C18·C19), 수정필요 0",
+      "C04 어미 고양이 일화는 단일 전언(legend), C06·C07 시 구절·C11 동포집 단일, C14 ‘비단에 싸서’는 원문(머리에 비단 옷)보다 넓은 압축, 실록 부재는 국역 키워드 검색 기준 → 인계 안내·업로드 설명에서 단정하지 않음",
+      "S04~S07 재열람 안 함, S01·S02 국역 없어 한문 풀이는 검수자 해석",
+      "지문은 4단계 인계 때 채운다(stage4_인계.md)"
+    ]
   },
   "image": {
     "status": "pending",

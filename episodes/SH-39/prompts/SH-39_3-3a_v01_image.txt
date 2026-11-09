@@ -10,3 +10,6 @@ Keep the upper 22-33% of the frame calm and low in detail for later subtitles; k
 No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
 
 OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Window interior must be COMPLETELY BLACK and unlit. The small lantern illuminates only the outside attendant and courtyard, not the room.
+

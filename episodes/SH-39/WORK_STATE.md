@@ -1,9 +1,9 @@
 # SH-39 작업 인계
 
-- 현재 작업자: Codex (장면 18장 생성·점검·영상화 프롬프트 보정)
-- 기준 커밋: 964882a
+- 현재 작업자: 없음 (4단계 인계 완료)
+- 기준 커밋: ed0c10a
 - 최근 작업: 기획초안_v01, claims.json(C01~C17, 전부 pending), script-v1.10(전체 다듬기) · v1~v1.9는 history/ (2026-11-09)
-- 다음 작업: 기준 시트 v01 사용자 승인 ① → 장면 18장 생성·점검 → 사용자 승인 ②. history/ 정리는 별도 미완료 항목.
+- 다음 작업: 외부 영상 제작·업로드(사용자). 썸네일은 장면 이미지 중 사용자 선택.
 - Notion 갱신 담당: Codex (현재 제작상태 이미지 작업중 확인, 단계 변경 때만 갱신)
 
 공통 절차: docs/협업과_Git.md
@@ -25,7 +25,7 @@
 
 - 대본 확정 v1.10(사용자 “대본 이걸로 마무리하고 이미지+모션프롬프트 작업 시작하자”) → script.md
 - 독립 사료 검수: qa/history-review-v1.10.md, 조건부 통과(수정필요 0, 주의 6), claims pass 11·unused 6, review.json history pass(지문은 인계 때)
-- 대본 학습: docs/production/대본_수정_학습.md SH-39 절, 사용자_대본_스타일.md 규칙 3곳에 SH-39 출처 추가. history/(v1~v1.9)는 커밋 뒤 삭제 예정(아직 Git에 없음)
+- 대본 학습: docs/production/대본_수정_학습.md SH-39 절, 사용자_대본_스타일.md 규칙 3곳에 SH-39 출처 추가. history/(v1~v1.9)는 b1b3b3c에 커밋 뒤 ed0c10a에서 삭제 완료
 
 ## 2단계 진행 (2026-11-09 · Claude Code)
 
@@ -64,3 +64,51 @@
 
 - 사용자 “이걸로 하자” — 기준 시트 v01 승인 ①. manifest 기준 3명 pass, project-settings 승인 반영.
 - storyboard 순서로 장면 18장 생성. 이미지 검수·장면 사용자 승인 ②는 아직 미완료.
+
+- 사용자 추가 수정 승인: 결말 5-2a v02 배경 왕 혼입 → “배경 왕을 빼고 1회 추가 수정”. 다른 부분은 보존하는 부분 편집 v03 진행. 자동 재생성 횟수 제한 이후 사용자 명시 승인에 따른 추가 1회.
+
+## 장면 세트 v01 제작 완료 · 승인 ② 대기 (2026-11-09 · Codex)
+
+- 선택본 18장 1080×1920, 원본 images/sources/ 보존. 모아 보기: images/SH-39_scene-overview_v01.jpg.
+- 선택 버전: 2-1a·2-1b·3-2a·4-2a v02, 5-2a v03, 나머지 v01. 실패본 로그는 rejected, manifest·storyboard는 선택본만 연결.
+- 생성 도구: built-in image_gen. 입력 전문은 prompts/ 현행 image 파일, 원본·선택본·입력 참조·프롬프트 해시는 images/generation-log.json.
+- 실제 이미지에 맞춰 영상화 프롬프트 보정: 이름 대신 겉모습·좌우, 왼팔 접촉·손 감춤·고정 등롱·닫힌 부채·빈 결말 배경 등 보존 조건.
+- 검수: qa/image-review-v01.md. 전수 생성 출력·최종 모아 보기 직접 점검. 사용자 승인 전이라 숏 review_status와 review.json image·consistency는 pending 유지.
+- 기준 이미지 라이브러리 승격: 재사용 계획 답변 대기, 아직 승격하지 않음.
+- Notion: 이미지 작업중 유지(단계 변경 없음).
+- 변경 범위: manifest.json·project-settings.json·storyboard.csv·prompts/·qa/reference-review-v01.md·qa/image-review-v01.md·qa/review.json·HANDOFF.md·WORK_STATE.md, images/ 생성물·로그(로컬 전용). 커밋하지 않음.
+- 완료 검사: `--stage draft` pass(오류 0, 초안 구조 검사 경고만). 선택본 18장 규격·고유 경로·해시, 장면표 연결, 승인 참조, 생성 기록 25건의 해시 검증 완료.
+
+## 3-1b 사용자 수정 요청 (2026-11-09)
+
+- 왕과 신숙주 제외, 신하 수를 줄여 놀라는 반응만 표현. 익명 신하 4명으로 집중한 v02 생성. 다른 숏은 수정하지 않음.
+
+- 3-1b v02 완료: 익명 신하 4명 반응만, 왕·신숙주·세자·팔 잡기 제외. 현재 커밋 ed0c10a + 기존 미커밋 변경 기준. images/SH-39_3-1b_v02.png, image/motion 프롬프트 v02, manifest·장면표·로그·검수 v02·모아 보기 v02·HANDOFF 갱신. 다른 17장 선택본 유지. 커밋하지 않음.
+- 3-1b 수정 완료 검사: draft pass(오류 0), 새 이미지 규격·해시 확인. 모아 보기 v02 직접 열람 완료.
+
+## 이미지 확정 · 3단계 완료 (2026-11-09)
+
+- 2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②.
+- 현행 18숏 review_status 및 qa/review.json image·consistency pass. 생성 로그 선택본 승인 기록.
+- 기준 이미지 신규 라이브러리 승격 없음(재사용 계획 미지정, 편 전용 유지).
+- 확정 뒤 비현행 이미지 프롬프트 7개·모션 프롬프트 1개 정리. 현행 manifest 연결 파일·대본 원본·이미지 원본은 보존.
+- 삭제 파일:
+  - episodes/SH-39/prompts/SH-39_2-1a_v01_image.txt
+  - episodes/SH-39/prompts/SH-39_2-1b_v01_image.txt
+  - episodes/SH-39/prompts/SH-39_3-1b_v01_image.txt
+  - episodes/SH-39/prompts/SH-39_3-1b_v01_motion.txt
+  - episodes/SH-39/prompts/SH-39_3-2a_v01_image.txt
+  - episodes/SH-39/prompts/SH-39_4-2a_v01_image.txt
+  - episodes/SH-39/prompts/SH-39_5-2a_v01_image.txt
+  - episodes/SH-39/prompts/SH-39_5-2a_v02_image.txt
+- 검수 지문과 handoff 담당자 점검은 아직 미완료. 4단계에서 진행. 커밋하지 않음.
+- Notion 이미지 확정 이정표 갱신 완료: 이미지버전=장면 18장 확정·모아 보기 v02, 다음작업=4단계. 제작상태는 인계 패키지 미생성이므로 이미지 작업중 유지. draft 검사 pass.
+
+## 4단계 인계 완료 (2026-11-09 · Claude Code)
+
+- 사용자 “코덱스 이미지 작업 다했어 패키징 하자”
+- 업로드 정보 publish/youtube-upload_v01.md(썸네일 사용자 선택 대기), HANDOFF.md 미확인 범위 기재
+- 3-1b 영상화 프롬프트 v02의 실명 1곳(부정문 “Sin Suk-ju”)을 겉모습 표현으로 교체. 이미지 불변
+- 지문 cde508753452…, qa/review.json 네 역할 pass, `--stage handoff` pass(오류·경고 0)
+- 패키지: deliveries/SH-39_draft-01_cde508753452/ (18숏 이미지+모션, 약 103.5초). 이전 SH-39 패키지 없음
+- Notion: 제작상태 인계완료, 인계패키지·인계일·다음작업 갱신. 커밋하지 않음

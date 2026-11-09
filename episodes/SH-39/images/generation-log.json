@@ -49,7 +49,875 @@
       "OFFICIALS"
     ],
     "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-5367663a-0b8c-4b92-b4fc-4e1e1bbea9a0.png",
-    "status": "pending",
-    "generated_at": "2026-11-09T14:15:48+09:00"
+    "status": "pass",
+    "generated_at": "2026-11-09T14:15:48+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "1-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_1-1b_v01.png",
+    "image_sha256": "6bb45aed67d346bb817f0278b20d990d8b158ef95869868e8b233ed55bb0621d",
+    "native_path": "episodes/SH-39/images/sources/SH-39_1-1b_v01_native.png",
+    "native_sha256": "0d43f6cf3ba823f458348ac9ecd30fc792e94536f89f479fe7b6a08061cfee11",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_1-1b_v01_image.txt",
+    "prompt_sha256": "ccb2cc62151b8dd2ba4ddd00f2b63658f4a73db85d2370627222c8caf5014a8c",
+    "reference_ids": [
+      "HMH"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-a3e0d95d-ddd4-4c34-8401-5141626ea05a.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:17:16+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "2-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_2-1a_v01.png",
+    "image_sha256": "5b0894e6e8ab9be710c00a41eba469bc957df6056543207d53696d768eff1a9e",
+    "native_path": "episodes/SH-39/images/sources/SH-39_2-1a_v01_native.png",
+    "native_sha256": "9495776b2b25f8df9902ded411cbc7cbd7810c58435c6aac45a05645aaaf046e",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_2-1a_v01_image.txt",
+    "prompt_sha256": "bea90ab292abc5374e3484ab89e752f2b4dede81d6e485328e52db6caa694ed7",
+    "reference_ids": [
+      "HMH",
+      "SEJO",
+      "SUYANG-ROOM"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-6df818e9-a3ad-472f-ae82-c6ca083e3d8f.png",
+    "status": "rejected",
+    "generated_at": "2026-11-09T14:17:53+09:00",
+    "rejection_reason": "2-1a: 수양대군 익선관 오류. 2-1b: 한명회 대신 세조 얼굴·왕복 생성. 1회 자동 재생성 예정.",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 파일 삭제(AGENTS.md). 입력 해시·이미지 원본·선택 이력은 보존."
+  },
+  {
+    "shot_id": "2-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_2-1b_v01.png",
+    "image_sha256": "b561c7e2e2b610c92383131260ddd6f1b9e7d6211e62c5165021798439470077",
+    "native_path": "episodes/SH-39/images/sources/SH-39_2-1b_v01_native.png",
+    "native_sha256": "76c2d56eaf19e4456eb87eb2f72fae6cd80eee9a3cb25ef21a7f7c29ab9c5a17",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_2-1b_v01_image.txt",
+    "prompt_sha256": "bf498e9fdff926d5e6510af8b4141ef7517945cfa41975b63da19665d73e7744",
+    "reference_ids": [
+      "HMH"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-6b50abd1-4188-4461-a596-42a25e18e983.png",
+    "status": "rejected",
+    "generated_at": "2026-11-09T14:18:29+09:00",
+    "rejection_reason": "2-1a: 수양대군 익선관 오류. 2-1b: 한명회 대신 세조 얼굴·왕복 생성. 1회 자동 재생성 예정.",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 파일 삭제(AGENTS.md). 입력 해시·이미지 원본·선택 이력은 보존."
+  },
+  {
+    "shot_id": "2-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_2-2a_v01.png",
+    "image_sha256": "04ecdca034f6faeedba2d8d87e4f01a398d2444efacb17a6decd443090226921",
+    "native_path": "episodes/SH-39/images/sources/SH-39_2-2a_v01_native.png",
+    "native_sha256": "2a239f0d28a087952b528a1429a22dd69bd685dd19abac9302ea561004415c32",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_2-2a_v01_image.txt",
+    "prompt_sha256": "b56f7bd94a2702050990f374e5cf309fdfd216d6c30d2393b7d73ea003cbcff3",
+    "reference_ids": [
+      "SEJO",
+      "HMH",
+      "OFFICIALS",
+      "THRONE-HALL"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-c7d89643-05ed-4c89-8db1-5290af829bc3.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:19:10+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "2-1a",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_2-1a_v02.png",
+    "image_sha256": "df9cb4f14c6f7789d9cd8f1dbbfa06e225e497d66b19c1c5f803b71783bcfa64",
+    "native_path": "episodes/SH-39/images/sources/SH-39_2-1a_v02_native.png",
+    "native_sha256": "40c5430fe89869ff42f86b1707ba4b85f7949263fbdca16570a37f31b7cde0a3",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_2-1a_v02_image.txt",
+    "prompt_sha256": "9b3d08c0eca0bb120e9bb5ab63dea3544b5b067910626461e477738bbd6e6e9f",
+    "reference_ids": [
+      "HMH",
+      "SEJO",
+      "SUYANG-ROOM"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-02badec9-f2ed-4514-864c-cf180b27255e.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:21:27+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "2-1b",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_2-1b_v02.png",
+    "image_sha256": "969215a1c7b727c4be91a04afbc1b9248273b155642e75d8683e75fb27a28ca7",
+    "native_path": "episodes/SH-39/images/sources/SH-39_2-1b_v02_native.png",
+    "native_sha256": "4bfdc463b1d7d08b6a5dd860bb2b2a224236c12f388ff3a4a6e74f0686c75ac8",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_2-1b_v02_image.txt",
+    "prompt_sha256": "74f3c62bd4d2d6edf0d2b00d84c7230b6dd3451255adbe955475e346edef20ed",
+    "reference_ids": [
+      "HMH"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-c68b67c3-2f79-4d22-8483-eee3b66b44f1.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:22:02+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "3-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_3-1a_v01.png",
+    "image_sha256": "4d0cd30af576845fba1a7f4e73cb6cca32edd8159f48015ebc0010546cd3b239",
+    "native_path": "episodes/SH-39/images/sources/SH-39_3-1a_v01_native.png",
+    "native_sha256": "69188734c7e2b74648ce76b931fa7588a16ab21d2435b133ea8eaf45ff710b88",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_3-1a_v01_image.txt",
+    "prompt_sha256": "fc1f7e338215f99175f7535c766a5c32f826f4cbd3e37c4f2c1670175defc3e0",
+    "reference_ids": [
+      "SEJO",
+      "SSJ",
+      "BANQUET",
+      "OFFICIALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-76c7b720-cd10-406b-826c-4cefec5d0c48.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:23:35+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "3-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_3-1b_v01.png",
+    "image_sha256": "b8d769184af7ffabdd03551cebad112cbf93cf0a1513bac7fc7f167719967d3f",
+    "native_path": "episodes/SH-39/images/sources/SH-39_3-1b_v01_native.png",
+    "native_sha256": "ca97a4d1d1f0a4f332d0b5163fd52234583c4e3c2fecbbc5b3c1f2e9262f829b",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_3-1b_v01_image.txt",
+    "prompt_sha256": "5f21d3c5d8d039b39728b36e12316999567e83922f287df89c0c3f9abe8ba322",
+    "reference_ids": [
+      "SSJ",
+      "OFFICIALS",
+      "PRINCE",
+      "BANQUET"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-7343b5f3-d443-4ea8-975d-b88fb14148ed.png",
+    "status": "superseded",
+    "generated_at": "2026-11-09T14:25:09+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "superseded_reason": "사용자 요청: 왕·신숙주 제외, 소수 신하의 반응만 표현. v02로 교체.",
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 파일 삭제(AGENTS.md). 입력 해시·이미지 원본·선택 이력은 보존."
+  },
+  {
+    "shot_id": "3-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_3-2a_v01.png",
+    "image_sha256": "5c18eaaa8e8b7e8fcbdb7db505ed8318405dad40152bf69db38461ef5f6d5a26",
+    "native_path": "episodes/SH-39/images/sources/SH-39_3-2a_v01_native.png",
+    "native_sha256": "8fec5f210b49a11436be69f26e9c03d9bb54ece794d6083b869a6dbed7a057a7",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_3-2a_v01_image.txt",
+    "prompt_sha256": "46bc2bb71668fe6f99d332385cf88ad1dadeba5b82c086b7b3331e34816bdb69",
+    "reference_ids": [
+      "HMH",
+      "SERVANT",
+      "HMH-HOUSE"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-740f15b7-ffc3-42fc-86da-4762be937243.png",
+    "status": "rejected",
+    "generated_at": "2026-11-09T14:26:33+09:00",
+    "rejection_reason": "한명회에게 손 3개 생성. 1회 자동 재생성 필요.",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 파일 삭제(AGENTS.md). 입력 해시·이미지 원본·선택 이력은 보존."
+  },
+  {
+    "shot_id": "3-2b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_3-2b_v01.png",
+    "image_sha256": "4a08eb39d796996f3b268300e7617d6591072a341f5a72b287b4acb29a7632a3",
+    "native_path": "episodes/SH-39/images/sources/SH-39_3-2b_v01_native.png",
+    "native_sha256": "cfea400404cc821872c8c5da4106073887b3d7743d1a3c1e0e39dce5eba0711c",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_3-2b_v01_image.txt",
+    "prompt_sha256": "b3a17ea92c900ec39e4845b4d27fa23d6ad0975cabae0997cfc7088727b0149e",
+    "reference_ids": [
+      "SSJ",
+      "SSJ-HOUSE"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-d6b368a4-2e58-423a-bc69-8644e5b8fb8f.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:27:11+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "3-3a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_3-3a_v01.png",
+    "image_sha256": "fd135be064de4e9379c852700e9768df42c70f839a638eadcd734bfd5bc126a7",
+    "native_path": "episodes/SH-39/images/sources/SH-39_3-3a_v01_native.png",
+    "native_sha256": "e698b69925d25316c3ab7917e11066dac03329fa1323fdce6d704ff40afcc969",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_3-3a_v01_image.txt",
+    "prompt_sha256": "984b243ccee235285cb5119a65da618fd87e718f33b3c890a4bcb11bbb771c23",
+    "reference_ids": [
+      "EUNUCH",
+      "SSJ-HOUSE"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-5ad1e572-ea48-43a0-ad96-07735206a1a0.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:27:36+09:00",
+    "input_images": [],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "3-3b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_3-3b_v01.png",
+    "image_sha256": "94f1646ccc6e4383defe90a1d24d7e3892249df49545f70fb3f6de75c22337a3",
+    "native_path": "episodes/SH-39/images/sources/SH-39_3-3b_v01_native.png",
+    "native_sha256": "2d7a88ad9afe0ee5209cfeeaa3590315a13f314367e1cd8047d6ef3f0cff6c2f",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_3-3b_v01_image.txt",
+    "prompt_sha256": "69c8ea8feb99a6f38e4b0373793ea6dcc4b99de3c33013156d76d9124139a96a",
+    "reference_ids": [
+      "SEJO",
+      "EUNUCH"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-91ef6b8a-aa24-436a-ba57-a491fa93ec23.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:29:03+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "3-2a",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_3-2a_v02.png",
+    "image_sha256": "c4dd95960cdb9a9ad487d8bda6f7331d6a144cf635786a104cd07da03d515f55",
+    "native_path": "episodes/SH-39/images/sources/SH-39_3-2a_v02_native.png",
+    "native_sha256": "3de67daee622975a113d4cb85db90664b664f000c619aa5167c9c8dab5e9a674",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_3-2a_v02_image.txt",
+    "prompt_sha256": "02d98f7c225459866ff7730a0366513932612128d676df85a9ec1ab21cf204e4",
+    "reference_ids": [
+      "HMH",
+      "SERVANT",
+      "HMH-HOUSE"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-5c1ad022-12a7-46d0-a067-7975d048b340.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:30:32+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "4-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_4-1a_v01.png",
+    "image_sha256": "67557972305b73ff2ebe477c7a4ff040fdef706c77c1e0010b329b4933d80a88",
+    "native_path": "episodes/SH-39/images/sources/SH-39_4-1a_v01_native.png",
+    "native_sha256": "f6dbe9088bf76c8e762b35a60814758691eab7e003d56bc0488355ed41b79256",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_4-1a_v01_image.txt",
+    "prompt_sha256": "01236d9594546bca12b59910379d3a6012c9dee5d67055a37f2e6424bb8645a8",
+    "reference_ids": [
+      "HMH"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-56211709-44ff-4b3d-8adb-bf16de485511.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:31:52+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "4-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_4-1b_v01.png",
+    "image_sha256": "12de7da6d2a5aedbff6cace154a3d6c1aac46ab6b912d38a0a5a5dc883a53fd3",
+    "native_path": "episodes/SH-39/images/sources/SH-39_4-1b_v01_native.png",
+    "native_sha256": "da9ada1a386db42802cad27e9fa63b79fde7fa04e87e3b3b30f30edd654b7e2b",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_4-1b_v01_image.txt",
+    "prompt_sha256": "7c8e42a005595e038ada02db6a053643d70fff955a7ad3dfaffe593d0268b754",
+    "reference_ids": [
+      "BIN-COSTUME",
+      "HMH",
+      "WEDDING"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-c60b4cac-ee36-4995-b843-14bcb5fbe395.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:33:09+09:00",
+    "input_images": [
+      {
+        "path": "library/refs/joseon-15c/LIB-J15-BIN-COSTUME_v01.png",
+        "sha256": "c0688d96d6a987d82b386c3c4027ae8df9663a75310a4430778acddfdd785be8"
+      },
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "4-1c",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_4-1c_v01.png",
+    "image_sha256": "ebb21ed68d3e6000eee16312a246de8c303f90e365a62d6739baea9392c889cf",
+    "native_path": "episodes/SH-39/images/sources/SH-39_4-1c_v01_native.png",
+    "native_sha256": "265f4a191ba0fe2afdf66669392498b6cee645731a3eb39373ee0508e22e2c7b",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_4-1c_v01_image.txt",
+    "prompt_sha256": "5ffee0fc05db9e078f83a2be3fd67b07cf8ea2ceca095d51e153ceded7492bc2",
+    "reference_ids": [
+      "HMH",
+      "YOUNG-KING",
+      "THRONE-HALL"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-9a190f58-8442-4c27-83c7-f2aac5bf64fb.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:33:46+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "4-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_4-2a_v01.png",
+    "image_sha256": "b605e00192943021ad12bc6f93eaacfed8dcca7198d6c15282dae781a8a2efe3",
+    "native_path": "episodes/SH-39/images/sources/SH-39_4-2a_v01_native.png",
+    "native_sha256": "647237b64d2ecab9b845b17ff26533d4788e74619123baa5bcafbfdeff6d5001",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_4-2a_v01_image.txt",
+    "prompt_sha256": "db0dcab1ce71dbba1d14272046f27e115069132b9bf4e9ae7878c5139e30636e",
+    "reference_ids": [
+      "HMH-HOUSE",
+      "VISITORS",
+      "HMH"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-480e8331-4c33-4bda-93c0-c8a52959971d.png",
+    "status": "rejected",
+    "generated_at": "2026-11-09T14:34:26+09:00",
+    "rejection_reason": "방문객 중 왕의 용보·익선관 복제. 왕이 한명회 집을 찾는 잘못된 의미라 제외, 1회 재생성.",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 파일 삭제(AGENTS.md). 입력 해시·이미지 원본·선택 이력은 보존."
+  },
+  {
+    "shot_id": "5-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_5-1a_v01.png",
+    "image_sha256": "e81a3c33930664695a245bc8a75cbd4749d57508d0ba7a8ee07a685a07dc915b",
+    "native_path": "episodes/SH-39/images/sources/SH-39_5-1a_v01_native.png",
+    "native_sha256": "c33484c641b6b51b449e864bef5bd66f7e34d29e987d009cd6e3c1e21b52033d",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_5-1a_v01_image.txt",
+    "prompt_sha256": "6d1ee6501d7f0f2b59ea3bc795d0b728f6cb78b3a9bb190ad27e4893bb142566",
+    "reference_ids": [
+      "HMH",
+      "GATE-1452"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-53550c10-bce2-4ab8-b320-263efae0c24b.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:35:02+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "5-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_5-1b_v01.png",
+    "image_sha256": "a511cfd051f65282e23cc2be96e166295db8462ca1f5d91bad1834bbb4e26893",
+    "native_path": "episodes/SH-39/images/sources/SH-39_5-1b_v01_native.png",
+    "native_sha256": "2c071fd673333bae0d0a4bbb1608febf01aff95d3bb3598b9d81efbf09495e53",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_5-1b_v01_image.txt",
+    "prompt_sha256": "cccad967000f0a1cf4dfc5a20063cae722e9e5f6e18ab509d6958918a9a91803",
+    "reference_ids": [
+      "HMH"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-b6f99e15-ed42-49d5-83ef-e678e724e3f9.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:35:38+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "5-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_5-2a_v01.png",
+    "image_sha256": "6f015c66509c276c7b76f63c32a921d2963e5586b4f01c4163dd875cd5f351c3",
+    "native_path": "episodes/SH-39/images/sources/SH-39_5-2a_v01_native.png",
+    "native_sha256": "9391b8b53c3180045760cb7f865d88145c7e0c56c72ff16497034733c7d409e3",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_5-2a_v01_image.txt",
+    "prompt_sha256": "0ecf1fa5486c3f565527beb038e8fd8e576f29e43b49136a1219b0b89b01bd11",
+    "reference_ids": [
+      "HMH",
+      "BANQUET"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-93c4623a-fa94-4bf5-b8f4-6cc09aaa7d1a.png",
+    "status": "rejected",
+    "generated_at": "2026-11-09T14:36:15+09:00",
+    "rejection_reason": "식탁에 후기풍 청화 문양 그릇·병 생성. 시대 문서에 따라 무문 분청·청동기로 1회 재생성.",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 파일 삭제(AGENTS.md). 입력 해시·이미지 원본·선택 이력은 보존."
+  },
+  {
+    "shot_id": "4-2a",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_4-2a_v02.png",
+    "image_sha256": "651c25aadb24adb574aaf447f31402725f59265b861d1df216720c16b28f7b87",
+    "native_path": "episodes/SH-39/images/sources/SH-39_4-2a_v02_native.png",
+    "native_sha256": "a9ea6843de3337d14792a764e9aee7653192b2c2770e3e044b47f895960f55d0",
+    "native_size": [
+      940,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_4-2a_v02_image.txt",
+    "prompt_sha256": "18dc64f914e2130e248d1236a55def2a981e8ca0e2fb74995cd566a2cd007964",
+    "reference_ids": [
+      "HMH-HOUSE",
+      "VISITORS",
+      "HMH"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-19994d4e-29b7-4c17-a7ef-c7aafd821830.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:37:22+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "5-2a",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_5-2a_v02.png",
+    "image_sha256": "793ab85f12c10c04a36241662f7b4ba44cc7c4f3eb6d17ed78cf58d2bb10799b",
+    "native_path": "episodes/SH-39/images/sources/SH-39_5-2a_v02_native.png",
+    "native_sha256": "770efdb3c2438c22c313a11a05ff64e6a9e952a86d96a0922ff4ee41010c9c12",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_5-2a_v02_image.txt",
+    "prompt_sha256": "a4115e30384225beccee5df650d8e41354b40c1023e7201c028e48b8ceeb317c",
+    "reference_ids": [
+      "HMH",
+      "BANQUET"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-bf068560-f676-4b3e-8956-e0032a5dc769.png",
+    "status": "rejected",
+    "generated_at": "2026-11-09T14:38:48+09:00",
+    "rejection_reason": "그릇은 수정됐으나 1470년대 배경에 세조처럼 보이는 수염 난 왕 추가. 사용자 추가 1회 수정 승인.",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+        "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5"
+      }
+    ],
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 파일 삭제(AGENTS.md). 입력 해시·이미지 원본·선택 이력은 보존."
+  },
+  {
+    "shot_id": "5-2a",
+    "version": "v03",
+    "tool": "built-in image_gen (local background edit)",
+    "image": "episodes/SH-39/images/SH-39_5-2a_v03.png",
+    "image_sha256": "31c5a126f0b94af2c7317b4160d8bb38ce33a6e9dacfa9ed379d26b96f1e78d5",
+    "native_path": "episodes/SH-39/images/sources/SH-39_5-2a_v03_native.png",
+    "native_sha256": "8880f94d84ea19e0559d2377d5e871b2f4bc9ea6e423f370b14c1b3b27d0e092",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_5-2a_v03_image.txt",
+    "prompt_sha256": "615992e4ec375eb8153f14981d6f8909e5e927160a6c3cf5be0fca31d6508983",
+    "reference_ids": [
+      "HMH",
+      "BANQUET"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-cc749f91-9346-4b7c-a610-196480e052b6.png",
+    "status": "pass",
+    "generated_at": "2026-11-09T14:40:31+09:00",
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/SH-39_5-2a_v02.png",
+        "sha256": "793ab85f12c10c04a36241662f7b4ba44cc7c4f3eb6d17ed78cf58d2bb10799b",
+        "role": "edit target"
+      }
+    ],
+    "additional_retry_authorization": "사용자 “배경 왕을 빼고 1회 추가 수정” (2026-11-09)",
+    "inspection": "Codex 직접 열람 점검 완료; 사용자 승인 ② 대기",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
+  },
+  {
+    "shot_id": "3-1b",
+    "version": "v02",
+    "tool": "built-in image_gen (reaction-shot recompose)",
+    "image": "episodes/SH-39/images/SH-39_3-1b_v02.png",
+    "image_sha256": "51bce254d05c33e6ca6f871fa38a6347c68436f852493a24f86a15a8009b28ec",
+    "native_path": "episodes/SH-39/images/sources/SH-39_3-1b_v02_native.png",
+    "native_sha256": "9bcea498bafd52d32d0384d082af33b6be3e95bbe284b01354ea3117bf59ec70",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_3-1b_v02_image.txt",
+    "prompt_sha256": "2e9b6ca7b62bab87754078cc992e7db53cb6b13c6d4be44751206438327b2524",
+    "reference_ids": [
+      "OFFICIALS",
+      "BANQUET"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-39/images/SH-39_3-1b_v01.png",
+        "sha256": "b8d769184af7ffabdd03551cebad112cbf93cf0a1513bac7fc7f167719967d3f",
+        "role": "edit target and visual style reference; remove named main cast"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-13605a66-fe5f-4693-ad9a-944c7abf1646.png",
+    "generated_at": "2026-11-09T14:48:53+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 열람: 익명 신하 4명, 왕·신숙주·세자·팔 잡는 동작 없음. 사용자 승인 ② 대기.",
+    "user_request": "3-1b 왕이랑 신숙주는 제외, 신하 수를 줄여 놀라는 장면만",
+    "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
   }
 ]

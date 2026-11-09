@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame.
 A boy king on a throne and an older official in deep red standing before him.
-Motion: Han slowly folds his hands and bows slightly.
+Motion: the older red-robed official inclines his head slightly toward the boy king. Keep his hands concealed inside the sleeves exactly as in the starting frame; do not reveal or generate new fingers. The boy king remains seated and still.
 Camera: slow push-in past Han toward the king.
 Keep the king's black two-tiered ikseongwan: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps and the officials' samo caps (one rigid rounded cap with two small side wings) exactly as in the frame, never changing shape. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
 Approximate length: about 3.3 seconds. Target clip length: about 6 seconds (max 8); use the extra time to hold the same slow motion.

@@ -163,9 +163,10 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 7.1,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-39/images/SH-39_1-1a_v01.png",
-          "image_sha256": "34f10406c4f602fa1a73b8c0f445bfac8969f325018b140751557a951fd960d3"
+          "image_sha256": "34f10406c4f602fa1a73b8c0f445bfac8969f325018b140751557a951fd960d3",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         },
         {
           "id": "1-1b",
@@ -175,7 +176,10 @@
             "HMH"
           ],
           "estimated_duration_seconds": 4.5,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_1-1b_v01.png",
+          "image_sha256": "6bb45aed67d346bb817f0278b20d990d8b158ef95869868e8b233ed55bb0621d",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -190,7 +194,7 @@
       "shots": [
         {
           "id": "2-1a",
-          "image_prompt": "episodes/SH-39/prompts/SH-39_2-1a_v01_image.txt",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_2-1a_v02_image.txt",
           "motion_prompt": "episodes/SH-39/prompts/SH-39_2-1a_v01_motion.txt",
           "reference_ids": [
             "HMH",
@@ -198,17 +202,23 @@
             "SUYANG-ROOM"
           ],
           "estimated_duration_seconds": 7.4,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_2-1a_v02.png",
+          "image_sha256": "df9cb4f14c6f7789d9cd8f1dbbfa06e225e497d66b19c1c5f803b71783bcfa64",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         },
         {
           "id": "2-1b",
-          "image_prompt": "episodes/SH-39/prompts/SH-39_2-1b_v01_image.txt",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_2-1b_v02_image.txt",
           "motion_prompt": "episodes/SH-39/prompts/SH-39_2-1b_v01_motion.txt",
           "reference_ids": [
             "HMH"
           ],
           "estimated_duration_seconds": 4.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_2-1b_v02.png",
+          "image_sha256": "969215a1c7b727c4be91a04afbc1b9248273b155642e75d8683e75fb27a28ca7",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -231,7 +241,10 @@
             "THRONE-HALL"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_2-2a_v01.png",
+          "image_sha256": "04ecdca034f6faeedba2d8d87e4f01a398d2444efacb17a6decd443090226921",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -253,20 +266,24 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 6.6,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_3-1a_v01.png",
+          "image_sha256": "4d0cd30af576845fba1a7f4e73cb6cca32edd8159f48015ebc0010546cd3b239",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         },
         {
           "id": "3-1b",
-          "image_prompt": "episodes/SH-39/prompts/SH-39_3-1b_v01_image.txt",
-          "motion_prompt": "episodes/SH-39/prompts/SH-39_3-1b_v01_motion.txt",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_3-1b_v02_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_3-1b_v02_motion.txt",
           "reference_ids": [
-            "SSJ",
             "OFFICIALS",
-            "PRINCE",
             "BANQUET"
           ],
           "estimated_duration_seconds": 5.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_3-1b_v02.png",
+          "image_sha256": "51bce254d05c33e6ca6f871fa38a6347c68436f852493a24f86a15a8009b28ec",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -279,7 +296,7 @@
       "shots": [
         {
           "id": "3-2a",
-          "image_prompt": "episodes/SH-39/prompts/SH-39_3-2a_v01_image.txt",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_3-2a_v02_image.txt",
           "motion_prompt": "episodes/SH-39/prompts/SH-39_3-2a_v01_motion.txt",
           "reference_ids": [
             "HMH",
@@ -287,7 +304,10 @@
             "HMH-HOUSE"
           ],
           "estimated_duration_seconds": 6.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_3-2a_v02.png",
+          "image_sha256": "c4dd95960cdb9a9ad487d8bda6f7331d6a144cf635786a104cd07da03d515f55",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         },
         {
           "id": "3-2b",
@@ -298,7 +318,10 @@
             "SSJ-HOUSE"
           ],
           "estimated_duration_seconds": 4.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_3-2b_v01.png",
+          "image_sha256": "4a08eb39d796996f3b268300e7617d6591072a341f5a72b287b4acb29a7632a3",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -318,7 +341,10 @@
             "SSJ-HOUSE"
           ],
           "estimated_duration_seconds": 5.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_3-3a_v01.png",
+          "image_sha256": "fd135be064de4e9379c852700e9768df42c70f839a638eadcd734bfd5bc126a7",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         },
         {
           "id": "3-3b",
@@ -329,7 +355,10 @@
             "EUNUCH"
           ],
           "estimated_duration_seconds": 5.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_3-3b_v01.png",
+          "image_sha256": "94f1646ccc6e4383defe90a1d24d7e3892249df49545f70fb3f6de75c22337a3",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -350,7 +379,10 @@
             "HMH"
           ],
           "estimated_duration_seconds": 4.1,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_4-1a_v01.png",
+          "image_sha256": "67557972305b73ff2ebe477c7a4ff040fdef706c77c1e0010b329b4933d80a88",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         },
         {
           "id": "4-1b",
@@ -362,7 +394,10 @@
             "WEDDING"
           ],
           "estimated_duration_seconds": 5.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_4-1b_v01.png",
+          "image_sha256": "12de7da6d2a5aedbff6cace154a3d6c1aac46ab6b912d38a0a5a5dc883a53fd3",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         },
         {
           "id": "4-1c",
@@ -374,7 +409,10 @@
             "THRONE-HALL"
           ],
           "estimated_duration_seconds": 3.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_4-1c_v01.png",
+          "image_sha256": "ebb21ed68d3e6000eee16312a246de8c303f90e365a62d6739baea9392c889cf",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -387,7 +425,7 @@
       "shots": [
         {
           "id": "4-2a",
-          "image_prompt": "episodes/SH-39/prompts/SH-39_4-2a_v01_image.txt",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_4-2a_v02_image.txt",
           "motion_prompt": "episodes/SH-39/prompts/SH-39_4-2a_v01_motion.txt",
           "reference_ids": [
             "HMH-HOUSE",
@@ -395,7 +433,10 @@
             "HMH"
           ],
           "estimated_duration_seconds": 6.1,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_4-2a_v02.png",
+          "image_sha256": "651c25aadb24adb574aaf447f31402725f59265b861d1df216720c16b28f7b87",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -420,7 +461,10 @@
             "GATE-1452"
           ],
           "estimated_duration_seconds": 6.1,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_5-1a_v01.png",
+          "image_sha256": "e81a3c33930664695a245bc8a75cbd4749d57508d0ba7a8ee07a685a07dc915b",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         },
         {
           "id": "5-1b",
@@ -430,7 +474,10 @@
             "HMH"
           ],
           "estimated_duration_seconds": 5.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_5-1b_v01.png",
+          "image_sha256": "a511cfd051f65282e23cc2be96e166295db8462ca1f5d91bad1834bbb4e26893",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     },
@@ -443,14 +490,17 @@
       "shots": [
         {
           "id": "5-2a",
-          "image_prompt": "episodes/SH-39/prompts/SH-39_5-2a_v01_image.txt",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_5-2a_v03_image.txt",
           "motion_prompt": "episodes/SH-39/prompts/SH-39_5-2a_v01_motion.txt",
           "reference_ids": [
             "HMH",
             "BANQUET"
           ],
           "estimated_duration_seconds": 6.2,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-39/images/SH-39_5-2a_v03.png",
+          "image_sha256": "31c5a126f0b94af2c7317b4160d8bb38ce33a6e9dacfa9ed379d26b96f1e78d5",
+          "approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
         }
       ]
     }
@@ -458,5 +508,6 @@
   "review_file": "episodes/SH-39/qa/review.json",
   "notion_page_id": "413aeb6ca5a981b98d3adc84cff3e454",
   "workflow_stage": "draft",
-  "scene_plan_approval": "2026-11-09 사용자 “그대로 진행할꺼야” — 장면 18숏 구성·참조(SEJO·HMH·SSJ 기준 시트, BIN-COSTUME 라이브러리) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님"
+  "scene_plan_approval": "2026-11-09 사용자 “그대로 진행할꺼야” — 장면 18숏 구성·참조(SEJO·HMH·SSJ 기준 시트, BIN-COSTUME 라이브러리) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님",
+  "scene_approval_note": "2026-11-09 사용자 “이렇게 확정할게!” — 3-1b v02 수정 반영한 장면 18장 모아 보기 v02 승인 ②."
 }

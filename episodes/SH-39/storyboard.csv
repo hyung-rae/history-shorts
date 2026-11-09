@@ -3,30 +3,30 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 한 신하가, 왕의 팔을 꺾어 버립니다.
 세조는 웃어넘기는 듯했습니다.",episodes/SH-39/images/SH-39_1-1a_v01.png,episodes/SH-39/prompts/SH-39_1-1a_v01_image.txt,episodes/SH-39/prompts/SH-39_1-1a_v01_motion.txt,7.1
 1-1,1-1b,"하지만 그날 밤,
-그를 살린 건 동료 한명회의 한마디였습니다.",,episodes/SH-39/prompts/SH-39_1-1b_v01_image.txt,episodes/SH-39/prompts/SH-39_1-1b_v01_motion.txt,4.5
+그를 살린 건 동료 한명회의 한마디였습니다.",episodes/SH-39/images/SH-39_1-1b_v01.png,episodes/SH-39/prompts/SH-39_1-1b_v01_image.txt,episodes/SH-39/prompts/SH-39_1-1b_v01_motion.txt,4.5
 2-1,2-1a,"한명회는 눈치와 지략이 남달랐던 사람입니다.
-그 덕에, 수양대군 곁에서 계유정난의 일등공신이 됩니다.",,episodes/SH-39/prompts/SH-39_2-1a_v01_image.txt,episodes/SH-39/prompts/SH-39_2-1a_v01_motion.txt,7.4
-2-1,2-1b,"죽일 사람과 살릴 사람을 적은 살생부도, 그의 손에서 나왔다고 전해지죠.",,episodes/SH-39/prompts/SH-39_2-1b_v01_image.txt,episodes/SH-39/prompts/SH-39_2-1b_v01_motion.txt,4.9
+그 덕에, 수양대군 곁에서 계유정난의 일등공신이 됩니다.",episodes/SH-39/images/SH-39_2-1a_v02.png,episodes/SH-39/prompts/SH-39_2-1a_v02_image.txt,episodes/SH-39/prompts/SH-39_2-1a_v01_motion.txt,7.4
+2-1,2-1b,"죽일 사람과 살릴 사람을 적은 살생부도, 그의 손에서 나왔다고 전해지죠.",episodes/SH-39/images/SH-39_2-1b_v02.png,episodes/SH-39/prompts/SH-39_2-1b_v02_image.txt,episodes/SH-39/prompts/SH-39_2-1b_v01_motion.txt,4.9
 2-2,2-2a,"그렇게 수양대군은 왕, 세조가 됩니다.
-세조는 그런 그를 누구보다 아꼈고, 항상 곁에 두었습니다.",,episodes/SH-39/prompts/SH-39_2-2a_v01_image.txt,episodes/SH-39/prompts/SH-39_2-2a_v01_motion.txt,7.0
+세조는 그런 그를 누구보다 아꼈고, 항상 곁에 두었습니다.",episodes/SH-39/images/SH-39_2-2a_v01.png,episodes/SH-39/prompts/SH-39_2-2a_v01_image.txt,episodes/SH-39/prompts/SH-39_2-2a_v01_motion.txt,7.0
 3-1,3-1a,"다시, 그날의 술자리.
-흥이 오른 세조가, 신숙주에게 자기 팔을 꺾어 보라며 장난을 겁니다.",,episodes/SH-39/prompts/SH-39_3-1a_v01_image.txt,episodes/SH-39/prompts/SH-39_3-1a_v01_motion.txt,6.6
-3-1,3-1b,"취한 신숙주는 정말로 힘껏 꺾어 버리고, 그 자리에 있던 모두의 얼굴이 하얗게 질립니다.",,episodes/SH-39/prompts/SH-39_3-1b_v01_image.txt,episodes/SH-39/prompts/SH-39_3-1b_v01_motion.txt,5.9
+흥이 오른 세조가, 신숙주에게 자기 팔을 꺾어 보라며 장난을 겁니다.",episodes/SH-39/images/SH-39_3-1a_v01.png,episodes/SH-39/prompts/SH-39_3-1a_v01_image.txt,episodes/SH-39/prompts/SH-39_3-1a_v01_motion.txt,6.6
+3-1,3-1b,"취한 신숙주는 정말로 힘껏 꺾어 버리고, 그 자리에 있던 모두의 얼굴이 하얗게 질립니다.",episodes/SH-39/images/SH-39_3-1b_v02.png,episodes/SH-39/prompts/SH-39_3-1b_v02_image.txt,episodes/SH-39/prompts/SH-39_3-1b_v02_motion.txt,5.9
 3-2,3-2a,"술자리가 끝난 뒤, 한명회는 신숙주의 집에 사람을 보냅니다.
-“오늘은 책 읽지 말고, 불 끄고 자라.”",,episodes/SH-39/prompts/SH-39_3-2a_v01_image.txt,episodes/SH-39/prompts/SH-39_3-2a_v01_motion.txt,6.9
-3-2,3-2b,"술에 취해도 자기 전엔 꼭 책을 읽던, 신숙주의 버릇을 알고 있었던 거죠.",,episodes/SH-39/prompts/SH-39_3-2b_v01_image.txt,episodes/SH-39/prompts/SH-39_3-2b_v01_motion.txt,4.7
-3-3,3-3a,"그날 밤, 세조가 보낸 내시가 찾아왔을 때, 신숙주의 방은 캄캄했습니다.",,episodes/SH-39/prompts/SH-39_3-3a_v01_image.txt,episodes/SH-39/prompts/SH-39_3-3a_v01_motion.txt,5.0
+“오늘은 책 읽지 말고, 불 끄고 자라.”",episodes/SH-39/images/SH-39_3-2a_v02.png,episodes/SH-39/prompts/SH-39_3-2a_v02_image.txt,episodes/SH-39/prompts/SH-39_3-2a_v01_motion.txt,6.9
+3-2,3-2b,"술에 취해도 자기 전엔 꼭 책을 읽던, 신숙주의 버릇을 알고 있었던 거죠.",episodes/SH-39/images/SH-39_3-2b_v01.png,episodes/SH-39/prompts/SH-39_3-2b_v01_image.txt,episodes/SH-39/prompts/SH-39_3-2b_v01_motion.txt,4.7
+3-3,3-3a,"그날 밤, 세조가 보낸 내시가 찾아왔을 때, 신숙주의 방은 캄캄했습니다.",episodes/SH-39/images/SH-39_3-3a_v01.png,episodes/SH-39/prompts/SH-39_3-3a_v01_image.txt,episodes/SH-39/prompts/SH-39_3-3a_v01_motion.txt,5.0
 3-3,3-3b,"정말 취해서 그랬구나.
-세조는 그렇게 넘어갔고, 신숙주는 무사했다고 전해집니다.",,episodes/SH-39/prompts/SH-39_3-3b_v01_image.txt,episodes/SH-39/prompts/SH-39_3-3b_v01_motion.txt,5.9
-4-1,4-1a,"한명회의 수는, 세조를 왕으로 만든 데서 끝나지 않았습니다.",,episodes/SH-39/prompts/SH-39_4-1a_v01_image.txt,episodes/SH-39/prompts/SH-39_4-1a_v01_motion.txt,4.1
+세조는 그렇게 넘어갔고, 신숙주는 무사했다고 전해집니다.",episodes/SH-39/images/SH-39_3-3b_v01.png,episodes/SH-39/prompts/SH-39_3-3b_v01_image.txt,episodes/SH-39/prompts/SH-39_3-3b_v01_motion.txt,5.9
+4-1,4-1a,"한명회의 수는, 세조를 왕으로 만든 데서 끝나지 않았습니다.",episodes/SH-39/images/SH-39_4-1a_v01.png,episodes/SH-39/prompts/SH-39_4-1a_v01_image.txt,episodes/SH-39/prompts/SH-39_4-1a_v01_motion.txt,4.1
 4-1,4-1b,"세조의 아들 예종에게 딸 하나를,
-세조의 손자 성종에게 또 다른 딸을 시집보냅니다.",,episodes/SH-39/prompts/SH-39_4-1b_v01_image.txt,episodes/SH-39/prompts/SH-39_4-1b_v01_motion.txt,5.9
-4-1,4-1c,"왕을 만든 신하가, 이제 왕의 장인어른이 된 거죠.",,episodes/SH-39/prompts/SH-39_4-1c_v01_image.txt,episodes/SH-39/prompts/SH-39_4-1c_v01_motion.txt,3.3
+세조의 손자 성종에게 또 다른 딸을 시집보냅니다.",episodes/SH-39/images/SH-39_4-1b_v01.png,episodes/SH-39/prompts/SH-39_4-1b_v01_image.txt,episodes/SH-39/prompts/SH-39_4-1b_v01_motion.txt,5.9
+4-1,4-1c,"왕을 만든 신하가, 이제 왕의 장인어른이 된 거죠.",episodes/SH-39/images/SH-39_4-1c_v01.png,episodes/SH-39/prompts/SH-39_4-1c_v01_image.txt,episodes/SH-39/prompts/SH-39_4-1c_v01_motion.txt,3.3
 4-2,4-2a,"그의 권세는 하늘을 찔렀습니다.
-집 앞은 늘 손님으로 가득했고 뇌물이 끊이지 않았습니다.",,episodes/SH-39/prompts/SH-39_4-2a_v01_image.txt,episodes/SH-39/prompts/SH-39_4-2a_v01_motion.txt,6.1
+집 앞은 늘 손님으로 가득했고 뇌물이 끊이지 않았습니다.",episodes/SH-39/images/SH-39_4-2a_v02.png,episodes/SH-39/prompts/SH-39_4-2a_v02_image.txt,episodes/SH-39/prompts/SH-39_4-2a_v01_motion.txt,6.1
 5-1,5-1a,"그런데 이 모든 걸 가진 사람이,
-처음엔 과거에 번번이 떨어지던 궁궐 문지기였습니다.",,episodes/SH-39/prompts/SH-39_5-1a_v01_image.txt,episodes/SH-39/prompts/SH-39_5-1a_v01_motion.txt,6.1
+처음엔 과거에 번번이 떨어지던 궁궐 문지기였습니다.",episodes/SH-39/images/SH-39_5-1a_v01.png,episodes/SH-39/prompts/SH-39_5-1a_v01_image.txt,episodes/SH-39/prompts/SH-39_5-1a_v01_motion.txt,6.1
 5-1,5-1b,"왕을 만들고, 두 왕의 장인이 되기까지.
-그를 만든 건 칼이 아니라, 눈치였습니다.",,episodes/SH-39/prompts/SH-39_5-1b_v01_image.txt,episodes/SH-39/prompts/SH-39_5-1b_v01_motion.txt,5.9
+그를 만든 건 칼이 아니라, 눈치였습니다.",episodes/SH-39/images/SH-39_5-1b_v01.png,episodes/SH-39/prompts/SH-39_5-1b_v01_image.txt,episodes/SH-39/prompts/SH-39_5-1b_v01_motion.txt,5.9
 5-2,5-2a,"눈치가 밥 먹여 준다는 말, 있죠.
-한명회의 눈치는, 밥이 아니라 권력을 먹여 줬습니다.",,episodes/SH-39/prompts/SH-39_5-2a_v01_image.txt,episodes/SH-39/prompts/SH-39_5-2a_v01_motion.txt,6.2
+한명회의 눈치는, 밥이 아니라 권력을 먹여 줬습니다.",episodes/SH-39/images/SH-39_5-2a_v03.png,episodes/SH-39/prompts/SH-39_5-2a_v03_image.txt,episodes/SH-39/prompts/SH-39_5-2a_v01_motion.txt,6.2

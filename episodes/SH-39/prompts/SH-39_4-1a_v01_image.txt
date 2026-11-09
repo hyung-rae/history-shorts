@@ -9,3 +9,6 @@ Keep the upper 22-33% of the frame calm and low in detail for later subtitles; k
 No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
 
 OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+REFERENCE IDENTITY LOCK: In the cast sheet, the LEFT pair is the broad-jawed king with a full dark beard; the MIDDLE pair is Han Myeong-hoe, the thin long-faced man with narrow eyes, thin moustache and sparse pointed goatee; the RIGHT pair is Sin Suk-ju, the rounder scholarly man with the fuller neat beard. The small upper inset is OLD Han, not another person. Depict only the characters requested in this scene. Use the sheet for identity, NOT its multi-panel layout. Do not swap the middle man with the king.
+

@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Grand Prince Suyang's private quarters at night, autumn 1453 CE (15th century), Joseon dynasty, Korea.
+Use the attached approved reference sheet(s) HMH, SEJO: keep the same faces, ages, beards, costumes and caps exactly. For SEJO/HMH use the variant that fits this scene's year as described.
+Reference notes: SUYANG-ROOM: Grand Prince Suyang's private quarters at night, autumn 1453: small lamp-lit ondol room, low table with a sheet of paper showing only abstract unreadable strokes, a sheathed sword leaning against the wall (not drawn), paper door with shadows.
+Create ONE still starting frame: Han Myeong-hoe, about 38 in a plain dark green robe with no badge, kneels at a low lamp-lit table and points to a sheet of paper; beside him Grand Prince Suyang (the future King Sejo, navy robe, no badge, samo cap) listens intently.
+Composition: Foreground: the low table and lamp. Midground: both men, waist-up, Han slightly nearer the camera. Background: paper door, a sheathed sword leaning on the wall.
+Lighting and palette: Cold blue-grey night with one warm lamp between them, strong chiaroscuro.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

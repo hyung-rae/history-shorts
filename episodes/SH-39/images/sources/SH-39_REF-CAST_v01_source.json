@@ -1,0 +1,12 @@
+{
+  "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-be5dd30c-a5b4-40e4-a427-cf7027f04497.png",
+  "saved_path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+  "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "prompt_path": "episodes/SH-39/prompts/SH-39_reference-sheet_v01.txt",
+  "prompt_sha256": "718888a904b5ed4c5e60d3d98d46c3105ef64bc8eba48e7672c6ab6d907cff95",
+  "note": "입력 전문은 prompt_path 한 곳에 보존. 원본 이미지를 변경 없이 복사."
+}

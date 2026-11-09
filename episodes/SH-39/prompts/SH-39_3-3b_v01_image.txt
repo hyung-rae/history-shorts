@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the king's private chamber in the palace late at night, about 1460 CE, Joseon dynasty, Korea.
+Use the attached approved reference sheet(s) SEJO: keep the same faces, ages, beards, costumes and caps exactly. For SEJO/HMH use the variant that fits this scene's year as described.
+Reference notes: EUNUCH: Palace eunuch sent at night: beardless smooth-faced middle-aged man in a dark blue-grey robe and black hat, holding a small paper lantern, quiet and watchful.
+Create ONE still starting frame: King Sejo sits on a floor cushion by a low table, listening to the kneeling eunuch's report; the king's tense face relaxes into a faint amused smile.
+Composition: King waist-up in the midground, eunuch kneeling small in the foreground from behind, folding screen behind the king.
+Lighting and palette: Warm low lamplight, calm amber palette.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

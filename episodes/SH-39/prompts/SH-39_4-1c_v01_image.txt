@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: an early-Joseon council hall by day, 1469-1470 CE, Joseon dynasty, Korea.
+Use the attached approved reference sheet(s) HMH: keep the same faces, ages, beards, costumes and caps exactly. For SEJO/HMH use the variant that fits this scene's year as described.
+Reference notes: YOUNG-KING: King Seongjong at 13 (1469-1470): slim boy, serious face, bright crimson gonryongpo with gold dragon roundels, black two-tiered ikseongwan: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, jade belt, seated very upright on the throne. THRONE-HALL: Early-Joseon council hall interior (1455-1470): raised wooden throne platform with a red-lacquered chair and a sun-moon-five-peaks folding screen behind, red-brown pillars, polished wooden floor, officials in rows; never a copy of present-day restored halls.
+Create ONE still starting frame: Boy-king Seongjong, about 13, sits very upright on the throne; before him the elder Han Myeong-hoe, grey-streaked goatee, stands with folded hands and a satisfied, fatherly look.
+Composition: Low angle from behind Han's shoulder (Han large in the right foreground), the young king in the midground on the raised platform.
+Lighting and palette: Soft daylight, warm gold on the throne.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

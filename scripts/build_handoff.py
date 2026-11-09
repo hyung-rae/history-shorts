@@ -25,7 +25,7 @@ def readme(m,shots,upload,thumb):
         '| 폴더 | 컷 | 초 | 내레이션'+(' (〃 = 위 숏과 같은 내레이션)' if any(r.endswith('| 〃 |') for r in rows) else '')+' |','|---|---|---|---|',*rows,'',
         '## 업로드할 때 (패키지 밖, 프로젝트 폴더)','',
         f'- 제목·설명·태그: `{upload}`',
-        f'- 썸네일: `{thumb}`' if thumb else '- 썸네일: 아직 없음(작업자에게 요청)',''])
+        f'- 썸네일: `{thumb}`' if thumb else '- 썸네일: 따로 만들지 않음(사용자가 장면 이미지 중 선택)',''])
 
 
 def build(manifest,root=ROOT):

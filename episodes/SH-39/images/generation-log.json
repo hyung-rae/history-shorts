@@ -1,0 +1,55 @@
+[
+  {
+    "reference_ids": [
+      "SEJO",
+      "HMH",
+      "SSJ"
+    ],
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+    "image_sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "export": "native unchanged; no upscale or crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_reference-sheet_v01.txt",
+    "prompt_sha256": "718888a904b5ed4c5e60d3d98d46c3105ef64bc8eba48e7672c6ab6d907cff95",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-be5dd30c-a5b4-40e4-a427-cf7027f04497.png",
+    "generated_at": "2026-11-09T14:13:18+09:00",
+    "status": "pass",
+    "approval_note": "2026-11-09 사용자 “이걸로 하자” — SEJO·HMH·SSJ 기준 시트 v01 승인 ①.",
+    "inspection": "episodes/SH-39/qa/reference-review-v01.md"
+  },
+  {
+    "shot_id": "1-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-39/images/SH-39_1-1a_v01.png",
+    "image_sha256": "34f10406c4f602fa1a73b8c0f445bfac8969f325018b140751557a951fd960d3",
+    "native_path": "episodes/SH-39/images/sources/SH-39_1-1a_v01_native.png",
+    "native_sha256": "7a5d6bdb98ba2c2b6d84c5901b1a124c5a113583134a3f3b9689829ada99af2a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; inspect final crop",
+    "prompt_path": "episodes/SH-39/prompts/SH-39_1-1a_v01_image.txt",
+    "prompt_sha256": "1babf39c8bde9b58e9d8b8cfe1ad7471ca2a28b76a9020d06709db925f7531d1",
+    "reference_ids": [
+      "SEJO",
+      "SSJ",
+      "HMH",
+      "BANQUET",
+      "OFFICIALS"
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1beb8-0813-7c90-9dab-ab53437aa6ec/exec-5367663a-0b8c-4b92-b4fc-4e1e1bbea9a0.png",
+    "status": "pending",
+    "generated_at": "2026-11-09T14:15:48+09:00"
+  }
+]

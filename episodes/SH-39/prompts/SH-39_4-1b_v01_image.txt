@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: an early-Joseon palace courtyard during a royal wedding rite, 1460s CE, Joseon dynasty, Korea.
+Use the attached approved reference sheet(s) BIN-COSTUME, HMH: keep the same faces, ages, beards, costumes and caps exactly. For SEJO/HMH use the variant that fits this scene's year as described.
+Reference notes: WEDDING: Royal wedding rite in an early-Joseon palace courtyard: stone-paved yard, court ladies in muted green and blue robes, a palanquin, banners without writing; the bride's face small and lowered.
+Create ONE still starting frame: A young royal bride in layered ceremonial robes walks slowly along a stone path escorted by court ladies; at the side, Han Myeong-hoe in deep red bows low, a proud father.
+Composition: Bride in the midground centre, full figure, face small and lowered. Han in the right foreground, three-quarter. Background: palace gate, banners without writing.
+Lighting and palette: Bright festive daylight, rich reds and greens.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

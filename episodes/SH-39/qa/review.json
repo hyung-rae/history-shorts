@@ -1,0 +1,35 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": null,
+    "reviewer": "Claude Code 독립 검수 에이전트(작성 세션과 분리)",
+    "reviewed_at": "2026-11-09",
+    "evidence": [
+      "episodes/SH-39/qa/history-review-v1.10.md",
+      "확정 v1.10 대본 연결 claim 11개 pass(주의 C02·C07·C08·C13·C14·C16), unused 6개(C03·C05·C09·C12·C15·C17), 수정필요 0",
+      "C08 귀띔 일화는 야사(원전 미확인), ‘모두 질림’·‘세조는 넘어갔고’는 사용자 요청 과장·S08 판본 → 인계 안내에 남길 것",
+      "지문은 4단계 인계 때 채운다(stage4_인계.md)"
+    ]
+  },
+  "image": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "consistency": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

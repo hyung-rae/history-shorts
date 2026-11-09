@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a dim study at night, autumn 1453 CE, Joseon dynasty, Korea.
+Use the attached approved reference sheet(s) HMH: keep the same faces, ages, beards, costumes and caps exactly. For SEJO/HMH use the variant that fits this scene's year as described.
+Create ONE still starting frame: Close view of Han Myeong-hoe's hand holding a brush over a long paper list of unreadable abstract strokes; his face above, half in shadow, eyes cold and focused.
+Composition: Foreground: hand, brush and paper in sharp focus. Midground: his face partly lit. Background: darkness.
+Lighting and palette: Single low lamp from below, cold shadows, desaturated palette with a hint of red.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

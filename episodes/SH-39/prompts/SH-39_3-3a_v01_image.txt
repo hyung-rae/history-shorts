@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the yard of Sin Suk-ju's house late at night, about 1460 CE, Joseon dynasty, Korea.
+Use the attached approved reference sheet(s) : keep the same faces, ages, beards, costumes and caps exactly.
+Reference notes: EUNUCH: Palace eunuch sent at night: beardless smooth-faced middle-aged man in a dark blue-grey robe and black hat, holding a small paper lantern, quiet and watchful. SSJ-HOUSE: Sin Suk-ju's tiled-roof scholar's house in Hanyang at night: small study with paper-lattice windows, low writing desk, stacked thread-bound books with unreadable covers, a brass oil lamp, ink stone and brush; outside, a narrow stone-paved yard and low wall.
+Create ONE still starting frame: A palace eunuch with a small paper lantern stands in the narrow yard looking at a completely dark paper-lattice window; no light inside.
+Composition: Eunuch from behind three-quarter in the foreground left, the dark window and tiled eaves in the midground.
+Lighting and palette: Deep blue moonlight, only the small lantern glow; the window black.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

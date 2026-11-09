@@ -1,0 +1,462 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-39",
+  "version": "draft-01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    1080,
+    1920
+  ],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "2-2",
+    "3-1",
+    "3-2",
+    "3-3",
+    "4-1",
+    "4-2",
+    "5-1",
+    "5-2"
+  ],
+  "files": {
+    "script": "episodes/SH-39/script.md",
+    "claims": "episodes/SH-39/claims.json",
+    "project_settings": "episodes/SH-39/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-39/storyboard.csv",
+    "handoff_readme": "episodes/SH-39/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "SEJO",
+      "kind": "image",
+      "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+      "status": "pass",
+      "subject": "세조 40대 (1455~1468, 1453 수양대군 복식 변형 포함)",
+      "basis": "생몰 1417~1468=[확인], 왕 복식 대홍 곤룡포·금 오조룡보·익선관(1444 이후 제도)=[확인 제도], 얼굴=[재구성](어진 원본 없음), 1453 대군 복식=[재구성](흉배 1454 이전)",
+      "prompt": "episodes/SH-39/prompts/SH-39_reference-sheet_v01.txt",
+      "description": "King Sejo at about 40-45 (1455-1468): broad-shouldered sturdy build, square jaw, strong brow, intense dark eyes, full black moustache and short thick black beard; bright crimson narrow-sleeved round-collared royal robe (gonryongpo) with round gold five-claw dragon roundels on chest and shoulders, black two-tiered ikseongwan: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, jade belt. 1453 variant (Grand Prince Suyang, before the throne): same face, dark navy round-collared robe with NO badge, black gauze samo cap: one rigid rounded cap with two small flat side wings, no brim, no tall crown, plain dark belt.",
+      "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5",
+      "approval_note": "2026-11-09 사용자 “이걸로 하자” — SEJO·HMH·SSJ 기준 시트 v01 승인 ①."
+    },
+    {
+      "id": "HMH",
+      "kind": "image",
+      "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+      "status": "pass",
+      "subject": "한명회 40대 중반 기준 + 1452 궁지기(30대 후반)·1460년대 이후 50~60대 변형",
+      "basis": "생몰 1415~1487=[확인], 1452 경덕궁직·1453 정난공신=[확인], 얼굴=[재구성](초상 미열람), 복식=단령·사모, 흉배는 1454 이후 당상관만 작고 흐릿하게=[재구성](제도 시작 1454 [확인])",
+      "prompt": "episodes/SH-39/prompts/SH-39_reference-sheet_v01.txt",
+      "description": "Han Myeong-hoe at about 45 (1460): lean wiry build, long narrow face, high cheekbones, sharp watchful narrow eyes with a faint knowing half-smile, thin black moustache and a sparse pointed goatee; muted deep madder-red round-collared official robe (danryeong), clearly duller than a king's bright crimson, with a small faded indistinct square chest badge (only for scenes from 1455 on), black gauze samo cap: one rigid rounded cap with two small flat side wings, no brim, no tall crown, belt with small gold-toned plaques. 1452-1453 variant: same face, about 38, slightly thinner, plain dark green danryeong with NO badge, same samo cap. Elder variant (1469-1480s): same face and bone structure, grey-streaked moustache and goatee, deeper lines, fuller robe, same samo cap.",
+      "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5",
+      "approval_note": "2026-11-09 사용자 “이걸로 하자” — SEJO·HMH·SSJ 기준 시트 v01 승인 ①."
+    },
+    {
+      "id": "SSJ",
+      "kind": "image",
+      "path": "episodes/SH-39/images/refs/SH-39_REF-CAST_v01.png",
+      "status": "pass",
+      "subject": "신숙주 40대 (1457~1468)",
+      "basis": "생몰 1417~1475=[확인], 얼굴=[재구성](후대 초상 미열람), 포 색=[재구성](15세기 당상관 포 색 미확인, 한명회와 구별 위해 짙은 남색)",
+      "prompt": "episodes/SH-39/prompts/SH-39_reference-sheet_v01.txt",
+      "description": "Sin Suk-ju at about 43: medium build, rounded scholarly face, gentle intelligent eyes, neat black moustache and full trimmed black beard; formal: deep indigo round-collared danryeong with a small faded indistinct square chest badge, black gauze samo cap: one rigid rounded cap with two small flat side wings, no brim, no tall crown, plain dark belt. At home at night: plain light-grey ramie house robe tied with a thin cord, black horsehair headband (manggeon) over a neat topknot, no hat.",
+      "sha256": "bbf7f3b9c2761b5f7540574528d46ae2de0e7533bba64d7e76d49f0f0c0f45c5",
+      "approval_note": "2026-11-09 사용자 “이걸로 하자” — SEJO·HMH·SSJ 기준 시트 v01 승인 ①."
+    },
+    {
+      "id": "BIN-COSTUME",
+      "kind": "image",
+      "library_id": "LIB-J15-BIN-COSTUME",
+      "path": "library/refs/joseon-15c/LIB-J15-BIN-COSTUME_v01.png",
+      "sha256": "c0688d96d6a987d82b386c3c4027ae8df9663a75310a4430778acddfdd785be8",
+      "status": "pass",
+      "subject": "15세기 전반 왕실 여성 복식 공통 (세자빈·대군부인급) — 4-1b 왕실 혼례 신부 복식 참조(라이브러리 재사용)",
+      "basis": "library 승인본(SH-33), 15세기 전반 왕실 여성 복식=[재구성]",
+      "approval_note": "library 승인본 재사용(SH-33 사용자 승인)",
+      "description": "Use only for the bride's costume silhouette and colours; face is a different young woman."
+    },
+    {
+      "id": "BANQUET",
+      "kind": "text",
+      "description": "Night banquet in an early-Joseon palace hall (1457-1468): a low raised dais with the king's low red-lacquered table, officials seated cross-legged on mats at small individual low tables along both sides, white porcelain and bronze wine vessels, oil lamps and tall candle stands, an ink-landscape folding screen behind the king (no readable text), red-brown wooden pillars, paper lattice doors, muted dancheong; never a copy of present-day restored Gyeongbokgung or Changdeokgung."
+    },
+    {
+      "id": "OFFICIALS",
+      "kind": "text",
+      "description": "Anonymous Sejo-era officials and merit subjects: muted dark red, dark green or blue-grey round-collared danryeong robes, black gauze samo cap: one rigid rounded cap with two small flat side wings, no brim, no tall crown; only senior ones wear a small faded indistinct chest badge; faces small, turned or out of focus."
+    },
+    {
+      "id": "PRINCE",
+      "kind": "text",
+      "description": "The crown prince seated a little behind the king: a teenage boy in a black round-collared robe and a small black ikseongwan: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, face small and partly turned."
+    },
+    {
+      "id": "SERVANT",
+      "kind": "text",
+      "description": "Han Myeong-hoe's household servant: middle-aged man in plain undyed hemp jeogori and baji, simple white headcloth, straw sandals, holding a round paper lantern."
+    },
+    {
+      "id": "EUNUCH",
+      "kind": "text",
+      "description": "Palace eunuch sent at night: beardless smooth-faced middle-aged man in a dark blue-grey robe and black hat, holding a small paper lantern, quiet and watchful."
+    },
+    {
+      "id": "SSJ-HOUSE",
+      "kind": "text",
+      "description": "Sin Suk-ju's tiled-roof scholar's house in Hanyang at night: small study with paper-lattice windows, low writing desk, stacked thread-bound books with unreadable covers, a brass oil lamp, ink stone and brush; outside, a narrow stone-paved yard and low wall."
+    },
+    {
+      "id": "HMH-HOUSE",
+      "kind": "text",
+      "description": "Han Myeong-hoe's large mansion in Hanyang (1460s-1470s): tall tiled main gate with heavy wooden doors, stone steps, long plastered wall with tile coping, a wide packed-earth lane in front."
+    },
+    {
+      "id": "SUYANG-ROOM",
+      "kind": "text",
+      "description": "Grand Prince Suyang's private quarters at night, autumn 1453: small lamp-lit ondol room, low table with a sheet of paper showing only abstract unreadable strokes, a sheathed sword leaning against the wall (not drawn), paper door with shadows."
+    },
+    {
+      "id": "THRONE-HALL",
+      "kind": "text",
+      "description": "Early-Joseon council hall interior (1455-1470): raised wooden throne platform with a red-lacquered chair and a sun-moon-five-peaks folding screen behind, red-brown pillars, polished wooden floor, officials in rows; never a copy of present-day restored halls."
+    },
+    {
+      "id": "WEDDING",
+      "kind": "text",
+      "description": "Royal wedding rite in an early-Joseon palace courtyard: stone-paved yard, court ladies in muted green and blue robes, a palanquin, banners without writing; the bride's face small and lowered."
+    },
+    {
+      "id": "YOUNG-KING",
+      "kind": "text",
+      "description": "King Seongjong at 13 (1469-1470): slim boy, serious face, bright crimson gonryongpo with gold dragon roundels, black two-tiered ikseongwan: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, jade belt, seated very upright on the throne."
+    },
+    {
+      "id": "GATE-1452",
+      "kind": "text",
+      "description": "A modest secondary royal residence (Gyeongdeokgung) in 1452: plain wooden two-leaf gate under a grey tile roof, low stone-and-earth wall, packed-earth yard, a small guard post; quiet early morning."
+    },
+    {
+      "id": "VISITORS",
+      "kind": "text",
+      "description": "Visitors queueing at a powerful minister's gate (1460s-1470s): officials in muted danryeong and samo caps, servants carrying lacquered gift boxes, bolts of cloth and sealed jars; faces small or turned; no readable labels."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "세조가 왕이 된 뒤의 어느 술자리.\n한 신하가, 왕의 팔을 꺾어 버립니다.\n세조는 웃어넘기는 듯했습니다.\n하지만 그날 밤,\n그를 살린 건 동료 한명회의 한마디였습니다.",
+      "claim_ids": [
+        "C08"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEJO",
+            "SSJ",
+            "HMH",
+            "BANQUET",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 7.1,
+          "review_status": "pending",
+          "image": "episodes/SH-39/images/SH-39_1-1a_v01.png",
+          "image_sha256": "34f10406c4f602fa1a73b8c0f445bfac8969f325018b140751557a951fd960d3"
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "HMH"
+          ],
+          "estimated_duration_seconds": 4.5,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "한명회는 눈치와 지략이 남달랐던 사람입니다.\n그 덕에, 수양대군 곁에서 계유정난의 일등공신이 됩니다.\n죽일 사람과 살릴 사람을 적은 살생부도, 그의 손에서 나왔다고 전해지죠.",
+      "claim_ids": [
+        "C06",
+        "C13",
+        "C14"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "HMH",
+            "SEJO",
+            "SUYANG-ROOM"
+          ],
+          "estimated_duration_seconds": 7.4,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1b",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_2-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "HMH"
+          ],
+          "estimated_duration_seconds": 4.9,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "narration": "그렇게 수양대군은 왕, 세조가 됩니다.\n세조는 그런 그를 누구보다 아꼈고, 항상 곁에 두었습니다.",
+      "claim_ids": [
+        "C06",
+        "C07"
+      ],
+      "shots": [
+        {
+          "id": "2-2a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_2-2a_v01_motion.txt",
+          "reference_ids": [
+            "SEJO",
+            "HMH",
+            "OFFICIALS",
+            "THRONE-HALL"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "다시, 그날의 술자리.\n흥이 오른 세조가, 신숙주에게 자기 팔을 꺾어 보라며 장난을 겁니다.\n취한 신숙주는 정말로 힘껏 꺾어 버리고, 그 자리에 있던 모두의 얼굴이 하얗게 질립니다.",
+      "claim_ids": [
+        "C08"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEJO",
+            "SSJ",
+            "BANQUET",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 6.6,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "SSJ",
+            "OFFICIALS",
+            "PRINCE",
+            "BANQUET"
+          ],
+          "estimated_duration_seconds": 5.9,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "narration": "술자리가 끝난 뒤, 한명회는 신숙주의 집에 사람을 보냅니다.\n“오늘은 책 읽지 말고, 불 끄고 자라.”\n술에 취해도 자기 전엔 꼭 책을 읽던, 신숙주의 버릇을 알고 있었던 거죠.",
+      "claim_ids": [
+        "C08"
+      ],
+      "shots": [
+        {
+          "id": "3-2a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_3-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_3-2a_v01_motion.txt",
+          "reference_ids": [
+            "HMH",
+            "SERVANT",
+            "HMH-HOUSE"
+          ],
+          "estimated_duration_seconds": 6.9,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-2b",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_3-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_3-2b_v01_motion.txt",
+          "reference_ids": [
+            "SSJ",
+            "SSJ-HOUSE"
+          ],
+          "estimated_duration_seconds": 4.7,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-3",
+      "narration": "그날 밤, 세조가 보낸 내시가 찾아왔을 때, 신숙주의 방은 캄캄했습니다.\n정말 취해서 그랬구나.\n세조는 그렇게 넘어갔고, 신숙주는 무사했다고 전해집니다.",
+      "claim_ids": [
+        "C08"
+      ],
+      "shots": [
+        {
+          "id": "3-3a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_3-3a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_3-3a_v01_motion.txt",
+          "reference_ids": [
+            "EUNUCH",
+            "SSJ-HOUSE"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-3b",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_3-3b_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_3-3b_v01_motion.txt",
+          "reference_ids": [
+            "SEJO",
+            "EUNUCH"
+          ],
+          "estimated_duration_seconds": 5.9,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "한명회의 수는, 세조를 왕으로 만든 데서 끝나지 않았습니다.\n세조의 아들 예종에게 딸 하나를,\n세조의 손자 성종에게 또 다른 딸을 시집보냅니다.\n왕을 만든 신하가, 이제 왕의 장인어른이 된 거죠.",
+      "claim_ids": [
+        "C06",
+        "C10",
+        "C11"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "HMH"
+          ],
+          "estimated_duration_seconds": 4.1,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "BIN-COSTUME",
+            "HMH",
+            "WEDDING"
+          ],
+          "estimated_duration_seconds": 5.9,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1c",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_4-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_4-1c_v01_motion.txt",
+          "reference_ids": [
+            "HMH",
+            "YOUNG-KING",
+            "THRONE-HALL"
+          ],
+          "estimated_duration_seconds": 3.3,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-2",
+      "narration": "그의 권세는 하늘을 찔렀습니다.\n집 앞은 늘 손님으로 가득했고 뇌물이 끊이지 않았습니다.",
+      "claim_ids": [
+        "C16"
+      ],
+      "shots": [
+        {
+          "id": "4-2a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_4-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_4-2a_v01_motion.txt",
+          "reference_ids": [
+            "HMH-HOUSE",
+            "VISITORS",
+            "HMH"
+          ],
+          "estimated_duration_seconds": 6.1,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "그런데 이 모든 걸 가진 사람이,\n처음엔 과거에 번번이 떨어지던 궁궐 문지기였습니다.\n왕을 만들고, 두 왕의 장인이 되기까지.\n그를 만든 건 칼이 아니라, 눈치였습니다.",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C06",
+        "C10",
+        "C11",
+        "C13"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "HMH",
+            "GATE-1452"
+          ],
+          "estimated_duration_seconds": 6.1,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "HMH"
+          ],
+          "estimated_duration_seconds": 5.9,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-2",
+      "narration": "눈치가 밥 먹여 준다는 말, 있죠.\n한명회의 눈치는, 밥이 아니라 권력을 먹여 줬습니다.",
+      "claim_ids": [
+        "C13"
+      ],
+      "shots": [
+        {
+          "id": "5-2a",
+          "image_prompt": "episodes/SH-39/prompts/SH-39_5-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-39/prompts/SH-39_5-2a_v01_motion.txt",
+          "reference_ids": [
+            "HMH",
+            "BANQUET"
+          ],
+          "estimated_duration_seconds": 6.2,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-39/qa/review.json",
+  "notion_page_id": "413aeb6ca5a981b98d3adc84cff3e454",
+  "workflow_stage": "draft",
+  "scene_plan_approval": "2026-11-09 사용자 “그대로 진행할꺼야” — 장면 18숏 구성·참조(SEJO·HMH·SSJ 기준 시트, BIN-COSTUME 라이브러리) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님"
+}

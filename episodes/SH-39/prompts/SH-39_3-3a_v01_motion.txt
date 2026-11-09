@@ -1,0 +1,6 @@
+Use the supplied image as the exact starting frame.
+A beardless palace attendant with a small lantern in front of a dark paper window at night.
+Motion: the eunuch leans a little closer to the dark window, lantern swaying.
+Camera: locked camera.
+Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Approximate length: about 5 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.

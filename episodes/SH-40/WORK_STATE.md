@@ -1,7 +1,7 @@
 # SH-40 작업 인계
 
 - 현재 작업자: Codex 대기 (기준 시트·장면 19장 생성) · 1~2단계는 Claude Code
-- 기준 커밋: 7d37f2e (+ 미커밋 SH-40 1~2단계 변경)
+- 기준 커밋: 77a3a0f (history/ 정리는 다음 커밋)
 - 최근 작업: 편 생성, 기획초안_v01(경쟁작 포함), claims.json(S01~S16·C01~C20, 전부 pending·C20 unused), script-v1-draft.md, Notion 본문에 v1 초안 게시 (2026-11-09)
 - v1.1 (2026-11-09): 사용자 피드백 반영(훅 ‘왕이 되기 싫어하는 왕자’, 양녕 망나니→설 순서, 황희 두 줄, 결말 유지). claims C21~C23·S17~S19 추가(황희는 2026-11-05 황희 사료조사·SH-36 검수 근거 재사용). v1 초안은 history/. 제안대군 단락은 사용자가 Notion 참고 토글을 보고 수정 예정
 - v1.2 (2026-11-09): 황희 대목 삭제(C21·C22 unused), 첫 질문 교체·서두 보충(두 사람 예고 + ‘정말 연기였을까요?’ → 결말 회수). v1.1은 history/
@@ -10,11 +10,11 @@
 - v1.5 (2026-11-09): Notion 댓글 7건 반영·답글 완료(첫 줄 ‘바람 잘 날이 없었죠’, ‘바보인 척’/‘정말 바보였을까요?’, ‘예종의 둘째 아들’, “네가 일렀지?” 삭제, ‘첫’ 삭제, 결말 ‘고른 삶이 정답’). C05 unused, C28 추가. 약 96초 추정. v1.4는 history/
 - v1.6 (2026-11-09): 결말 마지막 두 줄을 사용자 선택 ‘똑똑한 바보’로 교체(“어쩌면 이 두 사람, / 조선에서 가장 똑똑한 바보였는지도 모릅니다.”). C28 문구 갱신. v1.5는 history/
 - **대본 확정 v1.6** (2026-11-09 사용자 “이걸로 반영 제목은 바보인 척한 왕자들 로”) → script.md. 제목 ‘양녕·제안대군 — 바보인 척한 왕자들’(project-settings·HANDOFF·Notion 이름 반영)
-- 대본 학습: docs/production/대본_수정_학습.md SH-40 절 작성, 사용자_대본_스타일.md 규칙 3곳(결말 비틀기·훅/결말 단어 맞춤, 곁가지, 직접 인용)에 SH-40 출처 추가. history/(v1-draft·v1.1~v1.5)는 아직 Git에 없어 사용자 커밋 뒤 삭제하고 학습 기록에 해시 기재
+- 대본 학습: docs/production/대본_수정_학습.md SH-40 절 작성, 사용자_대본_스타일.md 규칙 3곳(결말 비틀기·훅/결말 단어 맞춤, 곁가지, 직접 인용)에 SH-40 출처 추가. history/(v1-draft·v1.1~v1.5)는 커밋 77a3a0f에 보존 뒤 삭제, 학습 기록에 해시 기재
 - 사료 검수 (2026-11-09 · Claude Code 작성 세션 자체 검수, 사용자 결정 “이 세션에서 가볍게 검수”): qa/history-review-v1.6.md 조건부 통과(수정필요 0, 주의 7), claims pass 24·unused 4, review.json history pass(지문은 인계 때). Wikipedia 임시 출처 S15→실록 S21, S16 삭제, S20 추가
 - 1단계 완료 → Notion 제작상태 ‘프롬프트 작성’(2026-11-09)
 - 2단계 진행 (2026-11-09 · Claude Code): 장면표 19숏(영상화 19, 정지 0, 예상 크레딧 19×18=342, 클립 8초 고정 — 같은 날 사용자 결정으로 stage2·외부영상 지침·스킬에 규칙 추가), 숏별 image/motion 프롬프트 v01, 기준 시트(YN·JA·SJ 한 장) v01, `--stage draft` pass. 참조: 이미지 YN·JA·SJ(신규), SEJONG·PALACE-GB(라이브러리 재사용), 나머지 17개 글 참조. 시대 고증: library/eras/joseon-15c.md ‘양녕·제안대군편 보충’ 추가([재구성], 새 조사 없음). 생성 스크립트는 세션 scratchpad(일회용)
-- 다음 작업: Codex 이미지 생성(아래 요청 절). 사용자 커밋 뒤 history/ 삭제·학습 기록 해시 기재
+- 다음 작업: Codex 이미지 생성(아래 요청 절)
 - 조사 메모: 실록 국역·원문은 WebFetch 추출 인용(사이트가 curl 차단). 따옴표로 쓰는 구절은 검수 때 사이트에서 직접 대조. S15·S16(Wikipedia)은 임시 출처라 검수 때 실록·사전으로 교체. 미확인: 『연려실기술』 양보설 원문 위치, 가이=어리 동일인 근거(실록에 없음), 첫 부인 아버지 이름 표기
 - Notion 갱신 담당: Claude Code (제작상태 대본 작업중, 단계 변경 때만 갱신)
 
@@ -27,7 +27,7 @@
 - Notion 프로젝트 페이지: 413aeb6ca5a9814997a4d77aa86112c0 (manifest notion_page_id)
 - 장면 구성: 사용자 확인 2026-11-09 “이걸로 구성하자” (manifest scene_plan_approval). 2단계 완료 → Notion 제작상태 ‘이미지 작업중’
 
-## Codex 요청 (2026-11-09 · 기준 커밋 7d37f2e + 미커밋 SH-40 1~2단계 변경. 커밋 후 해시로 갱신)
+## Codex 요청 (2026-11-09 · 기준 커밋 77a3a0f)
 1. 생성 순서: 기준 시트(prompts/SH-40_reference-sheet_v01.txt, YN·JA·SJ 한 장) → 사용자 승인 ① → images/refs/SH-40_REF-CAST_v01.png 저장, manifest YN·JA·SJ path·sha256·status → 장면 19장(storyboard 순서: 1-1a ~ 6-2a). 썸네일은 만들지 않음(AGENTS.md)
 2. 첨부 기준: 숏별 manifest reference_ids 중 이미지 참조만. YN·JA·SJ는 같은 기준 시트 한 장. 3-2a는 library/refs/joseon-15c/LIB-J15-SEJONG_v01.png, 1-1a는 library/refs/joseon-15c/LIB-J15-PALACE-GB_v01.png(밤으로 바꿔 사용). 나머지 17개(PALACE-NIGHT·THRONE-HALL·OFFICIALS·CP-HALL·HUNT·CONCUBINE·TAEJONG·CHUNGNYEONG·PARTY·MOURNING·JA-HOUSE·SERVANTS·EUNUCH·PALACE-COURT·RITE·RIVER·MUSICIANS)는 프롬프트 안 글 참조
 3. 숏별 주의

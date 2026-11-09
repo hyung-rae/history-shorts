@@ -15,9 +15,9 @@
    - 내레이션 1~2줄을 이미지 1장으로 잡는다. 한 장은 약 4~7초, 100초 편이면 15~17장이다(업로드된 SH-32·SH-34 기준).
    - 8초를 넘거나 장소·사건이 바뀌면 나눈다. 토큰을 아끼려고 숏을 합치지 않는다(사용자 결정 2026-11-07: 합친 편은 영상 품질이 떨어짐).
    - 숏 하나에는 장소 1개, 주요 동작 1개, 카메라 이동 1개를 둔다.
-   - **영상 클립 최대 8초**(사용자 결정 2026-11-07): 숏 하나의 영상화 길이는 8초를 넘기지 않는다. 내레이션이 약 6초를 넘는 숏은 편집 여유가 줄어들고, 8초를 넘으면 숏을 나누거나 남는 시간을 편집에서 끝 프레임 유지로 채운다.
+   - **영상 클립 8초 고정**(사용자 결정 2026-11-07 최대 8초 → 2026-11-09 모든 숏 8초 고정, “여유있게 만드는게 맞는것 같아”): 숏 하나의 영상화 길이는 내레이션 길이와 관계없이 8초로 만든다. 내레이션이 8초를 넘으면 숏을 나누거나 남는 시간을 편집에서 끝 프레임 유지로 채운다.
    - **영상 크레딧 상한**(사용자 결정 2026-11-07): 외부 영상 생성은 숏 1개에 약 18크레딧이라, 한 편의 **영상화 숏은 20개 안쪽**으로 잡는다(목표 15~18).
-     - 20개를 넘으면 **이어지는 숏을 합친다**(사용자 결정 2026-11-07, SH-36): 같은 인물·같은 장소가 이어지는 쌍에서 두 내레이션을 다 받을 수 있는 이미지 하나를 남기고, 합친 숏의 영상화 프롬프트에 작은 동작을 하나 더 넣어(A 뒤 B, 또는 동작 + 카메라 이동) 8초 안에서 채운다(클립 최대 8초). 합친 내레이션이 8초를 넘으면 그 쌍은 합치지 않는다. 이미 승인된 이미지만으로 합칠 수 있으면 이미지는 다시 만들지 않는다.
+     - 20개를 넘으면 **이어지는 숏을 합친다**(사용자 결정 2026-11-07, SH-36): 같은 인물·같은 장소가 이어지는 쌍에서 두 내레이션을 다 받을 수 있는 이미지 하나를 남기고, 합친 숏의 영상화 프롬프트에 작은 동작을 하나 더 넣어(A 뒤 B, 또는 동작 + 카메라 이동) 8초 안에서 채운다(클립 8초 고정). 합친 내레이션이 8초를 넘으면 그 쌍은 합치지 않는다. 이미 승인된 이미지만으로 합칠 수 있으면 이미지는 다시 만들지 않는다.
      - **정지 숏**은 마지막 수단이다: 움직일 것이 정말 없는 숏만 영상화 프롬프트 첫 줄을 `STILL SHOT — do not generate video; use the image with a slow zoom or pan in the edit.`로 쓰고, 장면 구성 확인 표에 ‘정지’로 표시한다. 정지 숏은 상한 20개에 세지 않는다.
      - 장면 구성 확인(6번) 때 영상화 숏 수·정지 숏 수·예상 크레딧(영상화 숏 × 18)을 함께 보인다.
    - 영상화 프롬프트는 **짧은 형식**(약 6줄·600자 안팎)으로 쓴다. 긴 금지 목록·파일 경로·세부 좌표를 넣으면 외부 영상 툴에서 생성 오류가 잦았다(사용자 결정 2026-11-07, SH-37).
@@ -27,13 +27,13 @@
      Motion: <작은 동작 1개>
      Camera: <느린 카메라 이동 1개>
      Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-     Approximate length: about N seconds. Target clip length: about N+2-N+3 seconds (max 8); use the extra time to hold the same slow motion.
+     Approximate narration: about N seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.
      ```
      - **관·모자 보존**(사용자 결정 2026-11-08, SH-36 5-1a): 영상화 중 관 모양이 섞여 깨진 적이 있다(사모 + 갓 챙·높은 대우가 합쳐짐). 인물이 관·모자를 쓰면 Keep 줄 앞에 그 관 이름과 모양을 한 문장으로 고정한다. 예: `Keep his black gauze samo cap exactly as in the frame: one rigid rounded cap with small side wings, no brim, no tall crown, never changing shape.` 관이 잘 보이는 숏은 크게 숙이기·고개 돌리기·얼굴 클로즈업 푸시인을 피하고, 시선·손·작은 고개 끄덕임과 상반신까지의 푸시인으로 쓴다.
        - **관이 보이는 숏은 움직임 최소화**(사용자 결정 2026-11-08, SH-33 1-1a): 정면 시작 이미지에서 고개를 옆으로 돌리게 하자 영상 툴이 보지 못한 관의 옆·뒷모습을 지어냈다(익선관 날개 뒤에 덩어리가 하나 더 붙고 목 뒤로 끈이 생김). 금지 문구를 늘리거나 눈동자만 움직이게 하지 말고(어색함), 동작 자체를 숨쉬기·눈 깜박임·손가락 정도로 작게 잡아 관 각도가 시작 이미지 그대로 유지되게 한다. 익선관 예: `Keep the king's black two-tiered ikseongwan exactly as in the frame: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, never changing shape.`
        - **관 이름 대신 모양, 카메라 고정**(사용자 결정 2026-11-09, SH-39 1-1a): 관 이름(samo·ikseongwan)과 푸시인을 쓴 프롬프트에서 익선관·사모 둘 다 넓은 반투명 챙이 붙고 관이 높게 쌓인 갓처럼 변했다. 카메라를 `static, locked-off camera at the same framing. No zoom, no push-in.`으로 고정하고, 관 이름 없이 인물별 겉모습으로 적은 뒤 챙 없음을 명시하자 유지됐다(사용자 확인). 위 두 예시 대신 이 형식을 쓴다. 형식: `Keep every hat exactly as in the starting frame, never changing shape or size. The king's hat: a black cap with a rounded lower part and two rounded lobes standing upright at the back. The red-robed official's hat: a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers.`
      - **정책 오류 피하기**(사용자 결정 2026-11-08, SH-33 5-2a): Google 영상 툴이 `Prince Yeongeung`·`Lady Song` 같은 실존 인물 이름과 `No touching`·`No kissing, embracing, hand-holding` 같은 신체 접촉 금지 문구가 든 프롬프트를 약관 위반으로 막았다. 이름을 빼고 겉모습으로 쓰면(`a young man in a grey robe`, `a young woman holding a lantern`) 통과했다. 영상화 프롬프트에는 인물 이름 대신 겉모습을 쓰고, 접촉·성적 행위·폭력을 금지 문구로 적지 않는다. 그런 동작은 Motion에 넣지 않는 것으로 막는다.
-     - 편 특유의 꼭 지킬 금지(예: 잔혹 묘사 금지, 얼굴 비공개)만 Keep 줄에 짧게 덧붙인다. 편집 여유 2~3초는 Target clip length로 주되 **최대 8초**다(N이 6초 이상이면 `about 8 seconds`, N이 8초를 넘으면 `about 8 seconds` + 편집에서 끝 프레임 유지).
+     - 편 특유의 꼭 지킬 금지(예: 잔혹 묘사 금지, 얼굴 비공개)만 Keep 줄에 짧게 덧붙인다. Target clip length는 **모든 숏 8초**다(2026-11-09). N이 8초를 넘으면 8초 + 편집에서 끝 프레임 유지.
 4. **프롬프트**: 아래 양식으로 쓴다.
    - 기준 이미지: `prompts/<ID>_reference-sheet_vNN.txt`
    - 장면 이미지와 영상화: 숏마다 한 쌍

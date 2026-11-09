@@ -41,10 +41,10 @@
       "id": "GEUMSON",
       "kind": "image",
       "status": "pending",
-      "subject": "금손(숙종의 고양이) 성묘 + 새끼 인셋(2-1b)",
+      "subject": "금손(숙종의 고양이) 성묘",
       "basis": "누런 털(色黃)·크고 두툼함(甚厖大)=[확인](C01·C02), 줄무늬·눈 색·얼굴=[재구성]. 고양이 기준 이미지는 사용자 지정 예외(2026-11-09 “금손이 기준 이미지를 만들거야”)",
       "prompt": "episodes/SH-41/prompts/SH-41_reference-sheet_v01.txt",
-      "description": "Geumson, the king's cat: a large, heavy, round-bodied adult domestic short-haired cat with warm yellow-golden fur, faint slightly darker golden tabby stripes on the back, legs and tail, a cream-pale chin and belly, a broad round face with full cheeks, amber-gold eyes, small rounded ears and a thick tail; calm, dignified and affectionate. Real domestic-cat anatomy and proportions, never a tiger, lion or cartoon. Kitten variant: the same yellow-golden coat and faint stripes, tiny, about six weeks old."
+      "description": "Geumson, the king's cat: a large, heavy, round-bodied adult domestic short-haired cat with warm yellow-golden fur, faint slightly darker golden tabby stripes on the back, legs and tail, a cream-pale chin and belly, a broad round face with full cheeks, amber-gold eyes, small rounded ears and a thick tail; calm, dignified and affectionate. Real domestic-cat anatomy and proportions, never a tiger, lion or cartoon."
     },
     {
       "id": "PALACE-ROOM",
@@ -55,16 +55,6 @@
       "id": "SURA",
       "kind": "text",
       "description": "The king's meal: a low red-lacquered table on the floor with white porcelain and brass bowls of rice, soup, grilled fish and small side dishes."
-    },
-    {
-      "id": "REAR-GARDEN",
-      "kind": "text",
-      "description": "The palace rear garden: pine and maple trees, a stone path, the edge of a small square lotus pond, low stone walls; natural, not a modern park."
-    },
-    {
-      "id": "MOTHER-CAT",
-      "kind": "text",
-      "description": "A thin, starving mother cat with dull yellow-brown fur, visible ribs and tired eyes; real domestic-cat anatomy."
     },
     {
       "id": "COURT-LADY",
@@ -115,7 +105,7 @@
   "cuts": [
     {
       "id": "1-1",
-      "narration": "조선에도 고양이 집사가 있었습니다.\n그것도 무려, 왕이었습니다.\n주인공은 숙종과 그의 고양이, 금손이.",
+      "narration": "조선에도 고양이 집사가 있었습니다.\n그것도 무려, 왕이었습니다.\n주인공은 숙종과 그의 고양이 금손이입니다.",
       "claim_ids": [
         "C17",
         "C01",
@@ -143,19 +133,18 @@
             "GEUMSON",
             "PALACE-ROOM"
           ],
-          "estimated_duration_seconds": 2.8,
+          "estimated_duration_seconds": 3.4,
           "review_status": "pending"
         }
       ]
     },
     {
       "id": "2-1",
-      "narration": "당시 선비들이 남긴 글에 따르면,\n금손이는 누런 털에, 덩치가 크고 통통한 고양이였죠.\n숙종이 굶주린 어미 고양이를 거둬 줬는데,\n그 새끼가 바로 금손이였다고 전해집니다.",
+      "narration": "당시 남겨진 글에 따르면,\n금손이는 누런 털에, 덩치가 크고 통통한 고양이였죠.",
       "claim_ids": [
         "C21",
         "C01",
-        "C02",
-        "C04"
+        "C02"
       ],
       "shots": [
         {
@@ -166,28 +155,14 @@
             "GEUMSON",
             "PALACE-ROOM"
           ],
-          "estimated_duration_seconds": 6.4,
-          "review_status": "pending"
-        },
-        {
-          "id": "2-1b",
-          "image_prompt": "episodes/SH-41/prompts/SH-41_2-1b_v01_image.txt",
-          "motion_prompt": "episodes/SH-41/prompts/SH-41_2-1b_v01_motion.txt",
-          "reference_ids": [
-            "SUKJONG",
-            "GEUMSON",
-            "REAR-GARDEN",
-            "MOTHER-CAT",
-            "COURT-LADY"
-          ],
-          "estimated_duration_seconds": 6.4,
+          "estimated_duration_seconds": 5.8,
           "review_status": "pending"
         }
       ]
     },
     {
       "id": "3-1",
-      "narration": "밥때가 되면, 금손이는 상 아래 납작 엎드려 기다립니다.\n왕이 음식을 던져 줘야, 그제야 먹었죠.",
+      "narration": "금손이는 숙종을 잘 따랐다고 합니다.\n밥때가 되면 금손이는 상 아래 납작 엎드려 기다리고\n왕이 음식을 던져 줘야, 그제야 먹었죠.",
       "claim_ids": [
         "C05"
       ],
@@ -202,7 +177,7 @@
             "SURA",
             "PALACE-ROOM"
           ],
-          "estimated_duration_seconds": 4.2,
+          "estimated_duration_seconds": 6.8,
           "review_status": "pending"
         },
         {
@@ -222,25 +197,12 @@
     },
     {
       "id": "3-2",
-      "narration": "추운 밤엔 왕 곁에서 동그랗게 몸을 말고 잤고,\n왕은 그런 금손이를 손수 쓰다듬어 줬다고 합니다.\n왕과 금손이는, 늘 함께였습니다.",
+      "narration": "왕은 그런 금손이를 손수 쓰다듬어 줬다고 합니다.\n숙종과 금손이는, 늘 함께였습니다.",
       "claim_ids": [
-        "C06",
         "C07",
         "C05"
       ],
       "shots": [
-        {
-          "id": "3-2a",
-          "image_prompt": "episodes/SH-41/prompts/SH-41_3-2a_v01_image.txt",
-          "motion_prompt": "episodes/SH-41/prompts/SH-41_3-2a_v01_motion.txt",
-          "reference_ids": [
-            "SUKJONG",
-            "GEUMSON",
-            "PALACE-ROOM"
-          ],
-          "estimated_duration_seconds": 3.4,
-          "review_status": "pending"
-        },
         {
           "id": "3-2b",
           "image_prompt": "episodes/SH-41/prompts/SH-41_3-2b_v01_image.txt",
@@ -250,7 +212,7 @@
             "GEUMSON",
             "PALACE-ROOM"
           ],
-          "estimated_duration_seconds": 6.2,
+          "estimated_duration_seconds": 6.4,
           "review_status": "pending"
         }
       ]
@@ -291,7 +253,7 @@
     },
     {
       "id": "4-2",
-      "narration": "왕의 관 곁을 돌며 밤낮으로 울었다고 합니다.\n그렇게 금손이는, 왕을 따라갑니다.",
+      "narration": "왕의 관 곁을 돌며 밤낮으로 울었다고 합니다.\n그렇게 금손이는, 왕을 따라 하늘로 갑니다.",
       "claim_ids": [
         "C11",
         "C12"
@@ -316,14 +278,14 @@
             "GEUMSON",
             "BINJEON"
           ],
-          "estimated_duration_seconds": 2.6,
+          "estimated_duration_seconds": 3.2,
           "review_status": "pending"
         }
       ]
     },
     {
       "id": "5-1",
-      "narration": "이 모습에 마음 아파한 대비는,\n금손이를 비단에 싸서,\n숙종이 잠든 명릉 곁에 묻어 줍니다.",
+      "narration": "이 모습에 마음 아파한 대비는\n금손이를 비단에 싸서\n숙종이 잠든 명릉 곁에 묻어 줍니다.",
       "claim_ids": [
         "C13",
         "C14"
@@ -356,7 +318,7 @@
     },
     {
       "id": "6-1",
-      "narration": "한 선비는 금손이를 실록에 남겨 달라며, 시까지 지었습니다.\n실록엔 끝내 오르지 못했지만, 그 이야기는 300년이 지난 지금도 전해집니다.",
+      "narration": "한 선비는 금손이를 실록에 남겨 달라며, 시까지 지었습니다.\n실록엔 끝내 오르지 못했지만\n그 이야기는 300년이 지난 지금도 전해집니다.",
       "claim_ids": [
         "C15",
         "C20",
@@ -380,7 +342,7 @@
           "reference_ids": [
             "OLD-BOOK"
           ],
-          "estimated_duration_seconds": 6.0,
+          "estimated_duration_seconds": 5.8,
           "review_status": "pending"
         }
       ]
@@ -411,5 +373,5 @@
   "review_file": "episodes/SH-41/qa/review.json",
   "notion_page_id": "413aeb6ca5a9813d844ae2818f1f8ba6",
   "workflow_stage": "draft",
-  "scene_plan_approval": "2026-11-09 사용자 “요청서 작성하고 커밋하자” — 장면 17숏 구성·참조(SUKJONG·GEUMSON 기준 시트 신규, 고양이는 사용자 지정 예외) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님"
+  "scene_plan_approval": "2026-11-09 사용자 “요청서 작성하고 커밋하자” — 장면 17숏 구성·참조(SUKJONG·GEUMSON 기준 시트 신규, 고양이는 사용자 지정 예외) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님 · 2026-11-10 사용자 대본 v1.5 축약에 따라 2-1b·3-2a 제외(17→15숏), 사용자 “이미지 정리해줘 정리되면 코덱스 작업 들어갈거야”"
 }

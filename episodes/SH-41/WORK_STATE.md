@@ -11,6 +11,7 @@
 - 사료 검수 (2026-11-09 · Claude Code 독립 검수 에이전트): qa/history-review-v1.4.md 조건부 통과(수정필요 0, 주의 다수). claims 연결 18개 pass·unused 3개, C06·C07·C09·C11·C13·C14·C15 note 정정, review.json history pass(지문은 인계 때)
 - 2단계 (2026-11-09 · Claude Code): 사용자 “금손이 기준 이미지를 만들거야” → 고양이 GEUMSON을 사용자 지정 예외로 이미지 참조. 기준 시트 v01(SUKJONG·GEUMSON 한 장, 새끼 인셋), 장면표 17숏(영상화 17, 정지 0, 예상 크레딧 17×18=306, 내레이션 합 약 76초), 숏별 image/motion v01, 글 참조 13개. library/eras/joseon-18c.md ‘숙종대 보충’ 추가. `--stage draft` pass(기준 미확정·이미지 미생성 경고만)
 - 장면 구성 사용자 확인(2026-11-09 “요청서 작성하고 커밋하자”) → manifest scene_plan_approval
+- v1.5 (2026-11-10 · Claude Code): 사용자 직접 축약본 반영(“sh-41 도 수정했는데 확인해줘” → “이미지 정리해줘 정리되면 코덱스 작업 들어갈거야”). 원문 그대로, 오타 2곳만 교정(‘기대고’→‘기다리고’, ‘금손이 입니다’→‘금손이입니다’). 어미 고양이 전언(C04)·추운 밤(C06) 삭제 → unused, ‘금손이는 숙종을 잘 따랐다고 합니다’ 추가(C05 요약), ‘왕을 따라 하늘로 갑니다’. script.md·script-v1.5.md, 약 370음절·약 70초 추정. 장면표 2-1b·3-2a 제외 → 15숏(예상 크레딧 15×18=270, 내레이션 합 약 69초), 해당 프롬프트 4개 삭제, 글 참조 REAR-GARDEN·MOTHER-CAT 삭제, 기준 시트 새끼 인셋 삭제, 바뀐 숏 6개 예상 길이 재계산. 다른 숏 이미지·영상화 프롬프트는 그대로. 사료 재검수는 하지 않음(삭제 2곳+전언형 1줄 추가, 작업자 확인만). script-v1.4.md는 학습 기록 뒤 정리 예정. Notion 본문 대본은 아직 v1.4
 - 다음 작업: Codex 이미지 생성(아래 Codex 요청)
 - 조사 메모: 원전은 한국고전종합DB에서 원문 직접 열람(OpenAPI 검색 + dir/node 페이지 curl). 두타초·동포집·연천집은 국역 없음 → claim 해석은 작업 번역. 실록 부재는 국역 키워드 검색 기준. 미확인: 열성어제 「埋死猫」 원문, 연천집 ‘靖惠公’이 누구인지(김시민과 다른 작자 귀속)
 - Notion 갱신 담당: Claude Code (단계 변경 때만)
@@ -24,10 +25,10 @@
 - 2단계 유의: 금손은 거의 모든 컷에 나오므로 고양이 기준 이미지 필요(AGENTS.md 기준 이미지는 인물 대상 → 사용자 지정 예외로 처리할지 2단계에서 확인). library/eras/joseon-18c.md는 18세기 후반 중심이라 숙종대(1720) 보충 필요
 
 ## Codex 요청 (2026-11-09 · 기준 커밋 d7e57b4 + 2단계 커밋 ‘feat(SH-41): 2단계…’)
-1. 생성 순서: 기준 시트(prompts/SH-41_reference-sheet_v01.txt, SUKJONG·GEUMSON 한 장, 새끼 인셋) → 사용자 승인 ① → images/refs/SH-41_REF-CAST_v01.png 저장, manifest SUKJONG·GEUMSON path·sha256·status → 장면 17장(storyboard 순서: 1-1a ~ 6-2a). 썸네일은 만들지 않음(AGENTS.md)
-2. 첨부 기준: 숏별 manifest reference_ids 중 이미지 참조만(SUKJONG·GEUMSON은 같은 기준 시트 한 장). 5-1b·6-1a·6-1b는 이미지 참조 없음. 나머지(PALACE-ROOM·SURA·REAR-GARDEN·MOTHER-CAT·COURT-LADY·PALACE-NIGHT·BINJEON·QUEEN-DOWAGER·SILK·MYEONGNEUNG·SCHOLAR·OLD-BOOK·HEAVEN-GARDEN)는 프롬프트 안 글 참조
+1. 생성 순서: 기준 시트(prompts/SH-41_reference-sheet_v01.txt, SUKJONG·GEUMSON 한 장, v1.5에서 새끼 인셋 삭제) → 사용자 승인 ① → images/refs/SH-41_REF-CAST_v01.png 저장, manifest SUKJONG·GEUMSON path·sha256·status → 장면 15장(storyboard 순서: 1-1a ~ 6-2a, 2-1b·3-2a는 v1.5에서 제외). 썸네일은 만들지 않음(AGENTS.md)
+2. 첨부 기준: 숏별 manifest reference_ids 중 이미지 참조만(SUKJONG·GEUMSON은 같은 기준 시트 한 장). 5-1b·6-1a·6-1b는 이미지 참조 없음. 나머지(PALACE-ROOM·SURA·COURT-LADY·PALACE-NIGHT·BINJEON·QUEEN-DOWAGER·SILK·MYEONGNEUNG·SCHOLAR·OLD-BOOK·HEAVEN-GARDEN)는 프롬프트 안 글 참조
 3. 숏별 주의
-   - 금손이: 모든 장면에서 같은 노란 고양이(크고 통통, 옅은 줄무늬, 크림색 턱·배, 호박색 눈). 실제 고양이 몸 구조(다리 넷·꼬리 하나), 호랑이·사자·만화풍 금지. 2-1b만 새끼(인셋 변형)와 마른 노란갈색 어미
+   - 금손이: 모든 장면에서 같은 노란 고양이(크고 통통, 옅은 줄무늬, 크림색 턱·배, 호박색 눈). 실제 고양이 몸 구조(다리 넷·꼬리 하나), 호랑이·사자·만화풍 금지. 새끼·어미 고양이 장면 없음(성묘만)
    - 숙종: 대홍 곤룡포·금 오조룡 원보·익선관(작은 밀착 관, 뒤에 둥근 날개 둘, 챙 없음), 50대 후반 회색 섞인 수염. 후기 넓은 두리소매 금지
    - 1-1a: 고양이 선명, 왕 얼굴은 뒤에서 흐릿하게(영상에서 초점 이동). 3-1a: 왕은 상 너머 몸만, 얼굴 프레임 밖
    - 4-1a: 궁녀들은 멀리 흐릿하게, 방 안 인물 없음. 4-2a: 관(재궁)은 흰 가림막 뒤로 가림
@@ -36,5 +37,5 @@
    - 6-1a 선비: 흰 도포·망건·작은 탕건(실내), 갓·정자관 없음. 6-1a·6-1b 종이·책 글씨는 읽히지 않는 획만
    - 6-2a: 금빛 정원이되 후광·날개·발광 효과 없음
    - 관 보존: 왕이 나오는 숏은 얼굴·관을 가장자리에 붙이지 말 것
-4. 사용자 확인 지점: 기준 시트 모아 보기(승인 ①) / 장면 17장 모아 보기(승인 ②). 썸네일은 사용자가 장면 이미지 중 고름
+4. 사용자 확인 지점: 기준 시트 모아 보기(승인 ①) / 장면 15장 모아 보기(승인 ②). 썸네일은 사용자가 장면 이미지 중 고름
 5. 끝난 뒤 기록: generation-log·images/sources, manifest path·sha256, 실제 이미지에 맞춘 영상화 프롬프트 보정(인물 이름 대신 겉모습, 관 고정 문장·고양이 몸 구조 문장 유지), 모아 보기 이미지, WORK_STATE·HANDOFF, `--stage draft`

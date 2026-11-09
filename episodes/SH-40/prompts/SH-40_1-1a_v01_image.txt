@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: an early-Joseon palace at night, 15th century CE, Joseon dynasty, Korea, Joseon dynasty, Korea.
+Use the attached approved reference image(s) PALACE-GB: keep the same faces, ages, beards, costumes and caps exactly.
+Reference notes: PALACE-NIGHT: Early-Joseon palace courtyard at night (15th century): grey-tiled single-storey halls on stone platforms, red-brown pillars, muted dancheong, paper lattice doors, a wide stone-paved yard; never a copy of present-day restored Gyeongbokgung or Changdeokgung. THRONE-HALL: Early-Joseon throne hall interior (1410s-1480s): raised wooden throne platform with a red-lacquered chair and a sun-moon-five-peaks folding screen behind (no text), red-brown pillars, polished wooden floor, officials in rows; never a copy of present-day restored halls.
+Create ONE still starting frame: A strong night wind sweeps an empty palace courtyard: paper lanterns on poles swing sideways, dry leaves blow across the stone yard; through the open doors of the main hall an empty throne with a folding screen glows faintly. No people.
+Composition: Foreground: swinging lantern and blowing leaves. Midground: stone steps. Background: the open hall with the small empty throne, centred.
+Lighting and palette: Cold blue moonlight with warm lantern spots, restless shadows.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

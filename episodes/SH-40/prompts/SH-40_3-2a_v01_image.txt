@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: an early-Joseon throne hall, 1430s CE (15th century), Joseon dynasty, Korea.
+Use the attached approved reference image(s) SEJONG: keep the same faces, ages, beards, costumes and caps exactly.
+Reference notes: THRONE-HALL: Early-Joseon throne hall interior (1410s-1480s): raised wooden throne platform with a red-lacquered chair and a sun-moon-five-peaks folding screen behind (no text), red-brown pillars, polished wooden floor, officials in rows; never a copy of present-day restored halls. OFFICIALS: Anonymous early-Joseon officials: muted dark red, dark green or blue-grey round-collared danryeong robes, black gauze samo cap (a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways, no brim); before 1454 no chest badges, after 1454 only senior ones wear a small faded indistinct chest badge; faces small, turned or out of focus.
+Create ONE still starting frame: King Sejong sits on the throne in calm, warm majesty while officials bow in rows before him.
+Composition: Low angle from the officials' rows, the king centred on the platform.
+Lighting and palette: Golden morning light streaming in, bright hopeful palette.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

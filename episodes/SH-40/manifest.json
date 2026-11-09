@@ -1,0 +1,538 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-40",
+  "version": "draft-01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    1080,
+    1920
+  ],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "2-2",
+    "2-3",
+    "3-1",
+    "3-2",
+    "4-1",
+    "4-2",
+    "5-1",
+    "5-2",
+    "5-3",
+    "6-1",
+    "6-2"
+  ],
+  "files": {
+    "script": "episodes/SH-40/script.md",
+    "claims": "episodes/SH-40/claims.json",
+    "project_settings": "episodes/SH-40/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-40/storyboard.csv",
+    "handoff_readme": "episodes/SH-40/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "YN",
+      "kind": "image",
+      "status": "pending",
+      "subject": "양녕대군 24세 세자(1417~1418) + 사냥복 변형 + 1450년대 노년 인셋",
+      "basis": "생몰 1394~1462=[확인] 졸기, 세자 복식 흑색 계열 포·익선관·용보 없음=[재구성](세자 시절 문종 기준 연장), 사냥복=[재구성](태종 사냥복 기준 연장), 얼굴=[재구성]",
+      "prompt": "episodes/SH-40/prompts/SH-40_reference-sheet_v01.txt",
+      "description": "Crown Prince Yangnyeong at about 24: tall athletic, long oval face, lively mischievous eyes, thin young moustache; very dark navy-black round-collared robe without dragon roundels, black cap with two upright rear lobes. Hunting: dark navy cheollik, medium-brim black hat with chin cord. Elder (1450s): grey beard, light grey robe, manggeon, no hat."
+    },
+    {
+      "id": "JA",
+      "kind": "image",
+      "status": "pending",
+      "subject": "제안대군 20세(1485) + 집 차림 + 1520년경 노년 인셋. 4세(1469)는 이 기준으로 장면에서 파생",
+      "basis": "생몰 1466~1525=[확인] 사전·졸기, 대군 복식(흉배 1454 이후 작고 흐릿하게)=[재구성], 포 색=[재구성](성종 대홍과 구별), 얼굴=[재구성]",
+      "prompt": "episodes/SH-40/prompts/SH-40_reference-sheet_v01.txt",
+      "description": "Grand Prince Jean at about 20: slim soft build, round gentle boyish face, sleepy wide-set eyes, sparse moustache; muted dark teal-green danryeong with small faded chest badge, samo cap with two short side wings. Home: ivory ramie robe, manggeon. Elder: grey wispy beard."
+    },
+    {
+      "id": "SJ",
+      "kind": "image",
+      "status": "pending",
+      "subject": "성종 28세(1485) + 13세(1469) 인셋",
+      "basis": "생몰 1457~1494=[확인] 사전, 왕 복식 대홍 곤룡포·금 오조룡보·익선관(1444 이후 제도)=[확인 제도], 얼굴=[재구성]",
+      "prompt": "episodes/SH-40/prompts/SH-40_reference-sheet_v01.txt",
+      "description": "King Seongjong at about 28: slender, refined oval face, light moustache and short beard, bright crimson gonryongpo with gold dragon roundels, black cap with two upright rear lobes, jade belt. Young inset at 13."
+    },
+    {
+      "id": "SEJONG",
+      "kind": "image",
+      "library_id": "LIB-J15-SEJONG",
+      "path": "library/refs/joseon-15c/LIB-J15-SEJONG_v01.png",
+      "sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d",
+      "status": "pass",
+      "subject": "세종 40~50대 (1430~40년대) — 3-2a 세종 즉위 후(라이브러리 재사용)",
+      "basis": "library 승인본(SH-33)",
+      "approval_note": "library 승인본 재사용(SH-33 사용자 승인)"
+    },
+    {
+      "id": "PALACE-GB",
+      "kind": "image",
+      "library_id": "LIB-J15-PALACE-GB",
+      "path": "library/refs/joseon-15c/LIB-J15-PALACE-GB_v01.png",
+      "sha256": "6a3593a4fa341a13607a045ee8fadc6af4eba70ca8d56b98b4528372be58f6e7",
+      "status": "pass",
+      "subject": "15세기 전반 경복궁 근정전·사정전 외경 — 1-1a 궁궐 외경, 밤으로 바꿔 사용(라이브러리 재사용)",
+      "basis": "library 승인본(SH-33)",
+      "approval_note": "library 승인본 재사용(SH-33 사용자 승인)"
+    },
+    {
+      "id": "PALACE-NIGHT",
+      "kind": "text",
+      "description": "Early-Joseon palace courtyard at night (15th century): grey-tiled single-storey halls on stone platforms, red-brown pillars, muted dancheong, paper lattice doors, a wide stone-paved yard; never a copy of present-day restored Gyeongbokgung or Changdeokgung."
+    },
+    {
+      "id": "THRONE-HALL",
+      "kind": "text",
+      "description": "Early-Joseon throne hall interior (1410s-1480s): raised wooden throne platform with a red-lacquered chair and a sun-moon-five-peaks folding screen behind (no text), red-brown pillars, polished wooden floor, officials in rows; never a copy of present-day restored halls."
+    },
+    {
+      "id": "OFFICIALS",
+      "kind": "text",
+      "description": "Anonymous early-Joseon officials: muted dark red, dark green or blue-grey round-collared danryeong robes, black gauze samo cap (a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways, no brim); before 1454 no chest badges, after 1454 only senior ones wear a small faded indistinct chest badge; faces small, turned or out of focus."
+    },
+    {
+      "id": "CP-HALL",
+      "kind": "text",
+      "description": "Crown prince's quarters in an early-Joseon palace (1410s): modest wooden room, paper lattice doors, low writing desk with thread-bound books and a brush stand, ink stone, folding screen with ink landscape (no text), oil lamp; plain and austere, not the later Jaseondang."
+    },
+    {
+      "id": "HUNT",
+      "kind": "text",
+      "description": "Open autumn hunting field near early-Joseon Hanyang (1410s): dry golden grass, low pine-covered hills, a few mounted attendants and beaters in plain hemp clothing in the distance; no weapons aimed at anyone."
+    },
+    {
+      "id": "CONCUBINE",
+      "kind": "text",
+      "description": "A young woman of the 1410s in plain early-Joseon dress: long jeogori reaching below the waist, wide long skirt in muted colours, simple low chignon with one plain hairpin; no late-Joseon gache wig, no short jeogori; face small and half in shadow."
+    },
+    {
+      "id": "TAEJONG",
+      "kind": "text",
+      "description": "King Taejong at about 50 (1418): stern heavy-browed face, greying black moustache and short beard, bright crimson narrow-sleeved round-collared royal robe with round gold dragon roundels, black cap (a black cap with a rounded lower part and two rounded lobes standing upright at the back), jade belt."
+    },
+    {
+      "id": "CHUNGNYEONG",
+      "kind": "text",
+      "description": "Grand Prince Chungnyeong at about 21 (1417): plump gentle face, calm intelligent eyes, faint young moustache, dark blue round-collared robe with NO chest badge, black gauze samo cap (a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways), reading a thread-bound book by lamplight."
+    },
+    {
+      "id": "PARTY",
+      "kind": "text",
+      "description": "Night drinking party in a palace side pavilion (1410s): low tables with white and buncheong ceramic wine bowls, a few musicians with a geomungo and a drum in the background, oil lamps; no nudity, no violence."
+    },
+    {
+      "id": "MOURNING",
+      "kind": "text",
+      "description": "Royal mourning hall in 1469: white hemp curtains and white cloth over the folding screen, a plain low table with an incense burner and candles, officials and court ladies in coarse white hemp mourning clothes kneeling in rows, subdued grey daylight."
+    },
+    {
+      "id": "JA-HOUSE",
+      "kind": "text",
+      "description": "Grand Prince Jean's mansion (1480s-1520s): large yangban-style wooden house with ondol rooms, paper lattice doors, folding screen with flowers and birds (no text), low tables, a garden with a small pond visible outside."
+    },
+    {
+      "id": "SERVANTS",
+      "kind": "text",
+      "description": "Household servants of a royal mansion (1480s): men in plain grey or brown hemp robes and black headbands, women in plain long jeogori and dark skirts; faces small, turned or partly behind doors."
+    },
+    {
+      "id": "EUNUCH",
+      "kind": "text",
+      "description": "A palace eunuch (1480s): beardless middle-aged man in a plain dark blue round-collared robe and a small black cap with two short flat side wings, no brim, standing with folded hands."
+    },
+    {
+      "id": "PALACE-COURT",
+      "kind": "text",
+      "description": "Stone-paved courtyard in front of an early-Joseon palace hall by day (1480s): stone steps, red-brown pillars, closed paper lattice doors, grey tiled roof; never a copy of present-day restored halls."
+    },
+    {
+      "id": "RITE",
+      "kind": "text",
+      "description": "Royal ancestral rite in the stone courtyard of a 15th-century royal shrine at dawn: plain wooden shrine hall, offering tables, ritual bronze vessels, rows of officials in dark formal robes and samo caps; solemn, no text, no banners with writing."
+    },
+    {
+      "id": "RIVER",
+      "kind": "text",
+      "description": "Hangang riverbank near Hanyang in the 1450s at dusk: reeds, a small thatched-and-tiled pavilion on a rocky bank, calm water reflecting orange sky, distant low hills."
+    },
+    {
+      "id": "MUSICIANS",
+      "kind": "text",
+      "description": "Two or three court-style musicians (1520s) in plain robes playing a geomungo, a haegeum and a small drum; faces small and out of focus."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "조선은 왕 자리를 두고, 바람 잘 날이 없었죠.\n그런데 반대로,\n왕이 되기 싫어서 일부러 바보인 척했다는 왕자도 있습니다.\n그것도 둘이나요.\n한 명은 세종의 형,\n또 한 명은 예종의 둘째 아들.\n이 두 사람, 정말 바보였을까요?",
+      "claim_ids": [
+        "C25",
+        "C23",
+        "C01",
+        "C12",
+        "C15"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "PALACE-GB",
+            "PALACE-NIGHT",
+            "THRONE-HALL"
+          ],
+          "estimated_duration_seconds": 3.7,
+          "review_status": "pending"
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "CP-HALL"
+          ],
+          "estimated_duration_seconds": 6.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "1-1c",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_1-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_1-1c_v01_motion.txt",
+          "reference_ids": [
+            "JA",
+            "JA-HOUSE",
+            "SERVANTS"
+          ],
+          "estimated_duration_seconds": 3.7,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "먼저, 세종의 형 양녕대군.\n태종의 맏아들이자, 다음 왕이 될 세자였죠.\n그런데 이 세자, 공부는 뒷전이고 사냥과 놀이에만 빠져 삽니다.",
+      "claim_ids": [
+        "C01",
+        "C07",
+        "C20"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "CP-HALL"
+          ],
+          "estimated_duration_seconds": 4.3,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1b",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_2-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "HUNT"
+          ],
+          "estimated_duration_seconds": 4.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "narration": "남의 첩을 몰래 궁에 들였다가 딱 걸리고,\n첩을 내보내라는 아버지한테는 편지로 대들기까지 합니다.",
+      "claim_ids": [
+        "C03",
+        "C04",
+        "C06"
+      ],
+      "shots": [
+        {
+          "id": "2-2a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_2-2a_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "CP-HALL",
+            "CONCUBINE"
+          ],
+          "estimated_duration_seconds": 6.3,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-3",
+      "narration": "태종의 믿음은 바닥까지 떨어지고,\n결국 1418년, 세자 자리에서 쫓겨납니다.",
+      "claim_ids": [
+        "C06",
+        "C07"
+      ],
+      "shots": [
+        {
+          "id": "2-3a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_2-3a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_2-3a_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "TAEJONG",
+            "THRONE-HALL",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 5.1,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "그런데 이게 다 연기였다는 소문이 있습니다.\n동생 충녕이 더 왕감이란 걸 알고,\n왕이 되기 싫어 일부러 망나니처럼 굴었다는 거죠.",
+      "claim_ids": [
+        "C23",
+        "C02"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "CHUNGNYEONG",
+            "CP-HALL"
+          ],
+          "estimated_duration_seconds": 4.9,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "PARTY"
+          ],
+          "estimated_duration_seconds": 3.2,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "narration": "물론 설일 뿐이지만,\n정말이라면 양녕은 세종대왕을 만든,\n조선 최고의 공신인 셈이죠.",
+      "claim_ids": [
+        "C26"
+      ],
+      "shots": [
+        {
+          "id": "3-2a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_3-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_3-2a_v01_motion.txt",
+          "reference_ids": [
+            "SEJONG",
+            "THRONE-HALL",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 5.4,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "다음은 예종의 아들, 제안대군.\n아버지가 세상을 떠났을 때, 그는 겨우 네 살.\n너무 어리다는 이유로, 왕위는 사촌 형 성종에게 넘어갑니다.",
+      "claim_ids": [
+        "C11",
+        "C12"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "JA",
+            "MOURNING"
+          ],
+          "estimated_duration_seconds": 4.6,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "SJ",
+            "JA",
+            "THRONE-HALL",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 3.8,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-2",
+      "narration": "하지만 그는 여전히 선왕의 아들.\n새 왕에게는, 존재만으로도 부담스러울 수 있는 사람이었죠.",
+      "claim_ids": [
+        "C24",
+        "C12"
+      ],
+      "shots": [
+        {
+          "id": "4-2a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_4-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_4-2a_v01_motion.txt",
+          "reference_ids": [
+            "SJ",
+            "JA",
+            "THRONE-HALL",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 5.9,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "이걸 알아챘는지, 제안대군의 행동은 어딘가 이상했습니다.\n병으로 쫓겨난 부인과 다시 살게 해 달라고 조르고,\n안 들어주면 평생 홀아비로 살겠다고 투정을 부립니다.\n사람들은 그를 어리석은 사람이라 불렀습니다.",
+      "claim_ids": [
+        "C24",
+        "C13",
+        "C14",
+        "C15"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "JA",
+            "PALACE-COURT",
+            "EUNUCH"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "JA",
+            "JA-HOUSE",
+            "SERVANTS"
+          ],
+          "estimated_duration_seconds": 6.5,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-2",
+      "narration": "그런데 가끔은 예법에 꼭 맞게 행동해서,\n그가 어리석은 척하는 거라는 말도 돌았습니다.",
+      "claim_ids": [
+        "C15"
+      ],
+      "shots": [
+        {
+          "id": "5-2a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_5-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_5-2a_v01_motion.txt",
+          "reference_ids": [
+            "JA",
+            "RITE",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 5.6,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-3",
+      "narration": "혹시, 살아남으려고 했던 연기였을까요?\n진짜 바보였는지는, 아무도 모릅니다.",
+      "claim_ids": [
+        "C16",
+        "C19"
+      ],
+      "shots": [
+        {
+          "id": "5-3a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_5-3a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_5-3a_v01_motion.txt",
+          "reference_ids": [
+            "JA",
+            "JA-HOUSE"
+          ],
+          "estimated_duration_seconds": 4.9,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "narration": "다만 양녕은 세종보다,\n제안대군은 성종보다 오래 살았습니다.\n왕이 굵고 짧게 살았다면,\n이 두 왕자는 가늘고 길게 산 거죠.",
+      "claim_ids": [
+        "C09",
+        "C10",
+        "C17",
+        "C18",
+        "C27"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_6-1a_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "RIVER"
+          ],
+          "estimated_duration_seconds": 7.6,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "6-2",
+      "narration": "어쩌면 이 두 사람,\n조선에서 가장 똑똑한 바보였는지도 모릅니다.",
+      "claim_ids": [
+        "C28",
+        "C19"
+      ],
+      "shots": [
+        {
+          "id": "6-2a",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_6-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_6-2a_v01_motion.txt",
+          "reference_ids": [
+            "JA",
+            "JA-HOUSE",
+            "MUSICIANS"
+          ],
+          "estimated_duration_seconds": 4.1,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-40/qa/review.json",
+  "notion_page_id": "413aeb6ca5a9814997a4d77aa86112c0",
+  "workflow_stage": "draft",
+  "scene_plan_approval": "2026-11-09 사용자 “이걸로 구성하자” — 장면 19숏 구성·참조(YN·JA·SJ 기준 시트 신규, SEJONG·PALACE-GB 라이브러리) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님"
+}

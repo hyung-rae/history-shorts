@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the crown prince's quarters at night, 1418 CE (15th century), Joseon dynasty, Korea.
+Use the attached approved reference image(s) YN: keep the same faces, ages, beards, costumes and caps exactly.
+Reference notes: CP-HALL: Crown prince's quarters in an early-Joseon palace (1410s): modest wooden room, paper lattice doors, low writing desk with thread-bound books and a brush stand, ink stone, folding screen with ink landscape (no text), oil lamp; plain and austere, not the later Jaseondang. CONCUBINE: A young woman of the 1410s in plain early-Joseon dress: long jeogori reaching below the waist, wide long skirt in muted colours, simple low chignon with one plain hairpin; no late-Joseon gache wig, no short jeogori; face small and half in shadow.
+Create ONE still starting frame: Crown Prince Yangnyeong (main young version) kneels at his low desk, writing a long letter with a brush, jaw set in sulky defiance; behind a half-folded screen a young woman sits quietly in shadow.
+Composition: Waist-up, side three-quarter view; the letter on the desk in the foreground shows only abstract unreadable strokes; the woman small in the background.
+Lighting and palette: Single oil lamp, warm amber with deep shadows, a touch of tension.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+REFERENCE IDENTITY LOCK: In the cast sheet, the LEFT figures are Yangnyeong (tall lively young man with a thin moustache); the MIDDLE figures are Grand Prince Jean (soft round boyish face, sleepy wide-set eyes, sparse moustache); the RIGHT figures are King Seongjong (slender refined face, light moustache, crimson royal robe). Small insets are older versions of the same men, not other people. Depict only the characters requested in this scene. Use the sheet for identity, NOT its multi-panel layout.

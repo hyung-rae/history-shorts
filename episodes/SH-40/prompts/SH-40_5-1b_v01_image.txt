@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: Grand Prince Jean's mansion, 1485 CE (15th century), Joseon dynasty, Korea.
+Use the attached approved reference image(s) JA: keep the same faces, ages, beards, costumes and caps exactly.
+Reference notes: JA-HOUSE: Grand Prince Jean's mansion (1480s-1520s): large yangban-style wooden house with ondol rooms, paper lattice doors, folding screen with flowers and birds (no text), low tables, a garden with a small pond visible outside. SERVANTS: Household servants of a royal mansion (1480s): men in plain grey or brown hemp robes and black headbands, women in plain long jeogori and dark skirts; faces small, turned or partly behind doors.
+Create ONE still starting frame: Grand Prince Jean (adult, at home: ivory house robe and manggeon, no hat) sits on the floor with his arms folded, sulking and pouting like a child; behind a sliding door two servants whisper to each other.
+Composition: Waist-up, centred; servants small and soft-focus behind.
+Lighting and palette: Soft afternoon light, gentle comic tone.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+REFERENCE IDENTITY LOCK: In the cast sheet, the LEFT figures are Yangnyeong (tall lively young man with a thin moustache); the MIDDLE figures are Grand Prince Jean (soft round boyish face, sleepy wide-set eyes, sparse moustache); the RIGHT figures are King Seongjong (slender refined face, light moustache, crimson royal robe). Small insets are older versions of the same men, not other people. Depict only the characters requested in this scene. Use the sheet for identity, NOT its multi-panel layout.

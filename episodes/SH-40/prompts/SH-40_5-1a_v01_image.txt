@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a palace courtyard by day, 1485 CE (15th century), Joseon dynasty, Korea.
+Use the attached approved reference image(s) JA: keep the same faces, ages, beards, costumes and caps exactly.
+Reference notes: PALACE-COURT: Stone-paved courtyard in front of an early-Joseon palace hall by day (1480s): stone steps, red-brown pillars, closed paper lattice doors, grey tiled roof; never a copy of present-day restored halls. EUNUCH: A palace eunuch (1480s): beardless middle-aged man in a plain dark blue round-collared robe and a small black cap with two short flat side wings, no brim, standing with folded hands.
+Create ONE still starting frame: Grand Prince Jean (adult main version, formal teal robe) kneels on the stone courtyard before a hall, holding up a folded letter in both hands with a pleading, pouting face; a eunuch stands beside him waiting to take it.
+Composition: Waist-up to knees, three-quarter front view; the eunuch half-cropped at the right; hall steps behind.
+Lighting and palette: Flat midday light, slightly comic, muted palette.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon oversized gache wigs or short jeogori, no wide late-period heungnip brims, no Qing or Ming costume copies, no copy of present-day restored Gyeongbokgung or Changdeokgung; no blood, no injury, no weapons drawn.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+REFERENCE IDENTITY LOCK: In the cast sheet, the LEFT figures are Yangnyeong (tall lively young man with a thin moustache); the MIDDLE figures are Grand Prince Jean (soft round boyish face, sleepy wide-set eyes, sparse moustache); the RIGHT figures are King Seongjong (slender refined face, light moustache, crimson royal robe). Small insets are older versions of the same men, not other people. Depict only the characters requested in this scene. Use the sheet for identity, NOT its multi-panel layout.

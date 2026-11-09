@@ -1,0 +1,36 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": null,
+    "reviewer": "Claude Code(대본 작성 세션, 사용자 결정으로 가벼운 자체 검수 — 독립 검수 아님)",
+    "reviewed_at": "2026-11-09",
+    "evidence": [
+      "episodes/SH-40/qa/history-review-v1.6.md",
+      "확정 v1.6 대본 연결 claim 24개 pass(주의 C02·C23·C26·C24·C15·C27·서두 ‘바보인 척’), unused 4개(C05·C08·C21·C22), 수정필요 0",
+      "출처 9개 재열람(날짜·숫자·인물 관계), 나머지는 quote 대조. Wikipedia 임시 출처 S15→실록 S21 교체, S16 삭제",
+      "양녕 연기설은 1603년 사신 논평의 legend, ‘왕이 되기 싫어’ 동기·제안대군 ‘부담·살아남으려’는 편집 해석 → 인계 안내에 남길 것",
+      "지문은 4단계 인계 때 채운다(stage4_인계.md)"
+    ]
+  },
+  "image": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "consistency": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

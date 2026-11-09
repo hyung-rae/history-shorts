@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the veranda of the royal funeral hall at dawn, about 1715-1720 CE (early 18th century), late Joseon dynasty, Korea.
+Use the attached approved reference sheet GEUMSON: keep the same cat's face, golden coat, faint stripes and body size exactly.
+Reference notes: BINJEON: The royal funeral hall (binjeon) in 1720: a palace hall hung with plain white hemp curtains, a large draped catafalque mostly hidden behind a half-lowered white screen, white candles in brass stands, plain wooden floor and stone steps; no visible body or coffin details.
+Create ONE still starting frame: The large yellow-golden cat lies curled on its side on the wooden floor of the hall's veranda, eyes closed, peaceful as if asleep; pale dawn light falls over it; a single white candle burned low behind. Peaceful, not sad-graphic.
+Composition: Midground: the cat, lying curled. Background: white curtains, the low candle, the pale courtyard.
+Lighting and palette: Soft pale dawn light, gentle warm highlight on the fur, quiet stillness.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows. Every cat has real domestic-cat anatomy: four legs, one tail, natural paws, no human expression, never a tiger, lion or cartoon.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps, the cat and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-19th-century wide-sleeved royal robes or big ribbon ties, no Qing or Ming costume copies, no jeongjagwan, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people or cats. Generate 1080 x 1920 if supported; preserve portrait 9:16.

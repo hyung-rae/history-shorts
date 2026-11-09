@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a palace room in soft daylight, in mourning, about 1715-1720 CE (early 18th century), late Joseon dynasty, Korea.
+Use the attached approved reference sheet GEUMSON: keep the same cat's face, golden coat, faint stripes and body size exactly.
+Reference notes: QUEEN-DOWAGER: The young queen in mourning (about 34, 1720): a gentle oval face, eyes red from crying, hair in a plain low chignon without ornaments, plain undyed white hemp mourning jeogori and long white skirt; quiet, dignified sorrow. SILK: A soft ivory silk cloth with a faint woven cloud pattern. COURT-LADY: Palace maids: jade-green or dark blue-green jeogori with a long navy skirt, hair in a simple low braided bun, no ornate headdress; faces small, turned away or out of focus.
+Create ONE still starting frame: A young queen in plain white mourning clothes kneels on a mat, three-quarter view, gently laying a soft ivory silk cloth over the large yellow-golden cat, which lies peacefully on a small low wooden tray, eyes closed, only its head and one front paw visible above the silk. A palace maid kneels blurred behind.
+Composition: Foreground: the cat on the tray and the silk. Midground: the kneeling queen, waist-up. Background: paper doors, the blurred maid.
+Lighting and palette: Soft, pale diffuse daylight, white and ivory with a small warm glow on the golden fur.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows. Every cat has real domestic-cat anatomy: four legs, one tail, natural paws, no human expression, never a tiger, lion or cartoon.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps, the cat and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-19th-century wide-sleeved royal robes or big ribbon ties, no Qing or Ming costume copies, no jeongjagwan, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people or cats. Generate 1080 x 1920 if supported; preserve portrait 9:16.

@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a palace corridor at night, about 1715-1720 CE (early 18th century), late Joseon dynasty, Korea.
+Use the attached approved reference sheet GEUMSON: keep the same cat's face, golden coat, faint stripes and body size exactly.
+Reference notes: PALACE-NIGHT: A long wooden palace corridor at night: dark floorboards, paper lattice doors, round paper lanterns, red-brown pillars, deep blue shadows. COURT-LADY: Palace maids: jade-green or dark blue-green jeogori with a long navy skirt, hair in a simple low braided bun, no ornate headdress; faces small, turned away or out of focus.
+Create ONE still starting frame: Far down the long wooden corridor, blurred palace maids hurry toward a doorway glowing with candlelight (nobody visible inside). In the foreground, the large yellow-golden cat stands on the floorboards with its mouth open in a loud cry, ears back, fur slightly raised, tail up.
+Composition: Foreground: the crying cat, full body, sharp. Background: the corridor, lanterns and the blurred hurrying maids.
+Lighting and palette: Cold blue night, warm orange glow from the far doorway, tense mood.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows. Every cat has real domestic-cat anatomy: four legs, one tail, natural paws, no human expression, never a tiger, lion or cartoon.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps, the cat and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-19th-century wide-sleeved royal robes or big ribbon ties, no Qing or Ming costume copies, no jeongjagwan, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people or cats. Generate 1080 x 1920 if supported; preserve portrait 9:16.

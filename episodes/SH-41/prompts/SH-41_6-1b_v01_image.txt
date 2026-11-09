@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a quiet room with daylight through a paper window, about 1715-1720 CE (early 18th century), late Joseon dynasty, Korea.
+Reference notes: OLD-BOOK: An old thread-bound Korean book with yellowed hanji pages and faded brush strokes that are completely unreadable abstract marks, on a dark wooden desk.
+Create ONE still starting frame: An old thread-bound book lies open on a dark wooden desk; its yellowed pages show only faded, unreadable brush marks; soft daylight from a paper window falls across the pages.
+Composition: Midground: the open book, slightly angled. Background: the paper window with the soft shadow of a plum branch.
+Lighting and palette: Warm, soft daylight, aged paper tones, calm and timeless.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows. Every cat has real domestic-cat anatomy: four legs, one tail, natural paws, no human expression, never a tiger, lion or cartoon.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps, the cat and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-19th-century wide-sleeved royal robes or big ribbon ties, no Qing or Ming costume copies, no jeongjagwan, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people or cats. Generate 1080 x 1920 if supported; preserve portrait 9:16.

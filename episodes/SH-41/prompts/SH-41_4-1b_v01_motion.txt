@@ -1,0 +1,6 @@
+Use the supplied image as the exact starting frame.
+A large yellow-golden cat lies beside an untouched dish of fish and meat, turning its head away, while a maid's hand holds the dish.
+Motion: very small movements only: the maid's hand nudges the dish a few centimetres closer; the cat slowly turns its head a little further away.
+Camera: static, locked-off camera at the same framing. No zoom, no push-in.
+Keep the cat's face, golden coat, faint stripes and body size unchanged, with natural cat anatomy: four legs, one tail. The hand and fingers keep the same shape and number of fingers. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people or animals.
+Approximate narration: about 4.3 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

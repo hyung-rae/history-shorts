@@ -1,0 +1,303 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0479A_0160_010_0150",
+      "locator": "이하곤 『두타초(頭陀草)』 冊十六 [雜著] 「書宮猫事」, 한국문집총간 a191_513a. 본문 뒤 추기 「庚子十月二十五日夜又書」(1720)",
+      "type": "문집 원문(한국고전종합DB, 국역 없음)"
+    },
+    {
+      "id": "S02",
+      "url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0989A_0030_010_0960",
+      "locator": "김시민 『동포집(東圃集)』 卷之二 詩 「金猫歌 幷序」, 한국문집총간 b062_366a",
+      "type": "문집 원문(한국고전종합DB, 국역 없음)"
+    },
+    {
+      "id": "S03",
+      "url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_BT_1368A_0050_010_0100",
+      "locator": "이익 『성호사설』 제4권 만물문 「금묘(金猫)」, 한국고전번역원 국역(김철희, 1976)",
+      "type": "문집 국역(한국고전종합DB)"
+    },
+    {
+      "id": "S04",
+      "url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_ST_U0_A01_11A_09A_00220",
+      "locator": "승정원일기 영조 1년(1725) 11월 9일 「유봉휘 등을 국법대로 처형할 것을 청하는 경상도 유학 이도장 등의 상소」 국역",
+      "type": "승정원일기 국역(한국고전종합DB)"
+    },
+    {
+      "id": "S05",
+      "url": "https://db.itkc.or.kr/dir/node?dataId=ITKC_MO_0607A_0430_000_0010",
+      "locator": "홍석주 『연천집(淵泉集)』 卷之四十二 「家言[上]」",
+      "type": "문집 원문(19세기 집안 전언)"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.segye.com/newsView/20240930514050",
+      "locator": "세계일보 2024-09-30 [신병주의역사저널] 숙종의 무덤 곁에 묻힌 고양이",
+      "type": "2차 칼럼"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.khan.co.kr/article/201808230954001",
+      "locator": "경향신문 2018-08-23 [이기환의 흔적의 역사] 단식으로 충정을 표했던 고양이, 숙종의 퍼스트캣 ‘김손’",
+      "type": "2차 칼럼"
+    },
+    {
+      "id": "S08",
+      "url": "https://db.itkc.or.kr/openapi/search?secId=JT_AA&keyword=%EA%B3%A0%EC%96%91%EC%9D%B4",
+      "locator": "한국고전종합DB OpenAPI 조선왕조실록(JT_AA) 검색 ‘고양이’·‘猫’·‘金孫’ (2026-11-09). 숙종실록 결과는 기형 고양이·묘사관 등, 숙종의 고양이 기사 없음",
+      "type": "DB 검색 기록"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "숙종은 궁에서 누런 고양이를 길렀다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "quote": "大行性愛猫。宮中甞畜一猫。色黃 (S01) / 猫在宮中。體大色黃 (S02) / 우리 숙종대왕도 일찍이 금묘(金猫) 한 마리를 길렀었는데 (S03)",
+      "review_status": "pending",
+      "note": "실록이 아닌 당대 문집 기록(이하곤·김시민은 궁 밖 문인, 전언). 여러 문헌이 독립적으로 일치"
+    },
+    {
+      "id": "C02",
+      "text": "금손은 덩치가 크고 통통했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "quote": "色黃甚厖大 (S01) / 體大色黃。而絶異凡猫 (S02)",
+      "review_status": "pending",
+      "note": "厖大=크고 두툼함. ‘통통’은 쉬운 풀이"
+    },
+    {
+      "id": "C03",
+      "text": "고양이의 이름은 금손이었다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05"
+      ],
+      "quote": "宮人號曰金孫 (S01) / 금손(金孫)이라는 이름을 내려 주셨으니 (S04) / 呼之曰金孫 (S05)",
+      "review_status": "pending",
+      "note": "S02·S03은 ‘금묘(金猫)’. S01은 궁인이 부른 이름, S02·S04는 왕이 지어 준 이름으로 씀 → 대본은 누가 지었는지 단정하지 않음"
+    },
+    {
+      "id": "C04",
+      "text": "숙종이 후원에서 굶어 죽어 가던 어미 고양이를 거두었고, 그 새끼가 금손이라고 전한다",
+      "classification": "legend",
+      "source_ids": [
+        "S01"
+      ],
+      "quote": "余作此文後。聞諸金君必亨。先王甞游後苑。見母猫飢困欲死。意憐之。命宮人育之。仍名曰金德。生一雛。卽金孫也",
+      "review_status": "pending",
+      "note": "이하곤이 글을 쓴 뒤 김필형에게 들은 단일 전언. 대본은 ‘~라고 전해진다’. 경향(S07)의 ‘현종이 살렸다’는 원전 근거 미확인 → 쓰지 않음"
+    },
+    {
+      "id": "C05",
+      "text": "밥때마다 금손은 상 아래 머리를 숙이고 엎드려 있다가, 왕이 음식을 던져 주면 그제야 먹었다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01"
+      ],
+      "quote": "每大官進食。輒俛首帖尾伏床下。大行投之食。然後敢食。如是者幾十數年",
+      "review_status": "pending",
+      "note": "S02에도 ‘金猫獨近侍玉食’(가까이서 수라를 모심). ‘납작 엎드려’는 俛首帖尾伏의 쉬운 풀이"
+    },
+    {
+      "id": "C06",
+      "text": "추운 밤에는 왕의 침상 곁에서 몸을 동그랗게 말고 잤다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02"
+      ],
+      "quote": "夜寒做圓龍床側",
+      "review_status": "pending",
+      "note": "시 구절(단일 출처). 대본은 ‘~했다고 해요’로 전언 표시. 龍床=임금 자리, 쉬운 말로 ‘왕 곁’"
+    },
+    {
+      "id": "C07",
+      "text": "왕이 손수 금손을 쓰다듬었다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02"
+      ],
+      "quote": "御手撫摩偏恩澤",
+      "review_status": "pending",
+      "note": "시 구절(단일 출처). 대본은 ‘~했다고 해요’"
+    },
+    {
+      "id": "C08",
+      "text": "낮에는 궁궐 섬돌 위에서 세수(그루밍)를 했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02"
+      ],
+      "quote": "晝靜洗面螭陛頭",
+      "review_status": "unused",
+      "note": "시 구절. 이미지 연출용 후보"
+    },
+    {
+      "id": "C09",
+      "text": "숙종이 위독하던 저녁, 금손이 갑자기 울부짖으며 뛰어다녔다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01"
+      ],
+      "quote": "大行大漸之夕。猫忽號哭奔走。人皆異之",
+      "review_status": "pending",
+      "note": "大漸=병이 위독해짐"
+    },
+    {
+      "id": "C10",
+      "text": "그 뒤로 금손은 먹지 않았고, 생선과 고기를 줘도 먹지 않았다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "quote": "自此絶不飮食。宮人或啗以魚肉。亦逸去不食 (S01) / 宮人飯之而不食。肉之而亦不睨 (S02) / 그 고양이 역시 밥을 먹지 않고 죽으므로 (S03) / 猫哀號不食 (S05)",
+      "review_status": "pending",
+      "note": "逸去=자리를 피해 달아남"
+    },
+    {
+      "id": "C11",
+      "text": "금손은 빈전(왕의 관을 모신 곳) 주위를 돌며 밤낮으로 울었다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02"
+      ],
+      "quote": "乃直走殯殿庭。繞殿而哭。晝夜不已。其聲甚哀",
+      "review_status": "pending",
+      "note": "동포집 단일 출처(서문). 대본은 ‘~고 해요’로 전언 표시. S01은 ‘울부짖으며 뛰어다녔다’(위독한 날)만"
+    },
+    {
+      "id": "C12",
+      "text": "금손은 끝내 먹지 않다 죽었다(기간은 기록마다 13일·20일·수십 일로 다름)",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "quote": "其後數十日而死 (S01) / 一哭二旬仍以死 (S02) / 밥을 먹지 않고 죽으므로 (S03) / 不食十有三日而死 (S05)",
+      "review_status": "pending",
+      "note": "대본에 일수를 쓰지 않음"
+    },
+    {
+      "id": "C13",
+      "text": "대비(인원왕후)가 금손을 숙종의 능인 명릉 곁(길가)에 묻게 했다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "quote": "惠順大妃命內司具絞衾 貍[埋]之 明陵路傍 (S01) / 大妃傷且感焉。以帛製衣其首。命埋明陵路傍 (S02) / 명릉(明陵) 곁에 묻어주었다 … 명릉(明陵) : 숙종(肅宗)의 능호 (S03)",
+      "review_status": "pending",
+      "note": "혜순대비=인원왕후(숙종 계비). S02 ‘傷且感焉’=마음 아파하고 감동함. 대본은 ‘대비’로만"
+    },
+    {
+      "id": "C14",
+      "text": "금손을 비단으로 감싸 묻었다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02",
+        "S01"
+      ],
+      "quote": "以帛製衣其首 / 錦以首輦而葬 (S02) / 具絞衾 (S01, 염습용 이불)",
+      "review_status": "pending",
+      "note": "S02는 ‘비단으로 머리를 감쌈’, S01은 염습 이불. ‘비단에 싸서’는 두 기록의 요약 — 검수 때 표현 확인"
+    },
+    {
+      "id": "C15",
+      "text": "금손 이야기는 실록에 실리지 않았고, 김시민은 시 끝에 ‘사관들이 금묘를 실록에 특별히 써 주길’ 바랐다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02",
+        "S08"
+      ],
+      "quote": "寄語蘭臺秉筆人。金猫特褒書實錄 (S02)",
+      "review_status": "pending",
+      "note": "v1.1 결말 6단락에 사용. 실록 부재는 국역 키워드 검색 기준(S08). ‘이 이야기를 들은 한 선비’=김시민(궁 밖 문인, 전언). 시 본문이 아니라 마지막 두 구절이 부탁"
+    },
+    {
+      "id": "C16",
+      "text": "평생 왕을 기다리던 금손을, 하늘에선 이번엔 숙종이 먼저 기다리고 있었을 것이다",
+      "classification": "editorial",
+      "source_ids": [],
+      "quote": "",
+      "review_status": "pending",
+      "note": "편집 해석(결말 여운). 질문형으로만"
+    },
+    {
+      "id": "C17",
+      "text": "숙종은 ‘고양이 집사’라 부를 만했다",
+      "classification": "editorial",
+      "source_ids": [
+        "S01",
+        "S06"
+      ],
+      "quote": "大行性愛猫 (S01) / 조선의 왕 중 최고의 고양이 집사 (S06, 현대 칼럼 표현)",
+      "review_status": "pending",
+      "note": "‘집사’는 현대 표현. 근거는 S01 ‘성품이 고양이를 사랑했다’"
+    },
+    {
+      "id": "C18",
+      "text": "어육이 없어지자 궁인들이 금묘를 범인으로 몰아 절로 보냈고, 절에서 숙종의 승하 소식을 듣고 울며 굶었다",
+      "classification": "legend",
+      "source_ids": [
+        "S02"
+      ],
+      "quote": "一日亡御肉。宮人以爲金猫盜。送謫僧寺 … 哀問到寺。猫哭而不食數日",
+      "review_status": "unused",
+      "note": "동포집 단일. 슬픔 흐름을 끊어 v1에서 뺌"
+    },
+    {
+      "id": "C19",
+      "text": "어미 금덕이 죽자 숙종이 묻어 주고 「埋死猫文」을 지었으며 어집에 실렸다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S06"
+      ],
+      "quote": "其後金德死。又命葬之。作埋死猫文以哀之。今在御集中 (S01)",
+      "review_status": "unused",
+      "note": "열성어제 원문 미확인(S06 국역 인용만)"
+    },
+    {
+      "id": "C20",
+      "text": "금손 이야기는 1720년 기록으로, 지금(2026)으로부터 약 300년 전이다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01"
+      ],
+      "quote": "庚子十月二十五日夜又書",
+      "review_status": "pending",
+      "note": "두타초 추기 날짜 庚子=1720(숙종 승하년). 306년 → ‘300년’"
+    },
+    {
+      "id": "C21",
+      "text": "금손 이야기는 실록이 아니라 당대 문인(선비)들의 글에 남았다",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S08"
+      ],
+      "quote": "이하곤(1677~1724) 「書宮猫事」 1720 / 김시민(1681~1747) 「金猫歌」 / 이익(1681~1763) 「금묘」",
+      "review_status": "pending",
+      "note": "‘당시 선비들’: 이하곤·김시민은 숙종과 같은 시대, 이익은 한 세대 뒤까지 걸침. 승정원일기(S04) 상소도 있으나 대본은 ‘선비들의 글’로 묶음"
+    }
+  ]
+}

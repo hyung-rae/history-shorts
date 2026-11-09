@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame.
 A stern king in a crimson robe on a raised throne holding an unrolled letter; a young man kneels far below.
-Motion: very small movements only: the king slowly lowers the letter to his lap; the kneeling man stays still.
+Motion: very small movements only: the king lowers the letter by only a few centimetres, keeping both hands attached to its edges and all strokes unreadable; the kneeling man stays still.
 Camera: static, locked-off camera at the same framing. No zoom, no push-in.
 Keep every hat exactly as in the starting frame, never changing shape or size. The king's and the kneeling young man's hats: a black cap with a rounded lower part and two rounded lobes standing upright at the back. The officials' hats: a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways. No hat gets a brim, a tall crown or extra layers. Keep faces, clothes and light unchanged. No text, no new people.
 Approximate narration: about 5.1 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

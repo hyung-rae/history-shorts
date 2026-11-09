@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame.
 An old man in an ivory robe with a black headband sitting among musicians with a wine cup, smiling slyly.
-Motion: very small movements only: his sly smile widens slightly and the musicians behind keep playing softly.
+Motion: very small movements only: his sly smile widens slightly while his raised cup at screen-left and its finger grip stay fixed. The three background musicians make only tiny playing motions without changing their instruments.
 Camera: slow push-in to a chest-up framing.
 Keep faces, clothes and light unchanged. No text, no new people.
 Approximate narration: about 4.1 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

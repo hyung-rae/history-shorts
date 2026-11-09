@@ -13,18 +13,28 @@
     ]
   },
   "image": {
-    "status": "pending",
+    "status": "pass",
     "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-09",
+    "evidence": [
+      "episodes/SH-40/qa/image-review-v01.md",
+      "episodes/SH-40/images/SH-40_scene-overview_v01.jpg",
+      "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정.",
+      "지문은 4단계 인계에서 기록. 점검표의 부분 크롭과 고정 카메라 조건 유지."
+    ]
   },
   "consistency": {
-    "status": "pending",
+    "status": "pass",
     "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-09",
+    "evidence": [
+      "episodes/SH-40/qa/image-review-v01.md",
+      "episodes/SH-40/images/SH-40_scene-overview_v01.jpg",
+      "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정.",
+      "지문은 4단계 인계에서 기록. 점검표의 부분 크롭과 고정 카메라 조건 유지."
+    ]
   },
   "handoff": {
     "status": "pending",

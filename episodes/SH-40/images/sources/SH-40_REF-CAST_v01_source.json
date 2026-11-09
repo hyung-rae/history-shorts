@@ -1,0 +1,23 @@
+{
+  "reference_ids": [
+    "YN",
+    "JA",
+    "SJ"
+  ],
+  "version": "v01",
+  "tool": "built-in image_gen",
+  "image": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+  "image_sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7",
+  "native_size": [
+    1536,
+    1024
+  ],
+  "export": "native unchanged; no upscale or crop",
+  "prompt_path": "episodes/SH-40/prompts/SH-40_reference-sheet_v01.txt",
+  "prompt_sha256": "fd57afb30089ea36d54526aa196035cf0dd7230f474be236ebb1e2895b781329",
+  "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-c796e1ff-cb67-4036-99a4-f9678664c822.png",
+  "generated_at": "2026-11-09T16:10:26+09:00",
+  "status": "pass",
+  "inspection": "episodes/SH-40/qa/reference-review-v01.md",
+  "approval_note": "2026-11-09 사용자 “응 진행해” — 기준 시트 v01 승인 ①."
+}

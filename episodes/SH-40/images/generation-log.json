@@ -1,0 +1,940 @@
+[
+  {
+    "reference_ids": [
+      "YN",
+      "JA",
+      "SJ"
+    ],
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+    "image_sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7",
+    "native_size": [
+      1536,
+      1024
+    ],
+    "export": "native unchanged; no upscale or crop",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_reference-sheet_v01.txt",
+    "prompt_sha256": "fd57afb30089ea36d54526aa196035cf0dd7230f474be236ebb1e2895b781329",
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-c796e1ff-cb67-4036-99a4-f9678664c822.png",
+    "generated_at": "2026-11-09T16:10:26+09:00",
+    "status": "pass",
+    "inspection": "episodes/SH-40/qa/reference-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “응 진행해” — 기준 시트 v01 승인 ①."
+  },
+  {
+    "shot_id": "1-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_1-1a_v01.png",
+    "image_sha256": "5ea564c428cf7e7d4561c83253078b04f0d12f593227aef05013084a16aa3d01",
+    "native_path": "episodes/SH-40/images/sources/SH-40_1-1a_v01_native.png",
+    "native_sha256": "cc6353e58d82d6a9be6df44980e6a3417451ee49ccaff747e20856cfceccca32",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_1-1a_v01_image.txt",
+    "prompt_sha256": "3362c791b31ac012797ec05efd827956279fc9eaf5ccc910c3e78f70e58075c9",
+    "reference_ids": [
+      "PALACE-GB",
+      "PALACE-NIGHT",
+      "THRONE-HALL"
+    ],
+    "input_images": [
+      {
+        "path": "library/refs/joseon-15c/LIB-J15-PALACE-GB_v01.png",
+        "sha256": "6a3593a4fa341a13607a045ee8fadc6af4eba70ca8d56b98b4528372be58f6e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-5f6c2368-8a00-4088-ae77-02396a78b526.png",
+    "generated_at": "2026-11-09T16:12:06+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "1-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_1-1b_v01.png",
+    "image_sha256": "2fdbd69340f17bf7100f585e558b041f2aa09f449a8d54d2e11a31f7d56ddcbe",
+    "native_path": "episodes/SH-40/images/sources/SH-40_1-1b_v01_native.png",
+    "native_sha256": "747d9479a3990e42edcfa4ddc0b9d8f7cf8aae4ba38506e1f5eb9115c0c8c11c",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_1-1b_v01_image.txt",
+    "prompt_sha256": "d3183715badfe2be824f4098441f6d14b136cb70f5c07ca7624c99660deb395b",
+    "reference_ids": [
+      "YN",
+      "CP-HALL"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-0ca7e4dd-396c-4a47-b2a9-234ff8e8cc3c.png",
+    "generated_at": "2026-11-09T16:12:51+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "1-1c",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_1-1c_v01.png",
+    "image_sha256": "8f4ec541cbdff31eb4eba26f8e4156dfcedcb059f61c06d4caadba60c3f68590",
+    "native_path": "episodes/SH-40/images/sources/SH-40_1-1c_v01_native.png",
+    "native_sha256": "fef51dd247ea8c84f35e752391506ae41db7ff48f1d269674b5f33524d2d95f1",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_1-1c_v01_image.txt",
+    "prompt_sha256": "479c3f0584730326643cb15b9561e6ee65efdc9721b1a8cfcaaa60e86a46b7c9",
+    "reference_ids": [
+      "JA",
+      "JA-HOUSE",
+      "SERVANTS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-6a5196c0-5c5f-4723-b6e5-6e679a6436b4.png",
+    "generated_at": "2026-11-09T16:13:41+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "2-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_2-1a_v01.png",
+    "image_sha256": "be4faf5226d99040bf26f653b1a2aafce47b60ceeca84b7ccaca0aa281081a71",
+    "native_path": "episodes/SH-40/images/sources/SH-40_2-1a_v01_native.png",
+    "native_sha256": "cc66a23d5536462ed41f516a2f92235b985e167f7ee669f699e358b5956c8d21",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_2-1a_v01_image.txt",
+    "prompt_sha256": "96afed7ba8df980fc9ae0827707ea744507a1862bbd758f9717f370f671a4d30",
+    "reference_ids": [
+      "YN",
+      "CP-HALL"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-87c5b0ac-806e-4b22-822c-bc09b218f691.png",
+    "generated_at": "2026-11-09T16:15:15+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "2-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_2-1b_v01.png",
+    "image_sha256": "4a5c97eb9e36347b73f92ba4362df142101fac2d91b3e046755c11224d8de0ec",
+    "native_path": "episodes/SH-40/images/sources/SH-40_2-1b_v01_native.png",
+    "native_sha256": "8ed2a960e298df9befc96081c38797efb0376e26dff566be8283c011c36f571a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_2-1b_v01_image.txt",
+    "prompt_sha256": "538ca6e902ab6ed2906ba7cf423d08ecaf511b21bf076f1a7dfd48462df3958e",
+    "reference_ids": [
+      "YN",
+      "HUNT"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-7ea9f6a9-4dfa-4591-8f0d-9c0208bef514.png",
+    "generated_at": "2026-11-09T16:16:58+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "2-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_2-2a_v01.png",
+    "image_sha256": "de8e90f4fd7ecc19876cdd014628b0bfbae022dca57bbd6564c5f2c1a066618e",
+    "native_path": "episodes/SH-40/images/sources/SH-40_2-2a_v01_native.png",
+    "native_sha256": "a071cea12350e259bca1745ed364b0b63d1bc6646109b926f29095fb5a7cc8b3",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_2-2a_v01_image.txt",
+    "prompt_sha256": "3fa0ba7ca3fcc591c3d68c738debaf6fb7be74ef4b4c2f6a341fb4c45d2df309",
+    "reference_ids": [
+      "YN",
+      "CP-HALL",
+      "CONCUBINE"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-02f64b69-096a-401b-a75f-20213d2bb8ae.png",
+    "generated_at": "2026-11-09T16:18:33+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "2-3a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_2-3a_v01.png",
+    "image_sha256": "f1b475f20da31b4a5239c94d5bd4f5d39f78e3c1f63e728704279c2d7cb106cc",
+    "native_path": "episodes/SH-40/images/sources/SH-40_2-3a_v01_native.png",
+    "native_sha256": "191bf7960dffeb3764272e4dd4434fd174a65062c906c62ea9cd7eb4e57978b7",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_2-3a_v01_image.txt",
+    "prompt_sha256": "9cbe4da1da0efdaf8a681c757b02b5d4ff6c6301d8319da8f7e71c856f784ee6",
+    "reference_ids": [
+      "YN",
+      "TAEJONG",
+      "THRONE-HALL",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-79448750-8f5d-4193-9d57-01fdfa76e340.png",
+    "generated_at": "2026-11-09T16:20:07+09:00",
+    "status": "rejected",
+    "inspection": "Codex 출력 직접 열람; 장면 승인 ② 대기",
+    "rejection_reason": "초벌 시각 점검에서 관·인물 혼입 또는 손 여백 문제 확인. 해당 숏 1회 자동 수정. 원본 보존.",
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 삭제. 입력 해시·생성 원본·선택 이력 보존."
+  },
+  {
+    "shot_id": "3-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_3-1a_v01.png",
+    "image_sha256": "eae72840dc1230d435f01fe67ab619350ba282e9b1b0cfe14e15ff8096480fd2",
+    "native_path": "episodes/SH-40/images/sources/SH-40_3-1a_v01_native.png",
+    "native_sha256": "aa5a3480fba65983244babead45909c7c4d904133dd0fef45c2c30aa10ddf4a0",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_3-1a_v01_image.txt",
+    "prompt_sha256": "a5e2fec9409107f8b80bddc103da4a021a737ab325898ea33fd972281a6528fe",
+    "reference_ids": [
+      "YN",
+      "CHUNGNYEONG",
+      "CP-HALL"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-29442e55-0646-4d0d-b2ef-767877d59138.png",
+    "generated_at": "2026-11-09T16:21:43+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "3-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_3-1b_v01.png",
+    "image_sha256": "a90699a200adf187cebdbcb0c9f4efbed92f897660dac8a812e8c5b7718e3ac4",
+    "native_path": "episodes/SH-40/images/sources/SH-40_3-1b_v01_native.png",
+    "native_sha256": "324889f45d6cb5378360194d16088932e0e4d253f422c3db558c7054a24e5f06",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_3-1b_v01_image.txt",
+    "prompt_sha256": "c194ec138017d275485315fbecc0fc58e9be007677913f2e4f9f9d721cf7e36b",
+    "reference_ids": [
+      "YN",
+      "PARTY"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-dff3e91a-85c5-4815-8825-b583414189d5.png",
+    "generated_at": "2026-11-09T16:23:21+09:00",
+    "status": "rejected",
+    "inspection": "Codex 출력 직접 열람; 장면 승인 ② 대기",
+    "rejection_reason": "초벌 시각 점검에서 관·인물 혼입 또는 손 여백 문제 확인. 해당 숏 1회 자동 수정. 원본 보존.",
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 삭제. 입력 해시·생성 원본·선택 이력 보존."
+  },
+  {
+    "shot_id": "3-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_3-2a_v01.png",
+    "image_sha256": "460791a7150edf1440c1e453eff3116f3cad832315b15616b7a11240cd68aeb1",
+    "native_path": "episodes/SH-40/images/sources/SH-40_3-2a_v01_native.png",
+    "native_sha256": "9524cb21b6484965e93746efd8f4045c0fe520375c33a77c324e60617dc7fc59",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_3-2a_v01_image.txt",
+    "prompt_sha256": "aa2905fe125cb247c5cb0e39beb5fdd1e3111b0e7ce0b0295fcbc3b14d906d5c",
+    "reference_ids": [
+      "SEJONG",
+      "THRONE-HALL",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "library/refs/joseon-15c/LIB-J15-SEJONG_v01.png",
+        "sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-e0b020c2-cac2-4e41-a182-43bbe60bcfbb.png",
+    "generated_at": "2026-11-09T16:24:16+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "4-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_4-1a_v01.png",
+    "image_sha256": "da24d31c51357224ffd2ae6872dafcdc4d071ffc3e1209f749f17f7c2b7ff994",
+    "native_path": "episodes/SH-40/images/sources/SH-40_4-1a_v01_native.png",
+    "native_sha256": "4fb726bfcb9eb02db4bda996100d54331bb817d5a22230220b7696d131a59ca8",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_4-1a_v01_image.txt",
+    "prompt_sha256": "54887c7425b208ffb9262a0d27b887f4a7242674325bb437158c1191322d0d2d",
+    "reference_ids": [
+      "JA",
+      "MOURNING"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-ce9e0e93-0eb3-437b-9f5f-b4aad3bfaea6.png",
+    "generated_at": "2026-11-09T16:25:54+09:00",
+    "status": "rejected",
+    "inspection": "Codex 출력 직접 열람; 장면 승인 ② 대기",
+    "rejection_reason": "초벌 시각 점검에서 관·인물 혼입 또는 손 여백 문제 확인. 해당 숏 1회 자동 수정. 원본 보존.",
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 삭제. 입력 해시·생성 원본·선택 이력 보존."
+  },
+  {
+    "shot_id": "4-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_4-1b_v01.png",
+    "image_sha256": "cc2f642afac7328a478917c1b135fe7e3d579395df453548ea0e0a8c0c43c787",
+    "native_path": "episodes/SH-40/images/sources/SH-40_4-1b_v01_native.png",
+    "native_sha256": "8bb2933c17a37e0dcbc846603a399564f44356ebc0f9cc4424c3d9f1ed3c425a",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_4-1b_v01_image.txt",
+    "prompt_sha256": "9bb89c262a2bad5d06b16afcaaff707a328ebdf88b3ceeaf0d419bbd3bac2a0c",
+    "reference_ids": [
+      "SJ",
+      "JA",
+      "THRONE-HALL",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-245d8ef9-7f50-497b-9319-b24a315dcffc.png",
+    "generated_at": "2026-11-09T16:27:36+09:00",
+    "status": "rejected",
+    "inspection": "Codex 직접 출력 열람 + 전체 모아 보기 점검; qa/image-review-v01.md; 사용자 승인 ② 대기",
+    "rejection_reason": "국상 직후 장면인데 배경 평상 관복·검은 관 및 유색 병풍 생성. 1회 자동 보정.",
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 삭제. 입력 해시·생성 원본·선택 이력 보존."
+  },
+  {
+    "shot_id": "4-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_4-2a_v01.png",
+    "image_sha256": "c09b9b2e33a45df27beeea67003699ccb26fa21eed90f02c23fb096a0fc8a2e3",
+    "native_path": "episodes/SH-40/images/sources/SH-40_4-2a_v01_native.png",
+    "native_sha256": "2df51c136342c4b958747607ace1dca52c8f449d0433dc035d8c5fd5ad16c4dc",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_4-2a_v01_image.txt",
+    "prompt_sha256": "75328e9d730bf99dda9cb9ff4a40f2d8deea51b33ca43ae677e7717a004efa26",
+    "reference_ids": [
+      "SJ",
+      "JA",
+      "THRONE-HALL",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-ce32c866-6418-4cee-85d2-1d2acd5b064b.png",
+    "generated_at": "2026-11-09T16:29:18+09:00",
+    "status": "rejected",
+    "inspection": "Codex 출력 직접 열람; 장면 승인 ② 대기",
+    "rejection_reason": "초벌 시각 점검에서 관·인물 혼입 또는 손 여백 문제 확인. 해당 숏 1회 자동 수정. 원본 보존.",
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 삭제. 입력 해시·생성 원본·선택 이력 보존."
+  },
+  {
+    "shot_id": "5-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_5-1a_v01.png",
+    "image_sha256": "15a66c6e9be2c969f102ecaca4c4c43651006f53a0964919efc37cb13a171f8a",
+    "native_path": "episodes/SH-40/images/sources/SH-40_5-1a_v01_native.png",
+    "native_sha256": "9c51f1f0a7f0ec602502f9ac6aca3eca7c2b971cb88d12a018b8aeb91a80c11b",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_5-1a_v01_image.txt",
+    "prompt_sha256": "b6557a4caa35781db00d21eca23825696b510031463382037bd8749c92442632",
+    "reference_ids": [
+      "JA",
+      "PALACE-COURT",
+      "EUNUCH"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-716bb826-cf10-48de-94e4-cadf6420ed1c.png",
+    "generated_at": "2026-11-09T16:30:45+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "5-1b",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_5-1b_v01.png",
+    "image_sha256": "96bbf2008abe85a405031e9ffea640d93f7089a1ca51194c254f7f95c52baeb6",
+    "native_path": "episodes/SH-40/images/sources/SH-40_5-1b_v01_native.png",
+    "native_sha256": "732b8ad987dd282d1a87dcd61f8a3e6495bb1b9e7c7a5c8a321472ff53a2474b",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_5-1b_v01_image.txt",
+    "prompt_sha256": "a1716eddbcc6dd443661c34569ca271cea311f7d9a788954478031c6ab597e72",
+    "reference_ids": [
+      "JA",
+      "JA-HOUSE",
+      "SERVANTS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-212a69ee-c97d-45f8-83e5-b9c3a55fa9b5.png",
+    "generated_at": "2026-11-09T16:31:30+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "5-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_5-2a_v01.png",
+    "image_sha256": "b1f54a34bb7767fd26622ffd31d86f8c991a8ebfcce769b833f707fcb7e5d9af",
+    "native_path": "episodes/SH-40/images/sources/SH-40_5-2a_v01_native.png",
+    "native_sha256": "e088ed37a472d3b8ad5b2dca0719bf4eb4b55c78c9106b09460d4705917ae80c",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_5-2a_v01_image.txt",
+    "prompt_sha256": "e45903fd8f2d32b26d10fab92ab6e0d9565f4d75048df0e30b8d988022260a9a",
+    "reference_ids": [
+      "JA",
+      "RITE",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-970972a2-5edf-4718-a678-fcb6a6c1d2f1.png",
+    "generated_at": "2026-11-09T16:32:59+09:00",
+    "status": "rejected",
+    "inspection": "Codex 출력 직접 열람; 장면 승인 ② 대기",
+    "rejection_reason": "초벌 시각 점검에서 관·인물 혼입 또는 손 여백 문제 확인. 해당 숏 1회 자동 수정. 원본 보존.",
+    "prompt_removed_after_confirmation": true,
+    "prompt_retention_note": "장면 확정 후 비현행 프롬프트 삭제. 입력 해시·생성 원본·선택 이력 보존."
+  },
+  {
+    "shot_id": "5-3a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_5-3a_v01.png",
+    "image_sha256": "7c3231f6ae7874d0ba4a737bb2582f244f85bc90fbd7dbe870272b246a8e6173",
+    "native_path": "episodes/SH-40/images/sources/SH-40_5-3a_v01_native.png",
+    "native_sha256": "fa6884941b293a97a624eb12018fc578ef471dcb07baae9639e148693b26ae08",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_5-3a_v01_image.txt",
+    "prompt_sha256": "bdab6b3a6cea15dc955dd98df634f4be2ad953b22b0c79a880f4b811d3f662b6",
+    "reference_ids": [
+      "JA",
+      "JA-HOUSE"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-98b55360-42c7-408c-9d97-f90fe9dba09c.png",
+    "generated_at": "2026-11-09T16:33:57+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "6-1a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_6-1a_v01.png",
+    "image_sha256": "40c6df1075731c2e2d6364296f44c0ee3349c3f395904c57241a068c2dea67cf",
+    "native_path": "episodes/SH-40/images/sources/SH-40_6-1a_v01_native.png",
+    "native_sha256": "a931552a978d2a4bd3b468afa5a5c3f20d5a6afce14328b8e5dcb5bdcb3c8847",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v01_image.txt",
+    "prompt_sha256": "253a06c3bd34bbfdb0cc2e83dfc982a3a9f577ac52d1aface9ff958a305248dc",
+    "reference_ids": [
+      "YN",
+      "RIVER"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-98323434-c416-4400-b8ea-c4d0f0822d74.png",
+    "generated_at": "2026-11-09T16:34:39+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "6-2a",
+    "version": "v01",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_6-2a_v01.png",
+    "image_sha256": "be8ae992fa56acd7c39bc22a98f6be2d1d90ee7fe3e67aeb5271ef576b670ec3",
+    "native_path": "episodes/SH-40/images/sources/SH-40_6-2a_v01_native.png",
+    "native_sha256": "1e1ba8e11da60869cff3b2b7fe74b6b00baec0d94c3f441df54b721a28d5cb7f",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-2a_v01_image.txt",
+    "prompt_sha256": "53b7b8f5b2d5199af79be0574b510f011bd79cd6cc2c027d84e4826f39ef49f0",
+    "reference_ids": [
+      "JA",
+      "JA-HOUSE",
+      "MUSICIANS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-c1541a24-f822-40df-900f-ec225ce9e6b4.png",
+    "generated_at": "2026-11-09T16:36:21+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "2-3a",
+    "version": "v02",
+    "tool": "built-in image_gen (targeted edit)",
+    "image": "episodes/SH-40/images/SH-40_2-3a_v02.png",
+    "image_sha256": "daa10209401c31001240a3e42d5ab8786cc308b571ac72f5d6e61f1385ad6512",
+    "native_path": "episodes/SH-40/images/sources/SH-40_2-3a_v02_native.png",
+    "native_sha256": "f4fb0c755836fc2e6beec37a4fe9b05868594bfb8731da48de247ec9b33d8cb8",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_2-3a_v02_image.txt",
+    "prompt_sha256": "0c845e9f5ca57f1c17ea1abb208a08c85ffec5500266ad008915c0c6b1777dae",
+    "reference_ids": [
+      "YN",
+      "TAEJONG",
+      "THRONE-HALL",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/SH-40_2-3a_v01.png",
+        "sha256": "f1b475f20da31b4a5239c94d5bd4f5d39f78e3c1f63e728704279c2d7cb106cc",
+        "role": "edit target; retains approved reference identity from initial generation"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-d8898b1e-bdc4-466c-9332-e6a302c8df19.png",
+    "generated_at": "2026-11-09T16:37:35+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "3-1b",
+    "version": "v02",
+    "tool": "built-in image_gen (targeted edit)",
+    "image": "episodes/SH-40/images/SH-40_3-1b_v02.png",
+    "image_sha256": "0f6fa103eb8206218241a4802ca4b991f4c186785226ddc4169b0a68d5783d74",
+    "native_path": "episodes/SH-40/images/sources/SH-40_3-1b_v02_native.png",
+    "native_sha256": "ed8e141b591b9425e8b6ac605dc7707c7e2eccc9fb32f3ea1b3df14db2cea13d",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_3-1b_v02_image.txt",
+    "prompt_sha256": "ae0fd437a376434b85ffe63d2eaa3fb4bea40a281e37586558cb617c6e9ebbf1",
+    "reference_ids": [
+      "YN",
+      "PARTY"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/SH-40_3-1b_v01.png",
+        "sha256": "a90699a200adf187cebdbcb0c9f4efbed92f897660dac8a812e8c5b7718e3ac4",
+        "role": "edit target; retains approved reference identity from initial generation"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-98ed9d4b-f829-4566-b67d-2989d5194d41.png",
+    "generated_at": "2026-11-09T16:38:15+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "4-1a",
+    "version": "v02",
+    "tool": "built-in image_gen (targeted edit)",
+    "image": "episodes/SH-40/images/SH-40_4-1a_v02.png",
+    "image_sha256": "f5b2c50960723d4a8d484f190756c5a626cad70ef1f48149329f39a0603914f4",
+    "native_path": "episodes/SH-40/images/sources/SH-40_4-1a_v02_native.png",
+    "native_sha256": "85f9c87d2a1297e84c880bc58031f698e6a84b47c1a20c821dc2acf27cc3d145",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_4-1a_v02_image.txt",
+    "prompt_sha256": "751b2791f030c9b07ccff3f06e157d0a35e3773923ded1ed774fd707b8cfc072",
+    "reference_ids": [
+      "JA",
+      "MOURNING"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/SH-40_4-1a_v01.png",
+        "sha256": "da24d31c51357224ffd2ae6872dafcdc4d071ffc3e1209f749f17f7c2b7ff994",
+        "role": "edit target; retains approved reference identity from initial generation"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-e5ed653c-b365-465b-b120-0ecef1788aeb.png",
+    "generated_at": "2026-11-09T16:38:59+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "4-2a",
+    "version": "v02",
+    "tool": "built-in image_gen (targeted edit)",
+    "image": "episodes/SH-40/images/SH-40_4-2a_v02.png",
+    "image_sha256": "d5294bd74cb1bb8546a3e2fdc9113f5893791f002f7fc6712f6f3af25e321d3a",
+    "native_path": "episodes/SH-40/images/sources/SH-40_4-2a_v02_native.png",
+    "native_sha256": "5456c65053b68fcbd989c66a5bdce700ef6415d239fcf9e809fbe9722b0c8048",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_4-2a_v02_image.txt",
+    "prompt_sha256": "edb396769f68a9f14af7e43c8f8e9b2b08778aabaf9f873663b71518165f4861",
+    "reference_ids": [
+      "SJ",
+      "JA",
+      "THRONE-HALL",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/SH-40_4-2a_v01.png",
+        "sha256": "c09b9b2e33a45df27beeea67003699ccb26fa21eed90f02c23fb096a0fc8a2e3",
+        "role": "edit target; retains approved reference identity from initial generation"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-9b38b872-59a7-4836-80a3-8be4804cd6d9.png",
+    "generated_at": "2026-11-09T16:39:56+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "5-2a",
+    "version": "v02",
+    "tool": "built-in image_gen (targeted edit)",
+    "image": "episodes/SH-40/images/SH-40_5-2a_v02.png",
+    "image_sha256": "5d9ef80c5c5442c385f09c77a74aaa50543d3581312852dafae26a44ca6a79f5",
+    "native_path": "episodes/SH-40/images/sources/SH-40_5-2a_v02_native.png",
+    "native_sha256": "aa97f64b93522755152dbacba3a17a479aa468c98cb4535e82ca1cadd845b955",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_5-2a_v02_image.txt",
+    "prompt_sha256": "a54e2c0af9a27a5d252250d9ef5444474cdce03b79babc206418b3ff4ecdb47e",
+    "reference_ids": [
+      "JA",
+      "RITE",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/SH-40_5-2a_v01.png",
+        "sha256": "b1f54a34bb7767fd26622ffd31d86f8c991a8ebfcce769b833f707fcb7e5d9af",
+        "role": "edit target; retains approved reference identity from initial generation"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-241f7eaa-22d4-45e9-9c9d-b9928f4411db.png",
+    "generated_at": "2026-11-09T16:40:48+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_id": "4-1b",
+    "version": "v02",
+    "tool": "built-in image_gen (targeted edit)",
+    "image": "episodes/SH-40/images/SH-40_4-1b_v02.png",
+    "image_sha256": "86c84ee4149d350d5b936942dee19b10f197b7c29ab53320c5f1559cffc65892",
+    "native_path": "episodes/SH-40/images/sources/SH-40_4-1b_v02_native.png",
+    "native_sha256": "474567eb9a498b0f11ba68b0f50cf7bd5b57cd97c36216067f64bd0dad9420e1",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; final crop inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_4-1b_v02_image.txt",
+    "prompt_sha256": "e1bbd53506050fed2a02b66cbf6c3b756c6b686c3188c639210d26d49587c38b",
+    "reference_ids": [
+      "SJ",
+      "JA",
+      "THRONE-HALL",
+      "OFFICIALS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/SH-40_4-1b_v01.png",
+        "sha256": "cc2f642afac7328a478917c1b135fe7e3d579395df453548ea0e0a8c0c43c787",
+        "role": "edit target; retains approved reference identity from initial generation"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1bf23-6afc-7123-aa5b-01b3bfbcd0b6/exec-7da4d376-4b78-4753-9fa3-39e15497c2e5.png",
+    "generated_at": "2026-11-09T16:42:39+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
+    "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  }
+]

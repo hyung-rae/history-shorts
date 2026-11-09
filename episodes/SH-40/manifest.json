@@ -35,29 +35,38 @@
     {
       "id": "YN",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "양녕대군 24세 세자(1417~1418) + 사냥복 변형 + 1450년대 노년 인셋",
       "basis": "생몰 1394~1462=[확인] 졸기, 세자 복식 흑색 계열 포·익선관·용보 없음=[재구성](세자 시절 문종 기준 연장), 사냥복=[재구성](태종 사냥복 기준 연장), 얼굴=[재구성]",
       "prompt": "episodes/SH-40/prompts/SH-40_reference-sheet_v01.txt",
-      "description": "Crown Prince Yangnyeong at about 24: tall athletic, long oval face, lively mischievous eyes, thin young moustache; very dark navy-black round-collared robe without dragon roundels, black cap with two upright rear lobes. Hunting: dark navy cheollik, medium-brim black hat with chin cord. Elder (1450s): grey beard, light grey robe, manggeon, no hat."
+      "description": "Crown Prince Yangnyeong at about 24: tall athletic, long oval face, lively mischievous eyes, thin young moustache; very dark navy-black round-collared robe without dragon roundels, black cap with two upright rear lobes. Hunting: dark navy cheollik, medium-brim black hat with chin cord. Elder (1450s): grey beard, light grey robe, manggeon, no hat.",
+      "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+      "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7",
+      "approval_note": "2026-11-09 사용자 “응 진행해” — 기준 시트 v01 승인 ①."
     },
     {
       "id": "JA",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "제안대군 20세(1485) + 집 차림 + 1520년경 노년 인셋. 4세(1469)는 이 기준으로 장면에서 파생",
       "basis": "생몰 1466~1525=[확인] 사전·졸기, 대군 복식(흉배 1454 이후 작고 흐릿하게)=[재구성], 포 색=[재구성](성종 대홍과 구별), 얼굴=[재구성]",
       "prompt": "episodes/SH-40/prompts/SH-40_reference-sheet_v01.txt",
-      "description": "Grand Prince Jean at about 20: slim soft build, round gentle boyish face, sleepy wide-set eyes, sparse moustache; muted dark teal-green danryeong with small faded chest badge, samo cap with two short side wings. Home: ivory ramie robe, manggeon. Elder: grey wispy beard."
+      "description": "Grand Prince Jean at about 20: slim soft build, round gentle boyish face, sleepy wide-set eyes, sparse moustache; muted dark teal-green danryeong with small faded chest badge, samo cap with two short side wings. Home: ivory ramie robe, manggeon. Elder: grey wispy beard.",
+      "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+      "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7",
+      "approval_note": "2026-11-09 사용자 “응 진행해” — 기준 시트 v01 승인 ①."
     },
     {
       "id": "SJ",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "성종 28세(1485) + 13세(1469) 인셋",
       "basis": "생몰 1457~1494=[확인] 사전, 왕 복식 대홍 곤룡포·금 오조룡보·익선관(1444 이후 제도)=[확인 제도], 얼굴=[재구성]",
       "prompt": "episodes/SH-40/prompts/SH-40_reference-sheet_v01.txt",
-      "description": "King Seongjong at about 28: slender, refined oval face, light moustache and short beard, bright crimson gonryongpo with gold dragon roundels, black cap with two upright rear lobes, jade belt. Young inset at 13."
+      "description": "King Seongjong at about 28: slender, refined oval face, light moustache and short beard, bright crimson gonryongpo with gold dragon roundels, black cap with two upright rear lobes, jade belt. Young inset at 13.",
+      "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+      "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7",
+      "approval_note": "2026-11-09 사용자 “응 진행해” — 기준 시트 v01 승인 ①."
     },
     {
       "id": "SEJONG",
@@ -189,7 +198,9 @@
             "THRONE-HALL"
           ],
           "estimated_duration_seconds": 3.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_1-1a_v01.png",
+          "image_sha256": "5ea564c428cf7e7d4561c83253078b04f0d12f593227aef05013084a16aa3d01"
         },
         {
           "id": "1-1b",
@@ -200,7 +211,9 @@
             "CP-HALL"
           ],
           "estimated_duration_seconds": 6.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_1-1b_v01.png",
+          "image_sha256": "2fdbd69340f17bf7100f585e558b041f2aa09f449a8d54d2e11a31f7d56ddcbe"
         },
         {
           "id": "1-1c",
@@ -212,7 +225,9 @@
             "SERVANTS"
           ],
           "estimated_duration_seconds": 3.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_1-1c_v01.png",
+          "image_sha256": "8f4ec541cbdff31eb4eba26f8e4156dfcedcb059f61c06d4caadba60c3f68590"
         }
       ]
     },
@@ -234,7 +249,9 @@
             "CP-HALL"
           ],
           "estimated_duration_seconds": 4.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_2-1a_v01.png",
+          "image_sha256": "be4faf5226d99040bf26f653b1a2aafce47b60ceeca84b7ccaca0aa281081a71"
         },
         {
           "id": "2-1b",
@@ -245,7 +262,9 @@
             "HUNT"
           ],
           "estimated_duration_seconds": 4.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_2-1b_v01.png",
+          "image_sha256": "4a5c97eb9e36347b73f92ba4362df142101fac2d91b3e046755c11224d8de0ec"
         }
       ]
     },
@@ -268,7 +287,9 @@
             "CONCUBINE"
           ],
           "estimated_duration_seconds": 6.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_2-2a_v01.png",
+          "image_sha256": "de8e90f4fd7ecc19876cdd014628b0bfbae022dca57bbd6564c5f2c1a066618e"
         }
       ]
     },
@@ -282,7 +303,7 @@
       "shots": [
         {
           "id": "2-3a",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_2-3a_v01_image.txt",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_2-3a_v02_image.txt",
           "motion_prompt": "episodes/SH-40/prompts/SH-40_2-3a_v01_motion.txt",
           "reference_ids": [
             "YN",
@@ -291,7 +312,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 5.1,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_2-3a_v02.png",
+          "image_sha256": "daa10209401c31001240a3e42d5ab8786cc308b571ac72f5d6e61f1385ad6512"
         }
       ]
     },
@@ -313,18 +336,22 @@
             "CP-HALL"
           ],
           "estimated_duration_seconds": 4.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_3-1a_v01.png",
+          "image_sha256": "eae72840dc1230d435f01fe67ab619350ba282e9b1b0cfe14e15ff8096480fd2"
         },
         {
           "id": "3-1b",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_3-1b_v01_image.txt",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_3-1b_v02_image.txt",
           "motion_prompt": "episodes/SH-40/prompts/SH-40_3-1b_v01_motion.txt",
           "reference_ids": [
             "YN",
             "PARTY"
           ],
           "estimated_duration_seconds": 3.2,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_3-1b_v02.png",
+          "image_sha256": "0f6fa103eb8206218241a4802ca4b991f4c186785226ddc4169b0a68d5783d74"
         }
       ]
     },
@@ -345,7 +372,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 5.4,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_3-2a_v01.png",
+          "image_sha256": "460791a7150edf1440c1e453eff3116f3cad832315b15616b7a11240cd68aeb1"
         }
       ]
     },
@@ -359,18 +388,20 @@
       "shots": [
         {
           "id": "4-1a",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_4-1a_v01_image.txt",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_4-1a_v02_image.txt",
           "motion_prompt": "episodes/SH-40/prompts/SH-40_4-1a_v01_motion.txt",
           "reference_ids": [
             "JA",
             "MOURNING"
           ],
           "estimated_duration_seconds": 4.6,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_4-1a_v02.png",
+          "image_sha256": "f5b2c50960723d4a8d484f190756c5a626cad70ef1f48149329f39a0603914f4"
         },
         {
           "id": "4-1b",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_4-1b_v01_image.txt",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_4-1b_v02_image.txt",
           "motion_prompt": "episodes/SH-40/prompts/SH-40_4-1b_v01_motion.txt",
           "reference_ids": [
             "SJ",
@@ -379,7 +410,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 3.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_4-1b_v02.png",
+          "image_sha256": "86c84ee4149d350d5b936942dee19b10f197b7c29ab53320c5f1559cffc65892"
         }
       ]
     },
@@ -393,7 +426,7 @@
       "shots": [
         {
           "id": "4-2a",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_4-2a_v01_image.txt",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_4-2a_v02_image.txt",
           "motion_prompt": "episodes/SH-40/prompts/SH-40_4-2a_v01_motion.txt",
           "reference_ids": [
             "SJ",
@@ -402,7 +435,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 5.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_4-2a_v02.png",
+          "image_sha256": "d5294bd74cb1bb8546a3e2fdc9113f5893791f002f7fc6712f6f3af25e321d3a"
         }
       ]
     },
@@ -426,7 +461,9 @@
             "EUNUCH"
           ],
           "estimated_duration_seconds": 7.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_5-1a_v01.png",
+          "image_sha256": "15a66c6e9be2c969f102ecaca4c4c43651006f53a0964919efc37cb13a171f8a"
         },
         {
           "id": "5-1b",
@@ -438,7 +475,9 @@
             "SERVANTS"
           ],
           "estimated_duration_seconds": 6.5,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_5-1b_v01.png",
+          "image_sha256": "96bbf2008abe85a405031e9ffea640d93f7089a1ca51194c254f7f95c52baeb6"
         }
       ]
     },
@@ -451,7 +490,7 @@
       "shots": [
         {
           "id": "5-2a",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_5-2a_v01_image.txt",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_5-2a_v02_image.txt",
           "motion_prompt": "episodes/SH-40/prompts/SH-40_5-2a_v01_motion.txt",
           "reference_ids": [
             "JA",
@@ -459,7 +498,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 5.6,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_5-2a_v02.png",
+          "image_sha256": "5d9ef80c5c5442c385f09c77a74aaa50543d3581312852dafae26a44ca6a79f5"
         }
       ]
     },
@@ -480,7 +521,9 @@
             "JA-HOUSE"
           ],
           "estimated_duration_seconds": 4.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_5-3a_v01.png",
+          "image_sha256": "7c3231f6ae7874d0ba4a737bb2582f244f85bc90fbd7dbe870272b246a8e6173"
         }
       ]
     },
@@ -504,7 +547,9 @@
             "RIVER"
           ],
           "estimated_duration_seconds": 7.6,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_6-1a_v01.png",
+          "image_sha256": "40c6df1075731c2e2d6364296f44c0ee3349c3f395904c57241a068c2dea67cf"
         }
       ]
     },
@@ -526,7 +571,9 @@
             "MUSICIANS"
           ],
           "estimated_duration_seconds": 4.1,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_6-2a_v01.png",
+          "image_sha256": "be8ae992fa56acd7c39bc22a98f6be2d1d90ee7fe3e67aeb5271ef576b670ec3"
         }
       ]
     }
@@ -534,5 +581,6 @@
   "review_file": "episodes/SH-40/qa/review.json",
   "notion_page_id": "413aeb6ca5a9814997a4d77aa86112c0",
   "workflow_stage": "draft",
-  "scene_plan_approval": "2026-11-09 사용자 “이걸로 구성하자” — 장면 19숏 구성·참조(YN·JA·SJ 기준 시트 신규, SEJONG·PALACE-GB 라이브러리) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님"
+  "scene_plan_approval": "2026-11-09 사용자 “이걸로 구성하자” — 장면 19숏 구성·참조(YN·JA·SJ 기준 시트 신규, SEJONG·PALACE-GB 라이브러리) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님",
+  "scene_image_approval": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
 }

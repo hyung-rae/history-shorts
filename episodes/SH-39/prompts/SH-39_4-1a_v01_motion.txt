@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame.
 A lean official in deep red on a veranda at dusk gazing toward distant palace roofs.
 Motion: a light breeze barely stirs his sleeve hems while he keeps gazing. Both hands remain clasped behind his back; no new hand gesture or fan appears.
-Camera: slow lateral move.
-Keep his black gauze samo cap: one rigid rounded cap with two small flat side wings, no brim, no tall crown exactly as in the frame, never changing shape. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-Approximate length: about 4.1 seconds. Target clip length: about 7 seconds (max 8); use the extra time to hold the same slow motion.
+Camera: static, locked-off camera at the same framing. No zoom, no push-in.
+Keep every hat exactly as in the starting frame, never changing shape or size. His hat: a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. All other hats in the scene also stay unchanged. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Approximate length: about 4.1 seconds. Target clip length: about 7 seconds (max 8); use the extra time to hold the same small motion.

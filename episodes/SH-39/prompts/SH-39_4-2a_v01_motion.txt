@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame.
 A crowd of visitors with gift boxes queueing up the steps to a mansion gate, an older official at the top.
 Motion: the visitors shift their weight very slightly while the servants keep the existing boxes, fabric bolts and jars steady. No walking cycle or gift lifting; no new gifts or people. Keep the older red-robed official at the gate still.
-Camera: a very small slow rise toward the gate, preserving the line of visitors and the official at the top.
-Keep his black gauze samo cap: one rigid rounded cap with two small flat side wings, no brim, no tall crown exactly as in the frame, never changing shape. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-Approximate length: about 6.1 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same slow motion.
+Camera: static, locked-off camera at the same framing. No zoom, no push-in.
+Keep every hat exactly as in the starting frame, never changing shape or size. The official's hat at the gate: a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways. Every visitor's and servant's headwear stays unchanged. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. All other hats in the scene also stay unchanged. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Approximate length: about 6.1 seconds. Target clip length: about 8 seconds (max 8); use the extra time to hold the same small motion.

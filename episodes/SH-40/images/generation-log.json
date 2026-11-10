@@ -936,5 +936,275 @@
     "status": "pass",
     "inspection": "Codex 직접 출력·모아 보기 점검 + 사용자 승인 ②. qa/image-review-v01.md",
     "approval_note": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  },
+  {
+    "shot_ids": [
+      "6-1a",
+      "6-2a"
+    ],
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "native_path": "episodes/SH-40/images/sources/SH-40_ending_v02_attempt01_native.png",
+    "native_sha256": "d965eddac7674da171fcf9c57702f9b7172d0da9417ce5434076dc5b48d048e9",
+    "native_size": [
+      941,
+      1672
+    ],
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v02_image.txt",
+    "prompt_sha256": "60a9163d2bb10c14ac223d80084b3f766972e3ca76f4ebc5034075db3f47ee52",
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1c3ac-867b-7de1-b874-e5eacbca83dd/exec-82dfc297-9e04-4ee8-8c00-053408e83d03.png",
+    "generated_at": "2026-11-10T13:21:52.946420+09:00",
+    "status": "not_selected",
+    "inspection": "Codex 직접 열람. 1회 보정 후에도 경계선 중앙 미충족. 사용자 승인 대기."
+  },
+  {
+    "shot_ids": [
+      "6-1a",
+      "6-2a"
+    ],
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "native_path": "episodes/SH-40/images/sources/SH-40_ending_v02_native.png",
+    "native_sha256": "4fb801577d4bf9521e5a0ae581a13764399c2bfcab6d03fa7669ce9299dbbfc6",
+    "native_size": [
+      916,
+      1717
+    ],
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v02_correction_prompt.txt",
+    "prompt_sha256": "93da6388202927392c809ada4459ef2fadda2cdea05fef47276688d7c0d85e97",
+    "input_images": [
+      {
+        "path": "/Users/hyung-rae/.codex/generated_images/01a1c3ac-867b-7de1-b874-e5eacbca83dd/exec-82dfc297-9e04-4ee8-8c00-053408e83d03.png",
+        "sha256": "d965eddac7674da171fcf9c57702f9b7172d0da9417ce5434076dc5b48d048e9"
+      },
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1c3ac-867b-7de1-b874-e5eacbca83dd/exec-cd213b5a-23d3-4983-bcd8-381142aa85bc.png",
+    "generated_at": "2026-11-10T13:21:52.952598+09:00",
+    "status": "pending",
+    "inspection": "Codex 직접 열람. 1회 보정 후에도 경계선 중앙 미충족. 사용자 승인 대기."
+  },
+  {
+    "shot_id": "6-1a",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_6-1a_v02.png",
+    "image_sha256": "b820f98974ff4028518a0e6d815ed21e6bf1f04edb3ac9dc4dba0ebbe0cc0d29",
+    "native_path": "episodes/SH-40/images/sources/SH-40_ending_v02_native.png",
+    "native_sha256": "4fb801577d4bf9521e5a0ae581a13764399c2bfcab6d03fa7669ce9299dbbfc6",
+    "native_size": [
+      916,
+      1717
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; ~1.179x upscale, ~44.3 native pixels cropped from top and bottom; native retained",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v02_image.txt",
+    "prompt_sha256": "60a9163d2bb10c14ac223d80084b3f766972e3ca76f4ebc5034075db3f47ee52",
+    "correction_prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v02_correction_prompt.txt",
+    "correction_prompt_sha256": "93da6388202927392c809ada4459ef2fadda2cdea05fef47276688d7c0d85e97",
+    "reference_ids": [
+      "YN",
+      "JA",
+      "RIVER",
+      "JA-HOUSE",
+      "MUSICIANS"
+    ],
+    "status": "pending",
+    "inspection": "qa/image-review-v01.md 結末 v02; user approval pending"
+  },
+  {
+    "shot_id": "6-2a",
+    "version": "v02",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_6-2a_v02.png",
+    "image_sha256": "b820f98974ff4028518a0e6d815ed21e6bf1f04edb3ac9dc4dba0ebbe0cc0d29",
+    "native_path": "episodes/SH-40/images/sources/SH-40_ending_v02_native.png",
+    "native_sha256": "4fb801577d4bf9521e5a0ae581a13764399c2bfcab6d03fa7669ce9299dbbfc6",
+    "native_size": [
+      916,
+      1717
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; ~1.179x upscale, ~44.3 native pixels cropped from top and bottom; native retained",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v02_image.txt",
+    "prompt_sha256": "60a9163d2bb10c14ac223d80084b3f766972e3ca76f4ebc5034075db3f47ee52",
+    "correction_prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v02_correction_prompt.txt",
+    "correction_prompt_sha256": "93da6388202927392c809ada4459ef2fadda2cdea05fef47276688d7c0d85e97",
+    "reference_ids": [
+      "YN",
+      "JA",
+      "RIVER",
+      "JA-HOUSE",
+      "MUSICIANS"
+    ],
+    "status": "pending",
+    "inspection": "qa/image-review-v01.md 結末 v02; user approval pending"
+  },
+  {
+    "shot_id": "6-1a",
+    "version": "v03",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_6-1a_v03.png",
+    "image_sha256": "a60af263f4001aaddd043d84443e392cbd6dec874dc67ec648ad9570dff7cc9c",
+    "native_path": "episodes/SH-40/images/sources/SH-40_ending_v03_native.png",
+    "native_sha256": "12f184dd37c628ce645fb8eaec4d8b4113d5e5cab99fa51f95538f5cf0a3622b",
+    "native_size": [
+      916,
+      1717
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; exported crop visually inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v03_image.txt",
+    "prompt_sha256": "194d8f14ab25e1f1118294eb4dfee1a37d259d75eadf2fe68ff739eb986db4b1",
+    "motion_prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v03_motion.txt",
+    "motion_prompt_sha256": "8aa2374d82bfe3d614fd2b3d98bf54f95b9dabca88c5b47a35f84bbb0889b932",
+    "reference_ids": [
+      "YN",
+      "JA",
+      "RIVER",
+      "JA-HOUSE",
+      "MUSICIANS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1c3ac-867b-7de1-b874-e5eacbca83dd/exec-1c96f87c-6ce2-461c-8340-35fadaf5b4d7.png",
+    "generated_at": "2026-11-10T13:24:32.413042+09:00",
+    "status": "pending",
+    "inspection": "Codex directly inspected native and final export. Equal-width left/right panels, identities, hands, rod, cup, subtitle space checked. qa/image-review-v01.md; user approval pending."
+  },
+  {
+    "shot_id": "6-2a",
+    "version": "v03",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_6-2a_v03.png",
+    "image_sha256": "a60af263f4001aaddd043d84443e392cbd6dec874dc67ec648ad9570dff7cc9c",
+    "native_path": "episodes/SH-40/images/sources/SH-40_ending_v03_native.png",
+    "native_sha256": "12f184dd37c628ce645fb8eaec4d8b4113d5e5cab99fa51f95538f5cf0a3622b",
+    "native_size": [
+      916,
+      1717
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS; native retained; exported crop visually inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v03_image.txt",
+    "prompt_sha256": "194d8f14ab25e1f1118294eb4dfee1a37d259d75eadf2fe68ff739eb986db4b1",
+    "motion_prompt_path": "episodes/SH-40/prompts/SH-40_6-2a_v03_motion.txt",
+    "motion_prompt_sha256": "5ee7aca10413e02e092eaa89e3c6236b20bc64b124634915f1aaf3b7499c64a2",
+    "reference_ids": [
+      "YN",
+      "JA",
+      "RIVER",
+      "JA-HOUSE",
+      "MUSICIANS"
+    ],
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1c3ac-867b-7de1-b874-e5eacbca83dd/exec-1c96f87c-6ce2-461c-8340-35fadaf5b4d7.png",
+    "generated_at": "2026-11-10T13:24:32.536547+09:00",
+    "status": "pending",
+    "inspection": "Codex directly inspected native and final export. Equal-width left/right panels, identities, hands, rod, cup, subtitle space checked. qa/image-review-v01.md; user approval pending."
+  },
+  {
+    "shot_id": "6-1a",
+    "version": "v04",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_6-1a_v04.png",
+    "image_sha256": "83fb0919e4c957d9a31ef2b8d07d17649a8a63f23f4870a62487ea140e7e73ed",
+    "native_path": "episodes/SH-40/images/sources/SH-40_ending_v04_native.png",
+    "native_sha256": "defce5419dc055b5754b13cbaadf1ff848c4eb364e9b942504ef4092d2e2cf64",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS, native retained; crop visually inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt",
+    "prompt_sha256": "73884e1e5aadaee72b31e21777b7773c36462ebea403d367cfa011ca1538e763",
+    "motion_prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v04_motion.txt",
+    "motion_prompt_sha256": "7452fbcd2e7757e1bf00378d1ea8378b0d919290313d80ac9a73bbb8c0342901",
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/SH-40_6-1a_v03.png",
+        "sha256": "a60af263f4001aaddd043d84443e392cbd6dec874dc67ec648ad9570dff7cc9c"
+      },
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1c3ac-867b-7de1-b874-e5eacbca83dd/exec-ab2424b9-b194-4570-80d4-8da54b06b8aa.png",
+    "generated_at": "2026-11-10T13:31:17.389382+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 이미지 점검 + 사용자 승인. qa/image-review-v01.md v04 확정 절.",
+    "approval_note": "2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정."
+  },
+  {
+    "shot_id": "6-2a",
+    "version": "v04",
+    "tool": "built-in image_gen",
+    "image": "episodes/SH-40/images/SH-40_6-2a_v04.png",
+    "image_sha256": "83fb0919e4c957d9a31ef2b8d07d17649a8a63f23f4870a62487ea140e7e73ed",
+    "native_path": "episodes/SH-40/images/sources/SH-40_ending_v04_native.png",
+    "native_sha256": "defce5419dc055b5754b13cbaadf1ff848c4eb364e9b942504ef4092d2e2cf64",
+    "native_size": [
+      941,
+      1672
+    ],
+    "export_size": [
+      1080,
+      1920
+    ],
+    "export": "center fit LANCZOS, native retained; crop visually inspected",
+    "prompt_path": "episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt",
+    "prompt_sha256": "73884e1e5aadaee72b31e21777b7773c36462ebea403d367cfa011ca1538e763",
+    "motion_prompt_path": "episodes/SH-40/prompts/SH-40_6-2a_v04_motion.txt",
+    "motion_prompt_sha256": "8974f42ac945c99b2b667a4af460089b0b1e73fa0b6515fa2087afab0c58eec9",
+    "input_images": [
+      {
+        "path": "episodes/SH-40/images/SH-40_6-1a_v03.png",
+        "sha256": "a60af263f4001aaddd043d84443e392cbd6dec874dc67ec648ad9570dff7cc9c"
+      },
+      {
+        "path": "episodes/SH-40/images/refs/SH-40_REF-CAST_v01.png",
+        "sha256": "62ccfd5e8b0625d70a8097d9b09a05001c8cc958bc9d0f80958f62a3edf2a4e7"
+      }
+    ],
+    "source_path": "/Users/hyung-rae/.codex/generated_images/01a1c3ac-867b-7de1-b874-e5eacbca83dd/exec-ab2424b9-b194-4570-80d4-8da54b06b8aa.png",
+    "generated_at": "2026-11-10T13:31:17.500550+09:00",
+    "status": "pass",
+    "inspection": "Codex 직접 이미지 점검 + 사용자 승인. qa/image-review-v01.md v04 확정 절.",
+    "approval_note": "2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정."
   }
 ]

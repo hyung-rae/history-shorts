@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "6654ebe727756558d1a4f62fc9af90fd7564494bee697c4580e65cbc7625da0d",
+    "fingerprint": "1f7745a93abaef36f79cf4b2b28c867ebaf7476f5e2352260272431d952224df",
     "reviewer": "Claude Code(대본 작성 세션, 사용자 결정으로 가벼운 자체 검수 — 독립 검수 아님)",
     "reviewed_at": "2026-11-09",
     "evidence": [
@@ -9,43 +9,59 @@
       "확정 v1.6 대본 연결 claim 24개 pass(주의 C02·C23·C26·C24·C15·C27·서두 ‘바보인 척’), unused 4개(C05·C08·C21·C22), 수정필요 0",
       "출처 9개 재열람(날짜·숫자·인물 관계), 나머지는 quote 대조. Wikipedia 임시 출처 S15→실록 S21 교체, S16 삭제",
       "양녕 연기설은 1603년 사신 논평의 legend, ‘왕이 되기 싫어’ 동기·제안대군 ‘부담·살아남으려’는 편집 해석 → 인계 안내에 남길 것",
-      "지문 기록 2026-11-09 Claude Code(4단계 인계): 판단 유지"
+      "지문 기록 2026-11-09 Claude Code(4단계 인계): 판단 유지",
+      "2026-11-10 대본·claims 변경 없음. 결말 시각 변경은 시대가 다른 두 인물의 편집적 병치로 HANDOFF에 안내, 기존 사료 판단 유지."
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "6654ebe727756558d1a4f62fc9af90fd7564494bee697c4580e65cbc7625da0d",
+    "fingerprint": "1f7745a93abaef36f79cf4b2b28c867ebaf7476f5e2352260272431d952224df",
     "reviewer": "Codex 점검 + 사용자 승인",
-    "reviewed_at": "2026-11-09",
+    "reviewed_at": "2026-11-10",
     "evidence": [
       "episodes/SH-40/qa/image-review-v01.md",
       "episodes/SH-40/images/SH-40_scene-overview_v01.jpg",
       "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정.",
-      "지문 기록 2026-11-09 Claude Code(4단계 인계): 판단 유지"
+      "지문 기록 2026-11-09 Claude Code(4단계 인계): 판단 유지",
+      "2026-11-10 결말 6-1a·6-2a v02 교체. 이전 지문은 과거 v01 인계 기록이며 현재 자료에는 유효하지 않음. 사용자 확인·재인계 전 pending.",
+      "2026-11-10 사용자 좌우 분할 요청 → 결말 v03 및 motion v03 연결. Codex 직접 열람, 결과 승인·재인계 대기. qa/image-review-v01.md 좌우 v03 절.",
+      "2026-11-10 사용자 부드러운 연결·마주 보는 방향 요청 → 결말 v04와 모션 v04 연결. Codex 실제 이미지 점검, 결과 승인·재인계 대기. qa/image-review-v01.md v04 절.",
+      "2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정.",
+      "현행 모아 보기 images/SH-40_scene-overview_v02.jpg, v04 실제 이미지·모션 점검. 기존 17숏 승인 유지."
     ]
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "6654ebe727756558d1a4f62fc9af90fd7564494bee697c4580e65cbc7625da0d",
+    "fingerprint": "1f7745a93abaef36f79cf4b2b28c867ebaf7476f5e2352260272431d952224df",
     "reviewer": "Codex 점검 + 사용자 승인",
-    "reviewed_at": "2026-11-09",
+    "reviewed_at": "2026-11-10",
     "evidence": [
       "episodes/SH-40/qa/image-review-v01.md",
       "episodes/SH-40/images/SH-40_scene-overview_v01.jpg",
       "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정.",
-      "지문 기록 2026-11-09 Claude Code(4단계 인계): 판단 유지"
+      "지문 기록 2026-11-09 Claude Code(4단계 인계): 판단 유지",
+      "2026-11-10 결말 6-1a·6-2a v02 교체. 이전 지문은 과거 v01 인계 기록이며 현재 자료에는 유효하지 않음. 사용자 확인·재인계 전 pending.",
+      "2026-11-10 사용자 좌우 분할 요청 → 결말 v03 및 motion v03 연결. Codex 직접 열람, 결과 승인·재인계 대기. qa/image-review-v01.md 좌우 v03 절.",
+      "2026-11-10 사용자 부드러운 연결·마주 보는 방향 요청 → 결말 v04와 모션 v04 연결. Codex 실제 이미지 점검, 결과 승인·재인계 대기. qa/image-review-v01.md v04 절.",
+      "2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정.",
+      "현행 모아 보기 images/SH-40_scene-overview_v02.jpg, v04 실제 이미지·모션 점검. 기존 17숏 승인 유지."
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "6654ebe727756558d1a4f62fc9af90fd7564494bee697c4580e65cbc7625da0d",
-    "reviewer": "Claude Code",
-    "reviewed_at": "2026-11-09",
+    "fingerprint": "1f7745a93abaef36f79cf4b2b28c867ebaf7476f5e2352260272431d952224df",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-10",
     "evidence": [
       "사용자 지시 2026-11-09: “sh-40 이미지 작업 다 끝나서 패키징 작업 해줘”",
       "publish/youtube-upload_v01.md 작성(Claude Code, history-upload-info): 제목(legend는 질문형)·설명·고정 댓글(C05)·태그·AI 공개 설정, 썸네일은 사용자 선택 대기, claims 대조 사실 표현 점검",
       "HANDOFF.md 직접 갱신·열람: 19숏 인계 상태, 8초 클립·고정 카메라(3-1a·5-1a), 업로드 정보 경로, 썸네일 미제작 안내, 미확인 범위(자체 사료 검수, C02·C23 legend·C16·C24 해석, 시각 재구성) 기재",
-      "manifest·storyboard 19숏 이미지·image/motion 프롬프트 연결 직접 점검(v02 선택 6숏 포함), 영상화 프롬프트 실명 검색 0건·Target clip length 8초 확인"
+      "manifest·storyboard 19숏 이미지·image/motion 프롬프트 연결 직접 점검(v02 선택 6숏 포함), 영상화 프롬프트 실명 검색 0건·Target clip length 8초 확인",
+      "2026-11-10 결말 6-1a·6-2a v02 교체. 이전 지문은 과거 v01 인계 기록이며 현재 자료에는 유효하지 않음. 사용자 확인·재인계 전 pending.",
+      "2026-11-10 사용자 좌우 분할 요청 → 결말 v03 및 motion v03 연결. Codex 직접 열람, 결과 승인·재인계 대기. qa/image-review-v01.md 좌우 v03 절.",
+      "2026-11-10 사용자 부드러운 연결·마주 보는 방향 요청 → 결말 v04와 모션 v04 연결. Codex 실제 이미지 점검, 결과 승인·재인계 대기. qa/image-review-v01.md v04 절.",
+      "2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정.",
+      "2026-11-10 Codex: 현행 manifest·storyboard 19숏의 이미지/모션 경로 및 패키징 대상 확인. 결말 v04 2숏의 실제 이미지·모션과 HANDOFF 미확인 범위, 기존 업로드 정보 직접 열람. 클립 8초·고정 카메라·편집적 병치 조건 확인."
     ]
   }
 }

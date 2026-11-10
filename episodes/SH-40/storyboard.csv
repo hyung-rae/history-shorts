@@ -35,6 +35,6 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 6-1,6-1a,"다만 양녕은 세종보다,
 제안대군은 성종보다 오래 살았습니다.
 왕이 굵고 짧게 살았다면,
-이 두 왕자는 가늘고 길게 산 거죠.",episodes/SH-40/images/SH-40_6-1a_v01.png,episodes/SH-40/prompts/SH-40_6-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_6-1a_v01_motion.txt,7.6
+이 두 왕자는 가늘고 길게 산 거죠.",episodes/SH-40/images/SH-40_6-1a_v04.png,episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt,episodes/SH-40/prompts/SH-40_6-1a_v04_motion.txt,7.6
 6-2,6-2a,"어쩌면 이 두 사람,
-조선에서 가장 똑똑한 바보였는지도 모릅니다.",episodes/SH-40/images/SH-40_6-2a_v01.png,episodes/SH-40/prompts/SH-40_6-2a_v01_image.txt,episodes/SH-40/prompts/SH-40_6-2a_v01_motion.txt,4.1
+조선에서 가장 똑똑한 바보였는지도 모릅니다.",episodes/SH-40/images/SH-40_6-2a_v04.png,episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt,episodes/SH-40/prompts/SH-40_6-2a_v04_motion.txt,4.1

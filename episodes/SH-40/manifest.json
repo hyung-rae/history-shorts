@@ -540,16 +540,19 @@
       "shots": [
         {
           "id": "6-1a",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_6-1a_v01_image.txt",
-          "motion_prompt": "episodes/SH-40/prompts/SH-40_6-1a_v01_motion.txt",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_6-1a_v04_motion.txt",
           "reference_ids": [
             "YN",
-            "RIVER"
+            "JA",
+            "RIVER",
+            "JA-HOUSE",
+            "MUSICIANS"
           ],
           "estimated_duration_seconds": 7.6,
           "review_status": "pass",
-          "image": "episodes/SH-40/images/SH-40_6-1a_v01.png",
-          "image_sha256": "40c6df1075731c2e2d6364296f44c0ee3349c3f395904c57241a068c2dea67cf"
+          "image": "episodes/SH-40/images/SH-40_6-1a_v04.png",
+          "image_sha256": "83fb0919e4c957d9a31ef2b8d07d17649a8a63f23f4870a62487ea140e7e73ed"
         }
       ]
     },
@@ -563,17 +566,19 @@
       "shots": [
         {
           "id": "6-2a",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_6-2a_v01_image.txt",
-          "motion_prompt": "episodes/SH-40/prompts/SH-40_6-2a_v01_motion.txt",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_6-2a_v04_motion.txt",
           "reference_ids": [
+            "YN",
             "JA",
+            "RIVER",
             "JA-HOUSE",
             "MUSICIANS"
           ],
           "estimated_duration_seconds": 4.1,
           "review_status": "pass",
-          "image": "episodes/SH-40/images/SH-40_6-2a_v01.png",
-          "image_sha256": "be8ae992fa56acd7c39bc22a98f6be2d1d90ee7fe3e67aeb5271ef576b670ec3"
+          "image": "episodes/SH-40/images/SH-40_6-2a_v04.png",
+          "image_sha256": "83fb0919e4c957d9a31ef2b8d07d17649a8a63f23f4870a62487ea140e7e73ed"
         }
       ]
     }
@@ -582,5 +587,5 @@
   "notion_page_id": "413aeb6ca5a9814997a4d77aa86112c0",
   "workflow_stage": "draft",
   "scene_plan_approval": "2026-11-09 사용자 “이걸로 구성하자” — 장면 19숏 구성·참조(YN·JA·SJ 기준 시트 신규, SEJONG·PALACE-GB 라이브러리) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님",
-  "scene_image_approval": "2026-11-09 사용자 “이걸로 확정할게” — 장면 19장 모아 보기 v01 승인 ②. 고정 카메라 조건(3-1a·5-1a) 포함 확정."
+  "scene_image_approval": "2026-11-09 사용자 “이걸로 확정할게” — 기존 장면 승인. 2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정."
 }

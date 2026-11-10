@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-41",
-  "version": "draft-01",
+  "version": "handoff-01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -31,20 +31,26 @@
     {
       "id": "SUKJONG",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "숙종 50대 후반(1715~1720)",
       "basis": "생몰 1661~1720=[확인], 왕 복식 대홍 곤룡포·금 오조룡 원보·익선관=[확인 제도](library/eras/joseon-18c.md), 얼굴=[재구성](현존 어진 목록에 없음, 2차)",
       "prompt": "episodes/SH-41/prompts/SH-41_reference-sheet_v01.txt",
-      "description": "King Sukjong at about 55-59 (1715-1720): medium build, slightly heavy in the middle, oval face with full cheeks, calm gentle eyes with a hint of warmth, neat black moustache and a full trimmed beard with light grey streaks; bright crimson round-collared royal robe (gonryongpo) with round gold five-claw dragon roundels on chest, back and both shoulders, moderately narrow sleeves (not the very wide late-19th-century sleeves), small ties; black two-tiered ikseongwan: one small, close-fitting rigid black cap with two short rounded lobes standing up at the back, no brim, no extra pieces, no ribbons or straps; jade belt."
+      "description": "King Sukjong at about 55-59 (1715-1720): medium build, slightly heavy in the middle, oval face with full cheeks, calm gentle eyes with a hint of warmth, neat black moustache and a full trimmed beard with light grey streaks; bright crimson round-collared royal robe (gonryongpo) with round gold five-claw dragon roundels on chest, back and both shoulders, moderately narrow sleeves (not the very wide late-19th-century sleeves), small ties; black two-tiered ikseongwan: one small, close-fitting rigid black cap with two short rounded lobes standing up at the back, no brim, no extra pieces, no ribbons or straps; jade belt.",
+      "path": "episodes/SH-41/images/refs/SH-41_REF-CAST_v01.png",
+      "sha256": "6206047a41ebde645683d3c11d950f9d7139e2a8d33b0641ff7926534ef9ec81",
+      "approval_note": "2026-11-10 사용자 “응 이걸로 가자” — 기준 시트 v01 승인 ①"
     },
     {
       "id": "GEUMSON",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "금손(숙종의 고양이) 성묘",
       "basis": "누런 털(色黃)·크고 두툼함(甚厖大)=[확인](C01·C02), 줄무늬·눈 색·얼굴=[재구성]. 고양이 기준 이미지는 사용자 지정 예외(2026-11-09 “금손이 기준 이미지를 만들거야”)",
       "prompt": "episodes/SH-41/prompts/SH-41_reference-sheet_v01.txt",
-      "description": "Geumson, the king's cat: a large, heavy, round-bodied adult domestic short-haired cat with warm yellow-golden fur, faint slightly darker golden tabby stripes on the back, legs and tail, a cream-pale chin and belly, a broad round face with full cheeks, amber-gold eyes, small rounded ears and a thick tail; calm, dignified and affectionate. Real domestic-cat anatomy and proportions, never a tiger, lion or cartoon."
+      "description": "Geumson, the king's cat: a large, heavy, round-bodied adult domestic short-haired cat with warm yellow-golden fur, faint slightly darker golden tabby stripes on the back, legs and tail, a cream-pale chin and belly, a broad round face with full cheeks, amber-gold eyes, small rounded ears and a thick tail; calm, dignified and affectionate. Real domestic-cat anatomy and proportions, never a tiger, lion or cartoon.",
+      "path": "episodes/SH-41/images/refs/SH-41_REF-CAST_v01.png",
+      "sha256": "6206047a41ebde645683d3c11d950f9d7139e2a8d33b0641ff7926534ef9ec81",
+      "approval_note": "2026-11-10 사용자 “응 이걸로 가자” — 기준 시트 v01 승인 ①"
     },
     {
       "id": "PALACE-ROOM",
@@ -122,7 +128,9 @@
             "PALACE-ROOM"
           ],
           "estimated_duration_seconds": 4.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_1-1a_v01.png",
+          "image_sha256": "7fa2fa64ab1b7bd8c2b35a8fc7c215b3afac5f9196460e4ef71ca34667328337"
         },
         {
           "id": "1-1b",
@@ -134,7 +142,9 @@
             "PALACE-ROOM"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_1-1b_v01.png",
+          "image_sha256": "7d77609f3f7245c2618bb6eb0a7360c3541a8e284cba6e1a0cfcb3429d30676c"
         }
       ]
     },
@@ -156,7 +166,9 @@
             "PALACE-ROOM"
           ],
           "estimated_duration_seconds": 5.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_2-1a_v01.png",
+          "image_sha256": "3cc554fd6ff37f829d269ed6e98693ad8637e9a232296177e9617bfe5465f9b0"
         }
       ]
     },
@@ -169,8 +181,8 @@
       "shots": [
         {
           "id": "3-1a",
-          "image_prompt": "episodes/SH-41/prompts/SH-41_3-1a_v01_image.txt",
-          "motion_prompt": "episodes/SH-41/prompts/SH-41_3-1a_v01_motion.txt",
+          "image_prompt": "episodes/SH-41/prompts/SH-41_3-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-41/prompts/SH-41_3-1a_v02_motion.txt",
           "reference_ids": [
             "SUKJONG",
             "GEUMSON",
@@ -178,7 +190,9 @@
             "PALACE-ROOM"
           ],
           "estimated_duration_seconds": 6.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_3-1a_v02.png",
+          "image_sha256": "8ce8b955e1764002de4a33f27b096bd3f311a8d131ae33c4fe7dbcf4beea2963"
         },
         {
           "id": "3-1b",
@@ -191,7 +205,9 @@
             "PALACE-ROOM"
           ],
           "estimated_duration_seconds": 2.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_3-1b_v01.png",
+          "image_sha256": "226e0359d7047ac220309062e336c3fecf3463d36ae4f2fb07765c3bb04163fd"
         }
       ]
     },
@@ -213,7 +229,9 @@
             "PALACE-ROOM"
           ],
           "estimated_duration_seconds": 6.4,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_3-2b_v01.png",
+          "image_sha256": "7db1a570b1740a6ac9ca918de5fd2c9753cdb26c8322ebf79270418867edf648"
         }
       ]
     },
@@ -235,7 +253,9 @@
             "COURT-LADY"
           ],
           "estimated_duration_seconds": 5.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_4-1a_v01.png",
+          "image_sha256": "277fff0410cbe259f1505c07f0a4c374a8d811308fbe90f670b3421bd3a1c032"
         },
         {
           "id": "4-1b",
@@ -247,7 +267,9 @@
             "PALACE-ROOM"
           ],
           "estimated_duration_seconds": 4.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_4-1b_v01.png",
+          "image_sha256": "d5e02cfb4303d81c1c1c380864033f282d5bea5b7a67615c654a37e1dcdc63cb"
         }
       ]
     },
@@ -268,7 +290,9 @@
             "BINJEON"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_4-2a_v01.png",
+          "image_sha256": "b35f0d1949a232b8c1696c4e99b0cf1369d28e954d5f9bd554c5e74caca7eb98"
         },
         {
           "id": "4-2b",
@@ -279,7 +303,9 @@
             "BINJEON"
           ],
           "estimated_duration_seconds": 3.2,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_4-2b_v01.png",
+          "image_sha256": "78889274dbf1ff578bff246987d653c27ae3852a03059033b83166f9e6fd5510"
         }
       ]
     },
@@ -302,7 +328,9 @@
             "COURT-LADY"
           ],
           "estimated_duration_seconds": 4.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_5-1a_v01.png",
+          "image_sha256": "9c388ee53d64f9db89c75d380dece39945e23fb1a0838b0a8e910ec8240e5706"
         },
         {
           "id": "5-1b",
@@ -312,7 +340,9 @@
             "MYEONGNEUNG"
           ],
           "estimated_duration_seconds": 2.6,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_5-1b_v01.png",
+          "image_sha256": "e93cb414bd4ea44c0d66f084e63d069ed3ba1a589f38065b475139e71ac31bb4"
         }
       ]
     },
@@ -333,7 +363,9 @@
             "SCHOLAR"
           ],
           "estimated_duration_seconds": 4.5,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_6-1a_v01.png",
+          "image_sha256": "7f0a60e857804bc99843e0281ca05127d283514adec38baaeaf2181d650534cd"
         },
         {
           "id": "6-1b",
@@ -343,7 +375,9 @@
             "OLD-BOOK"
           ],
           "estimated_duration_seconds": 5.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_6-1b_v01.png",
+          "image_sha256": "6916fae09fca31865e28ef517a0c8010e0fe5ac2ffb327cda7428be0454d2ab8"
         }
       ]
     },
@@ -365,13 +399,16 @@
             "HEAVEN-GARDEN"
           ],
           "estimated_duration_seconds": 5.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_6-2a_v01.png",
+          "image_sha256": "572d5937e0029507e56661425a6a9d9d86c33bac8d4b7ec93763156f9f42f78e"
         }
       ]
     }
   ],
   "review_file": "episodes/SH-41/qa/review.json",
   "notion_page_id": "413aeb6ca5a9813d844ae2818f1f8ba6",
-  "workflow_stage": "draft",
-  "scene_plan_approval": "2026-11-09 사용자 “요청서 작성하고 커밋하자” — 장면 17숏 구성·참조(SUKJONG·GEUMSON 기준 시트 신규, 고양이는 사용자 지정 예외) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님 · 2026-11-10 사용자 대본 v1.5 축약에 따라 2-1b·3-2a 제외(17→15숏), 사용자 “이미지 정리해줘 정리되면 코덱스 작업 들어갈거야”"
+  "workflow_stage": "handoff",
+  "scene_plan_approval": "2026-11-09 사용자 “요청서 작성하고 커밋하자” — 장면 17숏 구성·참조(SUKJONG·GEUMSON 기준 시트 신규, 고양이는 사용자 지정 예외) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님 · 2026-11-10 사용자 대본 v1.5 축약에 따라 2-1b·3-2a 제외(17→15숏), 사용자 “이미지 정리해줘 정리되면 코덱스 작업 들어갈거야”",
+  "scene_image_approval": "2026-11-10 사용자 “확정할게 이걸로” — 15장 확정(3-1a v02, 나머지 v01)"
 }

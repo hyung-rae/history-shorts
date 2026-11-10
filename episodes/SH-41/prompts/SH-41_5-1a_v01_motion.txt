@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame.
 A young woman in white mourning clothes kneels and lays an ivory silk cloth over a peaceful yellow-golden cat on a low tray.
-Motion: very small movements only: her hands slowly smooth the silk cloth over the cat; her head stays still.
+Motion: very small movements only: her hands slowly smooth the silk cloth over the cat; her head stays still. The cat remains completely motionless, with no breathing or eye movement.
 Camera: static, locked-off camera at the same framing. No zoom, no push-in.
 Keep the cat's face, golden coat, faint stripes and body size unchanged, with natural cat anatomy: four legs, one tail. Her hands and fingers keep the same shape and number of fingers. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people or animals.
 Approximate narration: about 4.0 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

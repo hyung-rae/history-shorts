@@ -2,5 +2,5 @@ Use the supplied image as the exact starting frame.
 A smiling king in a crimson royal robe sits on a floor cushion beside a large yellow-golden cat that looks up at him.
 Motion: very small movements only: the cat slowly blinks and gently curls its tail around its paws; the king's smile softens slightly while his head stays at the same angle.
 Camera: static, locked-off camera at the same framing. No zoom, no push-in.
-Keep the king's hat exactly as in the starting frame, never changing shape, size or angle: a small, close-fitting black cap with two short rounded lobes standing up at the back; no brim, no wide or transparent brim, no tall stacked crown, no extra layers, no ribbons. Keep the cat's face, golden coat, faint stripes and body size unchanged, with natural cat anatomy: four legs, one tail. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people or animals.
-Approximate narration: about 2.8 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.
+Keep the black ikseongwan exactly as shown: same tiered silhouette, two rounded rear lobes, size and angle; no added pieces or brim. Keep the cat's face, golden coat, faint stripes and body size unchanged, with natural cat anatomy: four legs, one tail. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people or animals.
+Approximate narration: about 3.4 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

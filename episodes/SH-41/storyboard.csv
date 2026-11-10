@@ -5,7 +5,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 2-1,2-1a,"당시 남겨진 글에 따르면,
 금손이는 누런 털에, 덩치가 크고 통통한 고양이였죠.",episodes/SH-41/images/SH-41_2-1a_v01.png,episodes/SH-41/prompts/SH-41_2-1a_v01_image.txt,episodes/SH-41/prompts/SH-41_2-1a_v01_motion.txt,5.8
 3-1,3-1a,"금손이는 숙종을 잘 따랐다고 합니다.
-밥때가 되면 금손이는 상 아래 납작 엎드려 기다리고",episodes/SH-41/images/SH-41_3-1a_v01.png,episodes/SH-41/prompts/SH-41_3-1a_v01_image.txt,episodes/SH-41/prompts/SH-41_3-1a_v01_motion.txt,6.8
+밥때가 되면 금손이는 상 아래 납작 엎드려 기다리고",episodes/SH-41/images/SH-41_3-1a_v02.png,episodes/SH-41/prompts/SH-41_3-1a_v02_image.txt,episodes/SH-41/prompts/SH-41_3-1a_v02_motion.txt,6.8
 3-1,3-1b,"왕이 음식을 던져 줘야, 그제야 먹었죠.",episodes/SH-41/images/SH-41_3-1b_v01.png,episodes/SH-41/prompts/SH-41_3-1b_v01_image.txt,episodes/SH-41/prompts/SH-41_3-1b_v01_motion.txt,2.8
 3-2,3-2b,"왕은 그런 금손이를 손수 쓰다듬어 줬다고 합니다.
 숙종과 금손이는, 늘 함께였습니다.",episodes/SH-41/images/SH-41_3-2b_v01.png,episodes/SH-41/prompts/SH-41_3-2b_v01_image.txt,episodes/SH-41/prompts/SH-41_3-2b_v01_motion.txt,6.4

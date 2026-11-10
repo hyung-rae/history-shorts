@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "1f7745a93abaef36f79cf4b2b28c867ebaf7476f5e2352260272431d952224df",
+    "fingerprint": "581143dc479c2be8afc02e39fffacde2e5621bb52692491165f670ca022cba71",
     "reviewer": "Claude Code(대본 작성 세션, 사용자 결정으로 가벼운 자체 검수 — 독립 검수 아님)",
     "reviewed_at": "2026-11-09",
     "evidence": [
@@ -10,12 +10,13 @@
       "출처 9개 재열람(날짜·숫자·인물 관계), 나머지는 quote 대조. Wikipedia 임시 출처 S15→실록 S21 교체, S16 삭제",
       "양녕 연기설은 1603년 사신 논평의 legend, ‘왕이 되기 싫어’ 동기·제안대군 ‘부담·살아남으려’는 편집 해석 → 인계 안내에 남길 것",
       "지문 기록 2026-11-09 Claude Code(4단계 인계): 판단 유지",
-      "2026-11-10 대본·claims 변경 없음. 결말 시각 변경은 시대가 다른 두 인물의 편집적 병치로 HANDOFF에 안내, 기존 사료 판단 유지."
+      "2026-11-10 대본·claims 변경 없음. 결말 시각 변경은 시대가 다른 두 인물의 편집적 병치로 HANDOFF에 안내, 기존 사료 판단 유지.",
+      "2026-11-10 대본 v1.7(서두 순서만 변경, 사용자 선택 A): Claude Code 재확인 — claim 연결·‘~했다는’ 설 표지 유지, 수정필요 0. qa/history-review-v1.6.md v1.7 절."
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "1f7745a93abaef36f79cf4b2b28c867ebaf7476f5e2352260272431d952224df",
+    "fingerprint": "581143dc479c2be8afc02e39fffacde2e5621bb52692491165f670ca022cba71",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-10",
     "evidence": [
@@ -27,12 +28,13 @@
       "2026-11-10 사용자 좌우 분할 요청 → 결말 v03 및 motion v03 연결. Codex 직접 열람, 결과 승인·재인계 대기. qa/image-review-v01.md 좌우 v03 절.",
       "2026-11-10 사용자 부드러운 연결·마주 보는 방향 요청 → 결말 v04와 모션 v04 연결. Codex 실제 이미지 점검, 결과 승인·재인계 대기. qa/image-review-v01.md v04 절.",
       "2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정.",
-      "현행 모아 보기 images/SH-40_scene-overview_v02.jpg, v04 실제 이미지·모션 점검. 기존 17숏 승인 유지."
+      "현행 모아 보기 images/SH-40_scene-overview_v02.jpg, v04 실제 이미지·모션 점검. 기존 17숏 승인 유지.",
+      "2026-11-10 대본 v1.7: 이미지 파일·sha256 변경 없음(19숏). 숏 순서만 1-1b → 1-1a → 1-1c로 바뀜. Claude Code가 새 첫 프레임 1-1b 실제 이미지를 열람(검은 화면 아님, 인물 중심). 기존 승인 유지."
     ]
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "1f7745a93abaef36f79cf4b2b28c867ebaf7476f5e2352260272431d952224df",
+    "fingerprint": "581143dc479c2be8afc02e39fffacde2e5621bb52692491165f670ca022cba71",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-10",
     "evidence": [
@@ -44,13 +46,14 @@
       "2026-11-10 사용자 좌우 분할 요청 → 결말 v03 및 motion v03 연결. Codex 직접 열람, 결과 승인·재인계 대기. qa/image-review-v01.md 좌우 v03 절.",
       "2026-11-10 사용자 부드러운 연결·마주 보는 방향 요청 → 결말 v04와 모션 v04 연결. Codex 실제 이미지 점검, 결과 승인·재인계 대기. qa/image-review-v01.md v04 절.",
       "2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정.",
-      "현행 모아 보기 images/SH-40_scene-overview_v02.jpg, v04 실제 이미지·모션 점검. 기존 17숏 승인 유지."
+      "현행 모아 보기 images/SH-40_scene-overview_v02.jpg, v04 실제 이미지·모션 점검. 기존 17숏 승인 유지.",
+      "2026-11-10 대본 v1.7: 이미지·참조 변경 없음, 1-1 컷 안 숏 순서만 변경 → 일관성 판단 유지(Claude Code 확인)."
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "1f7745a93abaef36f79cf4b2b28c867ebaf7476f5e2352260272431d952224df",
-    "reviewer": "Codex",
+    "fingerprint": "581143dc479c2be8afc02e39fffacde2e5621bb52692491165f670ca022cba71",
+    "reviewer": "Claude Code",
     "reviewed_at": "2026-11-10",
     "evidence": [
       "사용자 지시 2026-11-09: “sh-40 이미지 작업 다 끝나서 패키징 작업 해줘”",
@@ -61,7 +64,8 @@
       "2026-11-10 사용자 좌우 분할 요청 → 결말 v03 및 motion v03 연결. Codex 직접 열람, 결과 승인·재인계 대기. qa/image-review-v01.md 좌우 v03 절.",
       "2026-11-10 사용자 부드러운 연결·마주 보는 방향 요청 → 결말 v04와 모션 v04 연결. Codex 실제 이미지 점검, 결과 승인·재인계 대기. qa/image-review-v01.md v04 절.",
       "2026-11-10 사용자 “너무 완벽 이걸로 하자” — 결말 6-1a·6-2a 공용 v04(부드러운 좌우 연결·서로 마주 보는 구도) 및 대응 모션 확정.",
-      "2026-11-10 Codex: 현행 manifest·storyboard 19숏의 이미지/모션 경로 및 패키징 대상 확인. 결말 v04 2숏의 실제 이미지·모션과 HANDOFF 미확인 범위, 기존 업로드 정보 직접 열람. 클립 8초·고정 카메라·편집적 병치 조건 확인."
+      "2026-11-10 Codex: 현행 manifest·storyboard 19숏의 이미지/모션 경로 및 패키징 대상 확인. 결말 v04 2숏의 실제 이미지·모션과 HANDOFF 미확인 범위, 기존 업로드 정보 직접 열람. 클립 8초·고정 카메라·편집적 병치 조건 확인.",
+      "2026-11-10 대본 v1.7 재인계(Claude Code): manifest·storyboard 1-1 숏 순서·내레이션·예상 초(5.0/3.1/4.8)와 세 모션 프롬프트 narration 초 일치 직접 확인, HANDOFF 순서 안내 추가, 업로드 정보 기준 대본 v1.7로 갱신."
     ]
   }
 }

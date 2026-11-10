@@ -179,7 +179,7 @@
   "cuts": [
     {
       "id": "1-1",
-      "narration": "조선은 왕 자리를 두고, 바람 잘 날이 없었죠.\n그런데 반대로,\n왕이 되기 싫어서 일부러 바보인 척했다는 왕자도 있습니다.\n그것도 둘이나요.\n한 명은 세종의 형,\n또 한 명은 예종의 둘째 아들.\n이 두 사람, 정말 바보였을까요?",
+      "narration": "왕이 되기 싫어서, 일부러 바보인 척했다는 왕자가 있습니다.\n그것도 둘이나요.\n왕 자리를 두고, 바람 잘 날 없던 조선에서 말이죠.\n한 명은 세종의 형,\n또 한 명은 예종의 둘째 아들.\n이 두 사람, 정말 바보였을까요?",
       "claim_ids": [
         "C25",
         "C23",
@@ -189,6 +189,19 @@
       ],
       "shots": [
         {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-40/prompts/SH-40_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-40/prompts/SH-40_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "YN",
+            "CP-HALL"
+          ],
+          "estimated_duration_seconds": 5.0,
+          "review_status": "pass",
+          "image": "episodes/SH-40/images/SH-40_1-1b_v01.png",
+          "image_sha256": "2fdbd69340f17bf7100f585e558b041f2aa09f449a8d54d2e11a31f7d56ddcbe"
+        },
+        {
           "id": "1-1a",
           "image_prompt": "episodes/SH-40/prompts/SH-40_1-1a_v01_image.txt",
           "motion_prompt": "episodes/SH-40/prompts/SH-40_1-1a_v01_motion.txt",
@@ -197,23 +210,10 @@
             "PALACE-NIGHT",
             "THRONE-HALL"
           ],
-          "estimated_duration_seconds": 3.7,
+          "estimated_duration_seconds": 3.1,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_1-1a_v01.png",
           "image_sha256": "5ea564c428cf7e7d4561c83253078b04f0d12f593227aef05013084a16aa3d01"
-        },
-        {
-          "id": "1-1b",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_1-1b_v01_image.txt",
-          "motion_prompt": "episodes/SH-40/prompts/SH-40_1-1b_v01_motion.txt",
-          "reference_ids": [
-            "YN",
-            "CP-HALL"
-          ],
-          "estimated_duration_seconds": 6.0,
-          "review_status": "pass",
-          "image": "episodes/SH-40/images/SH-40_1-1b_v01.png",
-          "image_sha256": "2fdbd69340f17bf7100f585e558b041f2aa09f449a8d54d2e11a31f7d56ddcbe"
         },
         {
           "id": "1-1c",
@@ -224,7 +224,7 @@
             "JA-HOUSE",
             "SERVANTS"
           ],
-          "estimated_duration_seconds": 3.7,
+          "estimated_duration_seconds": 4.8,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_1-1c_v01.png",
           "image_sha256": "8f4ec541cbdff31eb4eba26f8e4156dfcedcb059f61c06d4caadba60c3f68590"

@@ -1,11 +1,10 @@
 cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
-1-1,1-1a,"조선은 왕 자리를 두고, 바람 잘 날이 없었죠.
-그런데 반대로,",episodes/SH-40/images/SH-40_1-1a_v01.png,episodes/SH-40/prompts/SH-40_1-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1a_v01_motion.txt,3.7
-1-1,1-1b,"왕이 되기 싫어서 일부러 바보인 척했다는 왕자도 있습니다.
-그것도 둘이나요.
-한 명은 세종의 형,",episodes/SH-40/images/SH-40_1-1b_v01.png,episodes/SH-40/prompts/SH-40_1-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1b_v01_motion.txt,6.0
-1-1,1-1c,"또 한 명은 예종의 둘째 아들.
-이 두 사람, 정말 바보였을까요?",episodes/SH-40/images/SH-40_1-1c_v01.png,episodes/SH-40/prompts/SH-40_1-1c_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1c_v01_motion.txt,3.7
+1-1,1-1b,"왕이 되기 싫어서, 일부러 바보인 척했다는 왕자가 있습니다.
+그것도 둘이나요.",episodes/SH-40/images/SH-40_1-1b_v01.png,episodes/SH-40/prompts/SH-40_1-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1b_v01_motion.txt,5
+1-1,1-1a,"왕 자리를 두고, 바람 잘 날 없던 조선에서 말이죠.",episodes/SH-40/images/SH-40_1-1a_v01.png,episodes/SH-40/prompts/SH-40_1-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1a_v01_motion.txt,3.1
+1-1,1-1c,"한 명은 세종의 형,
+또 한 명은 예종의 둘째 아들.
+이 두 사람, 정말 바보였을까요?",episodes/SH-40/images/SH-40_1-1c_v01.png,episodes/SH-40/prompts/SH-40_1-1c_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1c_v01_motion.txt,4.8
 2-1,2-1a,"먼저, 세종의 형 양녕대군.
 태종의 맏아들이자, 다음 왕이 될 세자였죠.",episodes/SH-40/images/SH-40_2-1a_v01.png,episodes/SH-40/prompts/SH-40_2-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_2-1a_v01_motion.txt,4.3
 2-1,2-1b,"그런데 이 세자, 공부는 뒷전이고 사냥과 놀이에만 빠져 삽니다.",episodes/SH-40/images/SH-40_2-1b_v01.png,episodes/SH-40/prompts/SH-40_2-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_2-1b_v01_motion.txt,4.0

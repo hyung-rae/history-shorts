@@ -179,7 +179,7 @@
   "cuts": [
     {
       "id": "1-1",
-      "narration": "왕이 되지 않기 위해\n목숨을 걸고 연기한 왕자들이 있습니다.\n이들의 진짜 속내는 무엇이었을까요?",
+      "narration": "왕이 되지 않기 위해,\n목숨을 걸고 연기한 왕자들이 있습니다.\n이들의 진짜 속내는 무엇이었을까요?",
       "claim_ids": [
         "C23",
         "C16",
@@ -304,7 +304,7 @@
     },
     {
       "id": "3-1",
-      "narration": "그런데 이게 다 연기였다는 소문이 있습니다.\n동생 충녕이 적임자란 걸 알고 일부러 망나니처럼 굴었다는 거죠.",
+      "narration": "그런데 이게 다 연기라는 소문이 있습니다.\n동생 충녕이 적임자란 걸 알고 일부러 망나니처럼 굴었다는 거죠.",
       "claim_ids": [
         "C23",
         "C02"
@@ -319,7 +319,7 @@
             "CHUNGNYEONG",
             "CP-HALL"
           ],
-          "estimated_duration_seconds": 2.9,
+          "estimated_duration_seconds": 2.7,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_3-1a_v01.png",
           "image_sha256": "eae72840dc1230d435f01fe67ab619350ba282e9b1b0cfe14e15ff8096480fd2"
@@ -512,7 +512,7 @@
     },
     {
       "id": "6-1",
-      "narration": "다만 양녕은 세종보다\n제안대군은 성종보다 오래 살았습니다.\n가늘고 길게 산 거죠.",
+      "narration": "하지만 두 왕자는\n왕보다 오래 살았습니다.\n가늘고 길게 산 거죠.",
       "claim_ids": [
         "C09",
         "C10",
@@ -532,7 +532,7 @@
             "JA-HOUSE",
             "MUSICIANS"
           ],
-          "estimated_duration_seconds": 5.3,
+          "estimated_duration_seconds": 4.0,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_6-1a_v04.png",
           "image_sha256": "83fb0919e4c957d9a31ef2b8d07d17649a8a63f23f4870a62487ea140e7e73ed"

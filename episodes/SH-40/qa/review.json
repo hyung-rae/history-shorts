@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "339b69a10dcc7eef00aa174a54dcbbf590a02566df1803c7c7c2ff40f9d09101",
+    "fingerprint": "908eedfffea2dc369ab503ca2b8dc50df1617bf8bd0642d0b3319d06ea0c1627",
     "reviewer": "Claude Code(대본 작성 세션, 사용자 결정으로 가벼운 자체 검수 — 독립 검수 아님)",
     "reviewed_at": "2026-11-09",
     "evidence": [
@@ -13,12 +13,13 @@
       "2026-11-10 대본·claims 변경 없음. 결말 시각 변경은 시대가 다른 두 인물의 편집적 병치로 HANDOFF에 안내, 기존 사료 판단 유지.",
       "2026-11-10 대본 v1.7(서두 순서만 변경, 사용자 선택 A): Claude Code 재확인 — claim 연결·‘~했다는’ 설 표지 유지, 수정필요 0. qa/history-review-v1.6.md v1.7 절.",
       "2026-11-10 대본 v1.8(사용자 직접 수정본, 결말 C·사료 표현 2곳 선택 반영): Claude Code 재확인 — 새 사실 주장 없음, C25 unused, C24·C28 문구 갱신, ‘목숨을 걸고’ 편집 강조는 HANDOFF 안내. qa/history-review-v1.6.md v1.8 절.",
-      "2026-11-10 대본 v1.9(사용자 직접 축약본): Claude Code 재확인 — 새 사실 주장 없음. 서두 ‘연기한’ 단정·5단락 ‘정작 필요할 땐’ 해석은 작업자 지적 후 사용자 결정으로 유지, 근거표·HANDOFF 표시. qa/history-review-v1.6.md v1.9 절."
+      "2026-11-10 대본 v1.9(사용자 직접 축약본): Claude Code 재확인 — 새 사실 주장 없음. 서두 ‘연기한’ 단정·5단락 ‘정작 필요할 땐’ 해석은 작업자 지적 후 사용자 결정으로 유지, 근거표·HANDOFF 표시. qa/history-review-v1.6.md v1.9 절.",
+      "2026-11-10 대본 v1.10 최종(사용자 확정): Claude Code 재확인 — 바뀐 3곳(쉼표·‘연기라는’·‘두 왕자는 왕보다 오래’) claims 범위 pass, 수정필요 0. qa/history-review-v1.6.md v1.10 절."
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "339b69a10dcc7eef00aa174a54dcbbf590a02566df1803c7c7c2ff40f9d09101",
+    "fingerprint": "908eedfffea2dc369ab503ca2b8dc50df1617bf8bd0642d0b3319d06ea0c1627",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-10",
     "evidence": [
@@ -33,12 +34,13 @@
       "현행 모아 보기 images/SH-40_scene-overview_v02.jpg, v04 실제 이미지·모션 점검. 기존 17숏 승인 유지.",
       "2026-11-10 대본 v1.7: 이미지 파일·sha256 변경 없음(19숏). 숏 순서만 1-1b → 1-1a → 1-1c로 바뀜. Claude Code가 새 첫 프레임 1-1b 실제 이미지를 열람(검은 화면 아님, 인물 중심). 기존 승인 유지.",
       "2026-11-10 대본 v1.8: 남은 18숏 이미지·sha256 변경 없음. 1-1a는 내레이션이 없어져 인계에서 제외(이미지 파일은 로컬 보존, 프롬프트 삭제). 기존 승인 유지(Claude Code 확인).",
-      "2026-11-10 대본 v1.9: 18숏 이미지·sha256 변경 없음, 숏 구성 그대로. 기존 승인 유지(Claude Code 확인)."
+      "2026-11-10 대본 v1.9: 18숏 이미지·sha256 변경 없음, 숏 구성 그대로. 기존 승인 유지(Claude Code 확인).",
+      "2026-11-10 대본 v1.10: 18숏 이미지·sha256·순서 변경 없음. 기존 승인 유지(Claude Code 확인)."
     ]
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "339b69a10dcc7eef00aa174a54dcbbf590a02566df1803c7c7c2ff40f9d09101",
+    "fingerprint": "908eedfffea2dc369ab503ca2b8dc50df1617bf8bd0642d0b3319d06ea0c1627",
     "reviewer": "Codex 점검 + 사용자 승인",
     "reviewed_at": "2026-11-10",
     "evidence": [
@@ -53,12 +55,13 @@
       "현행 모아 보기 images/SH-40_scene-overview_v02.jpg, v04 실제 이미지·모션 점검. 기존 17숏 승인 유지.",
       "2026-11-10 대본 v1.7: 이미지·참조 변경 없음, 1-1 컷 안 숏 순서만 변경 → 일관성 판단 유지(Claude Code 확인).",
       "2026-11-10 대본 v1.8: 이미지·참조 변경 없음, 1-1a 제외로 서두가 1-1b → 1-1c 직결. 일관성 판단 유지(Claude Code 확인).",
-      "2026-11-10 대본 v1.9: 이미지·참조·숏 순서 변경 없음. 일관성 판단 유지(Claude Code 확인)."
+      "2026-11-10 대본 v1.9: 이미지·참조·숏 순서 변경 없음. 일관성 판단 유지(Claude Code 확인).",
+      "2026-11-10 대본 v1.10: 이미지·참조·숏 순서 변경 없음. 일관성 판단 유지(Claude Code 확인)."
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "339b69a10dcc7eef00aa174a54dcbbf590a02566df1803c7c7c2ff40f9d09101",
+    "fingerprint": "908eedfffea2dc369ab503ca2b8dc50df1617bf8bd0642d0b3319d06ea0c1627",
     "reviewer": "Claude Code",
     "reviewed_at": "2026-11-10",
     "evidence": [
@@ -73,7 +76,8 @@
       "2026-11-10 Codex: 현행 manifest·storyboard 19숏의 이미지/모션 경로 및 패키징 대상 확인. 결말 v04 2숏의 실제 이미지·모션과 HANDOFF 미확인 범위, 기존 업로드 정보 직접 열람. 클립 8초·고정 카메라·편집적 병치 조건 확인.",
       "2026-11-10 대본 v1.7 재인계(Claude Code): manifest·storyboard 1-1 숏 순서·내레이션·예상 초(5.0/3.1/4.8)와 세 모션 프롬프트 narration 초 일치 직접 확인, HANDOFF 순서 안내 추가, 업로드 정보 기준 대본 v1.7로 갱신.",
       "2026-11-10 대본 v1.8 재인계(Claude Code): manifest·storyboard 18숏 내레이션(대본 34줄 전부 1회씩 배정)·예상 초(합계 약 84초)·모션 프롬프트 narration 초 일치 확인, 업로드 정보 v02(제목·설명·태그 ‘바보’ 교체, claims 대조), HANDOFF 제목·18숏·미확인 범위 갱신.",
-      "2026-11-10 대본 v1.9 재인계(Claude Code): 대본 30줄을 18숏에 1회씩 배정, 예상 초 합계 약 74초, 모션 narration 초 일치, HANDOFF 미확인 범위(사용자 결정 단정·해석 2곳) 갱신, 업로드 정보 v02 기준 대본 v1.9로 갱신(제목·설명은 유효)."
+      "2026-11-10 대본 v1.9 재인계(Claude Code): 대본 30줄을 18숏에 1회씩 배정, 예상 초 합계 약 74초, 모션 narration 초 일치, HANDOFF 미확인 범위(사용자 결정 단정·해석 2곳) 갱신, 업로드 정보 v02 기준 대본 v1.9로 갱신(제목·설명은 유효).",
+      "2026-11-10 대본 v1.10 최종 재인계(Claude Code): 바뀐 3숏(1-1b·3-1a·6-1a) 내레이션·예상 초·모션 narration 초 갱신 확인, manifest 내레이션=확정 대본, HANDOFF·업로드 정보 기준 대본 v1.10."
     ]
   }
 }

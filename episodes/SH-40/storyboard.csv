@@ -1,39 +1,31 @@
 cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
-1-1,1-1b,"왕이 되기 싫어서, 일부러 바보인 척했다는 왕자가 있습니다.
-그것도 둘이나요.",episodes/SH-40/images/SH-40_1-1b_v01.png,episodes/SH-40/prompts/SH-40_1-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1b_v01_motion.txt,5
-1-1,1-1a,"왕 자리를 두고, 바람 잘 날 없던 조선에서 말이죠.",episodes/SH-40/images/SH-40_1-1a_v01.png,episodes/SH-40/prompts/SH-40_1-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1a_v01_motion.txt,3.1
-1-1,1-1c,"한 명은 세종의 형,
-또 한 명은 예종의 둘째 아들.
-이 두 사람, 정말 바보였을까요?",episodes/SH-40/images/SH-40_1-1c_v01.png,episodes/SH-40/prompts/SH-40_1-1c_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1c_v01_motion.txt,4.8
-2-1,2-1a,"먼저, 세종의 형 양녕대군.
-태종의 맏아들이자, 다음 왕이 될 세자였죠.",episodes/SH-40/images/SH-40_2-1a_v01.png,episodes/SH-40/prompts/SH-40_2-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_2-1a_v01_motion.txt,4.3
-2-1,2-1b,"그런데 이 세자, 공부는 뒷전이고 사냥과 놀이에만 빠져 삽니다.",episodes/SH-40/images/SH-40_2-1b_v01.png,episodes/SH-40/prompts/SH-40_2-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_2-1b_v01_motion.txt,4.0
-2-2,2-2a,"남의 첩을 몰래 궁에 들였다가 딱 걸리고,
-첩을 내보내라는 아버지한테는 편지로 대들기까지 합니다.",episodes/SH-40/images/SH-40_2-2a_v01.png,episodes/SH-40/prompts/SH-40_2-2a_v01_image.txt,episodes/SH-40/prompts/SH-40_2-2a_v01_motion.txt,6.3
-2-3,2-3a,"태종의 믿음은 바닥까지 떨어지고,
-결국 1418년, 세자 자리에서 쫓겨납니다.",episodes/SH-40/images/SH-40_2-3a_v02.png,episodes/SH-40/prompts/SH-40_2-3a_v02_image.txt,episodes/SH-40/prompts/SH-40_2-3a_v01_motion.txt,5.1
-3-1,3-1a,"그런데 이게 다 연기였다는 소문이 있습니다.
-동생 충녕이 더 왕감이란 걸 알고,",episodes/SH-40/images/SH-40_3-1a_v01.png,episodes/SH-40/prompts/SH-40_3-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_3-1a_v01_motion.txt,4.9
-3-1,3-1b,왕이 되기 싫어 일부러 망나니처럼 굴었다는 거죠.,episodes/SH-40/images/SH-40_3-1b_v02.png,episodes/SH-40/prompts/SH-40_3-1b_v02_image.txt,episodes/SH-40/prompts/SH-40_3-1b_v01_motion.txt,3.2
+1-1,1-1b,"왕이 되지 않기 위해
+목숨을 걸고 연기한 왕자들이 있습니다.",episodes/SH-40/images/SH-40_1-1b_v01.png,episodes/SH-40/prompts/SH-40_1-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1b_v01_motion.txt,3.9
+1-1,1-1c,이들의 진짜 속내는 무엇이었을까요?,episodes/SH-40/images/SH-40_1-1c_v01.png,episodes/SH-40/prompts/SH-40_1-1c_v01_image.txt,episodes/SH-40/prompts/SH-40_1-1c_v01_motion.txt,2.4
+2-1,2-1a,"세종의 형 양녕대군
+태종의 맏아들이자 다음 왕이 될 세자였죠.",episodes/SH-40/images/SH-40_2-1a_v01.png,episodes/SH-40/prompts/SH-40_2-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_2-1a_v01_motion.txt,4
+2-1,2-1b,그런데 공부는 뒷전이고 사냥과 놀이에만 빠져 삽니다.,episodes/SH-40/images/SH-40_2-1b_v01.png,episodes/SH-40/prompts/SH-40_2-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_2-1b_v01_motion.txt,3.5
+2-2,2-2a,"남의 첩을 몰래 궁에 들였다가 딱 걸리고
+첩을 내보내라는 아버지한테는 대들기까지 합니다.",episodes/SH-40/images/SH-40_2-2a_v01.png,episodes/SH-40/prompts/SH-40_2-2a_v01_image.txt,episodes/SH-40/prompts/SH-40_2-2a_v01_motion.txt,6
+2-3,2-3a,결국 세자 자리에서 쫓겨납니다.,episodes/SH-40/images/SH-40_2-3a_v02.png,episodes/SH-40/prompts/SH-40_2-3a_v02_image.txt,episodes/SH-40/prompts/SH-40_2-3a_v01_motion.txt,2.1
+3-1,3-1a,그런데 이게 다 연기였다는 소문이 있습니다.,episodes/SH-40/images/SH-40_3-1a_v01.png,episodes/SH-40/prompts/SH-40_3-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_3-1a_v01_motion.txt,2.9
+3-1,3-1b,동생 충녕이 적임자란 걸 알고 일부러 망나니처럼 굴었다는 거죠.,episodes/SH-40/images/SH-40_3-1b_v02.png,episodes/SH-40/prompts/SH-40_3-1b_v02_image.txt,episodes/SH-40/prompts/SH-40_3-1b_v01_motion.txt,4.2
 3-2,3-2a,"물론 설일 뿐이지만,
-정말이라면 양녕은 세종대왕을 만든,
-조선 최고의 공신인 셈이죠.",episodes/SH-40/images/SH-40_3-2a_v01.png,episodes/SH-40/prompts/SH-40_3-2a_v01_image.txt,episodes/SH-40/prompts/SH-40_3-2a_v01_motion.txt,5.4
-4-1,4-1a,"다음은 예종의 아들, 제안대군.
-아버지가 세상을 떠났을 때, 그는 겨우 네 살.",episodes/SH-40/images/SH-40_4-1a_v02.png,episodes/SH-40/prompts/SH-40_4-1a_v02_image.txt,episodes/SH-40/prompts/SH-40_4-1a_v01_motion.txt,4.6
-4-1,4-1b,"너무 어리다는 이유로, 왕위는 사촌 형 성종에게 넘어갑니다.",episodes/SH-40/images/SH-40_4-1b_v02.png,episodes/SH-40/prompts/SH-40_4-1b_v02_image.txt,episodes/SH-40/prompts/SH-40_4-1b_v01_motion.txt,3.8
+정말이라면 양녕은 세종대왕을 만든 조선 최고의 공신인 셈이죠.",episodes/SH-40/images/SH-40_3-2a_v01.png,episodes/SH-40/prompts/SH-40_3-2a_v01_image.txt,episodes/SH-40/prompts/SH-40_3-2a_v01_motion.txt,5.5
+4-1,4-1a,"다음은 예종의 아들 제안대군.
+예종이 세상을 떠났을 때 그는 겨우 네 살.",episodes/SH-40/images/SH-40_4-1a_v02.png,episodes/SH-40/prompts/SH-40_4-1a_v02_image.txt,episodes/SH-40/prompts/SH-40_4-1a_v01_motion.txt,4.5
+4-1,4-1b,너무 어려서 왕위는 사촌 형 성종에게 넘어갑니다.,episodes/SH-40/images/SH-40_4-1b_v02.png,episodes/SH-40/prompts/SH-40_4-1b_v02_image.txt,episodes/SH-40/prompts/SH-40_4-1b_v01_motion.txt,3.2
 4-2,4-2a,"하지만 그는 여전히 선왕의 아들.
-새 왕에게는, 존재만으로도 부담스러울 수 있는 사람이었죠.",episodes/SH-40/images/SH-40_4-2a_v02.png,episodes/SH-40/prompts/SH-40_4-2a_v02_image.txt,episodes/SH-40/prompts/SH-40_4-2a_v01_motion.txt,5.9
+성종에게는 그 자체로 큰 부담이었을 겁니다.",episodes/SH-40/images/SH-40_4-2a_v02.png,episodes/SH-40/prompts/SH-40_4-2a_v02_image.txt,episodes/SH-40/prompts/SH-40_4-2a_v01_motion.txt,5
 5-1,5-1a,"이걸 알아챘는지, 제안대군의 행동은 어딘가 이상했습니다.
-병으로 쫓겨난 부인과 다시 살게 해 달라고 조르고,",episodes/SH-40/images/SH-40_5-1a_v01.png,episodes/SH-40/prompts/SH-40_5-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_5-1a_v01_motion.txt,7.0
-5-1,5-1b,"안 들어주면 평생 홀아비로 살겠다고 투정을 부립니다.
-사람들은 그를 어리석은 사람이라 불렀습니다.",episodes/SH-40/images/SH-40_5-1b_v01.png,episodes/SH-40/prompts/SH-40_5-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_5-1b_v01_motion.txt,6.5
-5-2,5-2a,"그런데 가끔은 예법에 꼭 맞게 행동해서,
-그가 어리석은 척하는 거라는 말도 돌았습니다.",episodes/SH-40/images/SH-40_5-2a_v02.png,episodes/SH-40/prompts/SH-40_5-2a_v02_image.txt,episodes/SH-40/prompts/SH-40_5-2a_v01_motion.txt,5.6
+쫓겨난 부인과 다시 살게 해 달라고 조르고",episodes/SH-40/images/SH-40_5-1a_v01.png,episodes/SH-40/prompts/SH-40_5-1a_v01_image.txt,episodes/SH-40/prompts/SH-40_5-1a_v01_motion.txt,6.6
+5-1,5-1b,안 들어주면 홀아비로 살겠다고 떼를 쓰기도 하고요.,episodes/SH-40/images/SH-40_5-1b_v01.png,episodes/SH-40/prompts/SH-40_5-1b_v01_image.txt,episodes/SH-40/prompts/SH-40_5-1b_v01_motion.txt,3.4
+5-2,5-2a,정작 필요할 땐 또 예법에 꼭 맞게 행동했습니다.,episodes/SH-40/images/SH-40_5-2a_v02.png,episodes/SH-40/prompts/SH-40_5-2a_v02_image.txt,episodes/SH-40/prompts/SH-40_5-2a_v01_motion.txt,3.1
 5-3,5-3a,"혹시, 살아남으려고 했던 연기였을까요?
-진짜 바보였는지는, 아무도 모릅니다.",episodes/SH-40/images/SH-40_5-3a_v01.png,episodes/SH-40/prompts/SH-40_5-3a_v01_image.txt,episodes/SH-40/prompts/SH-40_5-3a_v01_motion.txt,4.9
-6-1,6-1a,"다만 양녕은 세종보다,
+두 왕자의 진짜 속내는
+아무도 모릅니다.",episodes/SH-40/images/SH-40_5-3a_v01.png,episodes/SH-40/prompts/SH-40_5-3a_v01_image.txt,episodes/SH-40/prompts/SH-40_5-3a_v01_motion.txt,5.2
+6-1,6-1a,"다만 양녕은 세종보다
 제안대군은 성종보다 오래 살았습니다.
-왕이 굵고 짧게 살았다면,
-이 두 왕자는 가늘고 길게 산 거죠.",episodes/SH-40/images/SH-40_6-1a_v04.png,episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt,episodes/SH-40/prompts/SH-40_6-1a_v04_motion.txt,7.6
-6-2,6-2a,"어쩌면 이 두 사람,
-조선에서 가장 똑똑한 바보였는지도 모릅니다.",episodes/SH-40/images/SH-40_6-2a_v04.png,episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt,episodes/SH-40/prompts/SH-40_6-2a_v04_motion.txt,4.1
+가늘고 길게 산 거죠.",episodes/SH-40/images/SH-40_6-1a_v04.png,episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt,episodes/SH-40/prompts/SH-40_6-1a_v04_motion.txt,5.3
+6-2,6-2a,"왕관 대신 목숨을 지킨 연기
+꽤 남는 장사 아니었을까요?",episodes/SH-40/images/SH-40_6-2a_v04.png,episodes/SH-40/prompts/SH-40_6-1a_v04_image.txt,episodes/SH-40/prompts/SH-40_6-2a_v04_motion.txt,3.5

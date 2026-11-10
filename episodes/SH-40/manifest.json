@@ -179,13 +179,12 @@
   "cuts": [
     {
       "id": "1-1",
-      "narration": "왕이 되기 싫어서, 일부러 바보인 척했다는 왕자가 있습니다.\n그것도 둘이나요.\n왕 자리를 두고, 바람 잘 날 없던 조선에서 말이죠.\n한 명은 세종의 형,\n또 한 명은 예종의 둘째 아들.\n이 두 사람, 정말 바보였을까요?",
+      "narration": "왕이 되지 않기 위해\n목숨을 걸고 연기한 왕자들이 있습니다.\n이들의 진짜 속내는 무엇이었을까요?",
       "claim_ids": [
-        "C25",
         "C23",
-        "C01",
-        "C12",
-        "C15"
+        "C16",
+        "C15",
+        "C19"
       ],
       "shots": [
         {
@@ -196,24 +195,10 @@
             "YN",
             "CP-HALL"
           ],
-          "estimated_duration_seconds": 5.0,
+          "estimated_duration_seconds": 3.9,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_1-1b_v01.png",
           "image_sha256": "2fdbd69340f17bf7100f585e558b041f2aa09f449a8d54d2e11a31f7d56ddcbe"
-        },
-        {
-          "id": "1-1a",
-          "image_prompt": "episodes/SH-40/prompts/SH-40_1-1a_v01_image.txt",
-          "motion_prompt": "episodes/SH-40/prompts/SH-40_1-1a_v01_motion.txt",
-          "reference_ids": [
-            "PALACE-GB",
-            "PALACE-NIGHT",
-            "THRONE-HALL"
-          ],
-          "estimated_duration_seconds": 3.1,
-          "review_status": "pass",
-          "image": "episodes/SH-40/images/SH-40_1-1a_v01.png",
-          "image_sha256": "5ea564c428cf7e7d4561c83253078b04f0d12f593227aef05013084a16aa3d01"
         },
         {
           "id": "1-1c",
@@ -224,7 +209,7 @@
             "JA-HOUSE",
             "SERVANTS"
           ],
-          "estimated_duration_seconds": 4.8,
+          "estimated_duration_seconds": 2.4,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_1-1c_v01.png",
           "image_sha256": "8f4ec541cbdff31eb4eba26f8e4156dfcedcb059f61c06d4caadba60c3f68590"
@@ -233,7 +218,7 @@
     },
     {
       "id": "2-1",
-      "narration": "먼저, 세종의 형 양녕대군.\n태종의 맏아들이자, 다음 왕이 될 세자였죠.\n그런데 이 세자, 공부는 뒷전이고 사냥과 놀이에만 빠져 삽니다.",
+      "narration": "세종의 형 양녕대군\n태종의 맏아들이자 다음 왕이 될 세자였죠.\n그런데 공부는 뒷전이고 사냥과 놀이에만 빠져 삽니다.",
       "claim_ids": [
         "C01",
         "C07",
@@ -248,7 +233,7 @@
             "YN",
             "CP-HALL"
           ],
-          "estimated_duration_seconds": 4.3,
+          "estimated_duration_seconds": 4.0,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_2-1a_v01.png",
           "image_sha256": "be4faf5226d99040bf26f653b1a2aafce47b60ceeca84b7ccaca0aa281081a71"
@@ -261,7 +246,7 @@
             "YN",
             "HUNT"
           ],
-          "estimated_duration_seconds": 4.0,
+          "estimated_duration_seconds": 3.5,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_2-1b_v01.png",
           "image_sha256": "4a5c97eb9e36347b73f92ba4362df142101fac2d91b3e046755c11224d8de0ec"
@@ -270,7 +255,7 @@
     },
     {
       "id": "2-2",
-      "narration": "남의 첩을 몰래 궁에 들였다가 딱 걸리고,\n첩을 내보내라는 아버지한테는 편지로 대들기까지 합니다.",
+      "narration": "남의 첩을 몰래 궁에 들였다가 딱 걸리고\n첩을 내보내라는 아버지한테는 대들기까지 합니다.",
       "claim_ids": [
         "C03",
         "C04",
@@ -286,7 +271,7 @@
             "CP-HALL",
             "CONCUBINE"
           ],
-          "estimated_duration_seconds": 6.3,
+          "estimated_duration_seconds": 6.0,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_2-2a_v01.png",
           "image_sha256": "de8e90f4fd7ecc19876cdd014628b0bfbae022dca57bbd6564c5f2c1a066618e"
@@ -295,9 +280,8 @@
     },
     {
       "id": "2-3",
-      "narration": "태종의 믿음은 바닥까지 떨어지고,\n결국 1418년, 세자 자리에서 쫓겨납니다.",
+      "narration": "결국 세자 자리에서 쫓겨납니다.",
       "claim_ids": [
-        "C06",
         "C07"
       ],
       "shots": [
@@ -311,7 +295,7 @@
             "THRONE-HALL",
             "OFFICIALS"
           ],
-          "estimated_duration_seconds": 5.1,
+          "estimated_duration_seconds": 2.1,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_2-3a_v02.png",
           "image_sha256": "daa10209401c31001240a3e42d5ab8786cc308b571ac72f5d6e61f1385ad6512"
@@ -320,7 +304,7 @@
     },
     {
       "id": "3-1",
-      "narration": "그런데 이게 다 연기였다는 소문이 있습니다.\n동생 충녕이 더 왕감이란 걸 알고,\n왕이 되기 싫어 일부러 망나니처럼 굴었다는 거죠.",
+      "narration": "그런데 이게 다 연기였다는 소문이 있습니다.\n동생 충녕이 적임자란 걸 알고 일부러 망나니처럼 굴었다는 거죠.",
       "claim_ids": [
         "C23",
         "C02"
@@ -335,7 +319,7 @@
             "CHUNGNYEONG",
             "CP-HALL"
           ],
-          "estimated_duration_seconds": 4.9,
+          "estimated_duration_seconds": 2.9,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_3-1a_v01.png",
           "image_sha256": "eae72840dc1230d435f01fe67ab619350ba282e9b1b0cfe14e15ff8096480fd2"
@@ -348,7 +332,7 @@
             "YN",
             "PARTY"
           ],
-          "estimated_duration_seconds": 3.2,
+          "estimated_duration_seconds": 4.2,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_3-1b_v02.png",
           "image_sha256": "0f6fa103eb8206218241a4802ca4b991f4c186785226ddc4169b0a68d5783d74"
@@ -357,7 +341,7 @@
     },
     {
       "id": "3-2",
-      "narration": "물론 설일 뿐이지만,\n정말이라면 양녕은 세종대왕을 만든,\n조선 최고의 공신인 셈이죠.",
+      "narration": "물론 설일 뿐이지만,\n정말이라면 양녕은 세종대왕을 만든 조선 최고의 공신인 셈이죠.",
       "claim_ids": [
         "C26"
       ],
@@ -371,7 +355,7 @@
             "THRONE-HALL",
             "OFFICIALS"
           ],
-          "estimated_duration_seconds": 5.4,
+          "estimated_duration_seconds": 5.5,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_3-2a_v01.png",
           "image_sha256": "460791a7150edf1440c1e453eff3116f3cad832315b15616b7a11240cd68aeb1"
@@ -380,7 +364,7 @@
     },
     {
       "id": "4-1",
-      "narration": "다음은 예종의 아들, 제안대군.\n아버지가 세상을 떠났을 때, 그는 겨우 네 살.\n너무 어리다는 이유로, 왕위는 사촌 형 성종에게 넘어갑니다.",
+      "narration": "다음은 예종의 아들 제안대군.\n예종이 세상을 떠났을 때 그는 겨우 네 살.\n너무 어려서 왕위는 사촌 형 성종에게 넘어갑니다.",
       "claim_ids": [
         "C11",
         "C12"
@@ -394,7 +378,7 @@
             "JA",
             "MOURNING"
           ],
-          "estimated_duration_seconds": 4.6,
+          "estimated_duration_seconds": 4.5,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_4-1a_v02.png",
           "image_sha256": "f5b2c50960723d4a8d484f190756c5a626cad70ef1f48149329f39a0603914f4"
@@ -409,7 +393,7 @@
             "THRONE-HALL",
             "OFFICIALS"
           ],
-          "estimated_duration_seconds": 3.8,
+          "estimated_duration_seconds": 3.2,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_4-1b_v02.png",
           "image_sha256": "86c84ee4149d350d5b936942dee19b10f197b7c29ab53320c5f1559cffc65892"
@@ -418,7 +402,7 @@
     },
     {
       "id": "4-2",
-      "narration": "하지만 그는 여전히 선왕의 아들.\n새 왕에게는, 존재만으로도 부담스러울 수 있는 사람이었죠.",
+      "narration": "하지만 그는 여전히 선왕의 아들.\n성종에게는 그 자체로 큰 부담이었을 겁니다.",
       "claim_ids": [
         "C24",
         "C12"
@@ -434,7 +418,7 @@
             "THRONE-HALL",
             "OFFICIALS"
           ],
-          "estimated_duration_seconds": 5.9,
+          "estimated_duration_seconds": 5.0,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_4-2a_v02.png",
           "image_sha256": "d5294bd74cb1bb8546a3e2fdc9113f5893791f002f7fc6712f6f3af25e321d3a"
@@ -443,12 +427,11 @@
     },
     {
       "id": "5-1",
-      "narration": "이걸 알아챘는지, 제안대군의 행동은 어딘가 이상했습니다.\n병으로 쫓겨난 부인과 다시 살게 해 달라고 조르고,\n안 들어주면 평생 홀아비로 살겠다고 투정을 부립니다.\n사람들은 그를 어리석은 사람이라 불렀습니다.",
+      "narration": "이걸 알아챘는지, 제안대군의 행동은 어딘가 이상했습니다.\n쫓겨난 부인과 다시 살게 해 달라고 조르고\n안 들어주면 홀아비로 살겠다고 떼를 쓰기도 하고요.",
       "claim_ids": [
         "C24",
         "C13",
-        "C14",
-        "C15"
+        "C14"
       ],
       "shots": [
         {
@@ -460,7 +443,7 @@
             "PALACE-COURT",
             "EUNUCH"
           ],
-          "estimated_duration_seconds": 7.0,
+          "estimated_duration_seconds": 6.6,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_5-1a_v01.png",
           "image_sha256": "15a66c6e9be2c969f102ecaca4c4c43651006f53a0964919efc37cb13a171f8a"
@@ -474,7 +457,7 @@
             "JA-HOUSE",
             "SERVANTS"
           ],
-          "estimated_duration_seconds": 6.5,
+          "estimated_duration_seconds": 3.4,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_5-1b_v01.png",
           "image_sha256": "96bbf2008abe85a405031e9ffea640d93f7089a1ca51194c254f7f95c52baeb6"
@@ -483,7 +466,7 @@
     },
     {
       "id": "5-2",
-      "narration": "그런데 가끔은 예법에 꼭 맞게 행동해서,\n그가 어리석은 척하는 거라는 말도 돌았습니다.",
+      "narration": "정작 필요할 땐 또 예법에 꼭 맞게 행동했습니다.",
       "claim_ids": [
         "C15"
       ],
@@ -497,7 +480,7 @@
             "RITE",
             "OFFICIALS"
           ],
-          "estimated_duration_seconds": 5.6,
+          "estimated_duration_seconds": 3.1,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_5-2a_v02.png",
           "image_sha256": "5d9ef80c5c5442c385f09c77a74aaa50543d3581312852dafae26a44ca6a79f5"
@@ -506,7 +489,7 @@
     },
     {
       "id": "5-3",
-      "narration": "혹시, 살아남으려고 했던 연기였을까요?\n진짜 바보였는지는, 아무도 모릅니다.",
+      "narration": "혹시, 살아남으려고 했던 연기였을까요?\n두 왕자의 진짜 속내는\n아무도 모릅니다.",
       "claim_ids": [
         "C16",
         "C19"
@@ -520,7 +503,7 @@
             "JA",
             "JA-HOUSE"
           ],
-          "estimated_duration_seconds": 4.9,
+          "estimated_duration_seconds": 5.2,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_5-3a_v01.png",
           "image_sha256": "7c3231f6ae7874d0ba4a737bb2582f244f85bc90fbd7dbe870272b246a8e6173"
@@ -529,7 +512,7 @@
     },
     {
       "id": "6-1",
-      "narration": "다만 양녕은 세종보다,\n제안대군은 성종보다 오래 살았습니다.\n왕이 굵고 짧게 살았다면,\n이 두 왕자는 가늘고 길게 산 거죠.",
+      "narration": "다만 양녕은 세종보다\n제안대군은 성종보다 오래 살았습니다.\n가늘고 길게 산 거죠.",
       "claim_ids": [
         "C09",
         "C10",
@@ -549,7 +532,7 @@
             "JA-HOUSE",
             "MUSICIANS"
           ],
-          "estimated_duration_seconds": 7.6,
+          "estimated_duration_seconds": 5.3,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_6-1a_v04.png",
           "image_sha256": "83fb0919e4c957d9a31ef2b8d07d17649a8a63f23f4870a62487ea140e7e73ed"
@@ -558,7 +541,7 @@
     },
     {
       "id": "6-2",
-      "narration": "어쩌면 이 두 사람,\n조선에서 가장 똑똑한 바보였는지도 모릅니다.",
+      "narration": "왕관 대신 목숨을 지킨 연기\n꽤 남는 장사 아니었을까요?",
       "claim_ids": [
         "C28",
         "C19"
@@ -575,7 +558,7 @@
             "JA-HOUSE",
             "MUSICIANS"
           ],
-          "estimated_duration_seconds": 4.1,
+          "estimated_duration_seconds": 3.5,
           "review_status": "pass",
           "image": "episodes/SH-40/images/SH-40_6-2a_v04.png",
           "image_sha256": "83fb0919e4c957d9a31ef2b8d07d17649a8a63f23f4870a62487ea140e7e73ed"

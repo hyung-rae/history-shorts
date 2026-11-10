@@ -12,7 +12,7 @@
 | library/ | refs(승인 기준 이미지, 이미지까지 추적)·eras(시대별 고증). 새 편은 여기서 먼저 찾는다 | 추적 |
 | standards/ | 채널 시각 기준. current.json이 지정한 버전이 현행 | 추적 |
 | branding/channel/ | 채널 프로필·배너·워터마크·채널 소개. upload/ 업로드본, source/ 원본. 편 제작 자산이 아니다 | 추적 |
-| research/topics/ | 제작 전 주제 후보 | 추적 |
+| research/topics/ · research/analytics/ | 제작 전 주제 후보 · 게시 후 채널 지표 분석(요약만, 원본 CSV·캡처는 저장소에 두지 않음) | 추적 |
 | scripts/ · tests/ | 검사(quality_gate)·편 생성·인계 패키지·최종본 회수·Notion 가드·훅, 그 테스트 | 추적 |
 | .agents/skills/ | 스킬 원본(.claude/skills는 링크) | 추적 |
 | .claude/ · .codex/ · .mcp.json | 환경별 훅·권한·Notion 연결 설정 | 추적 |

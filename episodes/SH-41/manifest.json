@@ -93,11 +93,6 @@
       "description": "A royal tomb on a gentle pine-covered hillside (1720): a grass-covered burial mound with a low stone railing, a pair of modest stone civil-official statues, a stone lamp and small stone sheep; restrained scale. Below, beside the grassy approach path, a very small, fresh earth mound with a plain flat stone."
     },
     {
-      "id": "SCHOLAR",
-      "kind": "text",
-      "description": "A Joseon literati scholar in his late 30s (about 1720): lean thoughtful face, thin black moustache and short beard, plain white ramie robe, horsehair headband (manggeon) with a small low black indoor cap (tanggeon), no wide-brimmed gat indoors, no jeongjagwan; a modest scholar's room with paper doors, an oil lamp on a wooden stand, a brush, an inkstone and sheets of hanji with unreadable cursive strokes."
-    },
-    {
       "id": "OLD-BOOK",
       "kind": "text",
       "description": "An old thread-bound Korean book with yellowed hanji pages and faded brush strokes that are completely unreadable abstract marks, on a dark wooden desk."
@@ -111,7 +106,7 @@
   "cuts": [
     {
       "id": "1-1",
-      "narration": "조선에도 고양이 집사가 있었습니다.\n그것도 무려, 왕이었습니다.\n주인공은 숙종과 그의 고양이 금손이입니다.",
+      "narration": "조선에도 고양이 집사가 있었습니다.\n그것도 무려 왕이었습니다.\n주인공은 숙종과 그의 고양이 금손이입니다.",
       "claim_ids": [
         "C17",
         "C01",
@@ -150,7 +145,7 @@
     },
     {
       "id": "2-1",
-      "narration": "당시 남겨진 글에 따르면,\n금손이는 누런 털에, 덩치가 크고 통통한 고양이였죠.",
+      "narration": "당시 남겨진 글에 따르면\n금손이는 누런 털에 덩치가 크고 통통한 고양이였죠.",
       "claim_ids": [
         "C21",
         "C01",
@@ -174,7 +169,7 @@
     },
     {
       "id": "3-1",
-      "narration": "금손이는 숙종을 잘 따랐다고 합니다.\n밥때가 되면 금손이는 상 아래 납작 엎드려 기다리고\n왕이 음식을 던져 줘야, 그제야 먹었죠.",
+      "narration": "금손이는 숙종을 잘 따랐다고 합니다.\n밥때가 되면 금손이는 상 아래 납작 엎드려 기다리고,\n왕이 음식을 던져 줘야 그제야 먹었죠.",
       "claim_ids": [
         "C05"
       ],
@@ -213,7 +208,7 @@
     },
     {
       "id": "3-2",
-      "narration": "왕은 그런 금손이를 손수 쓰다듬어 줬다고 합니다.\n숙종과 금손이는, 늘 함께였습니다.",
+      "narration": "왕도 그런 금손이를 무척 아꼈다고 합니다.\n숙종과 금손이는 늘 함께였습니다.",
       "claim_ids": [
         "C07",
         "C05"
@@ -228,7 +223,7 @@
             "GEUMSON",
             "PALACE-ROOM"
           ],
-          "estimated_duration_seconds": 6.4,
+          "estimated_duration_seconds": 5.9,
           "review_status": "pass",
           "image": "episodes/SH-41/images/SH-41_3-2b_v01.png",
           "image_sha256": "7db1a570b1740a6ac9ca918de5fd2c9753cdb26c8322ebf79270418867edf648"
@@ -237,7 +232,7 @@
     },
     {
       "id": "4-1",
-      "narration": "그러던 어느 날 밤, 숙종이 위독해지자,\n금손이는 울부짖으며 뛰어다닙니다.\n그날부터, 아무것도 먹지 않았죠.\n생선도, 고기도 마다하고,",
+      "narration": "그러던 어느 날 밤 숙종이 위독해지자,\n금손이는 울부짖으며 뛰어다닙니다.\n그날부터 아무것도 먹지 않았죠.\n생선도, 고기도 마다하고",
       "claim_ids": [
         "C09",
         "C10"
@@ -275,7 +270,7 @@
     },
     {
       "id": "4-2",
-      "narration": "왕의 관 곁을 돌며 밤낮으로 울었다고 합니다.\n그렇게 금손이는, 왕을 따라 하늘로 갑니다.",
+      "narration": "숙종의 관 곁을 돌며 밤낮으로 울었다고 합니다.\n그렇게 금손이는 왕을 따라 하늘나라로 갑니다.",
       "claim_ids": [
         "C11",
         "C12"
@@ -289,7 +284,7 @@
             "GEUMSON",
             "BINJEON"
           ],
-          "estimated_duration_seconds": 3.4,
+          "estimated_duration_seconds": 3.6,
           "review_status": "pass",
           "image": "episodes/SH-41/images/SH-41_4-2a_v01.png",
           "image_sha256": "b35f0d1949a232b8c1696c4e99b0cf1369d28e954d5f9bd554c5e74caca7eb98"
@@ -302,7 +297,7 @@
             "GEUMSON",
             "BINJEON"
           ],
-          "estimated_duration_seconds": 3.2,
+          "estimated_duration_seconds": 3.6,
           "review_status": "pass",
           "image": "episodes/SH-41/images/SH-41_4-2b_v01.png",
           "image_sha256": "78889274dbf1ff578bff246987d653c27ae3852a03059033b83166f9e6fd5510"
@@ -311,7 +306,7 @@
     },
     {
       "id": "5-1",
-      "narration": "이 모습에 마음 아파한 대비는\n금손이를 비단에 싸서\n숙종이 잠든 명릉 곁에 묻어 줍니다.",
+      "narration": "이 모습에 마음 아파한 대비는 금손이를 비단에 싸서\n숙종이 잠든 명릉 곁에 묻어 줍니다.",
       "claim_ids": [
         "C13",
         "C14"
@@ -348,25 +343,13 @@
     },
     {
       "id": "6-1",
-      "narration": "한 선비는 금손이를 실록에 남겨 달라며, 시까지 지었습니다.\n실록엔 끝내 오르지 못했지만\n그 이야기는 300년이 지난 지금도 전해집니다.",
+      "narration": "실록엔 끝내 오르지 못했지만\n이 이야기는 300년이 지난 지금도 전해집니다.",
       "claim_ids": [
         "C15",
         "C20",
         "C21"
       ],
       "shots": [
-        {
-          "id": "6-1a",
-          "image_prompt": "episodes/SH-41/prompts/SH-41_6-1a_v01_image.txt",
-          "motion_prompt": "episodes/SH-41/prompts/SH-41_6-1a_v01_motion.txt",
-          "reference_ids": [
-            "SCHOLAR"
-          ],
-          "estimated_duration_seconds": 4.5,
-          "review_status": "pass",
-          "image": "episodes/SH-41/images/SH-41_6-1a_v01.png",
-          "image_sha256": "7f0a60e857804bc99843e0281ca05127d283514adec38baaeaf2181d650534cd"
-        },
         {
           "id": "6-1b",
           "image_prompt": "episodes/SH-41/prompts/SH-41_6-1b_v01_image.txt",
@@ -383,7 +366,7 @@
     },
     {
       "id": "6-2",
-      "narration": "평생 왕을 기다리던 금손이.\n하늘에선 이번엔, 집사가 먼저 기다리고 있었겠죠?",
+      "narration": "평생 왕만 기다린 금손이,\n하늘에선 집사가 먼저 기다리고 있었겠죠?",
       "claim_ids": [
         "C16",
         "C17"
@@ -398,10 +381,25 @@
             "GEUMSON",
             "HEAVEN-GARDEN"
           ],
-          "estimated_duration_seconds": 5.8,
+          "estimated_duration_seconds": 2.4,
           "review_status": "pass",
           "image": "episodes/SH-41/images/SH-41_6-2a_v01.png",
           "image_sha256": "572d5937e0029507e56661425a6a9d9d86c33bac8d4b7ec93763156f9f42f78e"
+        },
+        {
+          "id": "6-2b",
+          "image_prompt": "episodes/SH-41/prompts/SH-41_6-2b_v01_image.txt",
+          "motion_prompt": "episodes/SH-41/prompts/SH-41_6-2b_v01_motion.txt",
+          "reference_ids": [
+            "SUKJONG",
+            "GEUMSON",
+            "HEAVEN-GARDEN"
+          ],
+          "estimated_duration_seconds": 3.4,
+          "review_status": "pass",
+          "image": "episodes/SH-41/images/SH-41_6-2b_v01.png",
+          "image_sha256": "d6dc69c6799a315bc1121be2ad7b2f13eee5f7caa485fcd7e943b8acf23b0406",
+          "approval_note": "2026-11-11 사용자 “이 이미지로 할게 ! 나머진 클로드에서 작업할게” — 6-2b v01 승인, 이후 작업은 Claude에서 진행"
         }
       ]
     }
@@ -409,6 +407,6 @@
   "review_file": "episodes/SH-41/qa/review.json",
   "notion_page_id": "413aeb6ca5a9813d844ae2818f1f8ba6",
   "workflow_stage": "handoff",
-  "scene_plan_approval": "2026-11-09 사용자 “요청서 작성하고 커밋하자” — 장면 17숏 구성·참조(SUKJONG·GEUMSON 기준 시트 신규, 고양이는 사용자 지정 예외) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님 · 2026-11-10 사용자 대본 v1.5 축약에 따라 2-1b·3-2a 제외(17→15숏), 사용자 “이미지 정리해줘 정리되면 코덱스 작업 들어갈거야”",
-  "scene_image_approval": "2026-11-10 사용자 “확정할게 이걸로” — 15장 확정(3-1a v02, 나머지 v01)"
+  "scene_plan_approval": "2026-11-09 사용자 “요청서 작성하고 커밋하자” — 장면 17숏 구성·참조(SUKJONG·GEUMSON 기준 시트 신규, 고양이는 사용자 지정 예외) 확인. 썸네일은 만들지 않음(사용자가 장면 이미지 중 선택). 이미지 검수 아님 · 2026-11-10 사용자 대본 v1.5 축약에 따라 2-1b·3-2a 제외(17→15숏), 사용자 “이미지 정리해줘 정리되면 코덱스 작업 들어갈거야” · 2026-11-11 사용자 대본 v1.6(선비 시 줄 삭제)에 따라 6-1a 제외, 사용자 “이미지는 마지막 장면만 추가하자 두팔 벌려 금손이를 기다리는 숙종이랑 뛰어가는 금손이 뒷모습” → 6-2b 추가(15숏 유지)",
+  "scene_image_approval": "2026-11-10 사용자 “확정할게 이걸로” — 15장 확정(3-1a v02, 나머지 v01) · 2026-11-11 사용자 “이 이미지로 할게 ! 나머진 클로드에서 작업할게” — 6-2b v01 승인, 이후 작업은 Claude에서 진행"
 }

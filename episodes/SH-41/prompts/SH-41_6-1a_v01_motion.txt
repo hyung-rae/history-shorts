@@ -1,6 +1,0 @@
-Use the supplied image as the exact starting frame.
-A scholar in a white robe writes with a brush by lamplight.
-Motion: very small movements only: the brush moves slowly across the paper; the lamp flame flickers. The scholar's head stays at the same angle.
-Camera: static, locked-off camera at the same framing. No zoom, no push-in.
-Keep the scholar's cap exactly as in the starting frame, never changing shape or size: a small, low black indoor cap over a black headband; no brim, no tall crown. The hand and fingers keep the same shape. Keep faces, clothes, buildings and light unchanged. Preserve the existing abstract unreadable ink marks; add no legible text, signs, people or animals.
-Approximate narration: about 4.5 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

@@ -1,49 +1,96 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "cfe3ad42fcbd9a49c150a86b7d628f3a194a704b29e42f0db3a15869b9949eed",
-    "reviewer": "Claude Code 독립 검수(v1.4) + Codex 변경분 검수(v1.5)",
-    "reviewed_at": "2026-11-10",
+    "fingerprint": "98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec",
+    "reviewer": "Claude Code 독립 검수(v1.4) + Codex 변경분 검수(v1.5) + Claude Code 변경분 검수(v1.6)",
+    "reviewed_at": "2026-11-11",
     "evidence": [
       "episodes/SH-41/qa/history-review-v1.4.md",
-      "확정 v1.4 대본 연결 claim 18개 pass(주의 C02·C04·C06·C07·C09·C11·C13·C14·C15 실록 부재·C16·C17), unused 3개(C08·C18·C19), 수정필요 0",
-      "C04 어미 고양이 일화는 단일 전언(legend), C06·C07 시 구절·C11 동포집 단일, C14 ‘비단에 싸서’는 원문(머리에 비단 옷)보다 넓은 압축, 실록 부재는 국역 키워드 검색 기준 → 인계 안내·업로드 설명에서 단정하지 않음",
-      "S04~S07 재열람 안 함, S01·S02 국역 없어 한문 풀이는 검수자 해석",
       "episodes/SH-41/qa/history-review-v1.5-delta.md",
-      "v1.5 변경분은 기존 인용·claim만 대조. 신규 원전 열람·독립 전수 재검수 아님."
-    ]
+      "episodes/SH-41/qa/history-review-v1.6-delta.md",
+      "v1.6 변경분(선비 시 줄 삭제·‘무척 아꼈다’·결말 어순)은 기존 인용·claim만 대조. 신규 원전 열람·독립 전수 재검수 아님. C15는 실록 미수록 부분만 사용"
+    ],
+    "previous_review": {
+      "status": "pass",
+      "fingerprint": "cfe3ad42fcbd9a49c150a86b7d628f3a194a704b29e42f0db3a15869b9949eed",
+      "reviewer": "Claude Code 독립 검수(v1.4) + Codex 변경분 검수(v1.5)",
+      "reviewed_at": "2026-11-10",
+      "evidence": [
+        "episodes/SH-41/qa/history-review-v1.4.md",
+        "확정 v1.4 대본 연결 claim 18개 pass(주의 C02·C04·C06·C07·C09·C11·C13·C14·C15 실록 부재·C16·C17), unused 3개(C08·C18·C19), 수정필요 0",
+        "C04 어미 고양이 일화는 단일 전언(legend), C06·C07 시 구절·C11 동포집 단일, C14 ‘비단에 싸서’는 원문(머리에 비단 옷)보다 넓은 압축, 실록 부재는 국역 키워드 검색 기준 → 인계 안내·업로드 설명에서 단정하지 않음",
+        "S04~S07 재열람 안 함, S01·S02 국역 없어 한문 풀이는 검수자 해석",
+        "episodes/SH-41/qa/history-review-v1.5-delta.md",
+        "v1.5 변경분은 기존 인용·claim만 대조. 신규 원전 열람·독립 전수 재검수 아님."
+      ]
+    }
   },
   "image": {
     "status": "pass",
-    "fingerprint": "cfe3ad42fcbd9a49c150a86b7d628f3a194a704b29e42f0db3a15869b9949eed",
-    "reviewer": "Codex 점검 + 사용자 승인",
-    "reviewed_at": "2026-11-10",
+    "fingerprint": "98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec",
+    "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
+    "reviewed_at": "2026-11-11",
     "evidence": [
       "episodes/SH-41/qa/image-review-v01.md",
-      "episodes/SH-41/images/SH-41_scene-overview_v01.jpg",
-      "2026-11-10 사용자 “확정할게 이걸로” — 15장 승인 ②"
-    ]
+      "episodes/SH-41/qa/image-review-v02.md",
+      "episodes/SH-41/images/SH-41_scene-overview_v02.jpg",
+      "2026-11-10 사용자 “확정할게 이걸로” — 15장 승인 ②(현행 14장)",
+      "2026-11-11 사용자 “이 이미지로 할게 ! 나머진 클로드에서 작업할게” — 6-2b v01 승인"
+    ],
+    "previous_review": {
+      "status": "pass",
+      "fingerprint": "cfe3ad42fcbd9a49c150a86b7d628f3a194a704b29e42f0db3a15869b9949eed",
+      "reviewer": "Codex 점검 + 사용자 승인",
+      "reviewed_at": "2026-11-10",
+      "evidence": [
+        "episodes/SH-41/qa/image-review-v01.md",
+        "episodes/SH-41/images/SH-41_scene-overview_v01.jpg",
+        "2026-11-10 사용자 “확정할게 이걸로” — 15장 승인 ②"
+      ]
+    }
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "cfe3ad42fcbd9a49c150a86b7d628f3a194a704b29e42f0db3a15869b9949eed",
-    "reviewer": "Codex 점검 + 사용자 승인",
-    "reviewed_at": "2026-11-10",
+    "fingerprint": "98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec",
+    "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
+    "reviewed_at": "2026-11-11",
     "evidence": [
-      "episodes/SH-41/qa/image-review-v01.md",
-      "episodes/SH-41/images/SH-41_scene-overview_v01.jpg",
-      "2026-11-10 사용자 “확정할게 이걸로” — 15장 승인 ②"
-    ]
+      "episodes/SH-41/qa/image-review-v02.md",
+      "episodes/SH-41/images/SH-41_scene-overview_v02.jpg",
+      "6-2a→6-2b 같은 정원·숙종·금손이 연속성 직접 확인, 나머지 14장 해시 불변"
+    ],
+    "previous_review": {
+      "status": "pass",
+      "fingerprint": "cfe3ad42fcbd9a49c150a86b7d628f3a194a704b29e42f0db3a15869b9949eed",
+      "reviewer": "Codex 점검 + 사용자 승인",
+      "reviewed_at": "2026-11-10",
+      "evidence": [
+        "episodes/SH-41/qa/image-review-v01.md",
+        "episodes/SH-41/images/SH-41_scene-overview_v01.jpg",
+        "2026-11-10 사용자 “확정할게 이걸로” — 15장 승인 ②"
+      ]
+    }
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "cfe3ad42fcbd9a49c150a86b7d628f3a194a704b29e42f0db3a15869b9949eed",
-    "reviewer": "Codex 인계 담당자 점검",
-    "reviewed_at": "2026-11-10",
+    "fingerprint": "98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec",
+    "reviewer": "Claude Code 인계 담당자 점검",
+    "reviewed_at": "2026-11-11",
     "evidence": [
-      "episodes/SH-41/qa/handoff-review-v01.md",
+      "episodes/SH-41/qa/handoff-review-v02.md",
       "episodes/SH-41/publish/youtube-upload_v01.md",
       "episodes/SH-41/HANDOFF.md"
-    ]
+    ],
+    "previous_review": {
+      "status": "pass",
+      "fingerprint": "cfe3ad42fcbd9a49c150a86b7d628f3a194a704b29e42f0db3a15869b9949eed",
+      "reviewer": "Codex 인계 담당자 점검",
+      "reviewed_at": "2026-11-10",
+      "evidence": [
+        "episodes/SH-41/qa/handoff-review-v01.md",
+        "episodes/SH-41/publish/youtube-upload_v01.md",
+        "episodes/SH-41/HANDOFF.md"
+      ]
+    }
   }
 }

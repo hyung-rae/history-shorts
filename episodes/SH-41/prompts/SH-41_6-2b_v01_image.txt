@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a sunlit garden in soft golden haze, about 1715-1720 CE (early 18th century), late Joseon dynasty, Korea; the same garden as the previous shot (stone path, low stone steps, wooden veranda, blooming plum and azalea).
+Use the attached approved reference sheet SUKJONG, GEUMSON: keep the same face, age, beard, royal robe and cap and the same cat's face, golden coat, faint stripes and body size exactly.
+Reference notes: HEAVEN-GARDEN: A gentle, grounded afterlife-like scene: a sunlit palace garden in soft golden haze with blooming plum and azalea, a low stone step and a wooden veranda; no halos, no wings, no glowing auras, no floating objects.
+Create ONE still starting frame: The king stands at the far end of the stone path, both arms opened wide toward the cat in welcome, leaning slightly forward with a warm, tearful-happy smile; the large yellow-golden cat runs toward him along the path, seen from behind, mid-stride with front paws reaching forward and tail up.
+Composition: Low camera just behind the cat, at cat height. Foreground: the cat, full body, back view, running away from the viewer toward the king, slightly off-centre. Midground: the king standing on the path in front of the low stone steps, full figure, facing the viewer, both arms wide open, face clearly visible. Background: blooming plum and azalea and the wooden veranda in golden haze.
+Lighting and palette: Warm golden backlight, soft haze, petals on the path; joyful, tender reunion.
+Keep natural anatomy, coherent perspective, believable silk, wood and stone, and grounded objects with contact shadows. Every cat has real domestic-cat anatomy: four legs, one tail, natural paws, no human expression, never a tiger, lion or cartoon. The king has two arms and two natural hands with five fingers each.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps, the cat and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks. No late-19th-century wide-sleeved royal robes or big ribbon ties, no Qing or Ming costume copies, no jeongjagwan, no copy of present-day restored palace buildings; no halos, wings or glowing auras.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people or cats. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Input image roles: Image 1 is the approved identity/costume reference sheet. Image 2 is the previous shot for garden, lighting and rendering continuity only. The NEW scene has the king STANDING with BOTH arms wide open and the cat RUNNING; do not copy the seated king or walking pose of image 2.

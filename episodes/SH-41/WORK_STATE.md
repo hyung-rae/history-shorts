@@ -1,6 +1,6 @@
 # SH-41 작업 인계
 
-- 현재 작업자: 없음 (Codex 이미지 확정·인계 패키지 작성 완료)
+- 현재 작업자: 없음 (2026-11-11 대본 v1.6·6-2b 재검수·재인계·Notion 갱신 완료 · Claude Code)
 - 기준 커밋: 4787c57 (3단계 시작 시점)
 - 최근 작업 (2026-11-09 · Claude Code): Notion 행 생성(ID 41, 제작상태 대본 작업중) → new_episode.py, 기획초안_v01(경쟁작 포함), claims.json(S01~S08·C01~C19, 대본 연결 pending·C08·C15·C18·C19 unused), script-v1-draft.md, Notion 본문에 v1 초안 게시
 - v1.1 (2026-11-09): 사용자 피드백 3건 반영(실록 아닌 당대 문헌임을 은연중 표시, 결말 보충 ‘실록에 없는 이야기’, ‘~요’체 → ‘~합니다’). C15 사용, C20·C21 추가. v1 초안은 history/
@@ -12,9 +12,9 @@
 - 2단계 (2026-11-09 · Claude Code): 사용자 “금손이 기준 이미지를 만들거야” → 고양이 GEUMSON을 사용자 지정 예외로 이미지 참조. 기준 시트 v01(SUKJONG·GEUMSON 한 장, 새끼 인셋), 장면표 17숏(영상화 17, 정지 0, 예상 크레딧 17×18=306, 내레이션 합 약 76초), 숏별 image/motion v01, 글 참조 13개. library/eras/joseon-18c.md ‘숙종대 보충’ 추가. `--stage draft` pass(기준 미확정·이미지 미생성 경고만)
 - 장면 구성 사용자 확인(2026-11-09 “요청서 작성하고 커밋하자”) → manifest scene_plan_approval
 - v1.5 (2026-11-10 · Claude Code): 사용자 직접 축약본 반영(“sh-41 도 수정했는데 확인해줘” → “이미지 정리해줘 정리되면 코덱스 작업 들어갈거야”). 원문 그대로, 오타 2곳만 교정(‘기대고’→‘기다리고’, ‘금손이 입니다’→‘금손이입니다’). 어미 고양이 전언(C04)·추운 밤(C06) 삭제 → unused, ‘금손이는 숙종을 잘 따랐다고 합니다’ 추가(C05 요약), ‘왕을 따라 하늘로 갑니다’. script.md·script-v1.5.md, 약 370음절·약 70초 추정. 장면표 2-1b·3-2a 제외 → 15숏(예상 크레딧 15×18=270, 내레이션 합 약 69초), 해당 프롬프트 4개 삭제, 글 참조 REAR-GARDEN·MOTHER-CAT 삭제, 기준 시트 새끼 인셋 삭제, 바뀐 숏 6개 예상 길이 재계산. 다른 숏 이미지·영상화 프롬프트는 그대로. 사료 재검수는 하지 않음(삭제 2곳+전언형 1줄 추가, 작업자 확인만). script-v1.4.md는 학습 기록 뒤 정리 예정. Notion 본문 대본은 아직 v1.4
-- 다음 작업: 사용자 외부 영상 제작·편집·음성·업로드. Notion 인계완료 반영 완료.
+- 다음 작업: Claude에서 재검수(history 변경분·image·consistency·handoff) → 재인계(지문·패키지 재작성, 이전 패키지 cfe3ad42fcbd 삭제) → Notion 대본 v1.6·다음작업 갱신. 그때까지 현행 패키지는 v1.5 기준(외부 제작에 쓰지 말 것)
 - 조사 메모: 원전은 한국고전종합DB에서 원문 직접 열람(OpenAPI 검색 + dir/node 페이지 curl). 두타초·동포집·연천집은 국역 없음 → claim 해석은 작업 번역. 실록 부재는 국역 키워드 검색 기준. 미확인: 열성어제 「埋死猫」 원문, 연천집 ‘靖惠公’이 누구인지(김시민과 다른 작자 귀속)
-- Notion 갱신 담당: 현재 이정표 작업자 (2026-11-10 인계완료: Codex)
+- Notion 갱신 담당: 다음 이정표 작업자 (2026-11-11 사용자 지시: Claude 후속 작업)
 
 공통 절차: docs/협업과_Git.md
 
@@ -72,3 +72,47 @@
 - Notion 인계완료·인계패키지·인계일·다음작업·대본버전·이미지버전·주제 갱신 완료. 본문 대본을 사용자 확정 v1.5로 동기화(임의 윤문 없음). 응답 경고 없음. 커밋·푸시하지 않음.
 
 - 최종 정리: 장면표의 줄바꿈만 기존 LF로 통일(내용 불변) 후 지문 재기록·handoff 재검사 pass, 패키지 재생성·30쌍 구성 파일 동일성 확인. 이전 `SH-41_handoff-01_bfa04bf97464` 폴더 즉시 삭제. 현행은 `SH-41_handoff-01_cfe3ad42fcbd`. git diff --check 통과.
+
+## 대본 v1.6·마지막 장면 추가 (2026-11-11 · Claude Code)
+
+- 사용자 “sh-41 마지막 결말 부분에서 … 1~2줄로 더 추가해서 금손이랑 숙종에 감동적인 무드를 더 증폭하고 싶어” → 작업자 결말 추가안 제시 → 사용자 전체 수정본 “전체 대본은 이렇게 수정하려고” → “이대로가고, 이미지는 마지막 장면만 추가하자 두팔 벌려 금손이를 기다리는 숙종이랑 뛰어가는 금손이 뒷모습”.
+- 대본 v1.6 원문 그대로 반영(붙여넣기 첫 줄 ‘필재’만 제외): script.md·script-v1.6.md(근거표), 약 345음절·약 65초 추정. 선비 시 줄 삭제, 결말 ‘평생 왕만 기다린 금손이, / 하늘에선 집사가 먼저 기다리고 있었겠죠?’. 덧붙이는 줄 없음.
+- 추가 수정(사용자 “그냥 숙종이 금손이를 엄청 아꼈다 좋아했다 이런걸로”): 3단락 ‘왕은 그런 금손이를 손수 쓰다듬어 줬다고 합니다.’ → ‘왕도 그런 금손이를 무척 아꼈다고 합니다.’(작업자 문안, C07). 3-2b 이미지·프롬프트 그대로, 길이 6.4→5.9초
+- 장면표·manifest: 6-1a(선비) 제외, 6-2를 6-2a ‘평생 왕만 기다린 금손이,’(2.4초)·6-2b ‘하늘에선 집사가…’(3.4초)로 나눔 → 15숏 유지(예상 크레딧 15×18=270, 내레이션 합 약 65초). 4-2a·4-2b 길이 3.6초. 글 참조 SCHOLAR 삭제, 6-1a 프롬프트 2개 삭제(이미지 images/SH-41_6-1a_v01.png는 로컬 보존). workflow_stage=draft, 6-2b review_status=pending.
+- 6-2a·4-2a·4-2b 영상화 프롬프트는 내레이션 길이 문구만 갱신(이미지 프롬프트 불변). claims C15(선비 부탁 부분 미사용)·C16(결말 문구) note 갱신. 사료 재검수는 하지 않음(삭제·어순 수정만, 새 사실 없음 — 재인계 때 변경분 확인 기록 필요).
+- 대본 학습: docs/production/대본_수정_학습.md SH-41 절에 v1.6 3행·배운 점 1줄, 사용자_대본_스타일 ‘곁가지’ 출처 보충. script-v1.5.md 삭제(원본 Git 10d75f5).
+- HANDOFF.md·publish/youtube-upload_v01.md(‘기준 대본 script-v1.5.md’ 문구)·review.json은 재인계 때 갱신. Notion 미갱신.
+
+## Codex 요청 (2026-11-11 · 6-2b 한 장)
+
+1. 생성: prompts/SH-41_6-2b_v01_image.txt 한 장만. 첨부는 승인 기준 시트 images/refs/SH-41_REF-CAST_v01.png(SUKJONG·GEUMSON), 연속성 확인용으로 images/SH-41_6-2a_v01.png(같은 정원) 참고. 다른 숏 재생성 없음, 썸네일 없음.
+2. 장면: 같은 금빛 정원 돌길 끝에 선 숙종이 두 팔을 활짝 벌려 기다리고(얼굴 보이게, 웃음), 금손이는 낮은 카메라 바로 앞에서 뒷모습으로 왕을 향해 달려가는 중(앞발 뻗은 질주, 꼬리 위). 6-2a(앉아서 한 손 내민 왕·걸어가는 고양이)와 구별되게 ‘서서 두 팔 벌림·달림’.
+3. 주의: 손가락 다섯·팔 둘, 고양이 다리 넷·꼬리 하나, 익선관 형태 유지, 후광·날개·발광 금지, 상단 22~33% 비움, 얼굴·관·고양이를 가장자리에서 떼기. 1080×1920(원본 보존 후 맞춤).
+4. 사용자 확인: 생성본 확인(승인). 실패 시 images/rejected/, 원본 images/sources/.
+5. 끝난 뒤: generation-log, manifest 6-2b image·image_sha256, storyboard image 열, 실제 이미지에 맞춘 6-2b 영상화 프롬프트 보정, qa/image-review 6-2b 점검, 모아 보기 갱신, `--stage draft` 검사.
+
+## 6-2b 추가 이미지 생성 (2026-11-11 · Codex)
+
+- 사용자 “sh-41 마지막 결말 이미지 하나 추가 작업이 있어 확인하고 이미지 만들어줄래?”에 따라 요청서·현행 대본·기준 시트·6-2a를 확인했다. 기준 커밋 10d75f5.
+- 6-2b 한 장만 내장 image_gen으로 생성. 왕은 서서 두 팔을 벌리고 고양이는 뒷모습으로 달려감. 같은 정원·빛·얼굴·복식 유지.
+- 원본 images/sources/SH-41_6-2b_v01_original.png(941×1672), 최종 images/SH-41_6-2b_v01.png(1080×1920). manifest 경로·해시와 장면표 image 열 등록.
+- qa/image-review-v02.md 작업자 점검 완료, 모아 보기 images/SH-41_scene-overview_v02.jpg로 현행 순서 반영. 영상화 프롬프트는 실제 자세와 대응해 그대로 유지.
+- 새 이미지 사용자 승인 대기. 6-2b review_status=pending. 기존 4역할 pass는 v1.5 기록으로 previous_review에 보존하고 현행은 pending으로 초기화(생략 아님).
+- HANDOFF에 재작업 안내 추가. 기존 패키지는 재생성 때까지 보존, 재인계·Notion 갱신 전. 커밋·푸시하지 않음.
+
+## Codex → 후속 작업 인계 (2026-11-11)
+
+- 사용자 “이 이미지로 할게 ! 나머진 클로드에서 작업할게”로 6-2b v01 승인. manifest 개별 숏 pass·승인 문구, qa/image-review-v02.md, generation-log 기록 완료. 이미지 SHA256 대조 완료.
+- 확정 이미지: images/SH-41_6-2b_v01.png (1080×1920). 원본 images/sources/SH-41_6-2b_v01_original.png, 현행 모아 보기 images/SH-41_scene-overview_v02.jpg.
+- Codex 작업 종료·담당 해제. Claude에서 v1.6 변경분 사료 확인, 전체 image·consistency·handoff 역할 검수 및 지문 기록, HANDOFF·업로드 정보 v1.6 반영, 패키지 재생성·이전 cfe3ad42fcbd 삭제 기록, Notion 동기화를 이어간다. 현재 네 역할은 pending이며 이전 v1.5 pass는 previous_review에 보존. 사용자 승인 생략(waived) 아님.
+- 기존 cfe3ad42fcbd 패키지는 아직 v1.5용, 새 패키지를 만든 후 제거. 이번에는 패키지·Notion을 갱신하지 않음.
+- 변경 기록: manifest.json·qa/image-review-v02.md·qa/review.json·HANDOFF.md·generation-log.md·WORK_STATE.md. 기존 다른 작업자의 대본·문서 변경은 유지. 커밋·푸시하지 않음.
+
+## 재검수·재인계 (2026-11-11 · Claude Code)
+
+- Codex 6-2b 생성·사용자 승인 확인. 6-2b 원본 크기·모아 보기 v02 직접 열람(qa/image-review-v02.md에 Claude Code 확인 절 추가).
+- 사료 v1.6 변경분: qa/history-review-v1.6-delta.md pass(기존 인용·claim 대조, 새 원전 열람 없음). 인계 점검: qa/handoff-review-v02.md. HANDOFF.md v1.6 반영, 업로드 정보 v01은 기준 대본 표기만 v1.6으로(제목·설명 불변). manifest workflow_stage=handoff.
+- 네 검수 역할 지문: `98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec`(이전 v1.5 pass는 previous_review 보존). handoff 검사 pass(오류·경고 0).
+- 현행 인계 패키지: `/Users/hyung-rae/Documents/ChatGPT/history-shorts/deliveries/SH-41_handoff-01_98b5885c7c52`. README + 15개 순서 폴더 이미지·모션 30파일, 합계 31파일. 30파일 원본 SHA256 동일성 확인.
+- 이전 패키지 삭제: SH-41_handoff-01_cfe3ad42fcbd.
+- Notion: 인계일 2026-11-11, 인계패키지·대본버전·이미지버전·다음작업·주제 갱신, 본문 대본 v1.6 동기화. 응답 경고 없음. 커밋·푸시하지 않음.

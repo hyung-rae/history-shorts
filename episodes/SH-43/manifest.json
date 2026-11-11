@@ -8,7 +8,16 @@
     1080,
     1920
   ],
-  "expected_cut_ids": [],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1",
+    "5-1",
+    "6-1",
+    "7-1",
+    "8-1"
+  ],
   "files": {
     "script": "episodes/SH-43/script.md",
     "claims": "episodes/SH-43/claims.json",
@@ -17,9 +26,453 @@
     "storyboard": "episodes/SH-43/storyboard.csv",
     "handoff_readme": "episodes/SH-43/HANDOFF.md"
   },
-  "reference_assets": [],
-  "cuts": [],
+  "reference_assets": [
+    {
+      "id": "MUNJEONG",
+      "kind": "image",
+      "status": "pending",
+      "subject": "문정왕후 대비기(1544~1565, 40대 중반~60대)",
+      "basis": "생몰 1501~1565=[확인](claims), 복식=15세기 왕실 여성 착장 연장 [재구성](library/eras/joseon-16c.md), 얼굴=[재구성](초상 없음)",
+      "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-queen_v01.txt",
+      "description": "Queen Munjeong as queen dowager in her mid-forties to fifties: slender, upright posture, oval face with high cheekbones, thin arched brows, sharp intelligent narrow eyes, a small firm mouth, a composed, commanding and slightly cold expression; black hair parted in the middle and wound into a neat, modest braided updo around the crown of the head, held by a few gold and jade hairpins (no tall wig); a long hip-length deep plum-purple silk jacket with a narrow white collar strip and a small tie, over a wide, floor-length deep navy silk skirt with one woven gold band near the hem.",
+      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+    },
+    {
+      "id": "MYEONGJONG-CHILD",
+      "kind": "image",
+      "status": "pending",
+      "subject": "명종 소년기(경원대군~즉위 초, 8~12세)",
+      "basis": "1534년생·1545년 12세 즉위=[확인](claims), 곤룡포·익선관=[확인 제도](1444 이후), 대군 시절 포·복건=[재구성], 얼굴=[재구성]",
+      "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-kings_v01.txt",
+      "description": "Myeongjong as a boy of about twelve: slim, a round soft face, large solemn dark eyes, no facial hair. As king (1545): a bright crimson round-collared royal robe slightly too large for him, with round gold five-claw dragon roundels on the chest and shoulders, a jade belt and a small black ikseongwan (one small rigid black cap with a rounded lower part and two short rounded lobes at the back, no brim). As prince before 1545: a dark blue-green robe and a soft black cloth cap.",
+      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+    },
+    {
+      "id": "MYEONGJONG",
+      "kind": "image",
+      "status": "pending",
+      "subject": "명종 청년기(1553~1565, 20~30대 초)",
+      "basis": "MYEONGJONG-CHILD와 같은 얼굴 골격의 성인 단계. 곤룡포·익선관=[확인 제도], 얼굴=[재구성]",
+      "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-kings_v01.txt",
+      "description": "Myeongjong as a young king at about twenty to thirty-two: the same features as the boy grown up, slim, a long oval face, tired melancholic eyes, a thin black moustache and a small short beard; a bright crimson round-collared royal robe with round gold five-claw dragon roundels on the chest and shoulders, a jade belt and a black ikseongwan (one small rigid black cap with a rounded lower part and two short rounded lobes at the back, no brim).",
+      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+    },
+    {
+      "id": "YUNIM",
+      "kind": "image",
+      "status": "pending",
+      "subject": "윤임(1487~1545, 50대 후반)",
+      "basis": "생몰=[확인](claims), 단령·사모·흉배=16세기 관원 기준 [재구성](흉배 문양 단정 안 함), 얼굴=[재구성]",
+      "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-yun_v01.txt",
+      "description": "Yun Im, a senior official at about fifty-five to fifty-eight: sturdy build, a broad square face, deep-set stern eyes, thick grey-streaked eyebrows and a long grey-streaked beard; a dark navy-blue round-collared official robe (dallyeong) with a small hazy embroidered square badge on the chest (pattern indistinct), a gold-decorated belt and a black samo cap: one rigid black cap with a rounded crown slightly higher at the back and two short flat wings sticking out sideways, no brim.",
+      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+    },
+    {
+      "id": "YUNWONHYEONG",
+      "kind": "image",
+      "status": "pending",
+      "subject": "윤원형(?~1565, 40~50대)",
+      "basis": "문정왕후 동생=[확인](claims), 단령·사모·흉배=[재구성], 집안 차림(모시 직령·망건)=[재구성], 얼굴=[재구성]",
+      "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-yun_v01.txt",
+      "description": "Yun Won-hyeong, an official in his forties to fifties: lean, a sharp angular face, narrow calculating eyes, a thin long moustache and a pointed goatee, a faint self-satisfied smile; a muted dark red round-collared official robe (dallyeong) with a small hazy embroidered square badge on the chest (pattern indistinct), a gold-decorated belt and a black samo cap: one rigid black cap with a rounded crown slightly higher at the back and two short flat wings sticking out sideways, no brim. At home: an ivory ramie robe, a black horsehair headband and a topknot.",
+      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+    },
+    {
+      "id": "QUEEN-ROOM",
+      "kind": "text",
+      "status": "pass",
+      "description": "The queen's or queen dowager's quarters in a mid-16th-century Joseon palace: a modest ondol room with an oiled yellow-brown paper floor, paper-lattice sliding doors, plain red-brown wooden pillars, silk floor cushions, a low lacquered table, a folding screen with an ink landscape (no readable text), brass candle stands; restrained colours, never a copy of present-day restored palace buildings."
+    },
+    {
+      "id": "THRONE-HALL",
+      "kind": "text",
+      "status": "pass",
+      "description": "A mid-16th-century Joseon throne hall (council hall): wooden floor, red pillars, restrained dancheong on the beams, a raised dais with a carved wooden throne chair and a painted folding screen of mountains behind it (no readable text). During the regency a fine split-bamboo blind with red silk edging and tassels hangs behind the throne, and the queen dowager sits behind it on a low platform. Never a copy of present-day restored buildings."
+    },
+    {
+      "id": "PALACE-COURT",
+      "kind": "text",
+      "status": "pass",
+      "description": "A mid-16th-century Joseon palace courtyard: stone paving, granite steps and terraces, single-storey wooden halls with grey roof tiles, red pillars and restrained dancheong, covered corridors; modest and plain, never a copy of present-day restored palace buildings."
+    },
+    {
+      "id": "OFFICIALS",
+      "kind": "text",
+      "status": "pass",
+      "description": "Mid-16th-century Joseon officials: round-collared dallyeong robes in dark green, dark blue and muted red, black samo caps (rounded crown, two short flat side wings, no brim), senior ones with a small hazy chest badge (pattern indistinct), belts; no late-Joseon costume."
+    },
+    {
+      "id": "MOURNING-HALL",
+      "kind": "text",
+      "status": "pass",
+      "description": "A royal mourning hall in 1545: white curtains, a bier draped in white (no body visible), a small offering table with candles, mourners in coarse white hemp."
+    },
+    {
+      "id": "COURT-LADY",
+      "kind": "text",
+      "status": "pass",
+      "description": "Court ladies in dark green jackets and navy skirts, hair in a simple low bun."
+    },
+    {
+      "id": "GUARDS",
+      "kind": "text",
+      "status": "pass",
+      "description": "Palace guards in dark red jackets with plain belts, armed with spears held upright; no blood or violence."
+    },
+    {
+      "id": "YUN-STOREHOUSE",
+      "kind": "text",
+      "status": "pass",
+      "description": "A storehouse in a powerful official's mansion: stacked silk and cotton bolts, wooden chests with brass fittings, rice sacks; no coins."
+    },
+    {
+      "id": "VILLAGERS",
+      "kind": "text",
+      "status": "pass",
+      "description": "A thin farming family (father, mother, small child) in worn white hemp clothes."
+    },
+    {
+      "id": "TAX-CLERK",
+      "kind": "text",
+      "status": "pass",
+      "description": "A minor local clerk in a light blue-grey robe with two labourers carrying grain sacks."
+    },
+    {
+      "id": "VILLAGE",
+      "kind": "text",
+      "status": "pass",
+      "description": "A poor thatched farmhouse yard with mud walls and an empty large earthenware rice jar, late autumn."
+    },
+    {
+      "id": "TRAVELERS",
+      "kind": "text",
+      "status": "pass",
+      "description": "Travellers in white and grey clothes and two minor officials in dark green dallyeong and black samo caps."
+    },
+    {
+      "id": "STATION",
+      "kind": "text",
+      "status": "pass",
+      "description": "A rural post station near Hanyang (Yangjae station, 1547): a rough mud-and-stone wall, a thatched stable with a horse, a dirt road."
+    },
+    {
+      "id": "KING-ROOM",
+      "kind": "text",
+      "status": "pass",
+      "description": "The king's quarters: paper-lattice doors, a low writing desk, a brush and ink stone, documents with only abstract unreadable strokes, a folding screen without text."
+    },
+    {
+      "id": "CITY-GATE",
+      "kind": "text",
+      "status": "pass",
+      "description": "A Hanyang city gate at dusk: a stone-arched gateway with a wooden gate tower and grey roof tiles, a dirt road leading out; never a copy of present-day restored gates."
+    },
+    {
+      "id": "REAR-GARDEN",
+      "kind": "text",
+      "status": "pass",
+      "description": "A secluded corner of the palace rear garden: an old stone wall with ivy, a gnarled pine, low rocks, fallen leaves."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "열두 살 왕의 뒤에 발이 드리워집니다.\n발 뒤에 앉은 사람은 왕의 어머니 문정왕후.\n이복형 인종이 여덟 달 만에 세상을 떠나고\n어린 아들 명종이 왕이 된 거죠.",
+      "claim_ids": [
+        "C18",
+        "C19",
+        "C20",
+        "C07",
+        "C15",
+        "C17"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "MYEONGJONG-CHILD",
+            "MUNJEONG",
+            "THRONE-HALL"
+          ],
+          "estimated_duration_seconds": 6.1,
+          "review_status": "pending"
+        },
+        {
+          "id": "1-1b",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_1-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_1-1b_v01_motion.txt",
+          "reference_ids": [
+            "MYEONGJONG-CHILD",
+            "MOURNING-HALL"
+          ],
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "이제 나랏일은 이 발 뒤에서 정해집니다.\n가장 먼저 쓰러진 건 대윤이었습니다.\n인종의 외삼촌 윤임과 그 편 사람들이\n역모로 몰려 죽거나 쫓겨났죠.\n을사사화입니다.",
+      "claim_ids": [
+        "C18",
+        "C20",
+        "C21",
+        "C10"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "MUNJEONG",
+            "MYEONGJONG-CHILD",
+            "OFFICIALS",
+            "THRONE-HALL"
+          ],
+          "estimated_duration_seconds": 3.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1b",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_2-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "YUNIM",
+            "GUARDS",
+            "PALACE-COURT"
+          ],
+          "estimated_duration_seconds": 5.7,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1c",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_2-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_2-1c_v01_motion.txt",
+          "reference_ids": [
+            "OFFICIALS",
+            "GUARDS",
+            "CITY-GATE"
+          ],
+          "estimated_duration_seconds": 3.6,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "나라의 실세는 이제 문정왕후와 소윤.\n윤원형의 집엔 뇌물이 넘쳐 나라 곳간보다 부유했다고 하죠.\n탐관오리가 판을 치면서\n백성들의 삶은 갈수록 힘들어졌습니다.",
+      "claim_ids": [
+        "C37",
+        "C26",
+        "C38"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "YUNWONHYEONG",
+            "YUN-STOREHOUSE"
+          ],
+          "estimated_duration_seconds": 7.4,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_3-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "VILLAGERS",
+            "TAX-CLERK",
+            "VILLAGE"
+          ],
+          "estimated_duration_seconds": 4.9,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "그러자 양재역 벽에 이런 글이 붙습니다.\n“위엔 여자 임금, 아래엔 간신. 이러다 나라가 망한다.”\n여자 임금이 누구인지는 뻔했죠.\n이 일로 또 한 번 피바람이 붑니다.\n정미사화죠.",
+      "claim_ids": [
+        "C22",
+        "C36"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "TRAVELERS",
+            "STATION"
+          ],
+          "estimated_duration_seconds": 6.8,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_4-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "MUNJEONG",
+            "YUNWONHYEONG",
+            "THRONE-HALL"
+          ],
+          "estimated_duration_seconds": 5.9,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "수렴청정 8년 만에, 문정왕후는 발을 거둡니다.\n나랏일에 나서지 않겠다고 선언하죠.\n하지만 그 뒤에도 명종 뜻대로 된 일은 없었습니다.",
+      "claim_ids": [
+        "C20",
+        "C26",
+        "C37"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "MUNJEONG",
+            "COURT-LADY",
+            "THRONE-HALL"
+          ],
+          "estimated_duration_seconds": 6.2,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_5-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "MYEONGJONG",
+            "KING-ROOM"
+          ],
+          "estimated_duration_seconds": 3.8,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "narration": "명종이 뜻을 거스르면 어린아이 혼내듯 꾸짖었습니다.\n“너는 내가 아니었으면, 어찌 이 자리에 있었겠느냐.”",
+      "claim_ids": [
+        "C24"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_6-1a_v01_motion.txt",
+          "reference_ids": [
+            "MUNJEONG",
+            "MYEONGJONG",
+            "QUEEN-ROOM"
+          ],
+          "estimated_duration_seconds": 4.2,
+          "review_status": "pending"
+        },
+        {
+          "id": "6-1b",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_6-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_6-1b_v01_motion.txt",
+          "reference_ids": [
+            "MUNJEONG",
+            "MYEONGJONG",
+            "QUEEN-ROOM"
+          ],
+          "estimated_duration_seconds": 3.8,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "7-1",
+      "narration": "명종은 어머니 뜻을 한 번도 어기지 않았습니다.\n대신 궁궐 뒤뜰 구석에서 남몰래 울었다고 하죠.\n목 놓아 울다, 끝내 마음의 병까지 얻었습니다.",
+      "claim_ids": [
+        "C41"
+      ],
+      "shots": [
+        {
+          "id": "7-1a",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_7-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_7-1a_v01_motion.txt",
+          "reference_ids": [
+            "MYEONGJONG",
+            "KING-ROOM"
+          ],
+          "estimated_duration_seconds": 3.6,
+          "review_status": "pending"
+        },
+        {
+          "id": "7-1b",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_7-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_7-1b_v01_motion.txt",
+          "reference_ids": [
+            "MYEONGJONG",
+            "REAR-GARDEN"
+          ],
+          "estimated_duration_seconds": 7.0,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "8-1",
+      "narration": "자식 위해 치맛바람 분다는 말, 있죠.\n아들을 왕으로 세운 문정왕후의 치맛바람.\n정작 그 바람에 가장 크게 흔들린 건\n나라와 백성,\n그리고 아들 명종이었습니다.",
+      "claim_ids": [
+        "C38",
+        "C41",
+        "C26"
+      ],
+      "shots": [
+        {
+          "id": "8-1a",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_8-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_8-1a_v01_motion.txt",
+          "reference_ids": [
+            "MUNJEONG",
+            "PALACE-COURT"
+          ],
+          "estimated_duration_seconds": 5.9,
+          "review_status": "pending"
+        },
+        {
+          "id": "8-1b",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_8-1b_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_8-1b_v01_motion.txt",
+          "reference_ids": [
+            "VILLAGERS",
+            "VILLAGE"
+          ],
+          "estimated_duration_seconds": 3.6,
+          "review_status": "pending"
+        },
+        {
+          "id": "8-1c",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_8-1c_v01_image.txt",
+          "motion_prompt": "episodes/SH-43/prompts/SH-43_8-1c_v01_motion.txt",
+          "reference_ids": [
+            "MYEONGJONG",
+            "THRONE-HALL"
+          ],
+          "estimated_duration_seconds": 2.3,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
   "review_file": "episodes/SH-43/qa/review.json",
   "notion_page_id": "415aeb6ca5a9818bae4ccfa1fc28b2a3",
-  "workflow_stage": "planning"
+  "workflow_stage": "draft",
+  "scene_plan_approval": "2026-11-11 사용자 대본 v2(직접 수정본)에 맞춰 SH-43 19→18숏 재배치(수렴청정 설명 2숏 삭제, 을사사화 숏에서 윤원형 제외, 결말 ‘나라와 백성’ 8-1b 추가) · 2026-11-11 사용자 “이대로 진행” — 장면 19숏 구성·참조(기준 시트 queen·kings·yun 3장, SH-42·43 공용) 확인, 인종 왕 시절 흰 상복·16세기 고증은 15세기 기준 연장(사용자 선택), 사용자 “1부와 2부에 겹치는 등장인물이 … 이미지로 만들때 고려되게” → 기준 이미지 공용·두 편 이어서 생성·합본 비교. 이미지 검수 아님"
 }

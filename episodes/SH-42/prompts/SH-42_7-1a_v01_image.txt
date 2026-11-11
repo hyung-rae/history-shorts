@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the king's sickroom at night, 1545 CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved reference sheets for INJONG: keep the same faces, ages, hair, beards, costumes and caps exactly.
+Reference notes: SICKROOM: The king's sickroom: a thick sleeping mat, an ivory quilt, cushions, a brass candle stand, a white porcelain medicine bowl, paper doors.
+Create ONE still starting frame: The slender king, pale and gaunt, lies on a thick sleeping mat under an ivory quilt, wearing a white inner robe, bareheaded with his hair in a topknot under a black horsehair headband, eyes half-closed; a brass candle stand and a medicine bowl stand beside the mat.
+Composition: High three-quarter angle over the mat; his face sharp; the candle at the side.
+Lighting and palette: A single candle, deep shadows; ivory and amber.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

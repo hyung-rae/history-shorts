@@ -1,6 +1,6 @@
 # SH-42 작업 인계
 
-- 현재 작업자: Claude Code (1단계 대본)
+- 현재 작업자: 없음 (2026-11-11 2단계 장면표·프롬프트·Codex 요청 완료 · Claude Code → 다음: Codex 기준 시트·장면 생성, SH-43과 공용)
 - 기준 커밋: 16c20b5
 - 최근 작업 (2026-11-10 · Claude Code): Notion 행 생성(ID SH-42, 제작상태 대본 작업중) → new_episode.py, manifest notion_page_id. 기획초안_v01(경쟁작 5건 포함), claims.json(S01~S21·C01~C33, 하위 조사 에이전트가 실록 WebFetch 열람, 전부 pending), script-v1-draft.md(약 460음절·약 85초 추정), Notion 본문에 v1 초안 게시. `--stage planning` pass
 - 다음 작업: 1부 v2 확정·사료 검수 완료(2026-11-11) → 2단계. 아래 ‘사용자 결정’ 절 참고
@@ -28,3 +28,28 @@
 
 - 사용자 지정 주제: 문정왕후(‘문정황후’에서 정정). 인물 인종·문정왕후·대윤·소윤·명종. 흐름: 왕비 → 명종 출산 → 대윤 견제 → 명종 즉위 → 수렴청정, 중간에 인종의 계모 효심, 악독하지만 글을 알고 진취적이던 면
 - Notion 프로젝트 페이지: 414aeb6ca5a98191bd53c8670d0b6be7
+
+## 2단계 · 장면표·프롬프트 (2026-11-11 · Claude Code)
+
+- 사용자 결정: 장면 구성 “이대로 진행”(19숏·약 95초·정지 숏 0), 인종 왕 시절 흰 상복, 16세기 고증은 15세기 기준 연장(새 조사 없음 → library/eras/joseon-16c.md 신설). SH-43과 함께 진행(“겹치는 이미지가 많을 것 같아서 두 개 다”).
+- 사용자 지시 “1부와 2부에 겹치는 등장인물이 많은데 … 이미지로 만들때 고려되게” → 기준 이미지는 SH-42가 소유하고 SH-43이 같은 파일을 공용(manifest reference_assets의 `shared` 항목), 아래 Codex 요청에 두 편 공통 규칙으로 적음.
+- 작성: storyboard.csv 19숏, prompts/ 숏별 image·motion 38개, 기준 시트 prompts/SH-42_reference-sheet-{queen,kings,yun}_v01.txt 3장, manifest(expected_cut_ids·reference_assets 이미지 6·글 참조·cuts·workflow_stage draft·scene_plan_approval). `--stage draft` pass(경고: 기준·장면 이미지 미생성).
+- 영상화 예상: SH-42 19숏 + SH-43 18숏(대본 v2 반영) = 37숏 × 약 18 = 약 666크레딧.
+
+## Codex 요청 (2026-11-11 · 기준 커밋 bda98ab + 2단계 커밋) — SH-42·SH-43 공통
+
+1. 생성 순서: **기준 시트 3장(SH-42 소유, 두 편 공용)** → 사용자 승인 ① → **SH-42 장면 19장 → SH-43 장면 18장을 같은 세션에서 이어서** → 사용자 승인 ②(두 편 각각 + 합본).
+   - 기준 시트(서로 의존 없음, 동시 생성 가능): `prompts/SH-42_reference-sheet-queen_v01.txt`(MUNJEONG·MUNJEONG-YOUNG, 같은 얼굴 두 나이), `-kings_v01.txt`(INJONG 상복+세자 포, MYEONGJONG-CHILD·MYEONGJONG 같은 얼굴 두 나이), `-yun_v01.txt`(YUNIM·YUNWONHYEONG). 저장 `episodes/SH-42/images/refs/SH-42_REF-{QUEEN,KINGS,YUN}_v01.png`. 원본 크기 보존, 9:16 강제 금지. 자동 재생성은 항목당 1회.
+   - 승인 뒤 **SH-42·SH-43 두 manifest 모두** 해당 참조의 path·sha256·status를 같은 값으로 기록(SH-43은 SH-42 경로를 그대로 가리킴). 기준 이미지는 SH-43에서 다시 만들지 않는다.
+2. 첨부 기준: 숏별 manifest reference_ids 중 이미지 참조만(인물별로 해당 시트를 첨부). 글 참조(QUEEN-ROOM·THRONE-HALL·PALACE-COURT·OFFICIALS 등)는 프롬프트 안 묘사.
+3. **두 편 공통 인물 일관성**(사용자 지시):
+   - 같은 인물은 1·2부 모든 장면에서 같은 시트를 첨부하고 얼굴·복식 색을 바꾸지 않는다. 문정왕후 대비기 = 짙은 자주 저고리·남색 치마(금직 띠)·얹은머리, 왕비기 = 장미빛 홍색 저고리·짙은 청색 치마. 명종 = 소년(12세, 헐렁한 대홍 곤룡포 / 즉위 전 청록 포·복건)과 청년(20~30대) 같은 얼굴 골격. 윤임 짙은 남색 단령·회색 수염, 윤원형 탁한 짙은 붉은 단령·뾰족한 염소수염.
+   - 1부 끝(SH-42 8-1a)과 2부 처음(SH-43 1-1a·2-1a)은 같은 편전·같은 대나무 발·같은 소년 왕으로 이어지게 SH-42 8-1a 결과를 참고 이미지로 함께 본다.
+   - 1부 3-2a(바람에 날리는 치맛자락)와 2부 8-1a는 같은 모티프로 호응하게.
+   - 장면 모아 보기는 편별 1장씩 + **두 편 같은 인물 합본 1장**(문정왕후·명종·윤원형이 나오는 숏을 1·2부 나란히)으로 사용자 확인.
+4. 숏별 주의(SH-42):
+   - 인종: 세자 시절(2-2a 여섯 살·3-2a·4-1a)은 짙은 남흑색 포·용보 없음, 왕 시절(1-1a·1-1b·5-1a·5-2a·6-1a·6-1b)은 흰 상복 포·검은 익선관, 병상(7-1a·7-1b)은 흰 속옷·망건·관 없음.
+   - 2-1a: 흰 천 아래 시신 보이지 않게. 3-1a: 딸들은 2~5세 정도. 4-1b·7-1c: 즉위 전 명종(경원대군)은 청록 포·복건, 곤룡포 아님.
+   - 8-1a: 발 뒤 여인은 실루엣만.
+   - 공통: 익선관·사모 챙 없음, 관·얼굴·손을 가장자리에서 떼기, 상단 22~33% 비움, 글자 판독 불가, 후기 가체·당의·넓은 두리소매 금지(library/eras/joseon-16c.md). 1080×1920(원본은 images/sources/).
+5. 끝난 뒤 기록(편별): generation-log·images/sources, manifest path·sha256, 실제 이미지에 맞춘 영상화 프롬프트 보정(인물 이름 대신 겉모습, 관 고정 문장 유지), 모아 보기, WORK_STATE·HANDOFF, `--stage draft`. 승인된 기준 이미지는 library/refs/joseon-16c로 승격 후보(LIB-J16-…, 승격은 이미지 검수 뒤).

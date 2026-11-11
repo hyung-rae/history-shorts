@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a Hanyang city gate at dusk, 1545 CE (mid-16th century), Joseon dynasty, Korea.
+Reference notes: OFFICIALS: Mid-16th-century Joseon officials: round-collared dallyeong robes in dark green, dark blue and muted red, black samo caps (rounded crown, two short flat side wings, no brim), senior ones with a small hazy chest badge (pattern indistinct), belts; no late-Joseon costume. GUARDS: Palace guards in dark red jackets with plain belts, armed with spears held upright; no blood or violence. CITY-GATE: A Hanyang city gate at dusk: a stone-arched gateway with a wooden gate tower and grey roof tiles, a dirt road leading out; never a copy of present-day restored gates.
+Create ONE still starting frame: Bareheaded men in plain white robes, their hair in topknots, walk slowly in a line out through a stone-arched city gate with a wooden gate tower, escorted by guards in dark red jackets holding spears upright; a few family members in white watch sorrowfully from the roadside.
+Composition: Wide; the line of men moving from the foreground toward the gate; the gate tower against the evening sky.
+Lighting and palette: Dusk, cold blue with a dim orange sky; long shadows.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

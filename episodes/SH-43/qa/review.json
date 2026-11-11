@@ -7,7 +7,8 @@
     "evidence": [
       "episodes/SH-43/qa/history-review-v1.md",
       "확정 v1 연결 claim 16개 pass(주의 C22·C24·C26·C38·C39 표현·editorial), 나머지 unused, 수정필요 0",
-      "가벼운 검수: 날짜·나이·인용·인과·관계는 작업 중 web-fetch로 실록(S01·S05·S19·S26~S34)·백과(S35·S37) 원문 대조, 1부 겹침 claim은 SH-42 검수 재사용"
+      "가벼운 검수: 날짜·나이·인용·인과·관계는 작업 중 web-fetch로 실록(S01·S05·S19·S26~S34)·백과(S35·S37) 원문 대조, 1부 겹침 claim은 SH-42 검수 재사용",
+      "2026-11-11 v2 변경분: episodes/SH-43/qa/history-review-v2-delta.md pass(삭제 2단락·윤원형 줄, 단정형 2곳·결말 추가는 검토 의견). 지문은 인계 때 재기록"
     ]
   },
   "image": {

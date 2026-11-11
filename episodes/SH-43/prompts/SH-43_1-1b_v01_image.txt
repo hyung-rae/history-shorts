@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a royal mourning hall hung with white curtains, 1545 CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved reference sheets for MYEONGJONG-CHILD: keep the same faces, ages, hair, beards, costumes and caps exactly.
+Reference notes: MOURNING-HALL: A royal mourning hall in 1545: white curtains, a bier draped in white (no body visible), a small offering table with candles, mourners in coarse white hemp.
+Create ONE still starting frame: A boy of about twelve in a coarse white hemp mourning robe and a white hemp mourning headband kneels and bows before a bier draped in white, with a small table of offerings and candles; officials in white mourning robes kneel far behind. No body is visible.
+Composition: From behind and beside the boy; the draped bier ahead.
+Lighting and palette: Pale grey daylight with candle glow; white and grey tones.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

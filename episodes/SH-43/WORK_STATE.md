@@ -1,6 +1,6 @@
 # SH-43 작업 인계
 
-- 현재 작업자: Claude Code (1단계 대본)
+- 현재 작업자: 없음 (2026-11-11 2단계 장면표·프롬프트·Codex 요청 완료 · Claude Code → 다음: Codex, 기준 이미지는 SH-42 공용)
 - 기준 커밋: 88be35c
 - 최근 작업 (2026-11-11 · Claude Code): 사용자 결정으로 문정왕후 편을 1부(SH-42)·2부(SH-43)로 분할. Notion 행 생성(ID 43, 제작상태 대본 작업중) → new_episode.py, manifest notion_page_id. claims.json은 SH-42 것을 복사(S01~S21·C01~C33, 전부 pending) — 대본 확정 때 각 편에서 안 쓰는 claim은 unused로
 - 최근 작업 (2026-11-11 · Claude Code): 2부 대본 v1 초안 script-v1-draft.md(약 523음절·약 99초 추정, 인용 2개), Notion 본문 게시
@@ -15,3 +15,20 @@
 - Notion 페이지: 415aeb6ca5a9818bae4ccfa1fc28b2a3
 
 공통 절차: docs/협업과_Git.md
+
+## 2단계 · 장면표·프롬프트 (2026-11-11 · Claude Code)
+
+- 사용자 결정: 장면 구성 “이대로 진행”(v1 19숏), 16세기 고증은 15세기 기준 연장(library/eras/joseon-16c.md). SH-42와 함께 진행.
+- 사용자 지시 “1부와 2부에 겹치는 등장인물이 많은데 … 이미지로 만들때 고려되게” → 기준 이미지는 **SH-42 소유 시트를 공용**(MUNJEONG·MYEONGJONG-CHILD·MYEONGJONG·YUNIM·YUNWONHYEONG, manifest reference_assets의 `shared`·`prompt`가 SH-42 파일을 가리킴). SH-43 전용 기준 이미지 없음.
+- 대본 v2(2026-11-11 사용자 직접 수정본 “sh-43 대본은 아래 처럼 수정했어 다시”, 첫 줄 ‘필재’ 제외 원문 그대로): script-v2.md·script.md, 약 471음절·약 89초. 대본 학습 SH-43 절에 v1→v2 추가, 스타일 규칙(전언형→단정형) 1개 추가·곁가지 출처 추가, script-v1.md 삭제(원본 Git bda98ab). 사료 변경분 qa/history-review-v2-delta.md pass(주의 3: 단정형 2곳·결말 ‘나라와 백성’ → 검토 의견만), C39 unused.
+- 장면표 v2 반영: 19→18숏(수렴청정 설명 2숏 삭제, 을사사화 숏은 윤원형 없이 귀양 행렬, 결말 8-1b ‘나라와 백성’ 추가). storyboard.csv·prompts 36개 재생성, manifest cuts·참조(CITY-GATE 추가, EARLIER-KING 삭제). `--stage draft` pass(경고: 기준·장면 이미지 미생성).
+
+## Codex 요청 (2026-11-11 · 기준 커밋 bda98ab + 2단계 커밋)
+
+- **공통 절차·인물 일관성 규칙은 episodes/SH-42/WORK_STATE.md ‘Codex 요청 — SH-42·SH-43 공통’을 따른다.** 기준 시트는 SH-42에서 승인된 것을 그대로 첨부하고, 승인 뒤 이 편 manifest에도 같은 path·sha256을 기록한다. SH-42 장면 19장 다음에 같은 세션에서 이어서 18장을 생성하고, 두 편 같은 인물 합본 모아 보기로 확인받는다.
+- 숏별 주의(SH-43):
+  - 1-1a·2-1a: SH-42 8-1a와 같은 편전·대나무 발·소년 왕(헐렁한 대홍 곤룡포). 1-1b: 흰 상복·흰 삼베 머리띠, 빈소 시신 보이지 않게.
+  - 2-1b: 윤임 관은 벗겨져 바닥에, 폭력·피 없음. 2-1c: 귀양 행렬은 흰옷·관 없음, 포박·사슬·폭력 없음, 윤원형 등장 없음.
+  - 3-1a: 윤원형 집안 차림(아이보리 모시 직령·망건), 엽전 없음. 4-1a·4-1b·7-1a: 종이 글씨는 판독 불가 획만.
+  - 5-1b 이후 명종은 청년(20~30대) 시트, 그 전은 소년 시트. 8-1a: SH-42 3-2a 치맛자락 모티프와 호응. 8-1b: 백성 상징 장면(특정 인물·관리 없음). 8-1c: 내레이션 짧음(약 2초), 8초 클립에서 끝 프레임 유지.
+- 끝난 뒤 기록: generation-log·images/sources, manifest path·sha256, 영상화 프롬프트 보정, 모아 보기, WORK_STATE·HANDOFF, `--stage draft`.

@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: palace stone steps on a windy day, 1550s CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved reference sheets for MUNJEONG: keep the same faces, ages, hair, beards, costumes and caps exactly.
+Reference notes: PALACE-COURT: A mid-16th-century Joseon palace courtyard: stone paving, granite steps and terraces, single-storey wooden halls with grey roof tiles, red pillars and restrained dancheong, covered corridors; modest and plain, never a copy of present-day restored palace buildings.
+Create ONE still starting frame: On top of broad granite palace steps, the queen dowager in her fifties in a plum-purple jacket and a wide deep navy skirt with a gold woven band stands tall and commanding, facing the viewer; a strong wind sweeps her long skirt hem and jacket ties to one side.
+Composition: Low angle from the bottom of the steps; her full figure; sky and roof eaves behind.
+Lighting and palette: Overcast dramatic sky, cool light.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

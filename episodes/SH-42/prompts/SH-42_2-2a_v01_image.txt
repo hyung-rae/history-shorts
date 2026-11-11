@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a palace courtyard, about 1520 CE (early 16th century), Joseon dynasty, Korea.
+Use the attached approved reference sheets for INJONG, MUNJEONG-YOUNG: keep the same faces, ages, hair, beards, costumes and caps exactly.
+Reference notes: PALACE-COURT: A mid-16th-century Joseon palace courtyard: stone paving, granite steps and terraces, single-storey wooden halls with grey roof tiles, red pillars and restrained dancheong, covered corridors; modest and plain, never a copy of present-day restored palace buildings.
+Create ONE still starting frame: A boy of about six as crown prince, in a very dark navy-black round-collared robe without any roundel and a small black cap with two short rounded lobes at the back, stands alone and straight in the middle of a stone-paved courtyard, with officials in dark robes bowing at a distance. In the right foreground, half hidden behind a red wooden pillar, the young queen in her rose-red jacket watches him with a guarded, unreadable face.
+Composition: Foreground right: the young queen's face and shoulder beside the pillar, sharp. Midground: the small crown prince. Background: bowing officials and halls.
+Lighting and palette: Bright, even midday light; cool grey stone with a rose-red accent.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

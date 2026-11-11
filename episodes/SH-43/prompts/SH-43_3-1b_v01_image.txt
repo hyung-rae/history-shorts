@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a poor farming village in late autumn, 1550s CE (mid-16th century), Joseon dynasty, Korea.
+Reference notes: VILLAGERS: A thin farming family (father, mother, small child) in worn white hemp clothes. TAX-CLERK: A minor local clerk in a light blue-grey robe with two labourers carrying grain sacks. VILLAGE: A poor thatched farmhouse yard with mud walls and an empty large earthenware rice jar, late autumn.
+Create ONE still starting frame: In the yard of a poor thatched farmhouse, a thin farming family in worn white hemp clothes, a father, a mother and a small child, stand beside an empty large earthenware rice jar; a minor clerk in a light blue-grey robe directs two men carrying sacks of grain out of the yard.
+Composition: Foreground: the family and the empty jar. Background: the clerk and the men leaving with sacks.
+Lighting and palette: Grey, cold late-autumn light; muted earth tones.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

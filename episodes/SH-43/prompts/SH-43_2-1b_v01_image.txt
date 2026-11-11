@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a palace courtyard in the rain, 1545 CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved reference sheets for YUNIM: keep the same faces, ages, hair, beards, costumes and caps exactly.
+Reference notes: GUARDS: Palace guards in dark red jackets with plain belts, armed with spears held upright; no blood or violence. PALACE-COURT: A mid-16th-century Joseon palace courtyard: stone paving, granite steps and terraces, single-storey wooden halls with grey roof tiles, red pillars and restrained dancheong, covered corridors; modest and plain, never a copy of present-day restored palace buildings.
+Create ONE still starting frame: In a stone-paved courtyard in the rain, the sturdy man of about fifty-eight with a long grey beard kneels on the wet stones in his dark navy-blue robe, his black samo cap removed and lying on the ground before him, his hair in a topknot; guards in dark red jackets stand around him at a distance.
+Composition: Medium-wide, slightly high angle; the kneeling man centred; guards at the edges.
+Lighting and palette: Grey rainy light, wet reflections, cold blue.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

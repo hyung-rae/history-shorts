@@ -1,1 +1,32 @@
 cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
+1-1,1-1a,"열두 살 왕의 뒤에 발이 드리워집니다.
+발 뒤에 앉은 사람은 왕의 어머니 문정왕후.",episodes/SH-43/images/SH-43_1-1a_v01.png,episodes/SH-43/prompts/SH-43_1-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_1-1a_v01_motion.txt,6.1
+1-1,1-1b,"이복형 인종이 여덟 달 만에 세상을 떠나고
+어린 아들 명종이 왕이 된 거죠.",episodes/SH-43/images/SH-43_1-1b_v01.png,episodes/SH-43/prompts/SH-43_1-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_1-1b_v01_motion.txt,5.5
+2-1,2-1a,이제 나랏일은 이 발 뒤에서 정해집니다.,episodes/SH-43/images/SH-43_2-1a_v01.png,episodes/SH-43/prompts/SH-43_2-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_2-1a_v01_motion.txt,3.0
+2-1,2-1b,"가장 먼저 쓰러진 건 대윤이었습니다.
+인종의 외삼촌 윤임과 그 편 사람들이",episodes/SH-43/images/SH-43_2-1b_v01.png,episodes/SH-43/prompts/SH-43_2-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_2-1b_v01_motion.txt,5.7
+2-1,2-1c,"역모로 몰려 죽거나 쫓겨났죠.
+을사사화입니다.",episodes/SH-43/images/SH-43_2-1c_v01.png,episodes/SH-43/prompts/SH-43_2-1c_v01_image.txt,episodes/SH-43/prompts/SH-43_2-1c_v01_motion.txt,3.6
+3-1,3-1a,"나라의 실세는 이제 문정왕후와 소윤.
+윤원형의 집엔 뇌물이 넘쳐 나라 곳간보다 부유했다고 하죠.",episodes/SH-43/images/SH-43_3-1a_v01.png,episodes/SH-43/prompts/SH-43_3-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_3-1a_v01_motion.txt,7.4
+3-1,3-1b,"탐관오리가 판을 치면서
+백성들의 삶은 갈수록 힘들어졌습니다.",episodes/SH-43/images/SH-43_3-1b_v01.png,episodes/SH-43/prompts/SH-43_3-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_3-1b_v01_motion.txt,4.9
+4-1,4-1a,"그러자 양재역 벽에 이런 글이 붙습니다.
+“위엔 여자 임금, 아래엔 간신. 이러다 나라가 망한다.”",episodes/SH-43/images/SH-43_4-1a_v01.png,episodes/SH-43/prompts/SH-43_4-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_4-1a_v01_motion.txt,6.8
+4-1,4-1b,"여자 임금이 누구인지는 뻔했죠.
+이 일로 또 한 번 피바람이 붑니다.
+정미사화죠.",episodes/SH-43/images/SH-43_4-1b_v01.png,episodes/SH-43/prompts/SH-43_4-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_4-1b_v01_motion.txt,5.9
+5-1,5-1a,"수렴청정 8년 만에, 문정왕후는 발을 거둡니다.
+나랏일에 나서지 않겠다고 선언하죠.",episodes/SH-43/images/SH-43_5-1a_v01.png,episodes/SH-43/prompts/SH-43_5-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_5-1a_v01_motion.txt,6.2
+5-1,5-1b,하지만 그 뒤에도 명종 뜻대로 된 일은 없었습니다.,episodes/SH-43/images/SH-43_5-1b_v01.png,episodes/SH-43/prompts/SH-43_5-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_5-1b_v01_motion.txt,3.8
+6-1,6-1a,명종이 뜻을 거스르면 어린아이 혼내듯 꾸짖었습니다.,episodes/SH-43/images/SH-43_6-1a_v01.png,episodes/SH-43/prompts/SH-43_6-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_6-1a_v01_motion.txt,4.2
+6-1,6-1b,"“너는 내가 아니었으면, 어찌 이 자리에 있었겠느냐.”",episodes/SH-43/images/SH-43_6-1b_v01.png,episodes/SH-43/prompts/SH-43_6-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_6-1b_v01_motion.txt,3.8
+7-1,7-1a,명종은 어머니 뜻을 한 번도 어기지 않았습니다.,episodes/SH-43/images/SH-43_7-1a_v01.png,episodes/SH-43/prompts/SH-43_7-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_7-1a_v01_motion.txt,3.6
+7-1,7-1b,"대신 궁궐 뒤뜰 구석에서 남몰래 울었다고 하죠.
+목 놓아 울다, 끝내 마음의 병까지 얻었습니다.",episodes/SH-43/images/SH-43_7-1b_v01.png,episodes/SH-43/prompts/SH-43_7-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_7-1b_v01_motion.txt,7.0
+8-1,8-1a,"자식 위해 치맛바람 분다는 말, 있죠.
+아들을 왕으로 세운 문정왕후의 치맛바람.",episodes/SH-43/images/SH-43_8-1a_v01.png,episodes/SH-43/prompts/SH-43_8-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_8-1a_v01_motion.txt,5.9
+8-1,8-1b,"정작 그 바람에 가장 크게 흔들린 건
+나라와 백성,",episodes/SH-43/images/SH-43_8-1b_v01.png,episodes/SH-43/prompts/SH-43_8-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_8-1b_v01_motion.txt,3.6
+8-1,8-1c,그리고 아들 명종이었습니다.,episodes/SH-43/images/SH-43_8-1c_v01.png,episodes/SH-43/prompts/SH-43_8-1c_v01_image.txt,episodes/SH-43/prompts/SH-43_8-1c_v01_motion.txt,2.3

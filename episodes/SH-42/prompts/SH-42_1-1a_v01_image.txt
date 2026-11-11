@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the queen dowager's quarters in a Joseon palace at dawn, 1544-1545 CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved reference sheets for INJONG, MUNJEONG: keep the same faces, ages, hair, beards, costumes and caps exactly.
+Reference notes: QUEEN-ROOM: The queen's or queen dowager's quarters in a mid-16th-century Joseon palace: a modest ondol room with an oiled yellow-brown paper floor, paper-lattice sliding doors, plain red-brown wooden pillars, silk floor cushions, a low lacquered table, a folding screen with an ink landscape (no readable text), brass candle stands; restrained colours, never a copy of present-day restored palace buildings.
+Create ONE still starting frame: A tall, very slender young king in a plain off-white mourning robe and a black cap kneels on the wooden threshold of an open paper-lattice door, bowing low with both hands joined before him. Inside the warm room, a slender woman in her mid-forties in a long deep plum-purple jacket and a wide navy skirt sits upright on a silk cushion, her face turned coldly away from him.
+Composition: Foreground: the kneeling man at the threshold, seen from a low three-quarter angle. Midground: the open door frame. Background: the seated woman in candlelight, turned away.
+Lighting and palette: Cold blue dawn light outside on the man, warm amber candlelight inside on the woman; strong contrast, muted ivory, plum and blue.
+Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

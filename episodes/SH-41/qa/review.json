@@ -1,14 +1,16 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec",
+    "fingerprint": "8e82e6fbf35a8a9b71c90ae82118ce4b68e4bc4171da4b4e69874d75690bb15a",
     "reviewer": "Claude Code 독립 검수(v1.4) + Codex 변경분 검수(v1.5) + Claude Code 변경분 검수(v1.6)",
     "reviewed_at": "2026-11-11",
     "evidence": [
       "episodes/SH-41/qa/history-review-v1.4.md",
       "episodes/SH-41/qa/history-review-v1.5-delta.md",
       "episodes/SH-41/qa/history-review-v1.6-delta.md",
-      "v1.6 변경분(선비 시 줄 삭제·‘무척 아꼈다’·결말 어순)은 기존 인용·claim만 대조. 신규 원전 열람·독립 전수 재검수 아님. C15는 실록 미수록 부분만 사용"
+      "v1.6 변경분(선비 시 줄 삭제·‘무척 아꼈다’·결말 어순)은 기존 인용·claim만 대조. 신규 원전 열람·독립 전수 재검수 아님. C15는 실록 미수록 부분만 사용",
+      "지문 갱신 2026-11-11 Claude Code: 사용자 지시(6-2b 영상에서 숙종의 관이 변함)로 6-2b 영상화 프롬프트만 카메라 고정·왕 자세 고정·관 이름 대신 모양 고정 문장으로 다시 씀(원문은 Git 기록). 이미지·장면표·대본 불변, 판단 유지.",
+      "지문 갱신 2026-11-11 Claude Code: 사용자 지시(움직임 고정본은 부자연스러움, 움직임은 이전 영상처럼 두고 관만 고칠 것)로 6-2b 영상화 프롬프트의 동작·카메라를 원래 문구로 되돌리고 관 문장만 모양 고정 문구로 교체(원문은 Git 기록). 이미지·장면표·대본 불변, 판단 유지."
     ],
     "previous_review": {
       "status": "pass",
@@ -27,7 +29,7 @@
   },
   "image": {
     "status": "pass",
-    "fingerprint": "98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec",
+    "fingerprint": "8e82e6fbf35a8a9b71c90ae82118ce4b68e4bc4171da4b4e69874d75690bb15a",
     "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
     "reviewed_at": "2026-11-11",
     "evidence": [
@@ -35,7 +37,9 @@
       "episodes/SH-41/qa/image-review-v02.md",
       "episodes/SH-41/images/SH-41_scene-overview_v02.jpg",
       "2026-11-10 사용자 “확정할게 이걸로” — 15장 승인 ②(현행 14장)",
-      "2026-11-11 사용자 “이 이미지로 할게 ! 나머진 클로드에서 작업할게” — 6-2b v01 승인"
+      "2026-11-11 사용자 “이 이미지로 할게 ! 나머진 클로드에서 작업할게” — 6-2b v01 승인",
+      "지문 갱신 2026-11-11 Claude Code: 사용자 지시(6-2b 영상에서 숙종의 관이 변함)로 6-2b 영상화 프롬프트만 카메라 고정·왕 자세 고정·관 이름 대신 모양 고정 문장으로 다시 씀(원문은 Git 기록). 이미지·장면표·대본 불변, 판단 유지.",
+      "지문 갱신 2026-11-11 Claude Code: 사용자 지시(움직임 고정본은 부자연스러움, 움직임은 이전 영상처럼 두고 관만 고칠 것)로 6-2b 영상화 프롬프트의 동작·카메라를 원래 문구로 되돌리고 관 문장만 모양 고정 문구로 교체(원문은 Git 기록). 이미지·장면표·대본 불변, 판단 유지."
     ],
     "previous_review": {
       "status": "pass",
@@ -51,13 +55,15 @@
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec",
+    "fingerprint": "8e82e6fbf35a8a9b71c90ae82118ce4b68e4bc4171da4b4e69874d75690bb15a",
     "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
     "reviewed_at": "2026-11-11",
     "evidence": [
       "episodes/SH-41/qa/image-review-v02.md",
       "episodes/SH-41/images/SH-41_scene-overview_v02.jpg",
-      "6-2a→6-2b 같은 정원·숙종·금손이 연속성 직접 확인, 나머지 14장 해시 불변"
+      "6-2a→6-2b 같은 정원·숙종·금손이 연속성 직접 확인, 나머지 14장 해시 불변",
+      "지문 갱신 2026-11-11 Claude Code: 사용자 지시(6-2b 영상에서 숙종의 관이 변함)로 6-2b 영상화 프롬프트만 카메라 고정·왕 자세 고정·관 이름 대신 모양 고정 문장으로 다시 씀(원문은 Git 기록). 이미지·장면표·대본 불변, 판단 유지.",
+      "지문 갱신 2026-11-11 Claude Code: 사용자 지시(움직임 고정본은 부자연스러움, 움직임은 이전 영상처럼 두고 관만 고칠 것)로 6-2b 영상화 프롬프트의 동작·카메라를 원래 문구로 되돌리고 관 문장만 모양 고정 문구로 교체(원문은 Git 기록). 이미지·장면표·대본 불변, 판단 유지."
     ],
     "previous_review": {
       "status": "pass",
@@ -73,13 +79,15 @@
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "98b5885c7c52f1c504a8cfae9e3638ba7e151c5667da5021396abc16b842feec",
+    "fingerprint": "8e82e6fbf35a8a9b71c90ae82118ce4b68e4bc4171da4b4e69874d75690bb15a",
     "reviewer": "Claude Code 인계 담당자 점검",
     "reviewed_at": "2026-11-11",
     "evidence": [
       "episodes/SH-41/qa/handoff-review-v02.md",
       "episodes/SH-41/publish/youtube-upload_v01.md",
-      "episodes/SH-41/HANDOFF.md"
+      "episodes/SH-41/HANDOFF.md",
+      "지문 갱신 2026-11-11 Claude Code: 사용자 지시(6-2b 영상에서 숙종의 관이 변함)로 6-2b 영상화 프롬프트만 카메라 고정·왕 자세 고정·관 이름 대신 모양 고정 문장으로 다시 씀(원문은 Git 기록). 이미지·장면표·대본 불변, 판단 유지.",
+      "지문 갱신 2026-11-11 Claude Code: 사용자 지시(움직임 고정본은 부자연스러움, 움직임은 이전 영상처럼 두고 관만 고칠 것)로 6-2b 영상화 프롬프트의 동작·카메라를 원래 문구로 되돌리고 관 문장만 모양 고정 문구로 교체(원문은 Git 기록). 이미지·장면표·대본 불변, 판단 유지."
     ],
     "previous_review": {
       "status": "pass",

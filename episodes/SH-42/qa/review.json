@@ -1,10 +1,14 @@
 {
   "history": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "81c50898b695cf58ff7c397301e6c802bf07c1443cdabb59b6ca9a101e39846b",
+    "reviewer": "Claude Code (작성 세션 겸 검수, 독립 검수 아님)",
+    "reviewed_at": "2026-11-11",
+    "evidence": [
+      "episodes/SH-42/qa/history-review-v2.md",
+      "확정 v2 연결 claim 16개 pass(주의 C07·C09·C10·C16·C35 표현·editorial 줄), unused 19개, 수정필요 0",
+      "사용자 선택 가벼운 검수: 날짜·나이·인용·인과·관계만 원문 재대조(S01·S03·S05·S19 실록, S12·S14·S22·S25 백과, 해제·월 목록). 공주 생년 1차 미확인, 세자 책봉 기사는 표제만"
+    ]
   },
   "image": {
     "status": "pending",

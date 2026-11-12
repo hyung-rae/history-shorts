@@ -2,5 +2,5 @@ Use the supplied image as the exact starting frame.
 A pale, thin young man lies under an ivory quilt by candlelight.
 Motion: his chest rises and falls slowly; he moves his eyes weakly; the candle flickers.
 Camera: very slow, gentle push-in.
-Keep his black headband and topknot unchanged. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Keep his black headband and topknot unchanged. No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
 Approximate narration: about 5.3 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

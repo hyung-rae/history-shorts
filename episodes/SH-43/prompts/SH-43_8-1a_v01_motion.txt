@@ -2,5 +2,5 @@ Use the supplied image as the exact starting frame.
 A woman in a plum-purple jacket stands tall atop stone steps as the wind sweeps her wide skirt.
 Motion: the wind blows her skirt hem and jacket ties strongly to one side; she stays upright and unmoving.
 Camera: static, locked-off camera at the same framing. No zoom, no push-in.
-Keep the woman's braided updo and hairpins exactly as shown. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Keep the woman's braided updo and hairpins exactly as shown. No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
 Approximate narration: about 5.9 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

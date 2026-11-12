@@ -2,5 +2,5 @@ Use the supplied image as the exact starting frame.
 A boy in a white mourning robe kneels bowing before a white-draped bier in a hall hung with white curtains.
 Motion: the white curtains stir slightly in a draught; the candle flames tremble; the boy stays bowed.
 Camera: very slow, gentle push-in.
-Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
 Approximate narration: about 5.5 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

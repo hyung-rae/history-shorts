@@ -1,7 +1,7 @@
 Use the supplied image as the exact starting frame.
-A woman in a rose-red jacket holding a small child stands on a veranda, watching a young man in a dark robe cross the courtyard below.
-Motion: a gust of wind ripples her wide skirt and jacket ties; her cold gaze stays fixed on the young man. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
-Camera: very slow, smooth push-in, steady and level; no cuts, no fast moves.
-Keep every hat exactly as in the starting frame, never changing shape or size. The king's hat: a small black cap with a rounded lower part and two short rounded lobes standing upright at the back. Every hat is one rigid solid piece fixed to the head, moving only together with the head, never sliding, bending, stretching or growing. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. Keep the woman's braided updo and hairpins exactly as shown. No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+A woman in a rose-red jacket stands on a veranda with a small figure in beige clothes resting on her shoulder, looking down at four men standing naturally in the courtyard, arms relaxed at their sides and feet slightly apart.
+Motion: a gust of wind ripples her wide blue skirt and jacket ties; her cold gaze stays on the men. The four men keep their relaxed standing poses, arms at their sides, bodies and heads completely still; only the hems of their robes stir in the wind.
+Camera: static, locked-off camera at the same framing. No zoom, no push-in.
+The four men's black caps stay exactly as in the starting frame: low rounded caps, slightly higher at the back, with long, thin, flat oval wings sticking straight out sideways, no brim. Each cap is one rigid piece fixed to the head, never changing shape or size. Keep faces, clothes, buildings and light unchanged. No text, no new people.
+Silent scene: nobody speaks, mouths stay as in the starting frame. Audio: quiet ambient sound only.
 Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

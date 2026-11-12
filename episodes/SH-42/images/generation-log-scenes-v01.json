@@ -101,7 +101,7 @@
     "image_sha256": "8ce7708cbe81231ffe325d68e6e3cb697948528f0f56e4f26c89ab366657e7f5",
     "tool": "image_gen",
     "prompt": "episodes/SH-42/prompts/SH-42_3-2a_v01_image.txt",
-    "status": "selected_pending_user_approval"
+    "status": "superseded_retained_local"
   },
   {
     "shot": "4-1a",
@@ -303,5 +303,62 @@
       "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png"
     ],
     "status": "selected_user_approved"
+  },
+  {
+    "shot": "3-2a",
+    "source": "episodes/SH-42/images/sources/SH-42_3-2a_v02.png",
+    "image": "episodes/SH-42/images/SH-42_3-2a_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "03f964a0a72761c17a96c54c338bac1c7e3983f4d47c16541a87bdb972987109",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-42/prompts/SH-42_3-2a_v02_image.txt",
+    "references": [
+      "episodes/SH-42/images/SH-42_3-2a_v01.png",
+      "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png",
+      "library/refs/joseon-16c/LIB-J16-KINGS_v01.png"
+    ],
+    "status": "superseded_retained_local",
+    "note": "기존 장면 편집. 네 사람 모두 낮은 사모·짧은 수평 날개로 교체. 재생성 없음."
+  },
+  {
+    "shot": "3-2a",
+    "source": "episodes/SH-42/images/sources/SH-42_3-2a_v03.png",
+    "image": "episodes/SH-42/images/SH-42_3-2a_v03.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "508c2979c2d0c88262908f040db62b50ebd4f8d98474beeb0dde32f2eb2bd244",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-42/prompts/SH-42_3-2a_v03_image.txt",
+    "references": [
+      "episodes/SH-42/images/SH-42_3-2a_v02.png",
+      "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png",
+      "library/refs/joseon-16c/LIB-J16-KINGS_v01.png"
+    ],
+    "status": "superseded_retained_local",
+    "note": "v02 편집: 네 사람 모두 발을 모으고 서서 왕비를 올려다봄. 사모 유지. 자동 재생성 없음."
+  },
+  {
+    "shot": "3-2a",
+    "source": "episodes/SH-42/images/sources/SH-42_3-2a_v04.png",
+    "image": "episodes/SH-42/images/SH-42_3-2a_v04.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "f4db442b70049936ffb39154b5ff0529f6b4fa6063c4fc9c636c7ade73559ae6",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-42/prompts/SH-42_3-2a_v04_image.txt",
+    "references": [
+      "episodes/SH-42/images/SH-42_3-2a_v03.png",
+      "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png",
+      "library/refs/joseon-16c/LIB-J16-KINGS_v01.png"
+    ],
+    "status": "selected_user_approved",
+    "note": "사용자 피드백 반영: 공손히 모은 손과 위를 향한 시선 제거, 팔을 옆으로 내리고 발을 조금 벌려 자연스럽게 서 있음."
   }
 ]

@@ -1,6 +1,6 @@
 # SH-42 작업 인계
 
-- 현재 작업자: 없음 (2026-11-12 Claude Code 인계완료)
+- 현재 작업자: 없음 (2026-11-12 Codex 2-1a v02 재인계 완료)
 - 기준 커밋: 16c20b5
 - 최근 작업 (2026-11-10 · Claude Code): Notion 행 생성(ID SH-42, 제작상태 대본 작업중) → new_episode.py, manifest notion_page_id. 기획초안_v01(경쟁작 5건 포함), claims.json(S01~S21·C01~C33, 하위 조사 에이전트가 실록 WebFetch 열람, 전부 pending), script-v1-draft.md(약 460음절·약 85초 추정), Notion 본문에 v1 초안 게시. `--stage planning` pass
 - 다음 작업: 1부 v2 확정·사료 검수 완료(2026-11-11) → 2단계. 아래 ‘사용자 결정’ 절 참고
@@ -97,3 +97,27 @@
 - 다음: 사용자 외부 영상 제작(시작 시 Notion 영상 작업중).
 - 2026-11-12 재인계(Claude Code): 사용자 지시(익선관·사모 영상화 변형 재발 방지)로 모자가 나오는 숏의 영상화 프롬프트에 ‘단단한 한 덩어리·머리와 함께만 움직임’ 문장 추가(SH-43은 2-1b·2-1c·3-1b 모자 고정 문장 신규), HANDOFF 모자·카메라 안내 갱신. 동작·카메라·이미지 불변. 지문 d4b701e07015, handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_db848e11d6ef/ 삭제 → deliveries/SH-42_handoff-01_d4b701e07015/ 생성, Notion 인계패키지 갱신.
 - 2026-11-12 재인계(Claude Code): 사용자 지시(말하는 장면·입술 움직임 자제, 입 모양 최소)로 모든 영상화 프롬프트에 입 모양 유지 문장 추가, 대사 장면 동작을 표정·손 동작으로 교체, 공통 규칙(stage2) 추가. 지문 dd69e990674d, handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_d4b701e07015/ 삭제 → deliveries/SH-42_handoff-01_dd69e990674d/ 생성, Notion 인계패키지 갱신.
+- 2026-11-12 재인계(Claude Code): 2-1a Google 미성년자 정책 실패 보고 → 모션 프롬프트에서 아기·죽음 암시 표현 제거·카메라 고정. handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_dd69e990674d/ 삭제 → deliveries/SH-42_handoff-01_fc62e70cabc7/ 생성, Notion 인계패키지 갱신.
+
+## Codex 요청 · 2-1a v02 (2026-11-12 · Claude Code 작성)
+
+- 경위: 2-1a 영상화가 Google 영상 툴에서 “미성년자 관련 유해 콘텐츠 정책” 위반으로 두 번 실패(사용자 보고, 두 번째는 모션 프롬프트에서 아기·죽음 표현을 모두 뺀 상태). 이미지(얼굴이 보이는 신생아 + 우는 여인 + 뒤의 흰 천 덮인 자리)가 원인으로 판단. 사용자 선택 “Codex 이미지 재생성”.
+- 생성: `prompts/SH-42_2-1a_v02_image.txt` → `images/SH-42_2-1a_v02.png`(1080×1920, 원본 images/sources/). 참조 첨부 없음(유모는 1회용 인물, 글 참조).
+- 꼭 지킬 것: 꾸러미 안이 전혀 보이지 않음(아기 얼굴·손 없음), 유모는 뒤쪽 3/4 시점·옆얼굴, 눈물 없음, 덮인 몸 형태 없음(이부자리는 개어 둔 빈 자리). 자동 재생성은 1회.
+- 끝난 뒤: 사용자 확인 → manifest 2-1a image·image_prompt·sha256과 storyboard.csv를 v02로, 대체된 v01 이미지 프롬프트 삭제, `SH-42_2-1a_v01_motion.txt`를 실제 이미지에 맞춰 보정(아기·흔들기·죽음 암시 단어 쓰지 않음, 카메라 고정, ‘No talking’ 문장 유지), 점검표 절 추가, 재인계(지문·review·패키지 재생성·Notion 인계패키지).
+
+## Codex 2-1a v02 생성 · 2026-11-12
+
+- 요청된 v02 프롬프트로 생성, 원본 images/sources 및 1080×1920 선택본 images/SH-42_2-1a_v02.png 저장.
+- 시각 확인: 꾸러미 내부·얼굴·손 노출 없음, 유모 뒤쪽 3/4 옆얼굴·눈물 없음, 뒤쪽 이불은 개어 둔 빈 자리, 덮인 몸 형태 없음.
+- 사용자 확인 대기. 승인 전 manifest·storyboard·기존 인계 패키지는 교체하지 않음. 외부 영상 도구 통과 여부는 아직 미확인.
+- 승인 후 모션 보정·점검표·지문·패키지·Notion 재인계 갱신. 커밋하지 않음.
+
+## 2-1a v02 재인계 완료 · 2026-11-12 · Codex
+
+- 사용자 “확인 이걸로 하자” 승인. 2-1a 이미지·프롬프트 v02 교체, 모션은 기존 v01 경로에서 실제 구도에 맞춤(카메라 고정·No talking 유지). 대체된 v01 이미지 프롬프트 삭제, 원본 이미지는 로컬 보존.
+- manifest·storyboard·HANDOFF·모아 보기 v02·점검표·네 역할 지문 갱신. 대본·claims·나머지 18장 불변. handoff pass.
+- 지문 b7ba0c2147a1. 패키지: deliveries/SH-42_handoff-01_b7ba0c2147a1/ (이미지 19·모션 19·README, 원본과 바이트 일치 확인).
+- 이전 패키지 삭제: deliveries/SH-42_handoff-01_fc62e70cabc7.
+- 다음: 사용자 외부 영상화 재시도. 외부 도구 통과는 미확인. 커밋하지 않음.
+- 2026-11-12 사용자 보고 “생성됐다 이제” — 2-1a v02 Google 영상 툴 통과. 아기 장면 규칙을 docs/production/stage2_프롬프트.md에 추가(Claude Code).

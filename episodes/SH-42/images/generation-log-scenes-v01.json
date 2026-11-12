@@ -36,7 +36,7 @@
     "image_sha256": "061754d00796f559703f2ee6fdb2e07e727553365aa62e4a338c766bb4ef3132",
     "tool": "image_gen",
     "prompt": "episodes/SH-42/prompts/SH-42_2-1a_v01_image.txt",
-    "status": "selected_pending_user_approval"
+    "status": "superseded_retained_local"
   },
   {
     "shot": "2-1b",
@@ -271,5 +271,18 @@
     "tool": "image_gen",
     "prompt": "episodes/SH-42/prompts/SH-42_7-1c_v02_image.txt",
     "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "2-1a",
+    "source": "episodes/SH-42/images/sources/SH-42_2-1a_v02.png",
+    "image": "episodes/SH-42/images/SH-42_2-1a_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "e917f44e4cd20ec8545cd935504438365ff20957f86b0a4bccd1d690d229c07d",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-42/prompts/SH-42_2-1a_v02_image.txt",
+    "status": "selected_user_approved"
   }
 ]

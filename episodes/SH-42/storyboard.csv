@@ -2,7 +2,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 1-1,1-1a,"효도를 다한 아들이, 미움을 받습니다.",episodes/SH-42/images/SH-42_1-1a_v01.png,episodes/SH-42/prompts/SH-42_1-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_1-1a_v01_motion.txt,2.8
 1-1,1-1b,"그 아들은 인종.
 그를 미워한 사람은 새어머니 문정왕후입니다.",episodes/SH-42/images/SH-42_1-1b_v01.png,episodes/SH-42/prompts/SH-42_1-1b_v01_image.txt,episodes/SH-42/prompts/SH-42_1-1b_v01_motion.txt,4.7
-2-1,2-1a,인종은 태어나자마자 어머니를 잃었습니다.,episodes/SH-42/images/SH-42_2-1a_v01.png,episodes/SH-42/prompts/SH-42_2-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_2-1a_v01_motion.txt,3.4
+2-1,2-1a,인종은 태어나자마자 어머니를 잃었습니다.,episodes/SH-42/images/SH-42_2-1a_v02.png,episodes/SH-42/prompts/SH-42_2-1a_v02_image.txt,episodes/SH-42/prompts/SH-42_2-1a_v01_motion.txt,3.4
 2-1,2-1b,"얼마 뒤 새 왕비로 들어온 새어머니가, 문정왕후죠.",episodes/SH-42/images/SH-42_2-1b_v01.png,episodes/SH-42/prompts/SH-42_2-1b_v01_image.txt,episodes/SH-42/prompts/SH-42_2-1b_v01_motion.txt,3.8
 2-2,2-2a,"그리고 인종은, 어린 세자가 됩니다.
 남이 낳은 아들이 다음 왕으로 정해진 거죠.",episodes/SH-42/images/SH-42_2-2a_v02.png,episodes/SH-42/prompts/SH-42_2-2a_v02_image.txt,episodes/SH-42/prompts/SH-42_2-2a_v01_motion.txt,5.9

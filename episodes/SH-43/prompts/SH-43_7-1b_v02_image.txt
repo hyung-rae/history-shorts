@@ -1,12 +1,14 @@
 Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
-Setting: the king's quarters at night, about 1555-1560 CE (mid-16th century), Joseon dynasty, Korea.
+Setting: a secluded corner of a palace rear garden at dusk, about 1555-1560 CE (mid-16th century), Joseon dynasty, Korea.
 Use the attached approved reference sheets for MYEONGJONG: keep the same faces, ages, hair, beards, costumes and caps exactly.
-Reference notes: KING-ROOM: The king's quarters: paper-lattice doors, a low writing desk, a brush and ink stone, documents with only abstract unreadable strokes, a folding screen without text.
-Create ONE still starting frame: At a low writing desk the young king in a crimson royal robe and black cap presses a large square royal seal onto a document showing only abstract unreadable strokes, his face tired and resigned, shoulders slightly slumped.
-Composition: Close-medium; his hand and the seal sharp in the foreground; his face behind.
-Lighting and palette: Dim lamp light.
+Reference notes: REAR-GARDEN: A secluded corner of the palace rear garden: an old stone wall with ivy, a gnarled pine, low rocks, fallen leaves.
+Create ONE still starting frame: By an old stone wall overgrown with ivy and a gnarled pine, the young king in a crimson royal robe and black cap sits alone on a low rock, his face lowered, tears on his cheeks, one sleeve raised to his eyes.
+Composition: Wide-medium; the small lone figure in the corner, framed by the wall and the pine.
+Lighting and palette: Fading dusk, blue-violet with a faint orange glow.
 Keep natural anatomy, coherent perspective, believable silk, hemp, wood, paper and stone, and grounded objects with contact shadows.
 Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
 No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
 
 OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+CRITICAL AGE: Use ONLY the ADULT king on the FAR RIGHT of the kings sheet. He is visibly 25-30 years old, mature long oval face, thin black moustache and short beard, adult proportions. NEVER use the child in the middle of the sheet.

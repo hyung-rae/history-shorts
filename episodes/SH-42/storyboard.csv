@@ -5,7 +5,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 2-1,2-1a,인종은 태어나자마자 어머니를 잃었습니다.,episodes/SH-42/images/SH-42_2-1a_v01.png,episodes/SH-42/prompts/SH-42_2-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_2-1a_v01_motion.txt,3.4
 2-1,2-1b,"얼마 뒤 새 왕비로 들어온 새어머니가, 문정왕후죠.",episodes/SH-42/images/SH-42_2-1b_v01.png,episodes/SH-42/prompts/SH-42_2-1b_v01_image.txt,episodes/SH-42/prompts/SH-42_2-1b_v01_motion.txt,3.8
 2-2,2-2a,"그리고 인종은, 어린 세자가 됩니다.
-남이 낳은 아들이 다음 왕으로 정해진 거죠.",episodes/SH-42/images/SH-42_2-2a_v01.png,episodes/SH-42/prompts/SH-42_2-2a_v01_image.txt,episodes/SH-42/prompts/SH-42_2-2a_v01_motion.txt,5.9
+남이 낳은 아들이 다음 왕으로 정해진 거죠.",episodes/SH-42/images/SH-42_2-2a_v02.png,episodes/SH-42/prompts/SH-42_2-2a_v02_image.txt,episodes/SH-42/prompts/SH-42_2-2a_v01_motion.txt,5.9
 3-1,3-1a,"문정왕후는 아들을 낳기 위해, 부단히 노력했습니다.
 하지만 낳는 아이마다 딸이었습니다.",episodes/SH-42/images/SH-42_3-1a_v01.png,episodes/SH-42/prompts/SH-42_3-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_3-1a_v01_motion.txt,6.8
 3-1,3-1b,"결국 열일곱 해 만에 얻은 아들.
@@ -28,6 +28,6 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 인종은 끝내 앓아눕습니다.",episodes/SH-42/images/SH-42_7-1a_v01.png,episodes/SH-42/prompts/SH-42_7-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_7-1a_v01_motion.txt,5.3
 7-1,7-1b,"왕이 된 지 여덟 달.
 세상을 떠나기 이틀 전, 인종은 왕위를 동생에게 넘기라 명합니다.",episodes/SH-42/images/SH-42_7-1b_v01.png,episodes/SH-42/prompts/SH-42_7-1b_v01_image.txt,episodes/SH-42/prompts/SH-42_7-1b_v01_motion.txt,6.2
-7-1,7-1c,"자신을 꺼리던, 새어머니의 아들에게요.",episodes/SH-42/images/SH-42_7-1c_v01.png,episodes/SH-42/prompts/SH-42_7-1c_v01_image.txt,episodes/SH-42/prompts/SH-42_7-1c_v01_motion.txt,3.0
+7-1,7-1c,"자신을 꺼리던, 새어머니의 아들에게요.",episodes/SH-42/images/SH-42_7-1c_v02.png,episodes/SH-42/prompts/SH-42_7-1c_v02_image.txt,episodes/SH-42/prompts/SH-42_7-1c_v01_motion.txt,3.0
 8-1,8-1a,"효도를 다한 아들은 떠나고,
 그렇게 열두 살 아들이 왕이 됩니다.",episodes/SH-42/images/SH-42_8-1a_v01.png,episodes/SH-42/prompts/SH-42_8-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_8-1a_v01_motion.txt,4.7

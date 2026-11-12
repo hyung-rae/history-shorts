@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame.
-A young man in an off-white robe kneels offering a tray with a medicine bowl to a seated woman in a plum-purple jacket.
-Motion: steam rises softly from the bowl; he holds the tray steady with head bowed; she glances at the bowl without moving her hands.
+A young man in an off-white robe kneels holding a small medicine bowl with both hands before a seated woman in a plum-purple jacket.
+Motion: he holds the bowl steady with head bowed; she glances at it. Keep the existing bowl and hands; do not add a tray.
 Camera: static, locked-off camera at the same framing. No zoom, no push-in.
-Keep every hat exactly as in the starting frame, never changing shape or size. The king's hat: a small black cap with a rounded lower part and two short rounded lobes standing upright at the back. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. Keep the woman's braided updo and hairpins exactly as shown. All arms, hands and fingers keep the same shape, length and number of fingers as in the starting frame. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+Keep every hat exactly as in the starting frame, never changing shape or size. The king's hat: a small black cap with a rounded lower part and two short rounded lobes standing upright at the back. Every hat is one rigid solid piece fixed to the head, moving only together with the head, never sliding, bending, stretching or growing. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. Keep the woman's braided updo and hairpins exactly as shown. All arms, hands and fingers keep the same shape, length and number of fingers as in the starting frame. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
 Approximate narration: about 7.2 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.

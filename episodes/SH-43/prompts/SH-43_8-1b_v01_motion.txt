@@ -1,6 +1,6 @@
 Use the supplied image as the exact starting frame.
-A cold wind sweeps through a poor village lane at dusk as villagers in worn white clothes brace against it.
-Motion: the wind gusts, dry leaves and dust swirl, and the villagers lean into it; the mother pulls the child closer.
-Camera: very slow, gentle push-in.
-Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-Approximate narration: about 3.6 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.
+Three adult villagers in worn ivory hemp clothes walk along a village lane: an older bearded man clutches a bundle, a woman gathers her skirt, and another man leans into the wind.
+Motion: one slow careful step forward; wind pulls loose hems and sweeps dry leaves sideways in the direction already shown. Keep the bundle and hands in their existing grip, with no new gestures.
+Camera: static, locked-off camera at the same framing. No zoom, no push-in.
+Keep faces, anatomy, clothes, buildings and light unchanged. No new people, text or signs.
+Approximate narration: about 3.6 seconds. Target clip length: 8 seconds; hold the same slow motion for the extra time.

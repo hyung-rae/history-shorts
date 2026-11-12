@@ -1,6 +1,6 @@
 # SH-43 작업 인계
 
-- 현재 작업자: 없음 (2026-11-11 2단계 장면표·프롬프트·Codex 요청 완료 · Claude Code → 다음: Codex, 기준 이미지는 SH-42 공용)
+- 현재 작업자: 없음 (2026-11-12 Claude Code 인계완료)
 - 기준 커밋: 88be35c
 - 최근 작업 (2026-11-11 · Claude Code): 사용자 결정으로 문정왕후 편을 1부(SH-42)·2부(SH-43)로 분할. Notion 행 생성(ID 43, 제작상태 대본 작업중) → new_episode.py, manifest notion_page_id. claims.json은 SH-42 것을 복사(S01~S21·C01~C33, 전부 pending) — 대본 확정 때 각 편에서 안 쓰는 claim은 unused로
 - 최근 작업 (2026-11-11 · Claude Code): 2부 대본 v1 초안 script-v1-draft.md(약 523음절·약 99초 추정, 인용 2개), Notion 본문 게시
@@ -32,3 +32,46 @@
   - 3-1a: 윤원형 집안 차림(아이보리 모시 직령·망건), 엽전 없음. 4-1a·4-1b·7-1a: 종이 글씨는 판독 불가 획만.
   - 5-1b 이후 명종은 청년(20~30대) 시트, 그 전은 소년 시트. 8-1a: SH-42 3-2a 치맛자락 모티프와 호응. 8-1b: 백성 상징 장면(특정 인물·관리 없음). 8-1c: 내레이션 짧음(약 2초), 8초 클립에서 끝 프레임 유지.
 - 끝난 뒤 기록: generation-log·images/sources, manifest path·sha256, 영상화 프롬프트 보정, 모아 보기, WORK_STATE·HANDOFF, `--stage draft`.
+
+## Codex 기준 시트 생성 · 2026-11-11
+
+- 공용 기준 시트 3장 생성·원본 크기로 SH-42/images/refs 저장. 생성 도구 image_gen, 프롬프트는 기존 reference-sheet v01.
+- 모아 보기: episodes/SH-42/images/SH-42_reference-overview_v01.jpg. 로그: episodes/SH-42/images/generation-log-refs-v01.json.
+- 시각 확인: 인물별 색·수염·연령 구분 및 관의 챙 없음 확인. 왕 시트는 즉위 전 소년 복건·청록 포를 별도 도해하지 않아 장면 생성 때 명시 필요.
+- 승인 ① 대기. manifest pass·장면 생성은 승인 후 진행. 커밋하지 않음.
+
+- 2026-11-11 사용자 “응 확인했어”: 공용 기준 승인 ①. Codex 장면 생성 진행.
+
+## Codex 장면 생성 · 2026-11-11
+
+- 기준 커밋: 2929d6e. 공용 기준 승인 ①: 사용자 “응 확인했어”.
+- 18장 생성 및 선택본 1080×1920 저장. 원본·이전 생성본 로컬 보존, 생성 도구 image_gen.
+- 점검: qa/image-review-v01.md. 영상화 프롬프트 실제 이미지에 맞게 보정.
+- 사용자 승인 ② 대기. 공통 인물 합본은 episodes/SH-42/images/SH-42_SH-43_character-overview_v01.jpg.
+- 자동 보정 1회 뒤 남은 항목은 점검표에 △ 표시. 추가 자동 재생성 안 함.
+- 커밋 안 함. 라이브러리 승격은 승인 ②에서 재사용 계획 확인 후 결정.
+
+- 검사: `quality_gate validate --stage draft` pass(구조 검사; 최종 승인과 구분).
+
+## 사용자 피드백 · 2026-11-11
+
+- 2026-11-11 사용자 “8-1b 만 수정하고 나머지는 좋아 / 다음편에도 재사용할 수도 있어”
+- 17장 승인, 8-1b만 v02 재생성·영상화 프롬프트 보정, 사용자 재확인 대기. 수정 첫 시도 도구 출력 거절 후 성인 농민 장면으로 생성.
+- 기준 시트 LIB-J16-QUEEN·KINGS·YUN_v01 승격(원본 크기·해시 유지), 두 manifest 경로 동시 고정. 커밋 안 함.
+
+## 이미지 확정 · 2026-11-12
+
+- 2026-11-12 사용자 “응 이걸로 하자” — SH-43 8-1b v02 수정본 승인, 두 편 전체 장면 승인 ② 완료
+- 18장(8-1b v02 포함) 확정, image·consistency pass. 공용 기준 시트 라이브러리 승격 완료.
+- 다음: 4단계 업로드 정보·인계 검수·패키지 작성. 아직 인계완료 아님. 커밋하지 않음.
+
+## 4단계 인계 · 2026-11-12 (Claude Code)
+
+- 사용자 지시 “sh-42, 43 편 이미지 제작 완료했어 다음단계 진행하자”.
+- 작성: publish/youtube-upload_v01.md(제목·설명·고정 댓글·태그·AI 공개 설정, 썸네일 사용자 선택 대기), HANDOFF.md 인계본(미확인 범위), qa/handoff-review-v01.md.
+- 정리: storyboard.csv 이미지·이미지 프롬프트 경로가 v02 교체 숏(5-1b·6-1a·7-1a·7-1b·8-1b)에서 v01을 가리켜 manifest에 맞춤, 대체된 v01 이미지 프롬프트 삭제(원문 Git). manifest version handoff-01·workflow_stage handoff.
+- 지문 510a3900a72b… 네 검수 역할 기록(history는 대본·claims 불변, 판단 유지), `--stage handoff` pass.
+- 패키지: deliveries/SH-43_handoff-01_510a3900a72b/ (shots 18개, 이미지 18+모션 18+README, 원본 해시 전부 일치). 이전 패키지 없음.
+- Notion: 제작상태 인계완료, 인계패키지·인계일·이미지버전·다음작업 갱신. 커밋하지 않음.
+- 다음: 사용자 외부 영상 제작(시작 시 Notion 영상 작업중).
+- 2026-11-12 재인계(Claude Code): 사용자 지시(익선관·사모 영상화 변형 재발 방지)로 모자가 나오는 숏의 영상화 프롬프트에 ‘단단한 한 덩어리·머리와 함께만 움직임’ 문장 추가(SH-43은 2-1b·2-1c·3-1b 모자 고정 문장 신규), HANDOFF 모자·카메라 안내 갱신. 동작·카메라·이미지 불변. 지문 8776fa10549c, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_510a3900a72b/ 삭제 → deliveries/SH-43_handoff-01_8776fa10549c/ 생성, Notion 인계패키지 갱신.

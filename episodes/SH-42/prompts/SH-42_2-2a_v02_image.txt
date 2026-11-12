@@ -10,3 +10,5 @@ Keep the upper 22-33% of the frame calm and low in detail for later subtitles; k
 No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon huge wigs (gache) or short jackets, no dangui, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings; no blood, no injury, nothing gruesome.
 
 OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+CRITICAL: Keep the woman's ENTIRE face and hair fully inside frame, at least 12 percent away from edges.

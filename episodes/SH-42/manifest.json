@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-42",
-  "version": "draft-01",
+  "version": "handoff-01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -33,62 +33,86 @@
     {
       "id": "MUNJEONG",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "문정왕후 대비기(1544~1565, 40대 중반~60대)",
       "basis": "생몰 1501~1565=[확인](claims), 복식=15세기 왕실 여성 착장 연장 [재구성](library/eras/joseon-16c.md), 얼굴=[재구성](초상 없음)",
       "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-queen_v01.txt",
       "description": "Queen Munjeong as queen dowager in her mid-forties to fifties: slender, upright posture, oval face with high cheekbones, thin arched brows, sharp intelligent narrow eyes, a small firm mouth, a composed, commanding and slightly cold expression; black hair parted in the middle and wound into a neat, modest braided updo around the crown of the head, held by a few gold and jade hairpins (no tall wig); a long hip-length deep plum-purple silk jacket with a narrow white collar strip and a small tie, over a wide, floor-length deep navy silk skirt with one woven gold band near the hem.",
-      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+      "shared": "SH-42·SH-43 공용 라이브러리 기준 시트. 같은 파일·해시 사용, 대상 인물·연령 명시.",
+      "path": "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png",
+      "sha256": "77c8a55c0d17a50e080ca9a358d537c31e205a98880de4e2ce3b77671c9ee038",
+      "approval_note": "2026-11-11 사용자 “응 확인했어” — 공용 기준 시트 승인 ①",
+      "library_id": "LIB-J16-QUEEN"
     },
     {
       "id": "MUNJEONG-YOUNG",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "문정왕후 왕비기(1517~1530년대, 17~30대)",
       "basis": "MUNJEONG과 같은 얼굴 골격의 젊은 단계. 복식 [재구성]",
       "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-queen_v01.txt",
       "description": "The same woman as a young queen at about seventeen to thirty-five: the same face structure, smoother youthful skin and softer cheeks, calm, composed and watchful eyes; the same modest braided updo with fewer gold hairpins; a long hip-length rose-red silk jacket with a deep green collar and a small tie, over a wide, floor-length deep blue silk skirt.",
-      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+      "shared": "SH-42·SH-43 공용 라이브러리 기준 시트. 같은 파일·해시 사용, 대상 인물·연령 명시.",
+      "path": "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png",
+      "sha256": "77c8a55c0d17a50e080ca9a358d537c31e205a98880de4e2ce3b77671c9ee038",
+      "approval_note": "2026-11-11 사용자 “응 확인했어” — 공용 기준 시트 승인 ①",
+      "library_id": "LIB-J16-QUEEN"
     },
     {
       "id": "INJONG",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "인종 청년기(세자 1520~1544 / 왕 1544~1545, 20대 후반~30세)",
       "basis": "생몰 1515~1545=[확인](claims), 왕 시절 흰 상복=사용자 선택 2026-11-11(중종 상중, 형태 [재구성]), 세자 흑색 포=[재구성](joseon-15c 세자 기준 연장), 얼굴=[재구성]",
       "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-kings_v01.txt",
       "description": "Injong at about twenty-five to thirty: tall and very slender, slightly frail, a long gentle face, kind sorrowful eyes, a thin sparse black moustache and a short thin beard, pale complexion. As king in mourning (1544-1545): a plain off-white undyed round-collared robe with no dragon roundel and a black horn belt. As crown prince (before 1544): a very dark navy-black round-collared robe with no gold roundel and a black belt. In both: a black ikseongwan, one small close-fitting rigid black cap with a rounded lower part and two short rounded lobes standing upright at the back, no brim.",
-      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+      "shared": "SH-42·SH-43 공용 라이브러리 기준 시트. 같은 파일·해시 사용, 대상 인물·연령 명시.",
+      "path": "library/refs/joseon-16c/LIB-J16-KINGS_v01.png",
+      "sha256": "53cc9128e09bf56d3613b3b32d1b375ab7ce37b12ae1ab37f82a0938c1dac3c2",
+      "approval_note": "2026-11-11 사용자 “응 확인했어” — 공용 기준 시트 승인 ①",
+      "library_id": "LIB-J16-KINGS"
     },
     {
       "id": "MYEONGJONG-CHILD",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "명종 소년기(경원대군~즉위 초, 8~12세)",
       "basis": "1534년생·1545년 12세 즉위=[확인](claims), 곤룡포·익선관=[확인 제도](1444 이후), 대군 시절 포·복건=[재구성], 얼굴=[재구성]",
       "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-kings_v01.txt",
       "description": "Myeongjong as a boy of about twelve: slim, a round soft face, large solemn dark eyes, no facial hair. As king (1545): a bright crimson round-collared royal robe slightly too large for him, with round gold five-claw dragon roundels on the chest and shoulders, a jade belt and a small black ikseongwan (one small rigid black cap with a rounded lower part and two short rounded lobes at the back, no brim). As prince before 1545: a dark blue-green robe and a soft black cloth cap.",
-      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+      "shared": "SH-42·SH-43 공용 라이브러리 기준 시트. 같은 파일·해시 사용, 대상 인물·연령 명시.",
+      "path": "library/refs/joseon-16c/LIB-J16-KINGS_v01.png",
+      "sha256": "53cc9128e09bf56d3613b3b32d1b375ab7ce37b12ae1ab37f82a0938c1dac3c2",
+      "approval_note": "2026-11-11 사용자 “응 확인했어” — 공용 기준 시트 승인 ①",
+      "library_id": "LIB-J16-KINGS"
     },
     {
       "id": "YUNIM",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "윤임(1487~1545, 50대 후반)",
       "basis": "생몰=[확인](claims), 단령·사모·흉배=16세기 관원 기준 [재구성](흉배 문양 단정 안 함), 얼굴=[재구성]",
       "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-yun_v01.txt",
       "description": "Yun Im, a senior official at about fifty-five to fifty-eight: sturdy build, a broad square face, deep-set stern eyes, thick grey-streaked eyebrows and a long grey-streaked beard; a dark navy-blue round-collared official robe (dallyeong) with a small hazy embroidered square badge on the chest (pattern indistinct), a gold-decorated belt and a black samo cap: one rigid black cap with a rounded crown slightly higher at the back and two short flat wings sticking out sideways, no brim.",
-      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+      "shared": "SH-42·SH-43 공용 라이브러리 기준 시트. 같은 파일·해시 사용, 대상 인물·연령 명시.",
+      "path": "library/refs/joseon-16c/LIB-J16-YUN_v01.png",
+      "sha256": "c7cf230cca4d1e1a6aac344370750deba0773acd39bfe5abdfa5c50493425f6d",
+      "approval_note": "2026-11-11 사용자 “응 확인했어” — 공용 기준 시트 승인 ①",
+      "library_id": "LIB-J16-YUN"
     },
     {
       "id": "YUNWONHYEONG",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "윤원형(?~1565, 40~50대)",
       "basis": "문정왕후 동생=[확인](claims), 단령·사모·흉배=[재구성], 집안 차림(모시 직령·망건)=[재구성], 얼굴=[재구성]",
       "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-yun_v01.txt",
       "description": "Yun Won-hyeong, an official in his forties to fifties: lean, a sharp angular face, narrow calculating eyes, a thin long moustache and a pointed goatee, a faint self-satisfied smile; a muted dark red round-collared official robe (dallyeong) with a small hazy embroidered square badge on the chest (pattern indistinct), a gold-decorated belt and a black samo cap: one rigid black cap with a rounded crown slightly higher at the back and two short flat wings sticking out sideways, no brim. At home: an ivory ramie robe, a black horsehair headband and a topknot.",
-      "shared": "SH-42 소유·SH-43 공용: 같은 기준 이미지 파일(같은 경로·sha256)을 두 편이 함께 쓴다. 다시 생성하지 않는다. 승인 뒤 library/refs/joseon-16c로 승격해 두 편 manifest를 library 경로로 고정."
+      "shared": "SH-42·SH-43 공용 라이브러리 기준 시트. 같은 파일·해시 사용, 대상 인물·연령 명시.",
+      "path": "library/refs/joseon-16c/LIB-J16-YUN_v01.png",
+      "sha256": "c7cf230cca4d1e1a6aac344370750deba0773acd39bfe5abdfa5c50493425f6d",
+      "approval_note": "2026-11-11 사용자 “응 확인했어” — 공용 기준 시트 승인 ①",
+      "library_id": "LIB-J16-YUN"
     },
     {
       "id": "QUEEN-ROOM",
@@ -160,7 +184,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 2.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_1-1a_v01.png",
+          "image_sha256": "de735f1ef0ab9d9dadf1174c4550f700171c1a6d2eb672cfd4f64e533cce795c"
         },
         {
           "id": "1-1b",
@@ -172,7 +198,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 4.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_1-1b_v01.png",
+          "image_sha256": "9c2856e50e71219311a4ba1500711ac54b9eb88a286e7bf7a41b75c22dee013a"
         }
       ]
     },
@@ -194,7 +222,9 @@
             "BIRTH-ROOM"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_2-1a_v01.png",
+          "image_sha256": "061754d00796f559703f2ee6fdb2e07e727553365aa62e4a338c766bb4ef3132"
         },
         {
           "id": "2-1b",
@@ -205,7 +235,9 @@
             "PALACE-COURT"
           ],
           "estimated_duration_seconds": 3.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_2-1b_v01.png",
+          "image_sha256": "df68eec8d9b2851e1bc89c809c7d9ab388224fe0de4bbe6072b697e13bfcbb03"
         }
       ]
     },
@@ -219,7 +251,7 @@
       "shots": [
         {
           "id": "2-2a",
-          "image_prompt": "episodes/SH-42/prompts/SH-42_2-2a_v01_image.txt",
+          "image_prompt": "episodes/SH-42/prompts/SH-42_2-2a_v02_image.txt",
           "motion_prompt": "episodes/SH-42/prompts/SH-42_2-2a_v01_motion.txt",
           "reference_ids": [
             "INJONG",
@@ -227,7 +259,9 @@
             "PALACE-COURT"
           ],
           "estimated_duration_seconds": 5.9,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_2-2a_v02.png",
+          "image_sha256": "2377e3c3903409433c29f08763cc2b73f44faed057e8c30243f6a0feed11b541"
         }
       ]
     },
@@ -250,7 +284,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 6.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_3-1a_v01.png",
+          "image_sha256": "49d0d59119ea5bedaca785858d8d73afd4fa790c2c86d34e4198fe8c9457cb80"
         },
         {
           "id": "3-1b",
@@ -261,7 +297,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 3.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_3-1b_v01.png",
+          "image_sha256": "8c8f97248cbc83c58d94364ed8da8434415cb0321404042bd8e91c69559c228d"
         }
       ]
     },
@@ -283,7 +321,9 @@
             "PALACE-COURT"
           ],
           "estimated_duration_seconds": 6.6,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_3-2a_v01.png",
+          "image_sha256": "8ce7708cbe81231ffe325d68e6e3cb697948528f0f56e4f26c89ab366657e7f5"
         }
       ]
     },
@@ -308,7 +348,9 @@
             "PALACE-COURT"
           ],
           "estimated_duration_seconds": 5.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_4-1a_v01.png",
+          "image_sha256": "a4e6907652bec84422625a96f338c1d6efa7dfe4db678804641774f051f6ba6a"
         },
         {
           "id": "4-1b",
@@ -321,7 +363,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 3.8,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_4-1b_v01.png",
+          "image_sha256": "a1275ad59f7c2d8d188823205d2832cc6f2b95dec9e6e429f1d221e0c1b7e9b3"
         },
         {
           "id": "4-1c",
@@ -334,7 +378,9 @@
             "PALACE-COURT"
           ],
           "estimated_duration_seconds": 5.1,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_4-1c_v01.png",
+          "image_sha256": "796920e4f92a6dd7edd755e0fe37dfc40c2d2361444c4a89e1629098713dcb5f"
         }
       ]
     },
@@ -358,7 +404,9 @@
             "THRONE-HALL"
           ],
           "estimated_duration_seconds": 7.2,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_5-1a_v01.png",
+          "image_sha256": "99b1c3c3afb11b7c5f1d4272616d0001d5b6e29ef24057c509d59c3befc1367f"
         }
       ]
     },
@@ -379,7 +427,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 7.2,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_5-2a_v01.png",
+          "image_sha256": "07a5dd7c99be2dd7997a4a19a3f831cd37d08bf67385bacec99e646e4332dec6"
         }
       ]
     },
@@ -400,7 +450,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 4.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_6-1a_v01.png",
+          "image_sha256": "7daba60b2d0486885fb11fe420ab6304b9008f6d13f5c9a34bee62c847c27c2b"
         },
         {
           "id": "6-1b",
@@ -412,7 +464,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 5.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_6-1b_v01.png",
+          "image_sha256": "38f7bc32b61b2b09617942a848492149fc8524936849a81703317ba249c58973"
         }
       ]
     },
@@ -436,7 +490,9 @@
             "SICKROOM"
           ],
           "estimated_duration_seconds": 5.3,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_7-1a_v01.png",
+          "image_sha256": "9c9798618c9730b9e2417a408f71f7457e52c93b00bd020e6975a54dc81d34cd"
         },
         {
           "id": "7-1b",
@@ -448,11 +504,13 @@
             "SICKROOM"
           ],
           "estimated_duration_seconds": 6.2,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_7-1b_v01.png",
+          "image_sha256": "53796b7182ce9af296a321a4ea9f09932b3bfca64567622e3efe655de8864e42"
         },
         {
           "id": "7-1c",
-          "image_prompt": "episodes/SH-42/prompts/SH-42_7-1c_v01_image.txt",
+          "image_prompt": "episodes/SH-42/prompts/SH-42_7-1c_v02_image.txt",
           "motion_prompt": "episodes/SH-42/prompts/SH-42_7-1c_v01_motion.txt",
           "reference_ids": [
             "MYEONGJONG-CHILD",
@@ -460,7 +518,9 @@
             "QUEEN-ROOM"
           ],
           "estimated_duration_seconds": 3.0,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_7-1c_v02.png",
+          "image_sha256": "f32c1d244d44bbe5ab9c636a0891518f1e1ebc264ffeaa189e36af009586e9e1"
         }
       ]
     },
@@ -483,13 +543,16 @@
             "THRONE-HALL"
           ],
           "estimated_duration_seconds": 4.7,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-42/images/SH-42_8-1a_v01.png",
+          "image_sha256": "2e7ef1ed3192a246c0c0f03ee402d51941744b314c10f1ab18075e5a6518b79f"
         }
       ]
     }
   ],
   "review_file": "episodes/SH-42/qa/review.json",
   "notion_page_id": "414aeb6ca5a98191bd53c8670d0b6be7",
-  "workflow_stage": "draft",
-  "scene_plan_approval": "2026-11-11 사용자 “이대로 진행” — 장면 19숏 구성·참조(기준 시트 queen·kings·yun 3장, SH-42·43 공용) 확인, 인종 왕 시절 흰 상복·16세기 고증은 15세기 기준 연장(사용자 선택), 사용자 “1부와 2부에 겹치는 등장인물이 … 이미지로 만들때 고려되게” → 기준 이미지 공용·두 편 이어서 생성·합본 비교. 이미지 검수 아님"
+  "workflow_stage": "handoff",
+  "scene_plan_approval": "2026-11-11 사용자 “이대로 진행” — 장면 19숏 구성·참조(기준 시트 queen·kings·yun 3장, SH-42·43 공용) 확인, 인종 왕 시절 흰 상복·16세기 고증은 15세기 기준 연장(사용자 선택), 사용자 “1부와 2부에 겹치는 등장인물이 … 이미지로 만들때 고려되게” → 기준 이미지 공용·두 편 이어서 생성·합본 비교. 이미지 검수 아님",
+  "scene_image_approval": "2026-11-11 사용자 “8-1b 만 수정하고 나머지는 좋아 / 다음편에도 재사용할 수도 있어” — 19장 승인, 7-1c 관 형태 차이를 안내받고 현행 사용 승인. / 2026-11-12 사용자 “응 이걸로 하자” — SH-43 8-1b v02 수정본 승인, 두 편 전체 장면 승인 ② 완료"
 }

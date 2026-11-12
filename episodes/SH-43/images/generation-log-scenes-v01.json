@@ -1,0 +1,302 @@
+[
+  {
+    "shot": "1-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_1-1a_v01.png",
+    "image": "episodes/SH-43/images/SH-43_1-1a_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "2a0972fca773ca692ec8601d3fe57b0441a32e30f4550383e2e37574021a5a9c",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_1-1a_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "1-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_1-1b_v01.png",
+    "image": "episodes/SH-43/images/SH-43_1-1b_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "3106edda175ff070493a8c6e534de7be0d4be6516ba41f1ea004f6df72ef87b4",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_1-1b_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "2-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_2-1a_v01.png",
+    "image": "episodes/SH-43/images/SH-43_2-1a_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "557aada597b72d38e818ca2cc1e82349379cad011f9e9cb06e0f85bbfb2342fb",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_2-1a_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "2-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_2-1b_v01.png",
+    "image": "episodes/SH-43/images/SH-43_2-1b_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "bd35e8175538dda4e4f052006fa7bdadbd83ca070a05d00503862df4a239ef77",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_2-1b_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "2-1c",
+    "source": "episodes/SH-43/images/sources/SH-43_2-1c_v01.png",
+    "image": "episodes/SH-43/images/SH-43_2-1c_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "9487970f5802db41694da1ac9edcc8aa42329108ab3fad0492862964de86b639",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_2-1c_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "3-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_3-1a_v01.png",
+    "image": "episodes/SH-43/images/SH-43_3-1a_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "177ad24b6a5953e058cb82cfab57bb73998e2fb508261ad61d59f36904e64413",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_3-1a_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "3-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_3-1b_v01.png",
+    "image": "episodes/SH-43/images/SH-43_3-1b_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "7018c8f41bae329e36d741b6c75d0cac08a88d43c28556a920154125c2d8bd25",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_3-1b_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "4-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_4-1a_v01.png",
+    "image": "episodes/SH-43/images/SH-43_4-1a_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "57e35ce51be3e5c7229ec77b831a5f7d48f96958e2dd4d0b3bbf301a0b353d78",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_4-1a_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "4-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_4-1b_v01.png",
+    "image": "episodes/SH-43/images/SH-43_4-1b_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "f80f40a4a92728f31d3f144d169464f165795f1cb1ef902a067acdf03bb60635",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_4-1b_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "5-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_5-1a_v01.png",
+    "image": "episodes/SH-43/images/SH-43_5-1a_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "f399fb8c1ad5d1ae2fc9f24b4c962b5feea51b869464a306263ad9831902da41",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_5-1a_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "5-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_5-1b_v01.png",
+    "image": "episodes/SH-43/images/SH-43_5-1b_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "ea92fa510e17ed4c5e12660c89e0cc376567f5e5a89f96fb0b467aeaa974bc49",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_5-1b_v01_image.txt",
+    "status": "superseded_retained_local"
+  },
+  {
+    "shot": "6-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_6-1a_v01.png",
+    "image": "episodes/SH-43/images/SH-43_6-1a_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "68ff32b6617ebb48efef184681bf6cb42dea6ba7e1bf35df0d25b122601348e3",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_6-1a_v01_image.txt",
+    "status": "superseded_retained_local"
+  },
+  {
+    "shot": "6-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_6-1b_v01.png",
+    "image": "episodes/SH-43/images/SH-43_6-1b_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "3369d0797c2d859a793cad18ab2abb60e34e1e8616c2ca3588aecff2b7cee1a8",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_6-1b_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "7-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_7-1a_v01.png",
+    "image": "episodes/SH-43/images/SH-43_7-1a_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "43c534d060a669c2617f37b9b365a5052a556b8df158cb5a9827fd6b0a3f09ff",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_7-1a_v01_image.txt",
+    "status": "superseded_retained_local"
+  },
+  {
+    "shot": "7-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_7-1b_v01.png",
+    "image": "episodes/SH-43/images/SH-43_7-1b_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "2dbaadb0fe283fff5d3544c90b1d7d9b7f216df7c6780a53eb3d5ec827d9b2e6",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_7-1b_v01_image.txt",
+    "status": "superseded_retained_local"
+  },
+  {
+    "shot": "8-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_8-1a_v01.png",
+    "image": "episodes/SH-43/images/SH-43_8-1a_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "13f31c61b3453a50217acabcabaa012d420fd595881676998bc9fe43820c4f95",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_8-1a_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "8-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_8-1b_v01.png",
+    "image": "episodes/SH-43/images/SH-43_8-1b_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "6170585e7a0a199f69d43f92ded3ce5913cee573b3a50681c15e447c32222f4f",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_8-1b_v01_image.txt",
+    "status": "superseded_retained_local"
+  },
+  {
+    "shot": "8-1c",
+    "source": "episodes/SH-43/images/sources/SH-43_8-1c_v01.png",
+    "image": "episodes/SH-43/images/SH-43_8-1c_v01.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "1c0082f7dcff64153d22a1f9818d5adf1fded7343b3af988cc175505ea92e9ec",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_8-1c_v01_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "5-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_5-1b_v02.png",
+    "image": "episodes/SH-43/images/SH-43_5-1b_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "c33487c852b911ea1a5090bd2644cb838f5ad984dbfff725aeaf0227799db2a1",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_5-1b_v02_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "6-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_6-1a_v02.png",
+    "image": "episodes/SH-43/images/SH-43_6-1a_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "8bfadfd723b6717864877cc43ca000d2fa8e1cf471a1ddb9e6ed5727315a6c24",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_6-1a_v02_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "7-1a",
+    "source": "episodes/SH-43/images/sources/SH-43_7-1a_v02.png",
+    "image": "episodes/SH-43/images/SH-43_7-1a_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "82163f2a52b292fc90a6cfd3a31e7e6007617a3bb4f5afba231446534a7da971",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_7-1a_v02_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "7-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_7-1b_v02.png",
+    "image": "episodes/SH-43/images/SH-43_7-1b_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "3d5c5559ba5abd1fa99538beff5263986fe82cebfc38ec804b833e042e89c374",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_7-1b_v02_image.txt",
+    "status": "selected_pending_user_approval"
+  },
+  {
+    "shot": "8-1b",
+    "source": "episodes/SH-43/images/sources/SH-43_8-1b_v02.png",
+    "image": "episodes/SH-43/images/SH-43_8-1b_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "6a7e4011ef8f74114791dd9fb556a81aa59225c4ed0da36b4b6a39a65d41f8ab",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-43/prompts/SH-43_8-1b_v02_image.txt",
+    "status": "selected_user_approved",
+    "approval_note": "2026-11-12 사용자 “응 이걸로 하자” — SH-43 8-1b v02 수정본 승인, 두 편 전체 장면 승인 ② 완료"
+  }
+]

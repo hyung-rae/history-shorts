@@ -1,0 +1,35 @@
+[
+  {
+    "path": "episodes/SH-42/images/refs/SH-42_REF-QUEEN_v01.png",
+    "sha256": "77c8a55c0d17a50e080ca9a358d537c31e205a98880de4e2ce3b77671c9ee038",
+    "size": [
+      1536,
+      1024
+    ],
+    "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-queen_v01.txt",
+    "tool": "image_gen",
+    "status": "pending_user_approval"
+  },
+  {
+    "path": "episodes/SH-42/images/refs/SH-42_REF-KINGS_v01.png",
+    "sha256": "53cc9128e09bf56d3613b3b32d1b375ab7ce37b12ae1ab37f82a0938c1dac3c2",
+    "size": [
+      1774,
+      887
+    ],
+    "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-kings_v01.txt",
+    "tool": "image_gen",
+    "status": "pending_user_approval"
+  },
+  {
+    "path": "episodes/SH-42/images/refs/SH-42_REF-YUN_v01.png",
+    "sha256": "c7cf230cca4d1e1a6aac344370750deba0773acd39bfe5abdfa5c50493425f6d",
+    "size": [
+      1536,
+      1024
+    ],
+    "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-yun_v01.txt",
+    "tool": "image_gen",
+    "status": "pending_user_approval"
+  }
+]

@@ -213,6 +213,72 @@
         "SH-37은 50세 삽입 얼굴을 기준으로 연령 변형"
       ],
       "status": "active"
+    },
+    {
+      "library_id": "LIB-J16-QUEEN",
+      "version": "v01",
+      "path": "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png",
+      "sha256": "77c8a55c0d17a50e080ca9a358d537c31e205a98880de4e2ce3b77671c9ee038",
+      "kind": "person",
+      "subject": "문정왕후 왕비기·대비기 공용 시트",
+      "era": "1517–1565",
+      "source_episode": "SH-42",
+      "source_path": "episodes/SH-42/images/refs/SH-42_REF-QUEEN_v01.png",
+      "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-queen_v01.txt",
+      "basis": "얼굴·일상 복식 재구성, library/eras/joseon-16c.md 기준",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-11",
+      "qa": "episodes/SH-42/qa/reference-review-v01.md",
+      "known_limits": [
+        "초상에 근거한 실제 얼굴 아님",
+        "같은 시트에 여러 인물·연령 포함: 사용 대상 명시 필수",
+        "명종 즉위 전 청록 포·복건은 시트에 별도 도해되지 않음"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J16-KINGS",
+      "version": "v01",
+      "path": "library/refs/joseon-16c/LIB-J16-KINGS_v01.png",
+      "sha256": "53cc9128e09bf56d3613b3b32d1b375ab7ce37b12ae1ab37f82a0938c1dac3c2",
+      "kind": "person",
+      "subject": "인종 상복·세자복 및 명종 소년·청년 공용 시트",
+      "era": "1517–1565",
+      "source_episode": "SH-42",
+      "source_path": "episodes/SH-42/images/refs/SH-42_REF-KINGS_v01.png",
+      "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-kings_v01.txt",
+      "basis": "얼굴·일상 복식 재구성, library/eras/joseon-16c.md 기준",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-11",
+      "qa": "episodes/SH-42/qa/reference-review-v01.md",
+      "known_limits": [
+        "초상에 근거한 실제 얼굴 아님",
+        "같은 시트에 여러 인물·연령 포함: 사용 대상 명시 필수",
+        "명종 즉위 전 청록 포·복건은 시트에 별도 도해되지 않음"
+      ],
+      "status": "active"
+    },
+    {
+      "library_id": "LIB-J16-YUN",
+      "version": "v01",
+      "path": "library/refs/joseon-16c/LIB-J16-YUN_v01.png",
+      "sha256": "c7cf230cca4d1e1a6aac344370750deba0773acd39bfe5abdfa5c50493425f6d",
+      "kind": "person",
+      "subject": "윤임·윤원형 공용 시트",
+      "era": "1517–1565",
+      "source_episode": "SH-42",
+      "source_path": "episodes/SH-42/images/refs/SH-42_REF-YUN_v01.png",
+      "prompt": "episodes/SH-42/prompts/SH-42_reference-sheet-yun_v01.txt",
+      "basis": "얼굴·일상 복식 재구성, library/eras/joseon-16c.md 기준",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-11",
+      "qa": "episodes/SH-42/qa/reference-review-v01.md",
+      "known_limits": [
+        "초상에 근거한 실제 얼굴 아님",
+        "같은 시트에 여러 인물·연령 포함: 사용 대상 명시 필수",
+        "명종 즉위 전 청록 포·복건은 시트에 별도 도해되지 않음"
+      ],
+      "status": "active"
     }
   ]
 }

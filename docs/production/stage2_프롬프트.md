@@ -25,10 +25,12 @@
      Use the supplied image as the exact starting frame.
      <시작 장면 한 문장: 누가·어디서·무엇과>
      Motion: <작은 동작 1개>
-     Camera: <느린 카메라 이동 1개>
-     Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-     Approximate narration: about N seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.
+     Camera: very slow, smooth push-in, steady and level; no cuts, no fast moves.
+     No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
+     Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+     Target clip length: 8 seconds; keep the same slow movement going for the whole clip.
      ```
+     - **narration 줄 금지·무음·느린 카메라 기본**(사용자 결정 2026-11-12, SH-42 2-2a): 예전 양식의 `Approximate narration: about N seconds` 줄을 소리까지 만드는 영상 툴이 ‘화면 인물이 말한다’로 받아 인물이 독백하는 영상이 나왔다. 동작·카메라를 다 멈춰 둔 숏일수록 심했다. 내레이션 길이는 장면표·패키지 README에만 두고 영상화 프롬프트에는 쓰지 않는다. 위 양식처럼 무음 줄을 넣고, Motion 끝에 `Throughout the clip, small continuous natural movement: clothes and hair stir slightly.`를 붙인다. 사용자는 말하는 독백보다 느린 카메라 이동과 작은 움직임을 원한다. 그래서 아래 SH-39의 ‘카메라 고정’ 대신 아주 느린 푸시인을 기본으로 하고, 관 숏은 ‘한 덩어리’ 문장으로 관을 지킨다(SH-41 6-2b가 푸시인 + 그 문장으로 유지됨).
      - **관·모자 보존**(사용자 결정 2026-11-08, SH-36 5-1a): 영상화 중 관 모양이 섞여 깨진 적이 있다(사모 + 갓 챙·높은 대우가 합쳐짐). 인물이 관·모자를 쓰면 Keep 줄 앞에 그 관 이름과 모양을 한 문장으로 고정한다. 예: `Keep his black gauze samo cap exactly as in the frame: one rigid rounded cap with small side wings, no brim, no tall crown, never changing shape.` 관이 잘 보이는 숏은 크게 숙이기·고개 돌리기·얼굴 클로즈업 푸시인을 피하고, 시선·손·작은 고개 끄덕임과 상반신까지의 푸시인으로 쓴다.
        - **관이 보이는 숏은 움직임 최소화**(사용자 결정 2026-11-08, SH-33 1-1a): 정면 시작 이미지에서 고개를 옆으로 돌리게 하자 영상 툴이 보지 못한 관의 옆·뒷모습을 지어냈다(익선관 날개 뒤에 덩어리가 하나 더 붙고 목 뒤로 끈이 생김). 금지 문구를 늘리거나 눈동자만 움직이게 하지 말고(어색함), 동작 자체를 숨쉬기·눈 깜박임·손가락 정도로 작게 잡아 관 각도가 시작 이미지 그대로 유지되게 한다. 익선관 예: `Keep the king's black two-tiered ikseongwan exactly as in the frame: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, never changing shape.`
        - **관 이름 대신 모양, 카메라 고정**(사용자 결정 2026-11-09, SH-39 1-1a): 관 이름(samo·ikseongwan)과 푸시인을 쓴 프롬프트에서 익선관·사모 둘 다 넓은 반투명 챙이 붙고 관이 높게 쌓인 갓처럼 변했다. 카메라를 `static, locked-off camera at the same framing. No zoom, no push-in.`으로 고정하고, 관 이름 없이 인물별 겉모습으로 적은 뒤 챙 없음을 명시하자 유지됐다(사용자 확인). 위 두 예시 대신 이 형식을 쓴다. 형식: `Keep every hat exactly as in the starting frame, never changing shape or size. The king's hat: a black cap with a rounded lower part and two rounded lobes standing upright at the back. The red-robed official's hat: a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers.`
@@ -38,6 +40,7 @@
      - **말하기·입 모양 최소**(사용자 결정 2026-11-12, SH-42 영상 작업 중): 인물이 말하거나 입술이 크게 움직이는 영상은 자제한다. 대사가 있는 줄도 Motion에 `speaks`·`lips move`·`shouts`를 쓰지 않고 눈썹·눈·손·어깨 같은 표정·몸짓으로 감정을 보인다. 입이 벌어진 시작 이미지는 `her open mouth holds the same shape, barely moving, with no talking movement`처럼 그 모양을 유지시킨다. 모든 숏의 Keep 줄 앞에 `No talking: every mouth stays as in the starting frame, with at most a tiny movement.`를 넣는다. 장면 이미지를 기획할 때도 대사 장면은 입을 다물었거나 살짝 벌린 순간으로 잡는다.
      - **정책 오류 피하기**(사용자 결정 2026-11-08, SH-33 5-2a): Google 영상 툴이 `Prince Yeongeung`·`Lady Song` 같은 실존 인물 이름과 `No touching`·`No kissing, embracing, hand-holding` 같은 신체 접촉 금지 문구가 든 프롬프트를 약관 위반으로 막았다. 이름을 빼고 겉모습으로 쓰면(`a young man in a grey robe`, `a young woman holding a lantern`) 통과했다. 영상화 프롬프트에는 인물 이름 대신 겉모습을 쓰고, 접촉·성적 행위·폭력을 금지 문구로 적지 않는다. 그런 동작은 Motion에 넣지 않는 것으로 막는다.
      - **아기·아이 장면은 이미지부터 피해 가기**(사용자 결정 2026-11-12, SH-42 2-1a): 얼굴이 보이는 신생아 + 우는 유모 + 흰 천 덮인 자리(죽음 암시) 이미지가 Google 영상 툴의 ‘미성년자 관련 유해 콘텐츠’ 정책에 막혔다. 영상화 프롬프트에서 baby·newborn·rocking·죽음 암시를 모두 빼도 다시 막혔고, 이미지를 ‘안이 전혀 보이지 않는 천 꾸러미 + 눈물 없는 유모 옆모습 + 개어 둔 이불과 빈자리’로 다시 만들자 통과했다. 영상화할 장면 이미지에서 아기는 얼굴·손이 보이지 않게 감싼 꾸러미로 두고, 아기·아이와 죽음·상처·울음 같은 슬픈 암시를 한 화면에 같이 두지 않는다. 영상화 프롬프트에는 baby·newborn·child·infant 같은 단어를 쓰지 않고 겉모습(`a closed ivory cloth bundle`)으로 쓴다.
+     - **멀리 있는 작은 인물은 뒷모습으로**(사용자 결정 2026-11-12, SH-42 2-2a): 중경에 작게 선 소년의 얼굴이 영상화 중 계속 뭉개졌다. 푸시인을 크기 변화 없는 옆 이동·전체 초점·얼굴 선명 유지 문장으로 바꿔도 같았고, 이미지를 소년 뒷모습으로 바꾸자 잘 나왔다(사용자 확인). 영상화할 장면 이미지에서 화면 높이의 약 1/4보다 작게 보이는 인물은 얼굴이 보이지 않는 뒷모습이나 먼 실루엣으로 둔다. 얼굴이 꼭 필요한 인물은 전경에 크게 둔다. 영상화 프롬프트에는 `his back remaining toward the camera throughout the whole clip; he never turns his head or body, and no face or profile becomes visible`처럼 끝까지 돌아보지 않게 적는다.
      - 편 특유의 꼭 지킬 금지(예: 잔혹 묘사 금지, 얼굴 비공개)만 Keep 줄에 짧게 덧붙인다. Target clip length는 **모든 숏 8초**다(2026-11-09). N이 8초를 넘으면 8초 + 편집에서 끝 프레임 유지.
 4. **프롬프트**: 아래 양식으로 쓴다.
    - 기준 이미지: `prompts/<ID>_reference-sheet_vNN.txt`

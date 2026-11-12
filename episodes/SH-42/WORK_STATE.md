@@ -1,6 +1,6 @@
 # SH-42 작업 인계
 
-- 현재 작업자: 없음 (2026-11-12 Codex 2-1a v02 재인계 완료)
+- 현재 작업자: 없음 (2026-11-12 Codex 2-2a v03 재인계 완료)
 - 기준 커밋: 16c20b5
 - 최근 작업 (2026-11-10 · Claude Code): Notion 행 생성(ID SH-42, 제작상태 대본 작업중) → new_episode.py, manifest notion_page_id. 기획초안_v01(경쟁작 5건 포함), claims.json(S01~S21·C01~C33, 하위 조사 에이전트가 실록 WebFetch 열람, 전부 pending), script-v1-draft.md(약 460음절·약 85초 추정), Notion 본문에 v1 초안 게시. `--stage planning` pass
 - 다음 작업: 1부 v2 확정·사료 검수 완료(2026-11-11) → 2단계. 아래 ‘사용자 결정’ 절 참고
@@ -121,3 +121,27 @@
 - 이전 패키지 삭제: deliveries/SH-42_handoff-01_fc62e70cabc7.
 - 다음: 사용자 외부 영상화 재시도. 외부 도구 통과는 미확인. 커밋하지 않음.
 - 2026-11-12 사용자 보고 “생성됐다 이제” — 2-1a v02 Google 영상 툴 통과. 아기 장면 규칙을 docs/production/stage2_프롬프트.md에 추가(Claude Code).
+- 2026-11-12 재인계(Claude Code): 사용자 피드백(2-2a 인물 독백 영상)으로 모든 영상화 프롬프트에서 narration 줄 제거·무음·작은 연속 움직임·아주 느린 푸시인, 공통 규칙(stage2) 갱신. 지문 45620555d9dd, handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_b7ba0c2147a1/ 삭제 → deliveries/SH-42_handoff-01_45620555d9dd/ 생성, Notion 인계패키지 갱신.
+- 2026-11-12 재인계(Claude Code): 2-2a 소년 얼굴 뭉개짐 피드백 → 2-2a 모션만 소년 정지·얼굴 선명·크기 고정 옆 이동·전체 초점. 지문 3f515c1d8160, handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_45620555d9dd/ 삭제 → deliveries/SH-42_handoff-01_3f515c1d8160/ 생성, Notion 인계패키지 갱신.
+
+## Codex 요청 · 2-2a v03 (2026-11-12 · Claude Code 작성)
+
+- 경위: 2-2a 영상에서 중경의 작은 소년(세자 인종) 얼굴이 뭉개짐. 푸시인 → 크기 고정 옆 이동·얼굴 선명 유지 문장으로 바꿔도 계속 뭉개짐(사용자 보고). 사용자 결정 “그냥 이미지 교체하자 멀리있는 어린 인종은 뒷모습으로”.
+- 생성: `prompts/SH-42_2-2a_v03_image.txt` → `images/SH-42_2-2a_v03.png`(1080×1920, 원본 images/sources/). 첨부: LIB-J16-KINGS·QUEEN 시트 + 구도 참고로 현행 `images/SH-42_2-2a_v02.png`(편집 가능하면 v02에서 소년만 바꾸는 방식 우선).
+- 꼭 지킬 것: 소년은 완전한 뒷모습(얼굴·옆얼굴 없음), 짙은 남흑색 포·용보 없음·뒤에 둥근 날개 둘인 작은 검은 관 유지. 젊은 왕비의 얼굴·자세·복식·기둥 위치와 얼굴 가장자리 여백은 v02 그대로. 자동 재생성 1회.
+- 끝난 뒤: 사용자 확인 → manifest 2-2a image·image_prompt·sha256·storyboard.csv를 v03으로, v02 이미지 프롬프트 삭제, `SH-42_2-2a_v01_motion.txt`를 실제 이미지에 맞춰 보정(소년은 뒷모습·정지, 무음 줄·관 고정 문장 유지, 카메라는 아주 느린 푸시인 또는 옆 이동), 점검표 절·모아 보기, 재인계(지문·review·패키지·Notion 인계패키지).
+
+## Codex 2-2a v03 생성 · 2026-11-12
+
+- 기존 v02 편집, 공용 KINGS·QUEEN 시트 첨부. 소년은 얼굴·옆얼굴 없는 완전한 뒷모습, 남흑색 포·용보 없음 확인. 왕비 얼굴·복식·기둥·궁궐 구도 유지.
+- 원본 images/sources/SH-42_2-2a_v03.png, 선택본 images/SH-42_2-2a_v03.png(1080×1920).
+- 사용자 확인 대기. 승인 전 현행 manifest·storyboard·모션·패키지 유지. 승인 후 요청서대로 재인계. 커밋하지 않음.
+
+## 2-2a v03 재인계 완료 · 2026-11-12 · Codex
+
+- 사용자 “이 수정본으로 확정할게” 승인. 소년 뒷모습 v03 적용, 모션은 소년 정지·뒷모습 유지·느린 옆 이동·관 고정·무음 유지.
+- manifest·storyboard·HANDOFF·모아 보기 v03·점검표·네 역할 지문 갱신. 대체된 v02 이미지 프롬프트 삭제(원문 Git), 옛 이미지는 로컬 보존.
+- handoff pass, 지문 5622b308c644. 패키지 deliveries/SH-42_handoff-01_5622b308c644/ 이미지 19·모션 19·README 확인, 원본 바이트 일치.
+- 이전 패키지 삭제: deliveries/SH-42_handoff-01_3f515c1d8160.
+- 다음: 사용자 05_2-2a 외부 영상화 재시도. 커밋하지 않음.
+- 2026-11-12 사용자 “잘 나왔어” — 2-2a v03(소년 뒷모습) 영상화 결과 확인. ‘멀리 있는 작은 인물은 뒷모습으로’ 규칙을 docs/production/stage2_프롬프트.md에 추가(Claude Code).

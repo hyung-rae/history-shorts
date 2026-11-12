@@ -251,7 +251,7 @@
       "shots": [
         {
           "id": "2-2a",
-          "image_prompt": "episodes/SH-42/prompts/SH-42_2-2a_v02_image.txt",
+          "image_prompt": "episodes/SH-42/prompts/SH-42_2-2a_v03_image.txt",
           "motion_prompt": "episodes/SH-42/prompts/SH-42_2-2a_v01_motion.txt",
           "reference_ids": [
             "INJONG",
@@ -260,8 +260,8 @@
           ],
           "estimated_duration_seconds": 5.9,
           "review_status": "pass",
-          "image": "episodes/SH-42/images/SH-42_2-2a_v02.png",
-          "image_sha256": "2377e3c3903409433c29f08763cc2b73f44faed057e8c30243f6a0feed11b541"
+          "image": "episodes/SH-42/images/SH-42_2-2a_v03.png",
+          "image_sha256": "22b5480e96260e15a251aab2db6dc7121d47e27e898145f28b4d5b8edec6ad19"
         }
       ]
     },
@@ -554,5 +554,5 @@
   "notion_page_id": "414aeb6ca5a98191bd53c8670d0b6be7",
   "workflow_stage": "handoff",
   "scene_plan_approval": "2026-11-11 사용자 “이대로 진행” — 장면 19숏 구성·참조(기준 시트 queen·kings·yun 3장, SH-42·43 공용) 확인, 인종 왕 시절 흰 상복·16세기 고증은 15세기 기준 연장(사용자 선택), 사용자 “1부와 2부에 겹치는 등장인물이 … 이미지로 만들때 고려되게” → 기준 이미지 공용·두 편 이어서 생성·합본 비교. 이미지 검수 아님",
-  "scene_image_approval": "2026-11-11 사용자 “8-1b 만 수정하고 나머지는 좋아 / 다음편에도 재사용할 수도 있어” — 19장 승인, 7-1c 관 형태 차이를 안내받고 현행 사용 승인. / 2026-11-12 사용자 “응 이걸로 하자” — SH-43 8-1b v02 수정본 승인, 두 편 전체 장면 승인 ② 완료 / 2026-11-12 사용자 “확인 이걸로 하자” — 2-1a v02 승인"
+  "scene_image_approval": "2026-11-11 사용자 “8-1b 만 수정하고 나머지는 좋아 / 다음편에도 재사용할 수도 있어” — 19장 승인, 7-1c 관 형태 차이를 안내받고 현행 사용 승인. / 2026-11-12 사용자 “응 이걸로 하자” — SH-43 8-1b v02 수정본 승인, 두 편 전체 장면 승인 ② 완료 / 2026-11-12 사용자 “확인 이걸로 하자” — 2-1a v02 승인 / 2026-11-12 사용자 “이 수정본으로 확정할게” — 2-2a v03 승인"
 }

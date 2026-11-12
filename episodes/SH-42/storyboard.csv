@@ -5,7 +5,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 2-1,2-1a,인종은 태어나자마자 어머니를 잃었습니다.,episodes/SH-42/images/SH-42_2-1a_v02.png,episodes/SH-42/prompts/SH-42_2-1a_v02_image.txt,episodes/SH-42/prompts/SH-42_2-1a_v01_motion.txt,3.4
 2-1,2-1b,"얼마 뒤 새 왕비로 들어온 새어머니가, 문정왕후죠.",episodes/SH-42/images/SH-42_2-1b_v01.png,episodes/SH-42/prompts/SH-42_2-1b_v01_image.txt,episodes/SH-42/prompts/SH-42_2-1b_v01_motion.txt,3.8
 2-2,2-2a,"그리고 인종은, 어린 세자가 됩니다.
-남이 낳은 아들이 다음 왕으로 정해진 거죠.",episodes/SH-42/images/SH-42_2-2a_v02.png,episodes/SH-42/prompts/SH-42_2-2a_v02_image.txt,episodes/SH-42/prompts/SH-42_2-2a_v01_motion.txt,5.9
+남이 낳은 아들이 다음 왕으로 정해진 거죠.",episodes/SH-42/images/SH-42_2-2a_v03.png,episodes/SH-42/prompts/SH-42_2-2a_v03_image.txt,episodes/SH-42/prompts/SH-42_2-2a_v01_motion.txt,5.9
 3-1,3-1a,"문정왕후는 아들을 낳기 위해, 부단히 노력했습니다.
 하지만 낳는 아이마다 딸이었습니다.",episodes/SH-42/images/SH-42_3-1a_v01.png,episodes/SH-42/prompts/SH-42_3-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_3-1a_v01_motion.txt,6.8
 3-1,3-1b,"결국 열일곱 해 만에 얻은 아들.

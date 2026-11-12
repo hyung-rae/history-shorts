@@ -34,3 +34,4 @@
 - 이 기록 작성 후 최종 입력 지문을 네 검수 역할에 기록하고 handoff 검사 후 패키지를 생성한다. 생성 결과는 WORK_STATE.md에 기록한다.
 - 2026-11-12 보강(Claude Code, 사용자 지시 “익선관·사모 등이 영상화 되면서 모양이 변형되는 이슈 … 재발 안되게”): 모자가 나오는 숏의 영상화 프롬프트에 SH-41 6-2b에서 효과를 본 ‘단단한 한 덩어리, 머리와 함께만 움직이고 미끄러지거나 휘거나 늘어나지 않음’ 문장을 추가했다. 모자 쓴 호위·서리가 있는데 고정 문장이 없던 SH-43 2-1b·2-1c·3-1b는 실제 이미지를 확대해 모양을 확인한 뒤 묘사를 넣었다. 동작·카메라는 바꾸지 않았다. 모자가 없는 숏(여인·아기·천 머리띠)은 그대로 둔다.
 - 2026-11-12 보강(Claude Code, 사용자 지시 말하기·입 모양 최소): 37숏 공통 규칙으로 이 편 모든 모션에 `No talking: every mouth stays as in the starting frame, with at most a tiny movement.` 추가, 대사 장면 (2-1a·6-1a·6-1b, 6-1b는 벌린 입 모양 유지)은 시작 이미지의 입 모양을 확인한 뒤 speaks·lips move·shouting을 표정·손 동작으로 바꿨다.
+- 2026-11-12 보강(Claude Code, 사용자 피드백 2-2a 독백 영상): 모든 모션에서 `Approximate narration` 줄을 빼고 `Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.`·작은 연속 움직임 문장·`very slow, smooth push-in` 카메라로 바꿨다. 관 고정 문장은 그대로.

@@ -76,3 +76,4 @@
 - 다음: 사용자 외부 영상 제작(시작 시 Notion 영상 작업중).
 - 2026-11-12 재인계(Claude Code): 사용자 지시(익선관·사모 영상화 변형 재발 방지)로 모자가 나오는 숏의 영상화 프롬프트에 ‘단단한 한 덩어리·머리와 함께만 움직임’ 문장 추가(SH-43은 2-1b·2-1c·3-1b 모자 고정 문장 신규), HANDOFF 모자·카메라 안내 갱신. 동작·카메라·이미지 불변. 지문 8776fa10549c, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_510a3900a72b/ 삭제 → deliveries/SH-43_handoff-01_8776fa10549c/ 생성, Notion 인계패키지 갱신.
 - 2026-11-12 재인계(Claude Code): 사용자 지시(말하는 장면·입술 움직임 자제, 입 모양 최소)로 모든 영상화 프롬프트에 입 모양 유지 문장 추가, 대사 장면 동작을 표정·손 동작으로 교체, 공통 규칙(stage2) 추가. 지문 3549e8cba284, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_8776fa10549c/ 삭제 → deliveries/SH-43_handoff-01_3549e8cba284/ 생성, Notion 인계패키지 갱신.
+- 2026-11-12 재인계(Claude Code): 사용자 피드백(2-2a 인물 독백 영상)으로 모든 영상화 프롬프트에서 narration 줄 제거·무음·작은 연속 움직임·아주 느린 푸시인, 공통 규칙(stage2) 갱신. 지문 86699affa07e, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_3549e8cba284/ 삭제 → deliveries/SH-43_handoff-01_86699affa07e/ 생성, Notion 인계패키지 갱신.

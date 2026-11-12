@@ -1,6 +1,7 @@
 Use the supplied image as the exact starting frame.
 In a throne hall a pale young man in an off-white robe sits on the throne; in the foreground shadows a woman in plum-purple and an official in dark red watch from behind a pillar.
-Motion: the woman's eyes narrow; the official leans slightly closer to her; the young man on the throne stays still.
-Camera: static, locked-off camera at the same framing. No zoom, no push-in.
+Motion: the woman's eyes narrow; the official leans slightly closer to her; the young man on the throne stays still. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
+Camera: very slow, smooth push-in, steady and level; no cuts, no fast moves.
 Keep every hat exactly as in the starting frame, never changing shape or size. The king's hat: a small black cap with a rounded lower part and two short rounded lobes standing upright at the back. The officials' hats: a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways. Every hat is one rigid solid piece fixed to the head, moving only together with the head, never sliding, bending, stretching or growing. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. Keep the woman's braided updo and hairpins exactly as shown. No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-Approximate narration: about 7.2 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.
+Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

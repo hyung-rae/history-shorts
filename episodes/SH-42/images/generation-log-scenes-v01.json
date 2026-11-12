@@ -257,7 +257,7 @@
     "image_sha256": "2377e3c3903409433c29f08763cc2b73f44faed057e8c30243f6a0feed11b541",
     "tool": "image_gen",
     "prompt": "episodes/SH-42/prompts/SH-42_2-2a_v02_image.txt",
-    "status": "selected_pending_user_approval"
+    "status": "superseded_retained_local"
   },
   {
     "shot": "7-1c",
@@ -283,6 +283,25 @@
     "image_sha256": "e917f44e4cd20ec8545cd935504438365ff20957f86b0a4bccd1d690d229c07d",
     "tool": "image_gen",
     "prompt": "episodes/SH-42/prompts/SH-42_2-1a_v02_image.txt",
+    "status": "selected_user_approved"
+  },
+  {
+    "shot": "2-2a",
+    "source": "episodes/SH-42/images/sources/SH-42_2-2a_v03.png",
+    "image": "episodes/SH-42/images/SH-42_2-2a_v03.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "22b5480e96260e15a251aab2db6dc7121d47e27e898145f28b4d5b8edec6ad19",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-42/prompts/SH-42_2-2a_v03_image.txt",
+    "prompt_suffix": "EDIT TARGET is image 1, the existing courtyard scene. Change ONLY the central boy to face completely away from camera; preserve everything else in image 1. Images 2 and 3 are supporting costume and identity references only.",
+    "references": [
+      "episodes/SH-42/images/SH-42_2-2a_v02.png",
+      "library/refs/joseon-16c/LIB-J16-KINGS_v01.png",
+      "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png"
+    ],
     "status": "selected_user_approved"
   }
 ]

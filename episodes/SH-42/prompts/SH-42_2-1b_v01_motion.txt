@@ -1,6 +1,7 @@
 Use the supplied image as the exact starting frame.
 A young woman in a rose-red jacket and a wide blue skirt walks into a stone palace courtyard, two attendants behind her.
-Motion: she takes two slow, measured steps forward; her skirt sways softly.
-Camera: very slow, gentle push-in.
+Motion: she takes two slow, measured steps forward; her skirt sways softly. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
+Camera: very slow, smooth push-in, steady and level; no cuts, no fast moves.
 Keep the woman's braided updo and hairpins exactly as shown. No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-Approximate narration: about 3.8 seconds. Target clip length: 8 seconds; use the extra time to hold the same slow motion.
+Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

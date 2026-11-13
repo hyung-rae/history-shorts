@@ -1,10 +1,14 @@
 {
   "history": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "d5e6a22dc68527e05d0893290d48c5da71b6bd76bd1c62be60d422bc7a8f409d",
+    "reviewer": "Claude Code (작성 세션 겸 검수, 독립 검수 아님)",
+    "reviewed_at": "2026-11-12",
+    "evidence": [
+      "episodes/SH-44/qa/history-review-v1.md",
+      "확정 v1 연결 claim 20개 pass(주의 DC20·DC23·DC10·DC11·DC14·DC15 표현·editorial), DC04·DC17·DC18 unused, 수정필요 0",
+      "날짜·숫자·인용·인과는 고전종합DB 실록(D01·D04·D05·D08)·송강집 원문(D09)·백과 본문(D02·D06·D07) 직접 대조"
+    ]
   },
   "image": {
     "status": "pending",

@@ -360,5 +360,24 @@
     ],
     "status": "selected_user_approved",
     "note": "사용자 피드백 반영: 공손히 모은 손과 위를 향한 시선 제거, 팔을 옆으로 내리고 발을 조금 벌려 자연스럽게 서 있음."
+  },
+  {
+    "shot": "6-1b",
+    "source": "episodes/SH-42/images/sources/SH-42_6-1b_v02.png",
+    "image": "episodes/SH-42/images/SH-42_6-1b_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image_sha256": "79ddb981f865ed3938de0afb157bec5e819d6ebdd6f44cb7eca0b7383c44d009",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-42/prompts/SH-42_6-1b_v02_image.txt",
+    "references": [
+      "episodes/SH-42/images/SH-42_6-1b_v01.png",
+      "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png",
+      "library/refs/joseon-16c/LIB-J16-KINGS_v01.png"
+    ],
+    "status": "selected_user_approved",
+    "note": "기존 장면 편집: 입 완전히 다묾·이 노출 없음·차갑고 원망하는 눈빛·두 손 무릎 위. 자동 재생성 없음."
   }
 ]

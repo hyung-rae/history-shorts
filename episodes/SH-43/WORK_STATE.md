@@ -82,3 +82,26 @@
 - 2026-11-12 재인계(Claude Code): 관 숏 머리 정지 문장 추가·머리 움직임 동작 교체(4-1a·6-1a·7-1b(동작 교체)), 공통 규칙 추가. 지문 38e3210719ad, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_d39f91537379/ 삭제 → deliveries/SH-43_handoff-01_38e3210719ad/ 생성, Notion 인계패키지 갱신.
 - 2026-11-12 재인계(Claude Code): 익선관 뒤 꼬리 챙 보고로 익선관 숏 관 문장 교체·카메라 고정, 사모 날개 묘사 정정, 공통 규칙 추가. 지문 7891b102a633, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_38e3210719ad/ 삭제 → deliveries/SH-43_handoff-01_7891b102a633/ 생성, Notion 인계패키지 갱신.
 - 2026-11-12 재인계(Claude Code): 4-1c 사모 턱끈 보고로 사모 숏 모션에 턱끈 없음 문장 추가, 공통 규칙 갱신. 지문 74912c768e67, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_7891b102a633/ 삭제 → deliveries/SH-43_handoff-01_74912c768e67/ 생성, Notion 인계패키지 갱신.
+- 2026-11-13 재인계(Claude Code): SH-42 규칙 반영 점검 → 1-1a·2-1a·1-1b 모션의 ‘boy’ 제거(1-1b는 죽음 암시 단어 제거·뒷모습 유지 문장). 지문 914c593f43e3, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_74912c768e67/ 삭제 → deliveries/SH-43_handoff-01_914c593f43e3/ 생성, Notion 인계패키지 갱신.
+- 남은 위험(외부 영상화 때 확인): 1-1b 이미지에 아이 뒷모습과 흰 천 덮인 빈소가 한 화면(미성년자 정책 위험, 막히면 이미지 교체). 6-1a는 입 벌린 말하는 모습(오디오 실패 시 무음 설정 또는 이미지 교체).
+
+## Codex 요청 · 6-1b v02 (2026-11-13 · Claude Code 작성)
+
+- 경위: SH-42 6-1b가 입을 벌린 ‘말하는 순간’ 이미지 때문에 외부 툴 오디오 생성이 계속 실패했고, 입 다문 이미지로 바꾸자 해결됨(공통 규칙 stage2 ‘말하기·입 모양 최소’). SH-43 6-1b v01은 문정왕후가 이를 드러내고 소리치는 클로즈업이라 같은 실패 위험이 큼. 사용자 결정 “6-1b만 미리 교체”(6-1a는 먼저 영상 시도).
+- 생성: `prompts/SH-43_6-1b_v02_image.txt` → `images/SH-43_6-1b_v02.png`(1080×1920, 원본 images/sources/). 첨부: 공용 LIB-J16-QUEEN·KINGS 시트 + 구도 참고로 현행 `images/SH-43_6-1b_v01.png`(편집 가능하면 v01에서 입·표정만 바꾸는 방식 우선).
+- 꼭 지킬 것: 입을 꼭 다물고 턱에 힘을 준 분노(벌린 입·보이는 이 없음), 내려다보는 매서운 눈빛과 내린 눈썹. 눈물 없음. 얼굴·쪽머리·비녀·자줏빛 저고리·방·촛불·앞쪽 흐릿한 명종의 익선관과 붉은 어깨는 v01 그대로. 자동 재생성 1회.
+- 끝난 뒤: 사용자 확인 → manifest 6-1b image·image_prompt·sha256·storyboard.csv를 v02로, v01 이미지 프롬프트 삭제, `SH-43_6-1b_v01_motion.txt`를 실제 이미지에 맞춰 보정(입 다문 채 정지·‘open mouth’·‘shouting’ 문구 삭제, 눈썹·어깨만 미세, 오디오 줄은 `Silent clip: no dialogue, no voices, no breathing, sighing or other vocal sounds. Audio: soft, quiet room tone only, no music.`, 익선관 고정·카메라 고정 유지), 점검표 절·모아 보기, 재인계(지문·review·패키지·Notion).
+
+## Codex 추가작업 · 2026-11-13 · 6-1b v02
+
+- 기준 커밋 dd9dcc2. 사용자 “sh-43 추가작업 진행해”에 따라 요청된 6-1b만 편집 생성(image_gen, 1회).
+- 입 다문 분노 표정 후보: images/SH-43_6-1b_v02.png. 원본 sources/·generation-log-6-1b-v02.json 보존, 점검 qa/image-review-v01.md 추가.
+- 사용자 승인 대기. 승인 후 manifest·storyboard·모션·모아 보기·인계 지문·패키지·Notion 갱신. 현행 인계본 유지, 커밋 안 함.
+
+## 6-1b v02 확정·재인계 · 2026-11-13 · Codex
+
+- 사용자 “응 이걸로 하자” 승인. manifest·storyboard·입 다문 모션·HANDOFF·모아 보기 v03·검수 기록 반영, 대체된 v01 이미지 프롬프트 삭제(Git 기록 보존).
+- handoff 검사 pass(경고 0), 지문 5487d41c43d5. 패키지 `deliveries/SH-43_handoff-01_5487d41c43d5/`: 18개 이미지·18개 모션 원본 바이트 일치 확인.
+- 이전 패키지 삭제: deliveries/SH-43_handoff-01_914c593f43e3.
+- Notion 인계패키지·이미지버전·다음작업 갱신 완료. 현재 작업자 없음. 커밋하지 않음.
+- 2026-11-13 재인계(Claude Code): 사용자 결정으로 1-1a는 SH-42 8-1a 영상 클립 재사용(HANDOFF 안내, 01_1-1a는 예비). 지문 1202fea5bef2, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_5487d41c43d5/ 삭제 → deliveries/SH-43_handoff-01_1202fea5bef2/ 생성, Notion 인계패키지 갱신.

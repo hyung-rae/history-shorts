@@ -30,4 +30,5 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 세상을 떠나기 이틀 전, 인종은 왕위를 동생에게 넘기라 명합니다.",episodes/SH-42/images/SH-42_7-1b_v01.png,episodes/SH-42/prompts/SH-42_7-1b_v01_image.txt,episodes/SH-42/prompts/SH-42_7-1b_v01_motion.txt,6.2
 7-1,7-1c,"자신을 꺼리던, 새어머니의 아들에게요.",episodes/SH-42/images/SH-42_7-1c_v02.png,episodes/SH-42/prompts/SH-42_7-1c_v02_image.txt,episodes/SH-42/prompts/SH-42_7-1c_v01_motion.txt,3.0
 8-1,8-1a,"효도를 다한 아들은 떠나고,
-그렇게 열두 살 아들이 왕이 됩니다.",episodes/SH-42/images/SH-42_8-1a_v01.png,episodes/SH-42/prompts/SH-42_8-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_8-1a_v01_motion.txt,4.7
+그렇게 열두 살 아들이 왕이 됩니다.
+그 뒤엔, 어머니가 있었죠.",episodes/SH-42/images/SH-42_8-1a_v01.png,episodes/SH-42/prompts/SH-42_8-1a_v01_image.txt,episodes/SH-42/prompts/SH-42_8-1a_v01_motion.txt,6.2

@@ -1,0 +1,24 @@
+{
+  "shot": "6-1b",
+  "tool": "image_gen",
+  "prompt": "episodes/SH-43/prompts/SH-43_6-1b_v02_image.txt",
+  "source": "episodes/SH-43/images/sources/SH-43_6-1b_v02.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "image": "episodes/SH-43/images/SH-43_6-1b_v02.png",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "image_sha256": "ea889da37cef3ee18a0a2f55ba7b1ea21dd89bcfc5e9172f8eb374d6b183e6f2",
+  "references": [
+    "episodes/SH-43/images/SH-43_6-1b_v01.png",
+    "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png",
+    "library/refs/joseon-16c/LIB-J16-KINGS_v01.png"
+  ],
+  "status": "approved",
+  "date": "2026-11-13",
+  "approval": "2026-11-13 사용자 “응 이걸로 하자”"
+}

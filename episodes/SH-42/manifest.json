@@ -526,11 +526,12 @@
     },
     {
       "id": "8-1",
-      "narration": "효도를 다한 아들은 떠나고,\n그렇게 열두 살 아들이 왕이 됩니다.",
+      "narration": "효도를 다한 아들은 떠나고,\n그렇게 열두 살 아들이 왕이 됩니다.\n그 뒤엔, 어머니가 있었죠.",
       "claim_ids": [
         "C15",
         "C18",
-        "C19"
+        "C19",
+        "C20"
       ],
       "shots": [
         {
@@ -542,7 +543,7 @@
             "MUNJEONG",
             "THRONE-HALL"
           ],
-          "estimated_duration_seconds": 4.7,
+          "estimated_duration_seconds": 6.2,
           "review_status": "pass",
           "image": "episodes/SH-42/images/SH-42_8-1a_v01.png",
           "image_sha256": "2e7ef1ed3192a246c0c0f03ee402d51941744b314c10f1ab18075e5a6518b79f"

@@ -427,7 +427,7 @@
         },
         {
           "id": "6-1b",
-          "image_prompt": "episodes/SH-43/prompts/SH-43_6-1b_v01_image.txt",
+          "image_prompt": "episodes/SH-43/prompts/SH-43_6-1b_v02_image.txt",
           "motion_prompt": "episodes/SH-43/prompts/SH-43_6-1b_v01_motion.txt",
           "reference_ids": [
             "MUNJEONG",
@@ -436,8 +436,8 @@
           ],
           "estimated_duration_seconds": 3.8,
           "review_status": "pass",
-          "image": "episodes/SH-43/images/SH-43_6-1b_v01.png",
-          "image_sha256": "3369d0797c2d859a793cad18ab2abb60e34e1e8616c2ca3588aecff2b7cee1a8"
+          "image": "episodes/SH-43/images/SH-43_6-1b_v02.png",
+          "image_sha256": "ea889da37cef3ee18a0a2f55ba7b1ea21dd89bcfc5e9172f8eb374d6b183e6f2"
         }
       ]
     },
@@ -531,5 +531,5 @@
   "notion_page_id": "415aeb6ca5a9818bae4ccfa1fc28b2a3",
   "workflow_stage": "handoff",
   "scene_plan_approval": "2026-11-11 사용자 대본 v2(직접 수정본)에 맞춰 SH-43 19→18숏 재배치(수렴청정 설명 2숏 삭제, 을사사화 숏에서 윤원형 제외, 결말 ‘나라와 백성’ 8-1b 추가) · 2026-11-11 사용자 “이대로 진행” — 장면 19숏 구성·참조(기준 시트 queen·kings·yun 3장, SH-42·43 공용) 확인, 인종 왕 시절 흰 상복·16세기 고증은 15세기 기준 연장(사용자 선택), 사용자 “1부와 2부에 겹치는 등장인물이 … 이미지로 만들때 고려되게” → 기준 이미지 공용·두 편 이어서 생성·합본 비교. 이미지 검수 아님",
-  "scene_image_approval": "2026-11-11 사용자 “8-1b 만 수정하고 나머지는 좋아 / 다음편에도 재사용할 수도 있어” — 8-1b 제외 17장 승인, 8-1b v02 재승인 대기. / 2026-11-12 사용자 “응 이걸로 하자” — SH-43 8-1b v02 수정본 승인, 두 편 전체 장면 승인 ② 완료"
+  "scene_image_approval": "2026-11-11 사용자 “8-1b 만 수정하고 나머지는 좋아 / 다음편에도 재사용할 수도 있어” — 8-1b 제외 17장 승인, 8-1b v02 재승인 대기. / 2026-11-12 사용자 “응 이걸로 하자” — SH-43 8-1b v02 수정본 승인, 두 편 전체 장면 승인 ② 완료 / 2026-11-13 사용자 “응 이걸로 하자” — 6-1b v02 입 다문 분노 수정본 승인."
 }

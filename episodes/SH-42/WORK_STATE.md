@@ -210,3 +210,8 @@
 - Notion 인계패키지·이미지버전·다음작업 갱신 완료.
 - 2026-11-12 사용자 “3-2a 잘 생성됐어!” — 3-2a v04(자연스럽게 선 네 사람·사모·몸과 머리 정지·카메라 고정) 영상화 결과 확인.
 - 2026-11-12 사용자 “3-1b 눈물이 그려지긴하는데 전처럼 막 흐르면서 오바스럽지 않아서 일단은 패스” — 3-1b 눈물 제외 모션 결과 사용(시작 이미지의 눈물 자국은 남음).
+- 2026-11-12 재인계(Claude Code): 4-1c 사모 턱끈 보고로 사모 숏 모션에 턱끈 없음 문장 추가, 공통 규칙 갱신. 지문 6753b164c40c, handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_719c1d509146/ 삭제 → deliveries/SH-42_handoff-01_6753b164c40c/ 생성, Notion 인계패키지 갱신.
+- 2026-11-12 재인계(Claude Code): 4-1c 관 모양 수정(낮고 매끈한 사모·장식 없음·5% 이내 푸시인). 지문 c6ed894c27ec, handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_6753b164c40c/ 삭제 → deliveries/SH-42_handoff-01_c6ed894c27ec/ 생성, Notion 인계패키지 갱신.
+- 2026-11-12 재인계(Claude Code): 4-1c 모션 짧은 형식으로 축약. 지문 14cf8956fa38, handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_c6ed894c27ec/ 삭제 → deliveries/SH-42_handoff-01_14cf8956fa38/ 생성, Notion 인계패키지 갱신.
+- 2026-11-12 재인계(Claude Code): 4-1c 축약본 원복(관 모양 수정본). 지문 c6ed894c27ec, handoff pass. 이전 패키지 deliveries/SH-42_handoff-01_14cf8956fa38/ 삭제 → deliveries/SH-42_handoff-01_c6ed894c27ec/ 생성, Notion 인계패키지 갱신.
+- 2026-11-13 영상 결과(사용자): 4-1c 턱끈·관 모양 수정본으로 생성 결과 만족. 현행 패키지 deliveries/SH-42_handoff-01_c6ed894c27ec/ 유지.

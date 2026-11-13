@@ -81,3 +81,4 @@
 - 2026-11-12 재인계(Claude Code): 걷는 인물 관 변형 보고로 2-1c·3-1b 모션 수정(관 전원 묘사·느린 수평 걸음/정지·카메라 고정), 공통 규칙 추가. 지문 d39f91537379, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_c28b05f81968/ 삭제 → deliveries/SH-43_handoff-01_d39f91537379/ 생성, Notion 인계패키지 갱신.
 - 2026-11-12 재인계(Claude Code): 관 숏 머리 정지 문장 추가·머리 움직임 동작 교체(4-1a·6-1a·7-1b(동작 교체)), 공통 규칙 추가. 지문 38e3210719ad, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_d39f91537379/ 삭제 → deliveries/SH-43_handoff-01_38e3210719ad/ 생성, Notion 인계패키지 갱신.
 - 2026-11-12 재인계(Claude Code): 익선관 뒤 꼬리 챙 보고로 익선관 숏 관 문장 교체·카메라 고정, 사모 날개 묘사 정정, 공통 규칙 추가. 지문 7891b102a633, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_38e3210719ad/ 삭제 → deliveries/SH-43_handoff-01_7891b102a633/ 생성, Notion 인계패키지 갱신.
+- 2026-11-12 재인계(Claude Code): 4-1c 사모 턱끈 보고로 사모 숏 모션에 턱끈 없음 문장 추가, 공통 규칙 갱신. 지문 74912c768e67, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_7891b102a633/ 삭제 → deliveries/SH-43_handoff-01_74912c768e67/ 생성, Notion 인계패키지 갱신.

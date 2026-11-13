@@ -247,3 +247,9 @@
 - Notion 업로드 예정·업로드URL·완료일 2026-11-20·다음작업 기록. 로컬 인계 패키지 deliveries/SH-42_handoff-01_a1568e91f17a/ 삭제(stage5).
 - 사용자 결정: 앞으로 공개는 오후 8시(common_업로드정보 업로드 설정에 반영).
 - 다음: 공개 후 Notion 업로드완료·게시제목(사용자), 회수는 요청 시.
+
+## 최종 대본 회수 · 2026-11-13 (Claude Code)
+
+- 사용자가 업로드본 최종 대본 전달 → `script-final.txt` 저장(맨 앞 단어 ‘필재’는 내레이션이 아닌 붙여넣기 잔여로 보고 제외, 2-4행 앞 공백 제거, 그 밖 원문 그대로). `completion-record.json` 생성(상태 최종본 반영).
+- 인계 대본과 차이: 첫 두 줄 줄바꿈(“그 아들은 인종, 그를 미워한 사람은 / 새어머니 문정왕후입니다.”)과 머리말·소제목 제거뿐. 새 사실 주장 없음 → claims_rechecked true. `--stage final` pass.
+- Notion 제작상태는 업로드 예정 그대로 둠. 다음: 2026-11-20 공개 후 `prepare_final.py --status 업로드완료 --title … --youtube-url https://youtube.com/shorts/h2muW5sv4uw --date 2026-11-20 --refresh` → claims_rechecked 다시 true → final 검사.

@@ -1,6 +1,6 @@
 # SH-44 작업 인계
 
-- 현재 작업자: 없음 (2026-11-16 Codex 장면 20장 생성·점검·영상화 보정 완료, 사용자 승인 ② 대기)
+- 현재 작업자: 없음 (2026-11-16 인계완료 · Claude Code → 다음: 사용자 외부 영상 제작)
 - 기준 커밋: 80faa21 (2단계 변경은 미커밋)
 - 최근 작업 (2026-11-12 · Claude Code): 사용자 기획초안 v01 확인(“이대로 진행”), 첫 줄은 “추가 검색 후 판단”. claims.json 작성(출처 8·주장 21), script-v1-draft.md(6단락·약 475음절·약 90초 추정), Notion 본문에 v1 초안 게시, 속성 대본버전·다음작업·훅 갱신
 - 첫 줄 판단: 산간 고을 + 전복(해산물) 구체 기록은 고전종합DB 실록·고전번역서 추가 검색(산군 해물, 산골 전복, 산읍 어물, 바다가 없는 고을, 전복 무역 등)에서도 없음 → 기획초안 조사 조건 B안(가정형 첫 줄 + “이런 세금이 진짜 있었다” 다음 줄, DC20). 단정형으로 되돌릴지는 사용자 결정
@@ -15,7 +15,7 @@
 - 사료 검수 (2026-11-12 · Claude Code, 같은 세션, 사용자 “지금 진행”): qa/history-review-v1.md 조건부 통과(수정필요 0, 주의 6), 연결 claim 20개 pass. 송강집 「유읍재문」 원문(D09) 찾아 DC22·DC23 보강(‘與吏胥通謀’, ‘或十倍。甚者至於百倍’). review.json history pass(지문 d5e6a22dc685). Notion 제작상태 ‘프롬프트 작성’
 - 2단계 (2026-11-16 · Claude Code): storyboard.csv 20숏(영상화 19·정지 1), 기준 시트 prompts/SH-44_reference-sheet_v01.txt(FARMER·CLERK·MERCHANT, 각 5~7숏 등장), 숏별 image/motion 프롬프트 v01, manifest 참조 17개(이미지 3·글 14). `--stage draft` pass. 사용자 “이대로 진행”(장면 구성 확인). 고증은 새 조사 없이 library/eras/joseon-16c.md에 ‘서민·지방 관아 보충’ 절 추가([재구성], 17세기 장면도 같은 서민 차림). 관 변형을 피하려고 아전·상인·농민 모두 관 없이 맨머리(망건·머리띠), 관 숏은 5-1a(뒷모습)·5-1d 둘
 - 사료 검수 주의 반영: 전복은 예시(첫 장면만 단정형), 1608은 경기 강가 창고(5-1a, 전국 아님), 반대 이유 단정 안 함(5-1c 빗속 폐쇄 창고 + 흉작 논), ‘거의 전국’은 지도 없이 한강 나루 세곡선(5-1e), ‘몇 배’는 꿩 한 마리 대 가득 실린 달구지로만(숫자 없음)
-- 다음 작업: 사용자 장면 모아 보기 승인 ② → image·consistency pass 기록 → 라이브러리 재사용 여부 → 4단계 인계
+- 다음 작업: 사용자 외부 영상 제작·업로드(패키지 deliveries/SH-44_handoff-01_7bcf42bde8a0/). 업로드 후 게시 기록, 최종본 회수는 요청 시 stage5
 - Notion 갱신 담당: 현재 이정표 작업자
 - Notion 페이지: 415aeb6ca5a981ca9276fca5ae63e28f
 
@@ -72,3 +72,32 @@
 - 최신 사용자 요청대로 두 손 모두 손등이 보이는 자세로 무릎에 내려놓고, 전복은 농부 옆 바닥의 열린 나무 상자로 옮김. 손 위 전복 없음. v03을 바탕으로 내장 image_gen 편집.
 - v04 이미지·원본·실제 프롬프트·후보 모션·생성 로그·qa 기록 저장. v03은 superseded로 기록.
 - 다음: v04 사용자 확인 후 manifest/storyboard/모아 보기/검토 ZIP 교체. 다른 19장 승인으로 간주하지 않음. 현재 작업자 없음(후보 확인 대기), 커밋·Notion 갱신 없음.
+
+## 6-1b 서 있는 전신 후보 v05 (2026-11-16 · Codex)
+
+- 사용자 “앉아 있는 농부 비율이 뭔가 이상해 그냥 서있는걸로 변경” 반영. v04를 편집해 전신으로 서 있게 변경, 두 빈손 몸 옆으로 내림, 전복 상자는 발옆 바닥에 유지.
+- v05 이미지·원본·실제 프롬프트·서 있는 후보 모션·생성 로그·qa 기록 저장. v04는 superseded.
+- 다음: v05 사용자 확인 후 현행 manifest/storyboard·모아 보기·검토 ZIP 교체. 다른 19장 승인으로 간주하지 않음. 현재 작업자 없음(후보 확인 대기), 커밋·Notion 갱신 없음.
+
+## 6-1b v05 사용자 확정 (2026-11-16 · Codex)
+
+- 2026-11-16 사용자 “그래 이걸로 하자” — 6-1b 서 있는 전신 v05 확정. 현행 manifest/storyboard 경로·해시·이미지/모션 프롬프트 v05 반영. 6-1b review_status pass, 나머지 19장 pending.
+- 서 있는 자세·두 팔 아래·빈손·발옆 상자·전복 고정 모션 확인. 모아 보기 v02 및 검토용 ZIP v02 갱신. 대본·claims·다른 장면 이미지 불변.
+- 현재 작업자 없음. draft 검사 pass(오류 0), 현행 20장 크기·해시 일치 및 모아 보기 v02의 마지막 칸 v05 반영 육안 확인. 전체 승인 ②·최종 인계 패키지는 대기. 커밋·Notion 갱신 없음.
+
+## 장면 승인 ② · 3단계 완료 (2026-11-16 · Claude Code)
+
+- 사용자 “전부 승인” — 6-1b v05 외 19장 승인. manifest 20숏 review_status pass, scene_image_approval 기록. review.json image·consistency pass(reviewer ‘Codex 점검 + 사용자 승인’, 지문은 인계 단계).
+- Claude Code 확인: 모아 보기 v02(세 인물 얼굴·복색 일관, 갓·관 없음), 5-1a·5-1d 원본 확대(사모 둥근 관·납작한 타원 날개, 챙 없음). 5-1d 상소문 흘림 획은 판독 불가 수준.
+- 라이브러리 승격: 없음(사용자 “승격 없음”, 2026-11-16).
+- `--stage draft` pass. 커밋 없음(6-1b v02~v05·승인 기록 미커밋).
+
+
+## 인계 (2026-11-16 · Claude Code)
+
+- 사용자 “전복은 이해를 돕는 예시는 빼 / 인계작업하자”. publish/youtube-upload_v01.md 작성(설명란 예시 문구 없음, 고정 댓글 DC17 공인).
+- HANDOFF.md 인계용으로 재작성(미확인 범위·재구성·예시 장면, waived 없음). manifest version handoff-01·workflow_stage handoff.
+- 정리: 교체된 옛 버전 프롬프트 삭제(6-1b v01 image·motion·prompt, v02·v03 prompt, v04 motion·prompt, 2-1a v01 image·prompt; manifest 미참조, Git 기록에 남음). 숏별 기획용 _v01_image.txt는 Codex 실제 입력 _prompt.txt와 함께 남아 있음(manifest는 _prompt.txt를 가리킴).
+- 모션 보정: 3-1f·6-1a에서 ‘child’ 단어 제거(stage2 정책 규칙, 동작·카메라 불변).
+- 지문 7bcf42bde8a0… review.json 네 역할 기록(handoff는 Claude Code 담당자 점검), `--stage handoff` pass. 패키지 deliveries/SH-44_handoff-01_7bcf42bde8a0/(20폴더, 이미지+모션). 이전 SH-44 패키지 없음.
+- Notion: 인계완료·인계패키지·인계일·이미지버전·다음작업 갱신. 커밋 없음.

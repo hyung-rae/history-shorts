@@ -1,34 +1,54 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "d5e6a22dc68527e05d0893290d48c5da71b6bd76bd1c62be60d422bc7a8f409d",
+    "fingerprint": "7bcf42bde8a06e822f1e36aa511bcfdfb9c7de39231511a02e49af8975bc1c51",
     "reviewer": "Claude Code (작성 세션 겸 검수, 독립 검수 아님)",
     "reviewed_at": "2026-11-12",
     "evidence": [
       "episodes/SH-44/qa/history-review-v1.md",
       "확정 v1 연결 claim 20개 pass(주의 DC20·DC23·DC10·DC11·DC14·DC15 표현·editorial), DC04·DC17·DC18 unused, 수정필요 0",
-      "날짜·숫자·인용·인과는 고전종합DB 실록(D01·D04·D05·D08)·송강집 원문(D09)·백과 본문(D02·D06·D07) 직접 대조"
+      "날짜·숫자·인용·인과는 고전종합DB 실록(D01·D04·D05·D08)·송강집 원문(D09)·백과 본문(D02·D06·D07) 직접 대조",
+      "지문 기록 2026-11-16 Claude Code 인계 단계: 사료 판단 불변(대본·claims 미변경). 인계 전 manifest 버전·단계(handoff-01), HANDOFF·업로드 정보 작성, 3-1f·6-1a 모션에서 아이 단어 제거(stage2 정책 규칙, 동작·카메라 불변), 교체된 옛 버전 프롬프트 삭제(manifest 미참조). history 이전 지문 d5e6a22dc685."
     ]
   },
   "image": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "7bcf42bde8a06e822f1e36aa511bcfdfb9c7de39231511a02e49af8975bc1c51",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-16",
+    "evidence": [
+      "episodes/SH-44/qa/image-review-v01.md",
+      "episodes/SH-44/images/SH-44_scene-overview_v02.jpg",
+      "2026-11-16 사용자 “그래 이걸로 하자” — 6-1b v05 확정",
+      "2026-11-16 사용자 “전부 승인” — 나머지 19장 승인, 장면 승인 ② 완료",
+      "Claude Code 추가 확인(2026-11-16): 모아 보기 v02 세 인물 일관·관 없음, 5-1a·5-1d 사모 원본 확대(둥근 관·납작한 타원 날개, 챙 없음). 지문은 인계 단계에 기록.",
+      "지문 기록 2026-11-16 Claude Code 인계 단계: 사료 판단 불변(대본·claims 미변경). 인계 전 manifest 버전·단계(handoff-01), HANDOFF·업로드 정보 작성, 3-1f·6-1a 모션에서 아이 단어 제거(stage2 정책 규칙, 동작·카메라 불변), 교체된 옛 버전 프롬프트 삭제(manifest 미참조). history 이전 지문 d5e6a22dc685."
+    ]
   },
   "consistency": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "7bcf42bde8a06e822f1e36aa511bcfdfb9c7de39231511a02e49af8975bc1c51",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-16",
+    "evidence": [
+      "episodes/SH-44/qa/image-review-v01.md",
+      "episodes/SH-44/images/SH-44_scene-overview_v02.jpg",
+      "2026-11-16 사용자 “그래 이걸로 하자” — 6-1b v05 확정",
+      "2026-11-16 사용자 “전부 승인” — 나머지 19장 승인, 장면 승인 ② 완료",
+      "Claude Code 추가 확인(2026-11-16): 모아 보기 v02 세 인물 일관·관 없음, 5-1a·5-1d 사모 원본 확대(둥근 관·납작한 타원 날개, 챙 없음). 지문은 인계 단계에 기록.",
+      "지문 기록 2026-11-16 Claude Code 인계 단계: 사료 판단 불변(대본·claims 미변경). 인계 전 manifest 버전·단계(handoff-01), HANDOFF·업로드 정보 작성, 3-1f·6-1a 모션에서 아이 단어 제거(stage2 정책 규칙, 동작·카메라 불변), 교체된 옛 버전 프롬프트 삭제(manifest 미참조). history 이전 지문 d5e6a22dc685."
+    ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "7bcf42bde8a06e822f1e36aa511bcfdfb9c7de39231511a02e49af8975bc1c51",
+    "reviewer": "Claude Code (담당자 점검)",
+    "reviewed_at": "2026-11-16",
+    "evidence": [
+      "episodes/SH-44/HANDOFF.md(미확인 범위·재구성·예시 장면 안내, waived 없음)",
+      "episodes/SH-44/publish/youtube-upload_v01.md(사실 표현 점검 포함, 사용자 결정 “전복은 이해를 돕는 예시는 빼” 반영)",
+      "20숏 이미지·모션 짝 확인: 영상화 19 + 정지 2-1b, 모든 영상화 모션에 무음 줄·다문 입, 5-1a·5-1d 관 고정 문장, 아이·눈물 연출 없음",
+      "패키지 파일 목록은 build_handoff.py 출력 후 README·shots 확인"
+    ]
   }
 }

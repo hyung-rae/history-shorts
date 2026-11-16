@@ -1,0 +1,25 @@
+{
+  "shot": "6-1b",
+  "version": "v05",
+  "date": "2026-11-16",
+  "tool": "built-in image_gen edit",
+  "request": "앉아 있는 농부 비율이 이상해 서있는걸로 변경",
+  "edit_target": "episodes/SH-44/images/SH-44_6-1b_v04.png",
+  "source": "episodes/SH-44/images/sources/SH-44_6-1b_v05.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "image": "episodes/SH-44/images/SH-44_6-1b_v05.png",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "image_sha256": "8fa6d7ee4bc705bfd8e9d4607b15538f1f8553459f1e4ef3dd2c016c6464859b",
+  "prompt": "episodes/SH-44/prompts/SH-44_6-1b_v05_prompt.txt",
+  "prompt_sha256": "74ca3df29165ecfd3ca2fa4bbff18ab3a77656896a85d5ee32e2a1d6adaa6ba6",
+  "motion_prompt": "episodes/SH-44/prompts/SH-44_6-1b_v05_motion.txt",
+  "status": "approved",
+  "inspection": "Codex 직접 열람: 서 있는 전신, 두 발 접지·펴진 다리·몸 옆으로 내린 빈손. 머리/몸통/팔다리 비율과 손목·관절 큰 이상 없음. 발옆 바닥 상자에만 전복, 상자 전체 노출. 얼굴·복식·다문 입·산골 석양 유지.",
+  "approval": "2026-11-16 사용자 “그래 이걸로 하자” — 6-1b 서 있는 전신 v05 확정"
+}

@@ -29,4 +29,4 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 6-1,6-1a,"가진 만큼 내는 세금.
 지금은 당연한 이 일이, 조선에선 100년이 걸렸습니다.",episodes/SH-44/images/SH-44_6-1a_v01.png,episodes/SH-44/prompts/SH-44_6-1a_v01_prompt.txt,episodes/SH-44/prompts/SH-44_6-1a_v01_motion.txt,5.5
 6-1,6-1b,"산골에서 전복 구하기보다,
-더 어려운 일이었나 봅니다.",episodes/SH-44/images/SH-44_6-1b_v01.png,episodes/SH-44/prompts/SH-44_6-1b_v01_prompt.txt,episodes/SH-44/prompts/SH-44_6-1b_v01_motion.txt,4.2
+더 어려운 일이었나 봅니다.",episodes/SH-44/images/SH-44_6-1b_v05.png,episodes/SH-44/prompts/SH-44_6-1b_v05_prompt.txt,episodes/SH-44/prompts/SH-44_6-1b_v05_motion.txt,4.2

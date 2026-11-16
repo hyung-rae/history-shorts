@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-44",
-  "version": "draft-01",
+  "version": "handoff-01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -166,7 +166,7 @@
             "MOUNTAIN-VILLAGE"
           ],
           "estimated_duration_seconds": 5.3,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_1-1a_v01.png",
           "image_sha256": "c19243f24c9bcd7c472bd8c632c7bec3eb307128575e24ad3fcca092cfc42a31"
         },
@@ -179,7 +179,7 @@
             "MOUNTAIN-VILLAGE"
           ],
           "estimated_duration_seconds": 4.9,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_1-1b_v01.png",
           "image_sha256": "7ced70883affb23d3aad04ff29724db111c2d68b63867dfcdcff872838e37952"
         }
@@ -206,7 +206,7 @@
             "COUNTY-OFFICE"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_2-1a_v02.png",
           "image_sha256": "199cc94b61648ae7c4bcc8e05a4a3bbe84a5cd82131485eebe9e28f3f3405fc5"
         },
@@ -219,7 +219,7 @@
             "COUNTY-OFFICE"
           ],
           "estimated_duration_seconds": 4.6,
-          "review_status": "pending",
+          "review_status": "pass",
           "still": true,
           "image": "episodes/SH-44/images/SH-44_2-1b_v01.png",
           "image_sha256": "29d0c6962ea17fa6433e09170e0a8ba1261cc6ef8e28a0f4b07c99a0720a054e"
@@ -234,7 +234,7 @@
             "COUNTY-OFFICE"
           ],
           "estimated_duration_seconds": 5.3,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_2-1c_v01.png",
           "image_sha256": "1a7984620a64e0c7ea489e742a8f5b8547bc566f77143e504b101e65d3f6fc47"
         }
@@ -263,7 +263,7 @@
             "COUNTY-OFFICE"
           ],
           "estimated_duration_seconds": 4.2,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_3-1a_v01.png",
           "image_sha256": "9c7b89123c73194fb5f0604283239f7b6955684bc40ec527aa9faa672656c1e3"
         },
@@ -279,7 +279,7 @@
             "COUNTY-OFFICE"
           ],
           "estimated_duration_seconds": 6.5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_3-1b_v01.png",
           "image_sha256": "60c7bb1cc0f6e71bc6174aacb5e85b6c23b645ebb00b51383103d85da5dab3be"
         },
@@ -293,7 +293,7 @@
             "COUNTY-OFFICE"
           ],
           "estimated_duration_seconds": 3.0,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_3-1c_v01.png",
           "image_sha256": "7a15fa9beaca6369cc98cd62f20e62dc2a0890709077015dd02faf82120bdd2d"
         },
@@ -307,7 +307,7 @@
             "MOUNTAIN-VILLAGE"
           ],
           "estimated_duration_seconds": 4.0,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_3-1d_v01.png",
           "image_sha256": "d51919b39390669b65fb4a0bb56eb9d063a8ee4bb7b9e5529086df1199923fd8"
         },
@@ -323,7 +323,7 @@
             "MOUNTAIN-VILLAGE"
           ],
           "estimated_duration_seconds": 4.4,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_3-1e_v01.png",
           "image_sha256": "061c1a481ad0a33d9ccf5fda64750c9236d9ab4d91bbb12760199aa80615601b"
         },
@@ -338,7 +338,7 @@
             "MOUNTAIN-VILLAGE"
           ],
           "estimated_duration_seconds": 4.2,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_3-1f_v01.png",
           "image_sha256": "7d6940da661d9f695c63755e85740ea54b0ceecd1688a461cf79d2a395ef2411"
         }
@@ -364,7 +364,7 @@
             "COUNTY-OFFICE"
           ],
           "estimated_duration_seconds": 3.8,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_4-1a_v01.png",
           "image_sha256": "e23b94ffd04fc5d9e5f3e8d8ee0559b638112e661c3d57bdc1df7683c7ccc096"
         },
@@ -379,7 +379,7 @@
             "COUNTY-OFFICE"
           ],
           "estimated_duration_seconds": 7.2,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_4-1b_v01.png",
           "image_sha256": "3e625aed0a87ee5d7e7f66f4e75bd95bbc00fca62cacd31c44e2abf96408753d"
         }
@@ -408,7 +408,7 @@
             "RICE"
           ],
           "estimated_duration_seconds": 3.6,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_5-1a_v01.png",
           "image_sha256": "446b1599c314ef25886557ebef3b503eb6bbd24ce344a6fb123d1d8495a0fc39"
         },
@@ -422,7 +422,7 @@
             "SARANGBANG"
           ],
           "estimated_duration_seconds": 4.6,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_5-1b_v01.png",
           "image_sha256": "555d8ece27406bfaec370bae4b5edffb772c72ccfa1b88360bc1e4cfd44c376f"
         },
@@ -434,7 +434,7 @@
             "CLOSED-GRANARY"
           ],
           "estimated_duration_seconds": 2.9,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_5-1c_v01.png",
           "image_sha256": "95200e94a9fa9468a3f4e81ddefba7377079b70692f4bd51f0103f3aa57aae65"
         },
@@ -448,7 +448,7 @@
             "PALACE-HALL"
           ],
           "estimated_duration_seconds": 3.8,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_5-1d_v01.png",
           "image_sha256": "2961b848ffc9044b5db3f9332aeac3fa69bde5816b827212cc5b8a38d7f0f89c"
         },
@@ -462,7 +462,7 @@
             "RICE"
           ],
           "estimated_duration_seconds": 3.2,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_5-1e_v01.png",
           "image_sha256": "2d4153fc216d00be16faa0a23c9af9a1f27e9d7c30065046fe23b9adecf9d7c8"
         }
@@ -487,29 +487,31 @@
             "MOUNTAIN-VILLAGE"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-44/images/SH-44_6-1a_v01.png",
           "image_sha256": "7ac047e1de5a537c2cc9b95651d02ac3806e1d99fe34f4d7d95a800142a7d756"
         },
         {
           "id": "6-1b",
-          "image_prompt": "episodes/SH-44/prompts/SH-44_6-1b_v01_prompt.txt",
-          "motion_prompt": "episodes/SH-44/prompts/SH-44_6-1b_v01_motion.txt",
+          "image_prompt": "episodes/SH-44/prompts/SH-44_6-1b_v05_prompt.txt",
+          "motion_prompt": "episodes/SH-44/prompts/SH-44_6-1b_v05_motion.txt",
           "reference_ids": [
             "FARMER",
             "ABALONE",
             "MOUNTAIN-VILLAGE"
           ],
           "estimated_duration_seconds": 4.2,
-          "review_status": "pending",
-          "image": "episodes/SH-44/images/SH-44_6-1b_v01.png",
-          "image_sha256": "d500f2cd3267e41ba9bccaa39482aabab7db8e578ee4d5a1808cbe91689c5633"
+          "review_status": "pass",
+          "image": "episodes/SH-44/images/SH-44_6-1b_v05.png",
+          "image_sha256": "8fa6d7ee4bc705bfd8e9d4607b15538f1f8553459f1e4ef3dd2c016c6464859b",
+          "approval_note": "2026-11-16 사용자 “그래 이걸로 하자” — 6-1b 서 있는 전신 v05 확정"
         }
       ]
     }
   ],
   "review_file": "episodes/SH-44/qa/review.json",
   "notion_page_id": "415aeb6ca5a981ca9276fca5ae63e28f",
-  "workflow_stage": "draft",
-  "scene_plan_approval": "2026-11-16 사용자 “이대로 진행” — 장면 20숏(영상화 19·정지 1 2-1b, 약 342크레딧) 구성·참조(기준 시트 1장: FARMER·CLERK·MERCHANT, 나머지 글 참조) 확인. 3-1d는 합친 내레이션 8.4초라 3-1d·3-1e로 분리. 고증은 joseon-16c 연장(SH-44 보충 절, [재구성]). 이미지 검수 아님"
+  "workflow_stage": "handoff",
+  "scene_plan_approval": "2026-11-16 사용자 “이대로 진행” — 장면 20숏(영상화 19·정지 1 2-1b, 약 342크레딧) 구성·참조(기준 시트 1장: FARMER·CLERK·MERCHANT, 나머지 글 참조) 확인. 3-1d는 합친 내레이션 8.4초라 3-1d·3-1e로 분리. 고증은 joseon-16c 연장(SH-44 보충 절, [재구성]). 이미지 검수 아님",
+  "scene_image_approval": "2026-11-16 사용자 “전부 승인” — 6-1b v05 외 19장 승인, 장면 20장 승인 ② 완료(Claude Code가 모아 보기 v02 확인·5-1a·5-1d 사모 원본 확대 확인)"
 }

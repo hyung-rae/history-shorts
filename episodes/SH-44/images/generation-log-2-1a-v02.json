@@ -1,0 +1,34 @@
+{
+  "id": "2-1a",
+  "version": "v02",
+  "refs": [
+    "FARMER",
+    "CLERK",
+    "VILLAGERS",
+    "COUNTY-OFFICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_2-1a_v02.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "199cc94b61648ae7c4bcc8e05a4a3bbe84a5cd82131485eebe9e28f3f3405fc5",
+  "source_sha256": "f2e2f902cd3832d754e3ac576b776a8fd7cfd0040a4cb7f6c6b705a641d53e92",
+  "prompt_sha256": "bac1cb2263d89c13c5a25483156481d0a9b41b290e599acdbc262184f7e32e60",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_2-1a_v02_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_2-1a_v02.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-8cfe2af6-8a6f-4318-a463-c901d68e4c9e.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "v01 아전 크기 작음 → v02 1회 보완. 아전 크게, 주민 4명 뒷모습. 밤·버섯·약초·삼베 구분."
+}

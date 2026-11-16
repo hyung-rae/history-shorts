@@ -1,0 +1,33 @@
+{
+  "id": "1-1a",
+  "version": "v01",
+  "refs": [
+    "FARMER",
+    "CLERK",
+    "MOUNTAIN-VILLAGE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_1-1a_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "c19243f24c9bcd7c472bd8c632c7bec3eb307128575e24ad3fcca092cfc42a31",
+  "source_sha256": "0031c2642d652674ebe6cefa4deabbe953111b8854f8690e16e3997e14efd8e7",
+  "prompt_sha256": "44753b9a4370be1c3d40c68319a8d305779d59a2556ce8bab32606df3a8cb9c5",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_1-1a_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_1-1a_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-cfff1e8e-3cc1-4f82-ac10-bb32479874fc.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "농민·아전 얼굴/복색 유지, 명령지·괭이·산골. 2인, 관모 0."
+}

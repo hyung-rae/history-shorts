@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a mountain village yard, the 1550s CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved character reference sheet for MERCHANT (faces, build, hair and clothes).
+Reference notes: VILLAGERS: Joseon commoners: men in faded off-white hemp jackets and trousers with topknots and cloth headbands, women in white hemp jackets and long skirts with a plain low bun and a wooden pin; nobody wears a hat. MOUNTAIN-VILLAGE: A poor Joseon mountain village: a few low thatched-roof houses with mud-and-stone walls, brushwood fences, small terraced dry fields on steep slopes, layered forested mountains all around; no sea, coast or river mouth anywhere in view.
+Create ONE still starting frame: An old village elder stands in a reluctant low bow before the merchant, holding still, with three villagers behind him lowering their heads; the merchant stands with his hands clasped behind his back and a satisfied look, mouth closed.
+Composition: Medium-wide; the merchant in the right foreground in three-quarter view, the elder and villagers on the left, thatched roofs and mountains behind.
+Lighting and palette: Late afternoon, warm but dusty light.
+Keep natural anatomy, coherent perspective, believable hemp, cotton, silk, wood, paper, straw and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon short jackets, no Qing or Ming costume copies, no wide-brimmed gat, no coins or strings of coins, no copy of present-day restored buildings; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Image 1 identity reference only: merchant right mustard-brown pair. Elder is a different elderly man, not reference farmer. Exactly five men: merchant, bowing elder, three villagers. Background villagers face away with lowered heads; merchant and elder prominent. Closed mouths, no hats.

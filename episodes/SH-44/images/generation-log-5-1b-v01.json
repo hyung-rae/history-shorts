@@ -1,0 +1,33 @@
+{
+  "id": "5-1b",
+  "version": "v01",
+  "refs": [
+    "MERCHANT",
+    "LANDLORD",
+    "SARANGBANG"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_5-1b_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "555d8ece27406bfaec370bae4b5edffb772c72ccfa1b88360bc1e4cfd44c376f",
+  "source_sha256": "5c744fc7a87b5613340c645e6e84bb6657bafdcfdbce9d5a4630bf19a1de0570",
+  "prompt_sha256": "5fc2386fbdcf5a5ba1e45c88cdafbd65839dafee619d3e1dfea7300308615c64",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_5-1b_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_5-1b_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-5233836c-d925-4269-9651-8463a73904a0.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "지주·상인 2인, 팔짱·찡그림·촛불. 다문 입, 관모 없음."
+}

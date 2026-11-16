@@ -1,0 +1,10 @@
+{
+  "tool": "built-in image_gen",
+  "shot": "2-1a",
+  "version": "v01",
+  "source": "episodes/SH-44/images/sources/SH-44_2-1a_v01.png",
+  "sha256": "9e346441fbbffa4375b0f314d640e0977b9aed412634a0ad0bb56980e0dc70e1",
+  "prompt": "episodes/SH-44/prompts/SH-44_2-1a_v01_prompt.txt",
+  "status": "not-selected",
+  "reason": "아전 크기가 작아 얼굴 노출 크기 기준을 보완한 v02 선택"
+}

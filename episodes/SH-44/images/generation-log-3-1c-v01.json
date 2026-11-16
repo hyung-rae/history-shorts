@@ -1,0 +1,33 @@
+{
+  "id": "3-1c",
+  "version": "v01",
+  "refs": [
+    "MERCHANT",
+    "CLERK",
+    "COUNTY-OFFICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_3-1c_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "7a15fa9beaca6369cc98cd62f20e62dc2a0890709077015dd02faf82120bdd2d",
+  "source_sha256": "02ebcb46f69081ae717e8d4baa5b0470ad03ae0612761bfd70f807b349c6413b",
+  "prompt_sha256": "f939cbd9890a19427683b51f035485ce6e67a1a739e2aff4c78a0d8c7aea838f",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_3-1c_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_3-1c_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-b99e315d-0edb-48ff-876b-7372109c03b3.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "아전의 무명 필·천 주머니와 상인, 2인. 엽전 없음."
+}

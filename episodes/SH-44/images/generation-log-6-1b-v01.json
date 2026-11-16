@@ -1,0 +1,33 @@
+{
+  "id": "6-1b",
+  "version": "v01",
+  "refs": [
+    "FARMER",
+    "ABALONE",
+    "MOUNTAIN-VILLAGE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_6-1b_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "d500f2cd3267e41ba9bccaa39482aabab7db8e578ee4d5a1808cbe91689c5633",
+  "source_sha256": "69e3ec63eabfac5eae26268e3419dccc3992cccefd65dd4f0215c63696e4b184",
+  "prompt_sha256": "d9ca2c55246eb2f53b9c45b1977e1258e19b928f8d31ed5e6c5bda1a29b92440",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_6-1b_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_6-1b_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-2dfef7e7-abc0-486e-a1da-74a102727be5.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "농민 1인, 손바닥 전복 하나·다문 입 반미소·석양. 손과 얼굴 명확."
+}

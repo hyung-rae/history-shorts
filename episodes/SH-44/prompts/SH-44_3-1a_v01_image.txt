@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a county office courtyard, the 1550s CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved character reference sheet for FARMER, CLERK (faces, build, hair and clothes).
+Reference notes: ABALONE: Tribute abalone: dried abalone, small brown oval pieces threaded on straw cords in bundles. The merchant's batch is shrivelled, cracked and discoloured. COUNTY-OFFICE: A small Joseon county office: a packed-earth courtyard, a modest tile-roofed wooden hall with a raised wooden floor and plain worn pillars, a low stone step, an earthen wall with a simple gate, a small storehouse; never a copy of present-day restored buildings.
+Create ONE still starting frame: The travel-worn farmer kneels in the courtyard holding up a straw tray of dried abalone strings with both hands; the clerk stands on the raised floor above him, looking down with disdain, one hand raised palm-out in refusal, the other behind his back; both mouths closed.
+Composition: Low angle from behind the farmer's shoulder toward the clerk; the tray in the foreground.
+Lighting and palette: Harsh midday sun, dusty ochre palette, short hard shadows.
+Keep natural anatomy, coherent perspective, believable hemp, cotton, silk, wood, paper, straw and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon short jackets, no Qing or Ming costume copies, no wide-brimmed gat, no coins or strings of coins, no copy of present-day restored buildings; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

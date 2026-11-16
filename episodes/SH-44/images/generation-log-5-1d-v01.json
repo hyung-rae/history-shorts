@@ -1,0 +1,31 @@
+{
+  "id": "5-1d",
+  "version": "v01",
+  "refs": [
+    "ELDER-MINISTER",
+    "OFFICIALS-17C",
+    "PALACE-HALL"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_5-1d_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "2961b848ffc9044b5db3f9332aeac3fa69bde5816b827212cc5b8a38d7f0f89c",
+  "source_sha256": "5b30bd0f963d3d96b82ec0f2953b6307ee3a2b38bc84b297f35839403442317c",
+  "prompt_sha256": "61f19e0847caa003ef4d2036ce8415246643ed223cad5314c9f8fd2d8c4384be",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": null,
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_5-1d_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_5-1d_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-f49bd87e-accb-4f9f-94eb-845d7ff08cd8.png",
+  "references": [],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "노신하 1+뒤돌아 앉은 관원 2, 사모 정확히 3개. 왕 없음. 펼쳐진 접지 상소문 모양 유지."
+}

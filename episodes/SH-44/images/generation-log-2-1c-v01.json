@@ -1,0 +1,33 @@
+{
+  "id": "2-1c",
+  "version": "v01",
+  "refs": [
+    "CLERK",
+    "LEDGER",
+    "COUNTY-OFFICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_2-1c_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "1a7984620a64e0c7ea489e742a8f5b8547bc566f77143e504b101e65d3f6fc47",
+  "source_sha256": "a6e9ac9bd0d00206437f181b4bcb71defd0c4df3f26cc8832be238caa0410eae",
+  "prompt_sha256": "9f49c17c1242993017ab4779177f426c6e4ce819ab6f8b755505377155430dfc",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_2-1c_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_2-1c_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-b3e7194a-d58b-45ac-bbd2-be316f67fa61.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "아전 1인, 장부 전복 그림·추상 획·등잔, 다문 입."
+}

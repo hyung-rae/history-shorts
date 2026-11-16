@@ -1,0 +1,25 @@
+{
+  "shot": "6-1b",
+  "version": "v02",
+  "tool": "built-in image_gen edit",
+  "date": "2026-11-16",
+  "user_request": "6-1b 사진 농부 손이 이상해 다시 만들어줘",
+  "edit_target": "episodes/SH-44/images/SH-44_6-1b_v01.png",
+  "prompt": "episodes/SH-44/prompts/SH-44_6-1b_v02_prompt.txt",
+  "prompt_sha256": "4b4b201063bffc892813e363613b5319a17a47c37160c3119519e98fbbb330dc",
+  "source": "episodes/SH-44/images/sources/SH-44_6-1b_v02.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "image": "episodes/SH-44/images/SH-44_6-1b_v02.png",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "image_sha256": "00c418572f7cffb34874b6f40bd8de5e48fc1c6f036467fd3c979c2ffd633168",
+  "status": "rejected-by-user",
+  "inspection": "Codex 원본 육안: 든 손의 엄지가 얼굴 쪽 위로 향하는 오른손으로 보정됨. 엄지 1+나머지 손가락 4, 손목/팔 연결 및 다른 손의 자연스러운 자세 확인. 얼굴·상투·머리띠·다문 입·거친 삼베·전복 1개·석양·산골 구도 유지.",
+  "normalization": "Native source preserved, centered Lanczos 1080x1920, same as prior scenes.",
+  "rejection_note": "사용자: 손이 더 이상해, 손 들어올리지 말고 내려놓은 모습으로 수정"
+}

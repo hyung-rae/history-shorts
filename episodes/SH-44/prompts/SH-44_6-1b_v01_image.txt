@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a mountain ridge, the early 18th century CE, Joseon dynasty, Korea.
+Use the attached approved character reference sheet for FARMER (faces, build, hair and clothes).
+Reference notes: ABALONE: Tribute abalone: dried abalone, small brown oval pieces threaded on straw cords in bundles. The merchant's batch is shrivelled, cracked and discoloured. MOUNTAIN-VILLAGE: A poor Joseon mountain village: a few low thatched-roof houses with mud-and-stone walls, brushwood fences, small terraced dry fields on steep slopes, layered forested mountains all around; no sea, coast or river mouth anywhere in view.
+Create ONE still starting frame: The farmer sits on a rock on the ridge holding a single piece of dried abalone in his open palm, looking at it with a wry, amused half-smile, lips closed; layered mountains behind.
+Composition: Medium close; the abalone in his palm and his face both clear, mountains soft behind.
+Lighting and palette: Sunset, warm golden light from the side.
+Keep natural anatomy, coherent perspective, believable hemp, cotton, silk, wood, paper, straw and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon short jackets, no Qing or Ming costume copies, no wide-brimmed gat, no coins or strings of coins, no copy of present-day restored buildings; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

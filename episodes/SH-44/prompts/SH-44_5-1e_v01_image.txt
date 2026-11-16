@@ -1,0 +1,11 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the Han River landing near Hanyang, about 1708 CE (early 18th century), Joseon dynasty, Korea.
+Reference notes: RIVER-GRANARY: A riverside tax granary and landing on the Han River: long low tile-roofed wooden storehouses, a dirt landing with wooden piers, flat-bottomed wooden cargo boats with furled straw-mat sails, stacks of rice sacks, willows and low hills; never a map. VILLAGERS: Joseon commoners: men in faded off-white hemp jackets and trousers with topknots and cloth headbands, women in white hemp jackets and long skirts with a plain low bun and a wooden pin; nobody wears a hat. RICE: Tax rice: tightly woven straw rice sacks tied with straw rope, and a square wooden rice measure filled with white rice; no coins or strings of coins.
+Create ONE still starting frame: Many flat-bottomed cargo boats laden with rice sacks crowd the river landing; a few workers on the piers are small and seen from behind; chimney smoke rises from the town on the hills.
+Composition: High wide view; boats filling the midground, the landing in the foreground, hills behind.
+Lighting and palette: Dawn, soft golden light with mist on the river.
+Keep natural anatomy, coherent perspective, believable hemp, cotton, silk, wood, paper, straw and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon short jackets, no Qing or Ming costume copies, no wide-brimmed gat, no coins or strings of coins, no copy of present-day restored buildings; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

@@ -1,0 +1,34 @@
+{
+  "id": "3-1a",
+  "version": "v01",
+  "refs": [
+    "FARMER",
+    "CLERK",
+    "ABALONE",
+    "COUNTY-OFFICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_3-1a_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "9c7b89123c73194fb5f0604283239f7b6955684bc40ec527aa9faa672656c1e3",
+  "source_sha256": "66e730b8710037643d31691957d26d38def8154cbc301a5f6d8460b4d39ba052",
+  "prompt_sha256": "9246da3410c694c6a73b202dc964512ec98eed321b9a5b34b7a4de5823328797",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_3-1a_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_3-1a_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-8a08d992-6653-40b7-8a9d-1a82b1651e9b.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "농민 뒷모습·전복 쟁반·아전 거절 손. 2인."
+}

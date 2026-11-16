@@ -1,0 +1,32 @@
+{
+  "id": "1-1b",
+  "version": "v01",
+  "refs": [
+    "FARMER",
+    "MOUNTAIN-VILLAGE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_1-1b_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "7ced70883affb23d3aad04ff29724db111c2d68b63867dfcdcff872838e37952",
+  "source_sha256": "3a21e3c6056ae84c40ae3856f821705318894fb94e891865cba2fca3a72e7214",
+  "prompt_sha256": "9d00a509572140f4ce017cf3a71d3cb4fb3892baa965238970c6f2659de6e3f6",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_1-1b_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_1-1b_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-cda4b573-6dbb-4300-860b-80b7bb89dfb3.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "농민 1인 뒷모습, 산맥·초가, 바다·해안 없음."
+}

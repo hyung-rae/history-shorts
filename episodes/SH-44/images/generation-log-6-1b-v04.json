@@ -1,0 +1,24 @@
+{
+  "shot": "6-1b",
+  "version": "v04",
+  "date": "2026-11-16",
+  "tool": "built-in image_gen edit",
+  "request": "두손 다 내려주고 전복은 농부 옆에 박스로 추가",
+  "edit_target": "episodes/SH-44/images/SH-44_6-1b_v03.png",
+  "source": "episodes/SH-44/images/sources/SH-44_6-1b_v04.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "image": "episodes/SH-44/images/SH-44_6-1b_v04.png",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "image_sha256": "1f9fb9cd1cc2b59ce5fce6442d6f64d120bd374fb965a2d7a7b1d8f5923d3f9b",
+  "prompt": "episodes/SH-44/prompts/SH-44_6-1b_v04_prompt.txt",
+  "prompt_sha256": "2b24c138f7f14b819b38296ed04844c36b7bd9a636588d03dcd2c9c8fdcb021d",
+  "motion_prompt": "episodes/SH-44/prompts/SH-44_6-1b_v04_motion.txt",
+  "status": "replacement-candidate-pending-user-approval",
+  "inspection": "Codex 생성 결과 직접 열람: 두 빈손 모두 손등이 보이는 상태로 각 무릎에 내려놓음. 전복은 옆 바닥 열린 나무 상자에만 있음. 상자 전체·바닥 접지·농부 얼굴/복식·산골 석양 확인."
+}

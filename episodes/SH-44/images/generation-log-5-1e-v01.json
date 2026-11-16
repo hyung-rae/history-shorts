@@ -1,0 +1,31 @@
+{
+  "id": "5-1e",
+  "version": "v01",
+  "refs": [
+    "RIVER-GRANARY",
+    "VILLAGERS",
+    "RICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_5-1e_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "2d4153fc216d00be16faa0a23c9af9a1f27e9d7c30065046fe23b9adecf9d7c8",
+  "source_sha256": "8d2df62585f66546461d41b7b93ccfc4dbf6bebc9edc27d39009b9770b0e50e5",
+  "prompt_sha256": "495ca18de5e36b0974e3f895158be449d57c0105b750df8173893f76f86c51f2",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": null,
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_5-1e_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_5-1e_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-31f82087-ef61-4bea-b7b7-a7ac0e453074.png",
+  "references": [],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "일꾼 4명 뒷모습·세곡선 다수, 지도 없음. 접힌 돛·나루·가마니."
+}

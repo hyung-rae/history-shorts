@@ -1,0 +1,19 @@
+{
+  "episode_id": "SH-44",
+  "asset": "reference-sheet",
+  "version": "v01",
+  "generated_at": "2026-11-16T02:47:49.380437+00:00",
+  "tool": "built-in image_gen",
+  "prompt": "episodes/SH-44/prompts/SH-44_reference-sheet_v01_prompt.txt",
+  "prompt_sha256": "a29357aee40c1b2500b2fba115b8216b6ff632522b6d2daf2195f562b9213f5e",
+  "selected": "episodes/SH-44/images/SH-44_reference-sheet_v01.png",
+  "source": "episodes/SH-44/images/sources/SH-44_reference-sheet_v01.png",
+  "sha256": "ca9961271ca6488a71559cd56b7a6fdf60b280d47cb54f44c201cb8a7108724a",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "status": "approved",
+  "inspection": "Codex 육안: 3인 각 정면·3/4, 전신·손·상투 노출, 얼굴·체형·복색 구분, 관모·문자·보이는 이 없음. 복식 고증은 기존 재구성 수준 유지.",
+  "approval": "2026-11-16 사용자 “응진행하자” — 기준 시트 승인 ①"
+}

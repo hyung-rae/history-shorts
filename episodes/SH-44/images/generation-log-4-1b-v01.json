@@ -1,0 +1,34 @@
+{
+  "id": "4-1b",
+  "version": "v01",
+  "refs": [
+    "FARMER",
+    "VILLAGERS",
+    "RICE",
+    "COUNTY-OFFICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_4-1b_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "3e625aed0a87ee5d7e7f66f4e75bd95bbc00fca62cacd31c44e2abf96408753d",
+  "source_sha256": "e7be1082ecdc2441e6de3056f172b75298d3b4468cf2b827da6c474dbd118565",
+  "prompt_sha256": "69e5ebcef37d749000ee5c0a0061215ed528548739e94ce9827e395039465be1",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_4-1b_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_4-1b_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-9ba5234a-1519-4cd2-be89-f5e47083f33b.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "농민 1+하인 3, 한 가마 대 큰 가마 더미, 관모 없음."
+}

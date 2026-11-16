@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a mountain ridge above the village, the 1550s CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved character reference sheet for FARMER (faces, build, hair and clothes).
+Reference notes: MOUNTAIN-VILLAGE: A poor Joseon mountain village: a few low thatched-roof houses with mud-and-stone walls, brushwood fences, small terraced dry fields on steep slopes, layered forested mountains all around; no sea, coast or river mouth anywhere in view.
+Create ONE still starting frame: The farmer stands on a ridge path with his back to the camera, looking out over endless forested mountain ridges in every direction; far below, a few thatched roofs; no sea or coast anywhere.
+Composition: Wide; the farmer in the lower third seen from behind, mountain ranges fading into mist toward the horizon.
+Lighting and palette: Overcast morning, cold blue-grey haze.
+Keep natural anatomy, coherent perspective, believable hemp, cotton, silk, wood, paper, straw and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon short jackets, no Qing or Ming costume copies, no wide-brimmed gat, no coins or strings of coins, no copy of present-day restored buildings; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Image 1 is identity reference only: farmer is the left pair. Only one farmer, from behind. No sea. All distant people if any face away.

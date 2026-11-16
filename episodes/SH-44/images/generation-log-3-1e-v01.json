@@ -1,0 +1,35 @@
+{
+  "id": "3-1e",
+  "version": "v01",
+  "refs": [
+    "MERCHANT",
+    "VILLAGERS",
+    "PHEASANT",
+    "RICE",
+    "MOUNTAIN-VILLAGE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_3-1e_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "061c1a481ad0a33d9ccf5fda64750c9236d9ab4d91bbb12760199aa80615601b",
+  "source_sha256": "4b3b1debdb4583fd0065a2391454fca9814b1616cbdc3b2e7a84612a2b66b93d",
+  "prompt_sha256": "adce07b6230008ce87bafab06478027101f474f50e4eb6956e1729958be53380",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_3-1e_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_3-1e_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-028f8ead-e54b-4361-8e65-2153fd7fe751.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "상인 1+짐꾼 1, 꿩 한 마리와 쌀가마 달구지 대비. 피·상처·숫자 없음."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "4-1a",
+  "version": "v01",
+  "refs": [
+    "FARMER",
+    "RICE",
+    "ABALONE",
+    "PHEASANT",
+    "COUNTY-OFFICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_4-1a_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "e23b94ffd04fc5d9e5f3e8d8ee0559b638112e661c3d57bdc1df7683c7ccc096",
+  "source_sha256": "2b78d03c475615d4d0b65c1814c7eade496ccf1cfcaed212bd16b6364def0280",
+  "prompt_sha256": "a479c7c9843a86398e2eb4370dffee2212df9486286ed843cbe5d43cb508bf15",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_4-1a_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_4-1a_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-458408a8-1469-4761-b6f5-7649b77fdac4.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "농민 1인·쌀 한 말, 뒤로 물린 공물. 손·쌀·표정·따뜻한 전환."
+}

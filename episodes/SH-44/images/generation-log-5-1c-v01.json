@@ -1,0 +1,29 @@
+{
+  "id": "5-1c",
+  "version": "v01",
+  "refs": [
+    "CLOSED-GRANARY"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_5-1c_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "95200e94a9fa9468a3f4e81ddefba7377079b70692f4bd51f0103f3aa57aae65",
+  "source_sha256": "afb47a12fbd65c6e379e2e66dd591e7122a364449bde533f35754b6af74a278a",
+  "prompt_sha256": "fe330dcc1b15bc3815b8d2031d933f4e9f9246a502e6831881a4a74d81cb5349",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": null,
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_5-1c_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_5-1c_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-47352151-c675-407e-9f4c-7518e5b13c25.png",
+  "references": [],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "인물 0, 빗속 폐쇄 창고·빗장·밧줄·성긴 논. 옷/머리 동작 문구 제거."
+}

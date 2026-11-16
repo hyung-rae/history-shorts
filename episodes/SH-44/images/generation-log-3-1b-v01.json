@@ -1,0 +1,35 @@
+{
+  "id": "3-1b",
+  "version": "v01",
+  "refs": [
+    "MERCHANT",
+    "CLERK",
+    "VILLAGERS",
+    "ABALONE",
+    "COUNTY-OFFICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_3-1b_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "60c7bb1cc0f6e71bc6174aacb5e85b6c23b645ebb00b51383103d85da5dab3be",
+  "source_sha256": "f9bb8fba765d4871fd61c6dd389b633753fbf842050de2501f725a1ce15d8d4c",
+  "prompt_sha256": "f2d2a40e21e877d442ff29de8740f377a3f80680943706ca65c636842da126d8",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_3-1b_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_3-1b_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-9780fa4d-8c84-4928-a8e7-b7c95fff463a.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "상인·아전·쪼그린 짐꾼 2명. 갈라진 전복 상자·구석 쟁반. 짐꾼을 서 있게 하는 모션 수정."
+}

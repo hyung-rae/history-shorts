@@ -1,0 +1,12 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a county granary yard, the early 17th century CE, Joseon dynasty, Korea.
+Use the attached approved character reference sheet for FARMER (faces, build, hair and clothes).
+Reference notes: VILLAGERS: Joseon commoners: men in faded off-white hemp jackets and trousers with topknots and cloth headbands, women in white hemp jackets and long skirts with a plain low bun and a wooden pin; nobody wears a hat. RICE: Tax rice: tightly woven straw rice sacks tied with straw rope, and a square wooden rice measure filled with white rice; no coins or strings of coins. COUNTY-OFFICE: A small Joseon county office: a packed-earth courtyard, a modest tile-roofed wooden hall with a raised wooden floor and plain worn pillars, a low stone step, an earthen wall with a simple gate, a small storehouse; never a copy of present-day restored buildings.
+Create ONE still starting frame: On one side of the yard a landowner's servants stand beside a tall stacked wall of rice sacks; on the other side the farmer stands beside his single rice sack, looking at the big stack with raised eyebrows.
+Composition: Wide; the tall stack on the left and the single sack on the right, the granary roofline behind.
+Lighting and palette: Clear morning light, warm palette.
+Keep natural anatomy, coherent perspective, believable hemp, cotton, silk, wood, paper, straw and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no late-Joseon short jackets, no Qing or Ming costume copies, no wide-brimmed gat, no coins or strings of coins, no copy of present-day restored buildings; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.

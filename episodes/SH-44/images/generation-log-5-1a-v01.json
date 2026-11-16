@@ -1,0 +1,32 @@
+{
+  "id": "5-1a",
+  "version": "v01",
+  "refs": [
+    "OFFICIALS-17C",
+    "RIVER-GRANARY",
+    "VILLAGERS",
+    "RICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_5-1a_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "446b1599c314ef25886557ebef3b503eb6bbd24ce344a6fb123d1d8495a0fc39",
+  "source_sha256": "148efdde970efb1fc7fb8f8cb51ff2105fd98de37a8d992bfe7537f57c1007f1",
+  "prompt_sha256": "18fb0d117a21df3908969a6f35b1bcc0cc79c4a3b7e2ecc1c790f11a1c88d1f4",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": null,
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_5-1a_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_5-1a_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-50e3a789-2888-45ae-94cd-b1d2ee15bb2c.png",
+  "references": [],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "관원 뒷모습 1+일꾼 3, 사모 1개. 경기 강가 창고. 원안의 접힌 돛과 달리 배경 일부 돛이 펴짐: 실제 형태 고정 모션으로 반영, 서사 영향 없음."
+}

@@ -1,0 +1,24 @@
+{
+  "shot": "6-1b",
+  "version": "v03",
+  "tool": "built-in image_gen edit",
+  "date": "2026-11-16",
+  "request": "손 들어올리지 말고 내려놓은 모습으로 수정",
+  "image": "episodes/SH-44/images/SH-44_6-1b_v03.png",
+  "image_sha256": "70d1d70eaa66ae8550a976e6cf88ab77b3e1137cb64f439b199bf0274182db25",
+  "source": "episodes/SH-44/images/sources/SH-44_6-1b_v03.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "image_size": [
+    1080,
+    1920
+  ],
+  "prompt": "episodes/SH-44/prompts/SH-44_6-1b_v03_prompt.txt",
+  "prompt_sha256": "af494cc27de136c45e33eb14a77c0becbd5ce3cf6dd6231da93845b465a56824",
+  "edit_target": "episodes/SH-44/images/SH-44_6-1b_v01.png",
+  "status": "superseded-by-user-request",
+  "inspection": "두 팔이 내려가 손이 각각 무릎 위에 놓임, 전복은 무릎 위 펼친 손바닥. 올라온 팔 실루엣 없음. 농부가 아래를 바라봄, 다문 입·복식·석양·산골 배경 유지.",
+  "note": "사용자: 두 손 모두 내려놓고 전복은 농부 옆 상자에 추가"
+}

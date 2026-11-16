@@ -1,0 +1,30 @@
+{
+  "id": "2-1b",
+  "version": "v01",
+  "refs": [
+    "LEDGER",
+    "COUNTY-OFFICE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_2-1b_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "29d0c6962ea17fa6433e09170e0a8ba1261cc6ef8e28a0f4b07c99a0720a054e",
+  "source_sha256": "4997cbcce3727fa65f0343117950ebf08c0f359e5feea91bd0d3c8f10d825e1b",
+  "prompt_sha256": "43df9949516b9bb3ffa3e19b99ab8ccd6baa97b759782cce44737bfbfb36236b",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": null,
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_2-1b_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_2-1b_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-ad49de15-cd25-462a-8d63-86e848afa7f3.png",
+  "references": [],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "인물 0, 낡은 장부·먼지·거미줄. 정지 컷 유지."
+}

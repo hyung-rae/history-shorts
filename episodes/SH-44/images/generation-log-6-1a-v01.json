@@ -1,0 +1,33 @@
+{
+  "id": "6-1a",
+  "version": "v01",
+  "refs": [
+    "FARMER",
+    "VILLAGERS",
+    "MOUNTAIN-VILLAGE"
+  ],
+  "source": "episodes/SH-44/images/sources/SH-44_6-1a_v01.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "sha256": "7ac047e1de5a537c2cc9b95651d02ac3806e1d99fe34f4d7d95a800142a7d756",
+  "source_sha256": "c608d420597c1acee00969f17cc7be2f244ae1a8d6426282d20e95f66e509c48",
+  "prompt_sha256": "f46e876d4702dddbcbf4776a076833744e1b9e76e6cfe97ce028e7d881e1e289",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "reference_image": "SH-44_reference-sheet_v01.png",
+  "tool": "built-in image_gen",
+  "date": "2026-11-16",
+  "prompt": "episodes/SH-44/prompts/SH-44_6-1a_v01_prompt.txt",
+  "image": "episodes/SH-44/images/SH-44_6-1a_v01.png",
+  "generated_source": "/Users/hyung-rae/.codex/generated_images/01a1e23f-1c14-7640-b654-b6ae891eeb5b/exec-50f9f873-4b54-43f0-9a86-9b2e6369c0fb.png",
+  "references": [
+    "episodes/SH-44/images/SH-44_reference-sheet_v01.png"
+  ],
+  "normalization": "Native 941x1672 preserved; Lanczos to 1080x1920, centered aspect correction less than 1 source pixel; no content retouching.",
+  "status": "pending-user-approval",
+  "visual_inspection": "농민 부부 2인 뒷모습, 황금빛 계단논·볏단·산맥. 바다 없음."
+}

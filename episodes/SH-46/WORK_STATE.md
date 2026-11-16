@@ -1,6 +1,6 @@
 # SH-46 작업 인계
 
-- 현재 작업자: 없음 — 장면 승인 ② 완료(2026-11-16), 4단계(업로드 정보·최종 검수·인계) 대기
+- 현재 작업자: 없음 — 인계완료(2026-11-16), 외부 영상 제작 대기
 - 기준 커밋: 0b1c4e2
 - 최근 작업: 2026-11-16 대본 v2 확정(사용자 “대본 이걸로 확정”, 약 93초 추정) — script.md(확정 내레이션)·script-v2.md(근거표·수정 기록). claims.json에 K24·E06~E09·U17 추가. 학습 기록 docs/production/대본_수정_학습.md SH-46 절, 스타일 규칙 3곳 출처 추가. 삭제: history/script-v1-draft.md(옛 초안, 원본 Git fb5a1b0), script-v2-draft.md → script-v2.md로 이름 변경. 후속 주제 후보 Notion 주제 후보 DB에 등록(광해군 즉위 뒤 — 임해군·영창대군·인목대비)
 - 최종 대본: 2026-11-16 사용자 최종본 “이게 sh-46 최종 대본이야 일단은” 반영(약 458음절·87초 추정). ‘위상’ 줄 삭제 → C09·P16 unused, 4단락 첫 줄을 4-1a(왕)+3-1c(세자)로 나눔(사용자 결정), 3-1c를 4-1 컷으로 이동. 변경 표는 script-v2.md ‘확정 뒤 최종 수정’, 학습 기록 행 추가
@@ -10,7 +10,9 @@
 - 장면 승인 ②: 2026-11-16 사용자 “승인할게”(모아 보기 images/SH-46_scene-overview_v05.jpg). 18숏 review_status·qa/review.json image·consistency pass(지문은 4단계)
 - 라이브러리 승격: LIB-J16-GWANGHAE-INMOK v01(기준 시트 원본 그대로, 사용자 선택 “광해군·인목왕후 승격”, 후속 편 ‘광해군 즉위 뒤’ 재사용 계획). 선조는 승격하지 않음(같은 시트에 있으나 index에 대상 아님으로 명시). manifest GWANGHAE·INMOK 참조에 library_id·library 경로
 - 업로드 정보: 2026-11-16 publish/youtube-upload_v01.md 작성(사용자 확인 대기). 고정 댓글은 미사용 C21·C22·C24(명의 세자 책봉 거부) 근거, 횟수 4/5 엇갈림 기록
-- 다음 작업: 업로드 정보 사용자 확인 → 최종 검수 지문(사료 지문 재확인 포함) → 인계 패키지
+- 업로드 정보 사용자 확인: 2026-11-16 “응 확인했어”
+- 인계: 2026-11-16 HANDOFF.md 미확인 범위 작성, manifest handoff-01, 지문 8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4로 review.json 네 역할 pass, `--stage handoff` pass. 패키지 deliveries/SH-46_handoff-01_8daa9c0aa474/(README + shots 18폴더, 이전 패키지 없음). Notion 인계완료
+- 다음 작업: 편 이미지 zip을 구글 드라이브에 백업(docs/협업과_Git.md) → 외부 영상 제작(6-1a·6-1b 영상 툴 통과 여부를 stage2 예외 줄에 기록) → 업로드 뒤 stage5
 - Notion 갱신 담당: Claude Code
 
 

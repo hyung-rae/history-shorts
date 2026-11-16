@@ -1,18 +1,19 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "01a79f9a3130596fad476b5546cb6b3e66ca5b1c5f0fac3f693a4a4c5541ff95",
+    "fingerprint": "8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4",
     "reviewer": "Claude Code (작성 세션 겸 검수, 독립 검수 아님)",
     "reviewed_at": "2026-11-16",
     "evidence": [
       "episodes/SH-46/qa/history-review-v2.md",
       "확정 v2 연결 claim 47개 pass(주의 9: E01·E07 해석, ‘일단·도망’ 표현, E02 못마땅, 15번 집계, E08 떠보기, K04 세자 교체 추정, E04 두 돌 계산, E09), 미사용 30개 unused, 수정필요 0",
-      "날짜·숫자·나이·인과·관계는 고전종합DB 실록(S01·S02·S14·U16·T04·T16·T17)·한국민족문화대백과(광해군·의인왕후·영창대군·유영경·선조·이초·창빈 안씨)·우리역사넷(광해군·선조·명종)·한명기 칼럼 원문 대조, K24 출처를 백과 의인왕후(U18)로 보강"
+      "날짜·숫자·나이·인과·관계는 고전종합DB 실록(S01·S02·S14·U16·T04·T16·T17)·한국민족문화대백과(광해군·의인왕후·영창대군·유영경·선조·이초·창빈 안씨)·우리역사넷(광해군·선조·명종)·한명기 칼럼 원문 대조, K24 출처를 백과 의인왕후(U18)로 보강",
+      "2026-11-16 사용자 최종 대본 반영: ‘위상’ 줄 삭제로 C09·P16 unused(연결 45 pass·미사용 32), 나머지는 표현 변경이라 판정 변화 없음(qa/history-review-v2.md 최종 대본 반영 절)"
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": null,
+    "fingerprint": "8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4",
     "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
     "reviewed_at": "2026-11-16",
     "evidence": [
@@ -23,7 +24,7 @@
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": null,
+    "fingerprint": "8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4",
     "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
     "reviewed_at": "2026-11-16",
     "evidence": [
@@ -33,10 +34,15 @@
     ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4",
+    "reviewer": "Claude Code (담당자 점검)",
+    "reviewed_at": "2026-11-16",
+    "evidence": [
+      "episodes/SH-46/HANDOFF.md(미확인 범위·해석·재구성·강보 아기 정책 위험·3-1c 순서 안내, waived 없음)",
+      "episodes/SH-46/publish/youtube-upload_v01.md(사실 표현 점검 포함, 사용자 확인 “응 확인했어”)",
+      "18숏 이미지·모션 짝 확인: 전부 영상화, 모든 모션에 무음 줄·다문 입·내레이션 줄 없음, 관 숏 ‘한 덩어리’ 문장, 6-1a·6-1b 아기 단어 없음",
+      "패키지 파일 목록은 build_handoff.py 출력 후 README·shots 확인"
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-46",
-  "version": "draft-01",
+  "version": "handoff-01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -542,6 +542,6 @@
   ],
   "review_file": "episodes/SH-46/qa/review.json",
   "notion_page_id": "41aaeb6ca5a9813c890cea621db17005",
-  "workflow_stage": "draft",
+  "workflow_stage": "handoff",
   "scene_plan_approval": "2026-11-16 사용자 “이대로 진행” — 장면 18숏(전부 영상화, 약 324크레딧) 구성·참조(기준 시트 1장: SEONJO·GWANGHAE·INMOK, 나머지 글 참조) 확인. 22숏 초안에서 같은 장면 4쌍 병합(1-1a·3-1a·6-1d·7-1a, 모두 8초 이내). 고증은 joseon-16c 연장(선조대 보충 절, [재구성]). 이미지 검수 아님"
 }

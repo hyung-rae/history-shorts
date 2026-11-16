@@ -1,9 +1,6 @@
-Use the supplied image as the exact starting frame.
-Seen from behind, a man in a dark robe stands in a shadowed doorway looking toward a king and young woman in a sunlit room holding a cloth bundle.
-Motion: The man in the doorway stays perfectly still with his back to the camera; in the room the king and woman look down at the bundle, the woman's hand smoothing the cloth slightly. Sunlight dust drifts. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
-Exactly three people. The man in the doorway never turns, and no face or profile of his becomes visible. The bundle stays fully wrapped.
-Camera: static, locked-off camera at the same framing. No zoom, no push-in.
-Keep every hat exactly as in the starting frame, never changing shape or size. The seated king's hat: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it. The man in the doorway, seen from behind: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it; only the back of this cap is visible and it stays exactly the same. The woman wears no hat. Every hat is one rigid solid piece fixed to the head, moving only together with the head, never sliding, bending, stretching or growing. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. Anyone wearing a hat keeps the head almost still: no turning, nodding, tilting or bowing.
-No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
-Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
-Target clip length: 8 seconds; keep the same slow movement going for the whole clip.
+Use the supplied image as the exact starting frame. A prince faces away in the doorway; a king and queen hold a wrapped bundle inside.
+Motion: The queen smooths the bundle very slightly; sunlit dust drifts.
+Camera: Locked camera; no zoom or cut.
+Keep: Three people. Prince never turns. Two rigid royal caps with upright lobes; queen has no cap. Bundle stays closed. Preserve faces, clothing, anatomy, framing and light. No new people or objects.
+Mouths stay closed; no speech. Quiet ambient sound only.
+Approximate narration: 4.2 seconds. Target clip length: 8 seconds.

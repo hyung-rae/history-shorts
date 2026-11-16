@@ -1,0 +1,22 @@
+{
+  "shot": "6-1a",
+  "date": "2026-11-16",
+  "tool": "image_gen",
+  "source": "episodes/SH-46/images/sources/SH-46_6-1a_v04.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "image": "episodes/SH-46/images/SH-46_6-1a_v04.png",
+  "image_sha256": "63c1ab6fc388f073c12793b0bb3d1140e164a93d290fccc15df1650c0dfbeba9",
+  "prompt": "episodes/SH-46/prompts/SH-46_6-1a_v04_prompt.txt",
+  "prompt_sha256": "27ee42d1d7e5b7ce4661275a7aea63052491536844deb9b33232d8ab46fac11b",
+  "references": [
+    {
+      "path": "episodes/SH-46/images/SH-46_6-1a_v03.png",
+      "sha256": "4fe6da5d8c67ebed5de8dd0c31cd4e66a3435d0dc552e786d0352c9c690a8534"
+    }
+  ],
+  "status": "pending_user_approval",
+  "reason": "User flagged left hand; repositioned palm below nape, reduced exposed bent wrist and fingers."
+}

@@ -38,6 +38,9 @@ Claude 규칙 로드 근거: https://code.claude.com/docs/en/memory#agentsmd
 
 Git은 공용 문서·코드·스킬·설정·채널 브랜딩 자료와 편별 텍스트(대본·claims·manifest·프롬프트·검수 기록·WORK_STATE.md)를 추적한다. 승인 기준 이미지 library/refs는 이미지까지 추적한다. 편 폴더의 생성 이미지(png·jpg·jpeg·webp), 영상·음성 원본과 재생성 가능한 deliveries는 제외한다.
 
-편별 생성 이미지는 로컬 작업 폴더에만 있으며 이 Git 저장소로 백업되지 않는다. 다른 컴퓨터나 worktree에는 편 이미지가 따라오지 않으므로 필요한 편의 이미지를 별도로 준비하고 manifest의 SHA256으로 대조한다. 여러 편에서 쓸 기준 이미지는 library/refs로 승격해 공유한다(조건은 library/refs/README.md). 제외된 편 이미지를 임의로 git add -f 하지 않는다.
+편별 생성 이미지는 Git에 올리지 않고 구글 드라이브에 백업한다(사용자 결정 2026-11-16: 저장소 기록이 편마다 약 140MB씩 영구히 커지는 것을 피함). 클론만 한 환경에는 편 이미지가 없어 그 편의 draft·handoff 검사가 '참조/이미지 파일 없음'으로 실패하고 build_handoff.py도 돌릴 수 없다. 여러 편에서 쓸 기준 이미지는 library/refs로 승격해 공유한다(조건은 library/refs/README.md). 제외된 편 이미지를 임의로 git add -f 하지 않는다.
 
-현재 원격 저장소는 등록되어 있지 않다. 로컬 커밋과 원격 백업을 구분한다. 원격 저장소·Git LFS 추가는 필요가 생겼을 때 결정한다.
+- 백업: 편 이미지가 바뀐 뒤(이미지 승인·인계 시점) 저장소 루트에서 `zip -rq SH-NN_images.zip episodes/SH-NN/images -i '*.png' '*.jpg' '*.jpeg' '*.webp'`로 묶어 드라이브의 그 편 폴더(클립·최종본과 같은 곳)에 같은 이름으로 덮어 올린다. 이미지 확장자만 넣어 추적 중인 텍스트를 복원 때 덮지 않는다.
+- 복원: 클론한 뒤 필요한 편의 zip을 받아 저장소 루트에서 `unzip -o SH-NN_images.zip`을 하고 `python3 scripts/quality_gate.py validate episodes/SH-NN/manifest.json --stage <workflow_stage>`로 지문·파일을 확인한다.
+
+원격 저장소는 GitHub origin이며 푸시는 요청할 때만 한다. 영상·음성 원본과 편 이미지는 원격에 올리지 않는다.

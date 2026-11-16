@@ -1,0 +1,68 @@
+[
+  {
+    "shot": "5-1a",
+    "date": "2026-11-16",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-46/prompts/SH-46_5-1a_v03_prompt.txt",
+    "prompt_sha256": "44e73c7fbe22db4636f52f371afd7243c8cff99c8d7b7c2ec5714803c015938e",
+    "source": "episodes/SH-46/images/sources/SH-46_5-1a_v03.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_5-1a_v03.png",
+    "image_sha256": "f7e8ff4c67004f6773dd126590668c0b2600916e13a3dfb2b405a970c2701bcf",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1a_v02.png",
+        "sha256": "87a673abca76337caeb68aaab94d977a2cc65b9618b63c74a0627dd8ad6b185f"
+      }
+    ],
+    "status": "pending_user_approval",
+    "reason": "User feedback: recognizable swaddled baby, hidden face; revise secretary samo."
+  },
+  {
+    "shot": "6-1a",
+    "date": "2026-11-16",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-46/prompts/SH-46_6-1a_v02_prompt.txt",
+    "prompt_sha256": "fd0440e51a3b417fb67800dedb42320dcfeb5001c4b99a459a22f1a9221c3041",
+    "source": "episodes/SH-46/images/sources/SH-46_6-1a_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_6-1a_v02.png",
+    "image_sha256": "605780829b743215efe74c7997677dd1078404a3a965d3a644a376e0abe3dfab",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_6-1a_v01.png",
+        "sha256": "bbc4e3b639b5ee24e3e4a964dc1fd11b5c2436eb61cca62792c7cb149e743088"
+      }
+    ],
+    "status": "pending_user_approval",
+    "reason": "User feedback: recognizable swaddled baby, hidden face; revise secretary samo."
+  },
+  {
+    "shot": "6-1b",
+    "date": "2026-11-16",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-46/prompts/SH-46_6-1b_v02_prompt.txt",
+    "prompt_sha256": "7a5a02dd90118e8302ac5fd26ceb1c5ebdbeb4653a372036ad18ad3be2e92cd4",
+    "source": "episodes/SH-46/images/sources/SH-46_6-1b_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_6-1b_v02.png",
+    "image_sha256": "c3b1f3e03a8efa0b0d9a338aa78ad599cf77b1b40a78af2ead4a314ad34ae49b",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_6-1b_v01.png",
+        "sha256": "202a1d310488e40123eb9d261ef3e9d6e017b50f855de2ece08071dc454a49b1"
+      }
+    ],
+    "status": "pending_user_approval",
+    "reason": "User feedback: recognizable swaddled baby, hidden face; revise secretary samo."
+  }
+]

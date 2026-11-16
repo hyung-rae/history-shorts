@@ -1,0 +1,47 @@
+[
+  {
+    "shot": "6-1a",
+    "version": "v05",
+    "date": "2026-11-16",
+    "tool": "image_gen",
+    "source": "episodes/SH-46/images/sources/SH-46_6-1a_v05.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_6-1a_v05.png",
+    "image_sha256": "cea4151d86b003dfc4a0ecb0a71c2144f9ba7cc9ba842d30342e996fdc325e3a",
+    "prompt": "episodes/SH-46/prompts/SH-46_6-1a_v05_prompt.txt",
+    "prompt_sha256": "37c0d2e9be9a77d90883e7e3967179d73ab62e8c4bc8766bf7c99d7e028308e1",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_6-1a_v04.png",
+        "sha256": "63c1ab6fc388f073c12793b0bb3d1140e164a93d290fccc15df1650c0dfbeba9"
+      }
+    ],
+    "status": "rejected_user_prefers_visible_hand"
+  },
+  {
+    "shot": "6-1a",
+    "version": "v06",
+    "date": "2026-11-16",
+    "tool": "image_gen",
+    "source": "episodes/SH-46/images/sources/SH-46_6-1a_v06.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_6-1a_v06.png",
+    "image_sha256": "223cec09289dda6eec0b3d9740a37281bcfda6d6dc4975608b68da67665f83d2",
+    "prompt": "episodes/SH-46/prompts/SH-46_6-1a_v06_prompt.txt",
+    "prompt_sha256": "6b826aec9115d77b876563be6cd410913c907c8abce5def59d312b77dddb6292",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_6-1a_v05.png",
+        "sha256": "cea4151d86b003dfc4a0ecb0a71c2144f9ba7cc9ba842d30342e996fdc325e3a"
+      }
+    ],
+    "status": "approved",
+    "approval": "2026-11-16 사용자 “그래 이제 자연스럽다 확정해주고 이번에 계속 이미지 재 생성한 이슈들을 잘 정리해서 기록해놔” — 6-1a v06 확정"
+  }
+]

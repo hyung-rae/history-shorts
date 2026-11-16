@@ -29,29 +29,38 @@
     {
       "id": "SEONJO",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "선조 40세 전후(전쟁기 기준, 10대·30대·50대는 같은 얼굴로 장면에서 파생)",
       "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
       "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
-      "description": "King Seonjo at about forty (1590s): medium build, slightly gaunt, a long narrow face with high cheekbones, sharp watchful narrow eyes under heavy lids, a thin black moustache and a neat medium-length black beard, a guarded, tense expression; a bright crimson round-collared royal robe with round gold five-claw dragon roundels on the chest and shoulders, a jade belt, and a black ikseongwan: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it, no brim."
+      "description": "King Seonjo at about forty (1590s): medium build, slightly gaunt, a long narrow face with high cheekbones, sharp watchful narrow eyes under heavy lids, a thin black moustache and a neat medium-length black beard, a guarded, tense expression; a bright crimson round-collared royal robe with round gold five-claw dragon roundels on the chest and shoulders, a jade belt, and a black ikseongwan: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it, no brim.",
+      "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+      "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac",
+      "approval_note": "2026-11-16 사용자 “응 이모습으로 확정” — 기준 시트 승인 ①"
     },
     {
       "id": "GWANGHAE",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "세자 광해군 20세 전후(30대 즉위 무렵은 장면에서 파생)",
       "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
       "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
-      "description": "Crown Prince Gwanghae at about twenty (1590s): slim and upright, a youthful oval face, earnest steady dark eyes, straight brows, a faint thin moustache, no beard; a very dark navy-black round-collared robe with no gold roundel and a black belt, and a black ikseongwan: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it, no brim."
+      "description": "Crown Prince Gwanghae at about twenty (1590s): slim and upright, a youthful oval face, earnest steady dark eyes, straight brows, a faint thin moustache, no beard; a very dark navy-black round-collared robe with no gold roundel and a black belt, and a black ikseongwan: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it, no brim.",
+      "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+      "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac",
+      "approval_note": "2026-11-16 사용자 “응 이모습으로 확정” — 기준 시트 승인 ①"
     },
     {
       "id": "INMOK",
       "kind": "image",
-      "status": "pending",
+      "status": "pass",
       "subject": "인목왕후 19세 전후(1606)",
       "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
       "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
-      "description": "Queen Inmok at about nineteen (1600s): small and graceful, a round youthful face, gentle bright eyes, calm composure; a long jeogori reaching the hips in pale celadon green with narrow sleeves and a simple tie, a wide full-length deep crimson skirt; hair in a neat low chignon with a few gold and jade hairpins; no huge wig, no crown."
+      "description": "Queen Inmok at about nineteen (1600s): small and graceful, a round youthful face, gentle bright eyes, calm composure; a long jeogori reaching the hips in pale celadon green with narrow sleeves and a simple tie, a wide full-length deep crimson skirt; hair in a neat low chignon with a few gold and jade hairpins; no huge wig, no crown.",
+      "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+      "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac",
+      "approval_note": "2026-11-16 사용자 “응 이모습으로 확정” — 기준 시트 승인 ①"
     },
     {
       "id": "TEMP-HALL",
@@ -93,7 +102,7 @@
       "kind": "text",
       "status": "pass",
       "subject": "승지",
-      "description": "A royal secretary in a dark green round-collared danryeong robe with a belt, wearing a low, smooth, solid matte black cap with flat oval wings sticking straight out sideways, no chin strap."
+      "description": "A royal secretary in dark green danryeong and belt, wearing opaque black structured samo: moderately tall rounded front, distinctly higher rounded rear crown and flat lateral oval wings attached at the rear, no chin strap. SH-46 5-1a v04 is a user-requested visual reconstruction."
     },
     {
       "id": "PALACE-GATE-RAIN",
@@ -142,7 +151,7 @@
       "kind": "text",
       "status": "pass",
       "subject": "영창대군(천 꾸러미)",
-      "description": "A closed ivory silk cloth bundle held in the arms, fully wrapped, with nothing inside visible."
+      "description": "A tiny infant cradled horizontally in ivory swaddling cloth: a distinct rounded dark-haired head and an elongated wrapped body. Head faces inward toward the queen, face hidden. No knot, bow, sack or gift parcel. Head and body naturally supported."
     },
     {
       "id": "SICKROOM",
@@ -187,7 +196,9 @@
             "ROYAL-SEAL-BOX"
           ],
           "estimated_duration_seconds": 7.2,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_1-1a_v01.png",
+          "image_sha256": "6c2cae92269d7e50c65c7bdbfaa264be9832ce8a81af7192be505f9ecb3614bb"
         }
       ]
     },
@@ -220,7 +231,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 6.8,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_2-1a_v01.png",
+          "image_sha256": "b715de9f6deeb4dbaf0852aea72fa8596f64ef163d574f5e498798f1c0aef65d"
         },
         {
           "id": "2-1b",
@@ -231,7 +244,9 @@
             "PYEONJEON"
           ],
           "estimated_duration_seconds": 6.4,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_2-1b_v01.png",
+          "image_sha256": "9e98789ce476cc0e14e9ad48f42d1c7a03fbe9f8db0570eefeebedd6345086f2"
         },
         {
           "id": "2-1c",
@@ -241,7 +256,9 @@
             "EAST-PALACE-EMPTY"
           ],
           "estimated_duration_seconds": 5.5,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_2-1c_v01.png",
+          "image_sha256": "1eb834ce52b64e0fc7051689a8312dbe5c63d5e8e75f26811779fc890882f524"
         }
       ]
     },
@@ -263,8 +280,8 @@
       "shots": [
         {
           "id": "3-1a",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v01_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v01_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v02_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v02_motion.txt",
           "reference_ids": [
             "SEONJO",
             "GWANGHAE",
@@ -272,7 +289,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 5.7,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_3-1a_v02.png",
+          "image_sha256": "8229fe4f7ebe01373765bae89a7ae995954afd86dedcf2cff3f304219f59695d"
         },
         {
           "id": "3-1b",
@@ -283,19 +302,23 @@
             "PALACE-GATE-RAIN"
           ],
           "estimated_duration_seconds": 2.1,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_3-1b_v01.png",
+          "image_sha256": "6ec0e4b1d189a2a3c73ee1088fc33ad9eb26435977898f7581e5a3a06868a5e6"
         },
         {
           "id": "3-1c",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v01_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v01_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v02_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v02_motion.txt",
           "reference_ids": [
             "GWANGHAE",
             "MOUNTAIN-FIELD",
             "MILITIA"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_3-1c_v02.png",
+          "image_sha256": "a34ffc66fad66ca4ff4ab23340c887b5e5a7a139d23649a131f6f2b62ae3df59"
         }
       ]
     },
@@ -322,7 +345,9 @@
             "TEMP-HALL"
           ],
           "estimated_duration_seconds": 3.0,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_4-1a_v01.png",
+          "image_sha256": "2c13a93db26f12df19c0ff0bbf9c359b914c5bf7de1856c7463c00e7e787a8e9"
         },
         {
           "id": "4-1b",
@@ -333,7 +358,9 @@
             "VILLAGERS"
           ],
           "estimated_duration_seconds": 3.0,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_4-1b_v01.png",
+          "image_sha256": "6d2de69ecc44a4dc9399593643d4bbf5ae49c70f72fe09cf1f63259701520082"
         },
         {
           "id": "4-1c",
@@ -345,7 +372,9 @@
             "PYEONJEON"
           ],
           "estimated_duration_seconds": 7.1,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_4-1c_v01.png",
+          "image_sha256": "0aa38ea0a39eab9e6418691ea58d6fc26731ce68ce57bd486ed95cc27d41deaf"
         }
       ]
     },
@@ -368,8 +397,8 @@
       "shots": [
         {
           "id": "5-1a",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1a_v01_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1a_v01_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1a_v04_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1a_v04_motion.txt",
           "reference_ids": [
             "SEONJO",
             "TEMP-HALL",
@@ -377,7 +406,9 @@
             "SECRETARY"
           ],
           "estimated_duration_seconds": 4.6,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_5-1a_v04.png",
+          "image_sha256": "fa8077b477813ec076dce3da7a5f942f1511cbd91a4c68143e55836718a3cbb0"
         },
         {
           "id": "5-1b",
@@ -388,19 +419,23 @@
             "TEMP-HALL"
           ],
           "estimated_duration_seconds": 5.1,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_5-1b_v01.png",
+          "image_sha256": "0d4cf50aa6a359df8d9f59c92eeb97e8746b817ef30453b702c2a276fdd707f9"
         },
         {
           "id": "5-1c",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v01_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v01_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v02_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v02_motion.txt",
           "reference_ids": [
             "GWANGHAE",
             "OFFICIALS",
             "TEMP-HALL"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_5-1c_v02.png",
+          "image_sha256": "026d583b1c720b26734989cbe1c09c3c61790bc3f33278c4f3cb8ec69fbea8b1"
         }
       ]
     },
@@ -424,8 +459,8 @@
       "shots": [
         {
           "id": "6-1a",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_6-1a_v01_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_6-1a_v01_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_6-1a_v06_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_6-1a_v06_motion.txt",
           "reference_ids": [
             "SEONJO",
             "INMOK",
@@ -433,12 +468,15 @@
             "CLOTH-BUNDLE"
           ],
           "estimated_duration_seconds": 6.1,
-          "review_status": "pending"
+          "review_status": "pass",
+          "image": "episodes/SH-46/images/SH-46_6-1a_v06.png",
+          "image_sha256": "223cec09289dda6eec0b3d9740a37281bcfda6d6dc4975608b68da67665f83d2",
+          "approval_note": "2026-11-16 사용자 “그래 이제 자연스럽다 확정해주고 이번에 계속 이미지 재 생성한 이슈들을 잘 정리해서 기록해놔” — 6-1a v06 확정"
         },
         {
           "id": "6-1b",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_6-1b_v01_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_6-1b_v01_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_6-1b_v02_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_6-1b_v02_motion.txt",
           "reference_ids": [
             "SEONJO",
             "INMOK",
@@ -447,7 +485,9 @@
             "CLOTH-BUNDLE"
           ],
           "estimated_duration_seconds": 4.2,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_6-1b_v02.png",
+          "image_sha256": "c3b1f3e03a8efa0b0d9a338aa78ad599cf77b1b40a78af2ead4a314ad34ae49b"
         },
         {
           "id": "6-1c",
@@ -459,7 +499,9 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 4.8,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_6-1c_v01.png",
+          "image_sha256": "4204e2a9d28c132bcf5609d80ca7e94be181945e32c9efedbf11364c5f15e3c0"
         },
         {
           "id": "6-1d",
@@ -472,7 +514,9 @@
             "MYEONBOK"
           ],
           "estimated_duration_seconds": 6.5,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_6-1d_v01.png",
+          "image_sha256": "067650d86b8494d0ecd72fb47b0627145255bdd1ddb9c81288ae85d173c94af4"
         }
       ]
     },
@@ -493,7 +537,9 @@
             "ROYAL-SEAL-BOX"
           ],
           "estimated_duration_seconds": 7.4,
-          "review_status": "pending"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_7-1a_v01.png",
+          "image_sha256": "185f264b16ecb4ec8b29cedad97b9df1faa3850c2d50bd4c6113e6c9be012601"
         }
       ]
     }

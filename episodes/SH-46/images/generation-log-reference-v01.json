@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-16",
+  "tool": "image_gen",
+  "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
+  "source": "generated_images/exec-3093c2c9-9f84-4338-ae97-99d84bc06c19.png",
+  "image": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+  "image_sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac",
+  "status": "approved",
+  "reference_ids": [
+    "SEONJO",
+    "GWANGHAE",
+    "INMOK"
+  ],
+  "inspection": "Codex 실제 생성본 열람: 3인 각 정면·3/4, 얼굴·관·손 보임, 입 다묾, 인물별 색·나이 구분. 실제 얼굴·복식은 재구성. 사용자 승인 전 pass 아님.",
+  "approval": "2026-11-16 사용자 “응 이모습으로 확정”"
+}

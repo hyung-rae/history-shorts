@@ -1,9 +1,9 @@
 Use the supplied image as the exact starting frame.
-On a village road a young man in a dark robe looks down kindly at kneeling villagers, one of whom raises a bowl of rice toward him.
-Motion: The old woman holds the bowl steady; the young man's expression softens and he blinks slowly. Thin cooking smoke drifts over the roofs. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
-The villagers keep their backs to the camera and stay bareheaded; only the young man wears a cap. Arms, hands and fingers keep the same shape as in the starting frame.
+A prince faces three kneeling villagers on a village road; an old woman holds up a rice bowl toward him.
+Motion: He blinks gently while the woman holds the bowl steady; chimney smoke drifts. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
+Exactly four people. The villagers keep their heads lowered and stay bareheaded; the bowl stays unchanged; everyone's arms, hands and fingers keep exactly the same shape, length, bend and number of fingers as in the starting frame.
 Camera: static, locked-off camera at the same framing. No zoom, no push-in.
-Keep every hat exactly as in the starting frame, never changing shape or size. The young man's hat: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it. Every hat is one rigid solid piece fixed to the head, moving only together with the head, never sliding, bending, stretching or growing. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. Anyone wearing a hat keeps the head almost still: no turning, nodding, tilting or bowing.
+Keep every hat exactly as in the starting frame, never changing shape or size. The prince's hat: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it. Every hat is one rigid solid piece fixed to the head, moving only together with the head, never sliding, bending, stretching or growing. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers. Anyone wearing a hat keeps the head almost still: no turning, nodding, tilting or bowing.
 No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
 Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
 Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

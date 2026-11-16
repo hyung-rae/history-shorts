@@ -2,5 +2,16 @@
   "guide_version": "channel-v1.1",
   "project_id": "SH-46",
   "title": "선조와 광해군 — 아들을 질투한 왕",
-  "reference_status": "pending"
+  "reference_status": "approved",
+  "image_output": {
+    "size": [
+      1080,
+      1920
+    ],
+    "source_size": [
+      941,
+      1672
+    ],
+    "processing": "Native originals preserved in images/sources; centered subpixel aspect correction then Lanczos resize to 1080x1920 for all shots."
+  }
 }

@@ -1,0 +1,134 @@
+[
+  {
+    "shot": "3-1a",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-46/prompts/SH-46_3-1a_v02_prompt.txt",
+    "source": "episodes/SH-46/images/sources/SH-46_3-1a_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_3-1a_v02.png",
+    "image_size": [
+      1080,
+      1920
+    ],
+    "image_sha256": "8229fe4f7ebe01373765bae89a7ae995954afd86dedcf2cff3f304219f59695d",
+    "status": "pending_review",
+    "date": "2026-11-16",
+    "prompt_sha256": "c2ae29547dc03883f4f64035428740751240cd47c1eb890e55c9ae93f1e3381b",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_3-1a_v01.png",
+        "sha256": "09478819dc4f58909308d4f2d3608b9e3a7bd02e1503f1a2fc11b7442b2972f4"
+      }
+    ],
+    "edit_source": "episodes/SH-46/images/SH-46_3-1a_v01.png",
+    "selected": true,
+    "derived_identity_reference": [
+      {
+        "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+        "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac"
+      }
+    ]
+  },
+  {
+    "shot": "3-1c",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-46/prompts/SH-46_3-1c_v02_prompt.txt",
+    "source": "episodes/SH-46/images/sources/SH-46_3-1c_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_3-1c_v02.png",
+    "image_size": [
+      1080,
+      1920
+    ],
+    "image_sha256": "a34ffc66fad66ca4ff4ab23340c887b5e5a7a139d23649a131f6f2b62ae3df59",
+    "status": "pending_review",
+    "date": "2026-11-16",
+    "prompt_sha256": "373a4bcc3011902f0862031862e1571840bdf39a7be7888234032beebc40368f",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_3-1c_v01.png",
+        "sha256": "be3ac4db5bea80d36d7b2bac0e8028e9e1931e7148ea8fda9fb6ddfcb8546937"
+      }
+    ],
+    "edit_source": "episodes/SH-46/images/SH-46_3-1c_v01.png",
+    "selected": true,
+    "derived_identity_reference": [
+      {
+        "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+        "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac"
+      }
+    ]
+  },
+  {
+    "shot": "5-1a",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-46/prompts/SH-46_5-1a_v02_prompt.txt",
+    "source": "episodes/SH-46/images/sources/SH-46_5-1a_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_5-1a_v02.png",
+    "image_size": [
+      1080,
+      1920
+    ],
+    "image_sha256": "87a673abca76337caeb68aaab94d977a2cc65b9618b63c74a0627dd8ad6b185f",
+    "status": "pending_review",
+    "date": "2026-11-16",
+    "prompt_sha256": "c2ae29547dc03883f4f64035428740751240cd47c1eb890e55c9ae93f1e3381b",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1a_v01.png",
+        "sha256": "1ce302947a7a718715e783eef206d5e0591b8e9b2c67a975c82db693c3fd0170"
+      }
+    ],
+    "edit_source": "episodes/SH-46/images/SH-46_5-1a_v01.png",
+    "selected": true,
+    "derived_identity_reference": [
+      {
+        "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+        "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac"
+      }
+    ]
+  },
+  {
+    "shot": "5-1c",
+    "tool": "image_gen",
+    "prompt": "episodes/SH-46/prompts/SH-46_5-1c_v02_prompt.txt",
+    "source": "episodes/SH-46/images/sources/SH-46_5-1c_v02.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_5-1c_v02.png",
+    "image_size": [
+      1080,
+      1920
+    ],
+    "image_sha256": "026d583b1c720b26734989cbe1c09c3c61790bc3f33278c4f3cb8ec69fbea8b1",
+    "status": "pending_review",
+    "date": "2026-11-16",
+    "prompt_sha256": "c2ae29547dc03883f4f64035428740751240cd47c1eb890e55c9ae93f1e3381b",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1c_v01.png",
+        "sha256": "8eab366b2b2ea8822e3b0884ed1ad17adfeda1a1ae0f0739d14795a231278342"
+      }
+    ],
+    "edit_source": "episodes/SH-46/images/SH-46_5-1c_v01.png",
+    "selected": true,
+    "derived_identity_reference": [
+      {
+        "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+        "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac"
+      }
+    ]
+  }
+]

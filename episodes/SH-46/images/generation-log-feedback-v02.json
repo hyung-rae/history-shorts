@@ -1,0 +1,44 @@
+[
+  {
+    "shot": "5-1a",
+    "date": "2026-11-16",
+    "tool": "image_gen",
+    "source": "episodes/SH-46/images/sources/SH-46_5-1a_v04.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_5-1a_v04.png",
+    "image_sha256": "fa8077b477813ec076dce3da7a5f942f1511cbd91a4c68143e55836718a3cbb0",
+    "prompt": "episodes/SH-46/prompts/SH-46_5-1a_v04_prompt.txt",
+    "prompt_sha256": "36967cad9b821a41cc33f1e54c8fda335c4a3588166cd5eebf70908d60686e00",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1a_v03.png",
+        "sha256": "f7e8ff4c67004f6773dd126590668c0b2600916e13a3dfb2b405a970c2701bcf"
+      }
+    ],
+    "status": "pending_user_approval"
+  },
+  {
+    "shot": "6-1a",
+    "date": "2026-11-16",
+    "tool": "image_gen",
+    "source": "episodes/SH-46/images/sources/SH-46_6-1a_v03.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_6-1a_v03.png",
+    "image_sha256": "4fe6da5d8c67ebed5de8dd0c31cd4e66a3435d0dc552e786d0352c9c690a8534",
+    "prompt": "episodes/SH-46/prompts/SH-46_6-1a_v03_prompt.txt",
+    "prompt_sha256": "02a99f56d7eab6a93045e70bf6dfc5fc9b6cc6be84bfef1285febf08e83f0d15",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_6-1a_v02.png",
+        "sha256": "605780829b743215efe74c7997677dd1078404a3a965d3a644a376e0abe3dfab"
+      }
+    ],
+    "status": "pending_user_approval"
+  }
+]

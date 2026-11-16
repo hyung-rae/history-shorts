@@ -279,6 +279,29 @@
         "명종 즉위 전 청록 포·복건은 시트에 별도 도해되지 않음"
       ],
       "status": "active"
+    },
+    {
+      "library_id": "LIB-J16-GWANGHAE-INMOK",
+      "version": "v01",
+      "path": "library/refs/joseon-16c/LIB-J16-GWANGHAE-INMOK_v01.png",
+      "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac",
+      "kind": "person",
+      "subject": "광해군(세자 20세 전후, 가운데 2인)·인목왕후(19세 전후, 오른쪽 2인) 기준 시트. 왼쪽 2인은 선조 40세 전후(승격 대상 아님)",
+      "era": "1590s–1600s (선조대)",
+      "source_episode": "SH-46",
+      "source_path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+      "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
+      "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
+      "approved_by": "사용자",
+      "approved_at": "2026-11-16",
+      "qa": "episodes/SH-46/qa/image-review-v01.md (기준 시트 승인 ① “응 이모습으로 확정”, 장면 승인 ② “승인할게”)",
+      "known_limits": [
+        "초상에 근거한 실제 얼굴 아님",
+        "같은 시트에 선조·광해군·인목왕후 3인: 사용 대상 명시 필수(광해군=가운데, 인목왕후=오른쪽)",
+        "광해군은 세자복(짙은 남흑색 포·익선관). 즉위 뒤 곤룡포·30대 수염은 SH-46 7-1a처럼 장면에서 파생",
+        "인목왕후는 1606년 무렵 왕비. 대비기·폐위기 복식·연령은 별도 변형 필요"
+      ],
+      "status": "active"
     }
   ]
 }

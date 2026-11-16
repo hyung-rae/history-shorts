@@ -1,12 +1,15 @@
 # SH-46 작업 인계
 
-- 현재 작업자: 없음 — 장면 18장·점검·모션 복원 완료, 사용자 장면 승인 ② 대기
+- 현재 작업자: 없음 — 장면 승인 ② 완료(2026-11-16), 4단계(업로드 정보·최종 검수·인계) 대기
 - 기준 커밋: 0b1c4e2
 - 최근 작업: 2026-11-16 대본 v2 확정(사용자 “대본 이걸로 확정”, 약 93초 추정) — script.md(확정 내레이션)·script-v2.md(근거표·수정 기록). claims.json에 K24·E06~E09·U17 추가. 학습 기록 docs/production/대본_수정_학습.md SH-46 절, 스타일 규칙 3곳 출처 추가. 삭제: history/script-v1-draft.md(옛 초안, 원본 Git fb5a1b0), script-v2-draft.md → script-v2.md로 이름 변경. 후속 주제 후보 Notion 주제 후보 DB에 등록(광해군 즉위 뒤 — 임해군·영창대군·인목대비)
+- 최종 대본: 2026-11-16 사용자 최종본 “이게 sh-46 최종 대본이야 일단은” 반영(약 458음절·87초 추정). ‘위상’ 줄 삭제 → C09·P16 unused, 4단락 첫 줄을 4-1a(왕)+3-1c(세자)로 나눔(사용자 결정), 3-1c를 4-1 컷으로 이동. 변경 표는 script-v2.md ‘확정 뒤 최종 수정’, 학습 기록 행 추가
 - 사료 검수: 2026-11-16 기본 검수 pass(qa/history-review-v2.md, 조건부 통과·주의 9, 수정필요 0). claims 연결 47 pass·미사용 30 unused, K24 출처 U18(백과 의인왕후) 추가
 - 2단계: 2026-11-16 장면 18숏(전부 영상화, 약 324크레딧)·참조(기준 시트 1장 SEONJO·GWANGHAE·INMOK, 나머지 글 참조 16) 사용자 확인 “이대로 진행”, 고증은 library/eras/joseon-16c.md 선조대 보충 절(연장, [재구성]). prompts/ 기준 시트 1 + 숏별 _prompt·_motion 36, storyboard.csv, manifest(draft) 작성, `--stage draft` pass
 - 이미지: 2026-11-16 Codex 기준 시트(승인 ① “응 이모습으로 확정”)·장면 18장 생성, 사용자 피드백 4차 보정, 6-1a v06 사용자 확정. Claude Code 확인 뒤 영상화 프롬프트 18개 stage2 양식 복원(아래)
-- 다음 작업: 사용자 장면 모아 보기(images/SH-46_scene-overview_v05.jpg) 승인 ② → 재사용 계획·라이브러리 승격 여부 기록 → 업로드 정보·최종 검수·인계 패키지
+- 장면 승인 ②: 2026-11-16 사용자 “승인할게”(모아 보기 images/SH-46_scene-overview_v05.jpg). 18숏 review_status·qa/review.json image·consistency pass(지문은 4단계)
+- 라이브러리 승격: LIB-J16-GWANGHAE-INMOK v01(기준 시트 원본 그대로, 사용자 선택 “광해군·인목왕후 승격”, 후속 편 ‘광해군 즉위 뒤’ 재사용 계획). 선조는 승격하지 않음(같은 시트에 있으나 index에 대상 아님으로 명시). manifest GWANGHAE·INMOK 참조에 library_id·library 경로
+- 다음 작업: 업로드 정보(publish/youtube-upload_v01.md) → 최종 검수 지문(사료 지문 재확인 포함) → 인계 패키지
 - Notion 갱신 담당: Claude Code
 
 
@@ -18,7 +21,7 @@ Codex 요청(기준 커밋 941adf2)은 완료됐다. 요청 원문은 Git 0b1c4e
 - 장면 18장: 네이티브 941×1672 원본은 images/sources, 선택본은 1080×1920(project-settings.json image_output). 3-1a·3-1c·5-1c는 작업자 보정 v02(사모 높이·먼 의병 뒷모습). 로그 generation-log-scenes-v01·v02.json.
 - 사용자 피드백 보정: 5-1a v04(사모 앞·뒤 관체), 6-1b v02(강보 아기), 6-1a v06(왼손 소매→손목→손등 연속, v05 손 숨김은 거절). 로그 generation-log-feedback-v01~v04.json. 차수별 내용은 qa/image-review-v01.md, 원인·재발 방지는 docs/production/이미지_수정_학습.md.
 - 6-1a v06 사용자 확정(“그래 이제 자연스럽다 확정해주고 …”) → manifest 6-1a pass. 다른 숏과 qa/review.json image·consistency는 승인 ② 전까지 pending. 확정된 6-1a의 v01~v05 프롬프트는 정리, 이미지·로그는 보존.
-- 미선택 버전(3-1a·3-1c·5-1c v01, 5-1a v01~v03, 6-1b v01 프롬프트·이미지)은 승인 ② 뒤 정리.
+- 승인 ② 뒤 미선택 프롬프트 14개(3-1a·3-1c·5-1c v01, 5-1a v01~v03, 6-1b v01) 삭제, 원본은 Git 580c54d. 미선택 이미지는 로컬 images/·images/sources에 보존(Git 제외라 지우지 않음).
 - 사료 검수 지문은 이미지·프롬프트 입력이 늘어 현행과 달라질 수 있다. 4단계 최종 검수 때 범위 확인 후 재기록.
 
 ## Claude Code 확인·모션 복원 (2026-11-16)

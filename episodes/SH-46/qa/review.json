@@ -11,18 +11,26 @@
     ]
   },
   "image": {
-    "status": "pending",
+    "status": "pass",
     "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
+    "reviewed_at": "2026-11-16",
+    "evidence": [
+      "episodes/SH-46/qa/image-review-v01.md",
+      "episodes/SH-46/images/SH-46_scene-overview_v05.jpg",
+      "2026-11-16 사용자 “승인할게” — 장면 18장 승인 ②(6-1a v06은 앞서 “그래 이제 자연스럽다 확정해주고 …”로 확정)"
+    ]
   },
   "consistency": {
-    "status": "pending",
+    "status": "pass",
     "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
+    "reviewed_at": "2026-11-16",
+    "evidence": [
+      "episodes/SH-46/qa/image-review-v01.md",
+      "episodes/SH-46/images/SH-46_scene-overview_v05.jpg",
+      "2026-11-16 사용자 “승인할게” — 장면 18장 승인 ②(6-1a v06은 앞서 “그래 이제 자연스럽다 확정해주고 …”로 확정)"
+    ]
   },
   "handoff": {
     "status": "pending",

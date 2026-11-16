@@ -46,9 +46,10 @@
       "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
       "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
       "description": "Crown Prince Gwanghae at about twenty (1590s): slim and upright, a youthful oval face, earnest steady dark eyes, straight brows, a faint thin moustache, no beard; a very dark navy-black round-collared robe with no gold roundel and a black belt, and a black ikseongwan: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it, no brim.",
-      "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+      "path": "library/refs/joseon-16c/LIB-J16-GWANGHAE-INMOK_v01.png",
       "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac",
-      "approval_note": "2026-11-16 사용자 “응 이모습으로 확정” — 기준 시트 승인 ①"
+      "approval_note": "2026-11-16 사용자 “응 이모습으로 확정” — 기준 시트 승인 ①",
+      "library_id": "LIB-J16-GWANGHAE-INMOK"
     },
     {
       "id": "INMOK",
@@ -58,9 +59,10 @@
       "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
       "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
       "description": "Queen Inmok at about nineteen (1600s): small and graceful, a round youthful face, gentle bright eyes, calm composure; a long jeogori reaching the hips in pale celadon green with narrow sleeves and a simple tie, a wide full-length deep crimson skirt; hair in a neat low chignon with a few gold and jade hairpins; no huge wig, no crown.",
-      "path": "episodes/SH-46/images/SH-46_reference-sheet_v01.png",
+      "path": "library/refs/joseon-16c/LIB-J16-GWANGHAE-INMOK_v01.png",
       "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac",
-      "approval_note": "2026-11-16 사용자 “응 이모습으로 확정” — 기준 시트 승인 ①"
+      "approval_note": "2026-11-16 사용자 “응 이모습으로 확정” — 기준 시트 승인 ①",
+      "library_id": "LIB-J16-GWANGHAE-INMOK"
     },
     {
       "id": "TEMP-HALL",
@@ -196,7 +198,7 @@
             "ROYAL-SEAL-BOX"
           ],
           "estimated_duration_seconds": 7.2,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_1-1a_v01.png",
           "image_sha256": "6c2cae92269d7e50c65c7bdbfaa264be9832ce8a81af7192be505f9ecb3614bb"
         }
@@ -204,7 +206,7 @@
     },
     {
       "id": "2-1",
-      "narration": "선조는 원래 왕이 될 사람이 아니었습니다.\n명종에게 아들이 없어, 조카가 왕위를 이은 거죠.\n왕비가 낳은 맏아들, 적장자가 아니었던 겁니다.\n그래서 출신이 마음에 걸렸던 걸까요?\n선조는 아들이 있는데도,\n적장자가 나올 때까지 세자 자리를 비워 둡니다.",
+      "narration": "선조는 원래 왕이 될 사람이 아니었습니다.\n명종에게 아들이 없어 조카가 왕위를 이은 거죠.\n적장자가 아니었던 겁니다.\n그런 출신이 마음에 걸렸던 걸까요?\n아들이 있었지만, 적장자가 태어날 때까지\n세자의 자리를 비워 둡니다.",
       "claim_ids": [
         "P09",
         "P10",
@@ -230,8 +232,8 @@
             "PRIVATE-GATE",
             "OFFICIALS"
           ],
-          "estimated_duration_seconds": 6.8,
-          "review_status": "pending",
+          "estimated_duration_seconds": 6.7,
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_2-1a_v01.png",
           "image_sha256": "b715de9f6deeb4dbaf0852aea72fa8596f64ef163d574f5e498798f1c0aef65d"
         },
@@ -243,8 +245,8 @@
             "SEONJO",
             "PYEONJEON"
           ],
-          "estimated_duration_seconds": 6.4,
-          "review_status": "pending",
+          "estimated_duration_seconds": 4.8,
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_2-1b_v01.png",
           "image_sha256": "9e98789ce476cc0e14e9ad48f42d1c7a03fbe9f8db0570eefeebedd6345086f2"
         },
@@ -255,8 +257,8 @@
           "reference_ids": [
             "EAST-PALACE-EMPTY"
           ],
-          "estimated_duration_seconds": 5.5,
-          "review_status": "pending",
+          "estimated_duration_seconds": 5.6,
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_2-1c_v01.png",
           "image_sha256": "1eb834ce52b64e0fc7051689a8312dbe5c63d5e8e75f26811779fc890882f524"
         }
@@ -264,18 +266,12 @@
     },
     {
       "id": "3-1",
-      "narration": "그러다 임진왜란이 터집니다.\n선조는 서둘러 광해군을 일단 세자로 세워 두고,\n한양을 버리고 도망칩니다.\n세자는 전쟁터를 돌며 위상을 높여 갔습니다.",
+      "narration": "그러다 터진 임진왜란.\n선조는 급히 광해군을 세자로 앉혀 두고는\n한양을 버리고 도망칩니다.",
       "claim_ids": [
         "C03",
         "C01",
         "C02",
-        "C08",
-        "C09",
-        "C10",
-        "P16",
-        "P18",
-        "P19",
-        "K05"
+        "C08"
       ],
       "shots": [
         {
@@ -288,8 +284,8 @@
             "PYEONJEON",
             "OFFICIALS"
           ],
-          "estimated_duration_seconds": 5.7,
-          "review_status": "pending",
+          "estimated_duration_seconds": 4.8,
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_3-1a_v02.png",
           "image_sha256": "8229fe4f7ebe01373765bae89a7ae995954afd86dedcf2cff3f304219f59695d"
         },
@@ -302,29 +298,15 @@
             "PALACE-GATE-RAIN"
           ],
           "estimated_duration_seconds": 2.1,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_3-1b_v01.png",
           "image_sha256": "6ec0e4b1d189a2a3c73ee1088fc33ad9eb26435977898f7581e5a3a06868a5e6"
-        },
-        {
-          "id": "3-1c",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v02_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v02_motion.txt",
-          "reference_ids": [
-            "GWANGHAE",
-            "MOUNTAIN-FIELD",
-            "MILITIA"
-          ],
-          "estimated_duration_seconds": 3.4,
-          "review_status": "pending",
-          "image": "episodes/SH-46/images/SH-46_3-1c_v02.png",
-          "image_sha256": "a34ffc66fad66ca4ff4ab23340c887b5e5a7a139d23649a131f6f2b62ae3df59"
         }
       ]
     },
     {
       "id": "4-1",
-      "narration": "한양을 버린 왕과 전쟁터를 누빈 세자.\n민심은 아버지보다 아들에게 쏠렸습니다.\n게다가 광해군은 후궁이 낳은 둘째,\n적장자가 아니었습니다.\n선조는 그런 세자가 못마땅했습니다.",
+      "narration": "한양을 버린 왕과 전쟁터를 누빈 세자.\n민심은 아버지보다 아들에게 쏠렸습니다.\n게다가 광해군은 후궁이 낳은 둘째\n적장자가 아니었습니다.\n선조는 그런 세자가 못마땅했습니다.",
       "claim_ids": [
         "C03",
         "C10",
@@ -344,10 +326,24 @@
             "SEONJO",
             "TEMP-HALL"
           ],
-          "estimated_duration_seconds": 3.0,
-          "review_status": "pending",
+          "estimated_duration_seconds": 1.4,
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_4-1a_v01.png",
           "image_sha256": "2c13a93db26f12df19c0ff0bbf9c359b914c5bf7de1856c7463c00e7e787a8e9"
+        },
+        {
+          "id": "3-1c",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v02_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v02_motion.txt",
+          "reference_ids": [
+            "GWANGHAE",
+            "MOUNTAIN-FIELD",
+            "MILITIA"
+          ],
+          "estimated_duration_seconds": 1.6,
+          "review_status": "pass",
+          "image": "episodes/SH-46/images/SH-46_3-1c_v02.png",
+          "image_sha256": "a34ffc66fad66ca4ff4ab23340c887b5e5a7a139d23649a131f6f2b62ae3df59"
         },
         {
           "id": "4-1b",
@@ -358,7 +354,7 @@
             "VILLAGERS"
           ],
           "estimated_duration_seconds": 3.0,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_4-1b_v01.png",
           "image_sha256": "6d2de69ecc44a4dc9399593643d4bbf5ae49c70f72fe09cf1f63259701520082"
         },
@@ -372,7 +368,7 @@
             "PYEONJEON"
           ],
           "estimated_duration_seconds": 7.1,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_4-1c_v01.png",
           "image_sha256": "0aa38ea0a39eab9e6418691ea58d6fc26731ce68ce57bd486ed95cc27d41deaf"
         }
@@ -380,7 +376,7 @@
     },
     {
       "id": "5-1",
-      "narration": "그런데 선조가 그 세자에게 왕위를 물려주겠다고 나섭니다.\n전쟁 중에만 열다섯 번.\n속내는 아마 광해군과 신하들을 떠본 거겠죠.\n세자는 엎드려 빌고, 신하들은 쩔쩔맬 수밖에요.",
+      "narration": "그런데 선조가 그 세자에게\n왕위를 물려주겠다고 나섭니다.\n전쟁 중에만 열다섯 번.\n속내는 아마 광해군과 신하들을 떠본 거겠죠.\n세자는 엎드려 빌고, 신하들은 쩔쩔맬 수밖에요.",
       "claim_ids": [
         "C12",
         "C13",
@@ -406,7 +402,7 @@
             "SECRETARY"
           ],
           "estimated_duration_seconds": 4.6,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_5-1a_v04.png",
           "image_sha256": "fa8077b477813ec076dce3da7a5f942f1511cbd91a4c68143e55836718a3cbb0"
         },
@@ -419,7 +415,7 @@
             "TEMP-HALL"
           ],
           "estimated_duration_seconds": 5.1,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_5-1b_v01.png",
           "image_sha256": "0d4cf50aa6a359df8d9f59c92eeb97e8746b817ef30453b702c2a276fdd707f9"
         },
@@ -433,7 +429,7 @@
             "TEMP-HALL"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_5-1c_v02.png",
           "image_sha256": "026d583b1c720b26734989cbe1c09c3c61790bc3f33278c4f3cb8ec69fbea8b1"
         }
@@ -441,7 +437,7 @@
     },
     {
       "id": "6-1",
-      "narration": "1606년, 선조는 결국 적장자를 얻었습니다.\n새 왕비가 낳은 영창대군입니다.\n선조가 세자를 바꾸는 건, 이제 시간문제처럼 보였습니다.\n하지만 선조는 두 돌도 안 된 영창대군을 두고 세상을 떠납니다.\n편을 들던 신하들도, 두 돌 아기를 왕으로 세울 순 없었죠.\n왕위는 광해군에게 돌아갑니다.",
+      "narration": "1606년, 선조는 결국 적장자를 얻었습니다.\n새 왕비가 낳은 영창대군입니다.\n선조가 세자를 바꾸는 건 이제 시간문제처럼 보였습니다.\n하지만 선조는 두 돌도 안 된 영창대군을 두고 세상을 떠납니다.\n편을 들던 신하들도, 두 돌 아기를 왕으로 세울 순 없었죠.\n왕위는 광해군에게 돌아갑니다.",
       "claim_ids": [
         "K02",
         "K03",
@@ -485,7 +481,7 @@
             "CLOTH-BUNDLE"
           ],
           "estimated_duration_seconds": 4.2,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_6-1b_v02.png",
           "image_sha256": "c3b1f3e03a8efa0b0d9a338aa78ad599cf77b1b40a78af2ead4a314ad34ae49b"
         },
@@ -499,7 +495,7 @@
             "OFFICIALS"
           ],
           "estimated_duration_seconds": 4.8,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_6-1c_v01.png",
           "image_sha256": "4204e2a9d28c132bcf5609d80ca7e94be181945e32c9efedbf11364c5f15e3c0"
         },
@@ -514,7 +510,7 @@
             "MYEONBOK"
           ],
           "estimated_duration_seconds": 6.5,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_6-1d_v01.png",
           "image_sha256": "067650d86b8494d0ecd72fb47b0627145255bdd1ddb9c81288ae85d173c94af4"
         }
@@ -537,7 +533,7 @@
             "ROYAL-SEAL-BOX"
           ],
           "estimated_duration_seconds": 7.4,
-          "review_status": "pending",
+          "review_status": "pass",
           "image": "episodes/SH-46/images/SH-46_7-1a_v01.png",
           "image_sha256": "185f264b16ecb4ec8b29cedad97b9df1faa3850c2d50bd4c6113e6c9be012601"
         }

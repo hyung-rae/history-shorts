@@ -1,0 +1,30 @@
+{
+  "history": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "image": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "consistency": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

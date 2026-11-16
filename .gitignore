@@ -22,3 +22,6 @@ deliveries/
 # 에이전트 런타임 상태·개인 설정
 .omc/
 .claude/settings.local.json
+
+# Codex image_gen 원본 출력(편 images/sources/에 사본을 둔 뒤 지움)
+/generated_images/

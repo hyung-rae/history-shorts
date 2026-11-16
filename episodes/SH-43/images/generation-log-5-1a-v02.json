@@ -1,0 +1,23 @@
+{
+  "shot": "5-1a",
+  "tool": "image_gen",
+  "date": "2026-11-13",
+  "prompt": "episodes/SH-43/prompts/SH-43_5-1a_v02_image.txt",
+  "source": "episodes/SH-43/images/sources/SH-43_5-1a_v02.png",
+  "source_size": [
+    941,
+    1672
+  ],
+  "image": "episodes/SH-43/images/SH-43_5-1a_v02.png",
+  "image_size": [
+    1080,
+    1920
+  ],
+  "image_sha256": "d83ae481ce070189fd105a2a4e40fa8198fe08dfc6cb7ae746499b6ef016f0ea",
+  "references": [
+    "episodes/SH-43/images/SH-43_5-1a_v01.png",
+    "library/refs/joseon-16c/LIB-J16-QUEEN_v01.png"
+  ],
+  "status": "approved",
+  "approval": "2026-11-13 사용자 “응 확정”"
+}

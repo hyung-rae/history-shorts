@@ -18,7 +18,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 이 일로 또 한 번 피바람이 붑니다.
 정미사화죠.",episodes/SH-43/images/SH-43_4-1b_v01.png,episodes/SH-43/prompts/SH-43_4-1b_v01_image.txt,episodes/SH-43/prompts/SH-43_4-1b_v01_motion.txt,5.9
 5-1,5-1a,"수렴청정 8년 만에, 문정왕후는 발을 거둡니다.
-나랏일에 나서지 않겠다고 선언하죠.",episodes/SH-43/images/SH-43_5-1a_v01.png,episodes/SH-43/prompts/SH-43_5-1a_v01_image.txt,episodes/SH-43/prompts/SH-43_5-1a_v01_motion.txt,6.2
+나랏일에 나서지 않겠다고 선언하죠.",episodes/SH-43/images/SH-43_5-1a_v02.png,episodes/SH-43/prompts/SH-43_5-1a_v02_image.txt,episodes/SH-43/prompts/SH-43_5-1a_v01_motion.txt,6.2
 5-1,5-1b,하지만 그 뒤에도 명종 뜻대로 된 일은 없었습니다.,episodes/SH-43/images/SH-43_5-1b_v02.png,episodes/SH-43/prompts/SH-43_5-1b_v02_image.txt,episodes/SH-43/prompts/SH-43_5-1b_v01_motion.txt,3.8
 6-1,6-1a,명종이 뜻을 거스르면 어린아이 혼내듯 꾸짖었습니다.,episodes/SH-43/images/SH-43_6-1a_v02.png,episodes/SH-43/prompts/SH-43_6-1a_v02_image.txt,episodes/SH-43/prompts/SH-43_6-1a_v01_motion.txt,4.2
 6-1,6-1b,"“너는 내가 아니었으면, 어찌 이 자리에 있었겠느냐.”",episodes/SH-43/images/SH-43_6-1b_v02.png,episodes/SH-43/prompts/SH-43_6-1b_v02_image.txt,episodes/SH-43/prompts/SH-43_6-1b_v01_motion.txt,3.8

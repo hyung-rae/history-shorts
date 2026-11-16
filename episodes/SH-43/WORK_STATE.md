@@ -105,3 +105,33 @@
 - 이전 패키지 삭제: deliveries/SH-43_handoff-01_914c593f43e3.
 - Notion 인계패키지·이미지버전·다음작업 갱신 완료. 현재 작업자 없음. 커밋하지 않음.
 - 2026-11-13 재인계(Claude Code): 사용자 결정으로 1-1a는 SH-42 8-1a 영상 클립 재사용(HANDOFF 안내, 01_1-1a는 예비). 지문 1202fea5bef2, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_5487d41c43d5/ 삭제 → deliveries/SH-43_handoff-01_1202fea5bef2/ 생성, Notion 인계패키지 갱신.
+- 2026-11-13 재인계(Claude Code): 2-1c 새로 들어온 죄인 모자 보고 → 모션의 잘못된 ‘포졸 관’ 묘사 삭제, 모두 맨머리·상투·머리쓰개 없음, 짧은 걸음·새 인물 진입 없음. 지문 fc2553b48dec, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_1202fea5bef2/ 삭제 → deliveries/SH-43_handoff-01_fc2553b48dec/ 생성, Notion 인계패키지 갱신.
+- 2026-11-13 영상 결과(사용자): 2-1c 수정본으로 생성됨. 사용자 판단: 프롬프트를 길게 해도 큰 의미 없음 → 앞으로 이미지에 있는 인원만으로 동작을 짜는 쪽(stage2 ‘이미지에 있는 인원만으로’ 규칙 초안, 사용자 검토 예정).
+- 2026-11-13 재인계(Claude Code): ‘이미지에 있는 인원만으로’ 초안을 3-1b·8-1b·4-1a에 적용(짧은 걸음·새 인물 없음·맨머리 명시, 4-1a 관 묘사를 실제 천 관으로 정정). 지문 457b0cbd5968, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_fc2553b48dec/ 삭제 → deliveries/SH-43_handoff-01_457b0cbd5968/ 생성, Notion 인계패키지 갱신.
+- 2026-11-13 재인계(Claude Code): 5-1a 품질 저하 보고 → 5-1a·5-1b·7-1a 모션을 자세 유지·작은 움직임으로 교체, stage2 ‘어려운 동작은 자세 유지와 주변 움직임으로’ 초안 추가. 지문 926edbae97f0, handoff pass. 이전 패키지 deliveries/SH-43_handoff-01_457b0cbd5968/ 삭제 → deliveries/SH-43_handoff-01_926edbae97f0/ 생성, Notion 인계패키지 갱신.
+
+## Codex 요청 · 5-1a v02 (2026-11-13 · Claude Code 작성)
+
+- 경위: 5-1a 영상 품질이 나쁨(발 말기·일어서기·두 궁녀 동시 동작). 모션을 ‘모두 자세 유지’로 바꾸자 v01의 반쯤 일어선 자세·발을 들어 올리는 팔이 8초 내내 멈춰 어색할 수 있음. 사용자 결정 “이미지도 고쳐야할것 같은데”.
+- 생성: `prompts/SH-43_5-1a_v02_image.txt` → `images/SH-43_5-1a_v02.png`(1080×1920, 원본 images/sources/). 첨부: 공용 LIB-J16-QUEEN 시트 + 구도 참고로 현행 `images/SH-43_5-1a_v01.png`(편집 가능하면 v01에서 자세·발만 바꾸는 방식 우선).
+- 꼭 지킬 것: 발은 이미 끝까지 말려 들보 아래 묶여 있음. 문정왕후는 낮은 단 위에 똑바로 선 정지 자세, 두 손 앞에 모음, 차갑고 위엄 있는 정면 시선. 궁녀 둘은 단 양 끝에서 손 모으고 고개 살짝 숙인 채 발에 손대지 않음. 움직이는 중인 사람 없음. 빈 어좌·병풍·편전·빛·얼굴·복식은 v01 그대로. 자동 재생성 1회.
+- 끝난 뒤: 사용자 확인 → manifest 5-1a image·image_prompt·sha256·storyboard.csv를 v02로, v01 이미지 프롬프트 삭제, `SH-43_5-1a_v01_motion.txt`를 실제 이미지에 맞춰 보정(모두 선 자세 유지, 술·옷자락·먼지·빛만 움직임, 느린 푸시인, 무음 유지; stage2 ‘어려운 동작은 자세 유지와 주변 움직임으로’), 점검표 절·모아 보기, 재인계(지문·review·패키지·Notion).
+
+## Codex 추가작업 · 2026-11-13 · 5-1a v02
+
+- 기준 커밋 80faa21. 사용자 “sh-43 추가 작업 진행해줘” → 최신 Codex 요청 5-1a v02 편집 생성 1회.
+- images/SH-43_5-1a_v02.png(1080×1920), 원본 sources/·generation-log-5-1a-v02.json 보존. 점검표 추가. 발 완전히 말림·세 사람 모두 선 정지 자세 확인.
+- 사용자 승인 대기. 승인 후 manifest·storyboard·모션·모아 보기·인계 검수·패키지·Notion 갱신. 현행 인계본 유지. 현재 작업자 없음, 커밋하지 않음.
+
+## 5-1a v02 확정·재인계 · 2026-11-13 · Codex
+
+- 사용자 “응 확정” 승인. manifest·storyboard·모션·HANDOFF·검수 기록·모아 보기 v04 갱신. 대체된 v01 이미지 프롬프트 삭제(원문 Git).
+- handoff 검사 pass(경고 0), 지문 ba4d8489511e. 패키지 `deliveries/SH-43_handoff-01_ba4d8489511e/`: 이미지 18개·모션 18개 원본 바이트 일치, README 숏 순서 확인.
+- 이전 패키지 삭제: deliveries/SH-43_handoff-01_926edbae97f0.
+- Notion 인계패키지·이미지버전·다음작업 갱신 완료. 현재 작업자 없음, 커밋하지 않음.
+
+## 업로드 예약 · 2026-11-16 (Claude Code 기록)
+
+- 사용자 업로드·예약: 2026-11-22 20:00 공개, https://youtube.com/shorts/gieTimOTfHs (길이 1:42, 제목 앞부분 “조선에서 가장 센 치맛바람? 문정왕후와 아들 명종”).
+- Notion 업로드 예정·업로드URL·완료일 2026-11-22·다음작업 기록. 로컬 인계 패키지 deliveries/SH-43_handoff-01_ba4d8489511e/ 삭제(stage5).
+- 다음: 공개 후 Notion 업로드완료·게시제목(사용자), 회수는 요청 시.

@@ -1,10 +1,14 @@
 {
   "history": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "01a79f9a3130596fad476b5546cb6b3e66ca5b1c5f0fac3f693a4a4c5541ff95",
+    "reviewer": "Claude Code (작성 세션 겸 검수, 독립 검수 아님)",
+    "reviewed_at": "2026-11-16",
+    "evidence": [
+      "episodes/SH-46/qa/history-review-v2.md",
+      "확정 v2 연결 claim 47개 pass(주의 9: E01·E07 해석, ‘일단·도망’ 표현, E02 못마땅, 15번 집계, E08 떠보기, K04 세자 교체 추정, E04 두 돌 계산, E09), 미사용 30개 unused, 수정필요 0",
+      "날짜·숫자·나이·인과·관계는 고전종합DB 실록(S01·S02·S14·U16·T04·T16·T17)·한국민족문화대백과(광해군·의인왕후·영창대군·유영경·선조·이초·창빈 안씨)·우리역사넷(광해군·선조·명종)·한명기 칼럼 원문 대조, K24 출처를 백과 의인왕후(U18)로 보강"
+    ]
   },
   "image": {
     "status": "pending",

@@ -97,7 +97,7 @@
 
 - 사용자 “전복은 이해를 돕는 예시는 빼 / 인계작업하자”. publish/youtube-upload_v01.md 작성(설명란 예시 문구 없음, 고정 댓글 DC17 공인).
 - HANDOFF.md 인계용으로 재작성(미확인 범위·재구성·예시 장면, waived 없음). manifest version handoff-01·workflow_stage handoff.
-- 정리: 교체된 옛 버전 프롬프트 삭제(6-1b v01 image·motion·prompt, v02·v03 prompt, v04 motion·prompt, 2-1a v01 image·prompt; manifest 미참조, Git 기록에 남음). 숏별 기획용 _v01_image.txt는 Codex 실제 입력 _prompt.txt와 함께 남아 있음(manifest는 _prompt.txt를 가리킴).
+- 정리: 교체된 옛 버전 프롬프트 삭제(6-1b v01 image·motion·prompt, v02·v03 prompt, v04 motion·prompt, 2-1a v01 image·prompt; manifest 미참조, Git 기록에 남음). 숏별 기획용 _v01_image.txt 18개도 사용자 지시(“_image.txt 파일은 지워줘”)로 삭제, 현행 이미지 프롬프트는 _prompt.txt만(manifest 미참조라 지문 불변).
 - 모션 보정: 3-1f·6-1a에서 ‘child’ 단어 제거(stage2 정책 규칙, 동작·카메라 불변).
 - 지문 7bcf42bde8a0… review.json 네 역할 기록(handoff는 Claude Code 담당자 점검), `--stage handoff` pass. 패키지 deliveries/SH-44_handoff-01_7bcf42bde8a0/(20폴더, 이미지+모션). 이전 SH-44 패키지 없음.
 - Notion: 인계완료·인계패키지·인계일·이미지버전·다음작업 갱신. 커밋 없음.

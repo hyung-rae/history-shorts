@@ -9,7 +9,8 @@
 - 이미지: 2026-11-16 Codex 기준 시트(승인 ① “응 이모습으로 확정”)·장면 18장 생성, 사용자 피드백 4차 보정, 6-1a v06 사용자 확정. Claude Code 확인 뒤 영상화 프롬프트 18개 stage2 양식 복원(아래)
 - 장면 승인 ②: 2026-11-16 사용자 “승인할게”(모아 보기 images/SH-46_scene-overview_v05.jpg). 18숏 review_status·qa/review.json image·consistency pass(지문은 4단계)
 - 라이브러리 승격: LIB-J16-GWANGHAE-INMOK v01(기준 시트 원본 그대로, 사용자 선택 “광해군·인목왕후 승격”, 후속 편 ‘광해군 즉위 뒤’ 재사용 계획). 선조는 승격하지 않음(같은 시트에 있으나 index에 대상 아님으로 명시). manifest GWANGHAE·INMOK 참조에 library_id·library 경로
-- 다음 작업: 업로드 정보(publish/youtube-upload_v01.md) → 최종 검수 지문(사료 지문 재확인 포함) → 인계 패키지
+- 업로드 정보: 2026-11-16 publish/youtube-upload_v01.md 작성(사용자 확인 대기). 고정 댓글은 미사용 C21·C22·C24(명의 세자 책봉 거부) 근거, 횟수 4/5 엇갈림 기록
+- 다음 작업: 업로드 정보 사용자 확인 → 최종 검수 지문(사료 지문 재확인 포함) → 인계 패키지
 - Notion 갱신 담당: Claude Code
 
 

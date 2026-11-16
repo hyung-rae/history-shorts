@@ -1,0 +1,15 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the gate of a modest aristocratic private residence in Hanyang, 1567 CE (mid-16th century), Joseon dynasty, Korea.
+Use the attached approved character reference sheet for SEONJO (faces, build, hair and clothes).
+Reference notes: PRIVATE-GATE: The gate of a modest aristocratic private residence in Hanyang, 1567: a tiled-roof wooden gate in a plain earthen-and-stone wall, a swept dirt yard. OFFICIALS: Joseon officials in dark green or dull red round-collared danryeong robes with small faint chest badges (no clear motif) and belts, wearing low, smooth, solid matte black caps with flat oval wings sticking straight out sideways, no chin straps.
+Age and costume note: Show Seonjo as a boy of about fifteen with the same face structure as the reference: no facial hair, a slim youthful face, solemn watchful eyes. He is in mourning for his mother: a plain coarse undyed hemp robe, hair in a topknot tied with a plain white hemp cloth band, no cap, no royal robe.
+Create ONE still starting frame: The teenage prince stands alone in the open gateway, hands folded in his sleeves, looking ahead in quiet surprise; in front of him several court officials kneel on the dirt yard with their heads bowed low to receive him. His lips are closed.
+Composition: Officials in the lower foreground seen from behind (backs toward the camera, faces hidden); the boy in the midground facing the camera, full body about two-fifths of the frame height, framed by the gate posts.
+Lighting and palette: Overcast summer morning, soft grey light; muted earth tones, off-white hemp against the officials' dark green and dull red.
+Keep natural anatomy, coherent perspective, believable silk, ramie, hemp, lacquer, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no huge late-Joseon wigs, no dangui or short late-Joseon jackets, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings, no sun-moon-five-peaks screen; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Image 1 is a character identity reference only, not a layout to copy. Seonjo = left pair. Depict only the people required by this scene. Any distant person smaller than one-quarter frame height must face away. All mouths closed.

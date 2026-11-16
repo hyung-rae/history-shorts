@@ -8,7 +8,15 @@
     1080,
     1920
   ],
-  "expected_cut_ids": [],
+  "expected_cut_ids": [
+    "1-1",
+    "2-1",
+    "3-1",
+    "4-1",
+    "5-1",
+    "6-1",
+    "7-1"
+  ],
   "files": {
     "script": "episodes/SH-46/script.md",
     "claims": "episodes/SH-46/claims.json",
@@ -17,9 +25,481 @@
     "storyboard": "episodes/SH-46/storyboard.csv",
     "handoff_readme": "episodes/SH-46/HANDOFF.md"
   },
-  "reference_assets": [],
-  "cuts": [],
+  "reference_assets": [
+    {
+      "id": "SEONJO",
+      "kind": "image",
+      "status": "pending",
+      "subject": "선조 40세 전후(전쟁기 기준, 10대·30대·50대는 같은 얼굴로 장면에서 파생)",
+      "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
+      "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
+      "description": "King Seonjo at about forty (1590s): medium build, slightly gaunt, a long narrow face with high cheekbones, sharp watchful narrow eyes under heavy lids, a thin black moustache and a neat medium-length black beard, a guarded, tense expression; a bright crimson round-collared royal robe with round gold five-claw dragon roundels on the chest and shoulders, a jade belt, and a black ikseongwan: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it, no brim."
+    },
+    {
+      "id": "GWANGHAE",
+      "kind": "image",
+      "status": "pending",
+      "subject": "세자 광해군 20세 전후(30대 즉위 무렵은 장면에서 파생)",
+      "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
+      "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
+      "description": "Crown Prince Gwanghae at about twenty (1590s): slim and upright, a youthful oval face, earnest steady dark eyes, straight brows, a faint thin moustache, no beard; a very dark navy-black round-collared robe with no gold roundel and a black belt, and a black ikseongwan: a small black cap fitted close to the head, with a rounded lower part and two small rounded lobes standing upright on its top; this cap has no side wings, and nothing sticks out, hangs or trails behind it, no brim."
+    },
+    {
+      "id": "INMOK",
+      "kind": "image",
+      "status": "pending",
+      "subject": "인목왕후 19세 전후(1606)",
+      "basis": "복식=library/eras/joseon-16c.md 선조대 보충 [재구성], 얼굴=[재구성](초상 근거 없음)",
+      "prompt": "episodes/SH-46/prompts/SH-46_reference-sheet_v01.txt",
+      "description": "Queen Inmok at about nineteen (1600s): small and graceful, a round youthful face, gentle bright eyes, calm composure; a long jeogori reaching the hips in pale celadon green with narrow sleeves and a simple tie, a wide full-length deep crimson skirt; hair in a neat low chignon with a few gold and jade hairpins; no huge wig, no crown."
+    },
+    {
+      "id": "TEMP-HALL",
+      "kind": "text",
+      "status": "pass",
+      "subject": "임시 궁궐·행재소 마루",
+      "description": "A wartime temporary royal court in a borrowed provincial mansion (1592-1593): a plain, cramped wooden hall with a worn wooden floor, paper lattice doors, a low simple dais with a plain straw mat, one oil lamp; no gold decoration, no folding screen."
+    },
+    {
+      "id": "PYEONJEON",
+      "kind": "text",
+      "status": "pass",
+      "subject": "편전",
+      "description": "A 16th-century Joseon royal audience hall: dark wooden pillars, a raised wooden dais with a simple red-lacquered seat, a folding screen of misty ink landscape with no text and no sun-moon motif, a polished wooden floor and paper lattice doors."
+    },
+    {
+      "id": "EAST-PALACE-EMPTY",
+      "kind": "text",
+      "status": "pass",
+      "subject": "빈 동궁 세자 자리",
+      "description": "An empty crown prince's hall: a low silk-cushioned seat on a small wooden dais with nobody on it, a plain ink-landscape folding screen with no text behind it, a polished wooden floor, paper lattice doors letting in a slanted shaft of light; no people."
+    },
+    {
+      "id": "PRIVATE-GATE",
+      "kind": "text",
+      "status": "pass",
+      "subject": "하성군 사저 문(1567)",
+      "description": "The gate of a modest aristocratic private residence in Hanyang, 1567: a tiled-roof wooden gate in a plain earthen-and-stone wall, a swept dirt yard."
+    },
+    {
+      "id": "OFFICIALS",
+      "kind": "text",
+      "status": "pass",
+      "subject": "관원(단령·사모)",
+      "description": "Joseon officials in dark green or dull red round-collared danryeong robes with small faint chest badges (no clear motif) and belts, wearing low, smooth, solid matte black caps with flat oval wings sticking straight out sideways, no chin straps."
+    },
+    {
+      "id": "SECRETARY",
+      "kind": "text",
+      "status": "pass",
+      "subject": "승지",
+      "description": "A royal secretary in a dark green round-collared danryeong robe with a belt, wearing a low, smooth, solid matte black cap with flat oval wings sticking straight out sideways, no chin strap."
+    },
+    {
+      "id": "PALACE-GATE-RAIN",
+      "kind": "text",
+      "status": "pass",
+      "subject": "빗속 궁 문(1592.4.30 새벽)",
+      "description": "A wooden palace gate of a 16th-century Joseon palace (not a copy of any present-day restored gate) with wet stone paving, at grey dawn in steady rain."
+    },
+    {
+      "id": "MOUNTAIN-FIELD",
+      "kind": "text",
+      "status": "pass",
+      "subject": "분조 산간 들판",
+      "description": "A mountain field in northern Korea in wartime, 1593: dry grass, low pine-covered ridges, a few campfire smoke trails, a plain cloth banner with no writing."
+    },
+    {
+      "id": "MILITIA",
+      "kind": "text",
+      "status": "pass",
+      "subject": "의병",
+      "description": "Volunteer militia of ordinary farmers: coarse off-white hemp jackets and trousers bound at the shins, topknots with white cotton headbands, no hats, plain wooden spears, no armor."
+    },
+    {
+      "id": "VILLAGERS",
+      "kind": "text",
+      "status": "pass",
+      "subject": "마을 백성",
+      "description": "Ordinary villagers: men and women in coarse off-white and faded brown hemp clothes, topknots with headbands or simple hair buns, no hats; thatched houses and a dirt road."
+    },
+    {
+      "id": "ROYAL-SEAL-BOX",
+      "kind": "text",
+      "status": "pass",
+      "subject": "어보 함",
+      "description": "A square dark red lacquered box with brass corner fittings, lid closed (the royal seal inside is not visible)."
+    },
+    {
+      "id": "QUEEN-CHAMBER",
+      "kind": "text",
+      "status": "pass",
+      "subject": "왕비 처소(1606)",
+      "description": "A queen's chamber in the Jeongneung-dong temporary palace, 1606: a warm wooden room, paper lattice doors open to a spring garden, a low embroidered cushion, a small lacquered table; soft daylight."
+    },
+    {
+      "id": "CLOTH-BUNDLE",
+      "kind": "text",
+      "status": "pass",
+      "subject": "영창대군(천 꾸러미)",
+      "description": "A closed ivory silk cloth bundle held in the arms, fully wrapped, with nothing inside visible."
+    },
+    {
+      "id": "SICKROOM",
+      "kind": "text",
+      "status": "pass",
+      "subject": "정릉동 행궁 침소(1608)",
+      "description": "The king's bedchamber in the Jeongneung-dong temporary palace, 1608: a dim wooden room, a sleeping mat with a plain silk quilt, a single candle, folded paper doors."
+    },
+    {
+      "id": "ACCESSION-HALL",
+      "kind": "text",
+      "status": "pass",
+      "subject": "정릉동 행궁 서청(1608)",
+      "description": "The west hall of the Jeongneung-dong temporary palace, 1608: a modest wooden hall, a raised dais with a red-lacquered seat and a plain ink-landscape screen with no text, officials kneeling in rows on the floor."
+    },
+    {
+      "id": "MYEONBOK",
+      "kind": "text",
+      "status": "pass",
+      "subject": "면복·면류관",
+      "description": "A king's ceremonial myeonbok: a dark blue-black ceremonial robe with small embroidered symbols, and a flat black rectangular board crown set on a black cap, with short strings of small beads hanging at the front and back."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1-1",
+      "narration": "왕위를 주겠다는 아버지.\n아들은 엎드려 빌어야 했습니다.\n주겠다는 왕위를 왜 받을 수 없었을까요?",
+      "claim_ids": [
+        "C12",
+        "C13",
+        "C17"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_1-1a_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_1-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "GWANGHAE",
+            "TEMP-HALL",
+            "ROYAL-SEAL-BOX"
+          ],
+          "estimated_duration_seconds": 7.2,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "narration": "선조는 원래 왕이 될 사람이 아니었습니다.\n명종에게 아들이 없어, 조카가 왕위를 이은 거죠.\n왕비가 낳은 맏아들, 적장자가 아니었던 겁니다.\n그래서 출신이 마음에 걸렸던 걸까요?\n선조는 아들이 있는데도,\n적장자가 나올 때까지 세자 자리를 비워 둡니다.",
+      "claim_ids": [
+        "P09",
+        "P10",
+        "P01",
+        "P04",
+        "P05",
+        "P06",
+        "E01",
+        "E07",
+        "E06",
+        "K24",
+        "C05",
+        "C06",
+        "C01"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_2-1a_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_2-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "PRIVATE-GATE",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 6.8,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1b",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_2-1b_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_2-1b_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "PYEONJEON"
+          ],
+          "estimated_duration_seconds": 6.4,
+          "review_status": "pending"
+        },
+        {
+          "id": "2-1c",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_2-1c_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_2-1c_v01_motion.txt",
+          "reference_ids": [
+            "EAST-PALACE-EMPTY"
+          ],
+          "estimated_duration_seconds": 5.5,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "narration": "그러다 임진왜란이 터집니다.\n선조는 서둘러 광해군을 일단 세자로 세워 두고,\n한양을 버리고 도망칩니다.\n세자는 전쟁터를 돌며 위상을 높여 갔습니다.",
+      "claim_ids": [
+        "C03",
+        "C01",
+        "C02",
+        "C08",
+        "C09",
+        "C10",
+        "P16",
+        "P18",
+        "P19",
+        "K05"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "GWANGHAE",
+            "PYEONJEON",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 5.7,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1b",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1b_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1b_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "PALACE-GATE-RAIN"
+          ],
+          "estimated_duration_seconds": 2.1,
+          "review_status": "pending"
+        },
+        {
+          "id": "3-1c",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1c_v01_motion.txt",
+          "reference_ids": [
+            "GWANGHAE",
+            "MOUNTAIN-FIELD",
+            "MILITIA"
+          ],
+          "estimated_duration_seconds": 3.4,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "narration": "한양을 버린 왕과 전쟁터를 누빈 세자.\n민심은 아버지보다 아들에게 쏠렸습니다.\n게다가 광해군은 후궁이 낳은 둘째,\n적장자가 아니었습니다.\n선조는 그런 세자가 못마땅했습니다.",
+      "claim_ids": [
+        "C03",
+        "C10",
+        "P18",
+        "K05",
+        "P19",
+        "E02",
+        "C06",
+        "C25"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_4-1a_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_4-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "TEMP-HALL"
+          ],
+          "estimated_duration_seconds": 3.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1b",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_4-1b_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_4-1b_v01_motion.txt",
+          "reference_ids": [
+            "GWANGHAE",
+            "VILLAGERS"
+          ],
+          "estimated_duration_seconds": 3.0,
+          "review_status": "pending"
+        },
+        {
+          "id": "4-1c",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_4-1c_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_4-1c_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "GWANGHAE",
+            "PYEONJEON"
+          ],
+          "estimated_duration_seconds": 7.1,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "narration": "그런데 선조가 그 세자에게 왕위를 물려주겠다고 나섭니다.\n전쟁 중에만 열다섯 번.\n속내는 아마 광해군과 신하들을 떠본 거겠죠.\n세자는 엎드려 빌고, 신하들은 쩔쩔맬 수밖에요.",
+      "claim_ids": [
+        "C12",
+        "C13",
+        "C15",
+        "P15",
+        "P14",
+        "E08",
+        "C25",
+        "C17",
+        "C18",
+        "C14",
+        "C16"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1a_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "TEMP-HALL",
+            "ROYAL-SEAL-BOX",
+            "SECRETARY"
+          ],
+          "estimated_duration_seconds": 4.6,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1b",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1b_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1b_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "TEMP-HALL"
+          ],
+          "estimated_duration_seconds": 5.1,
+          "review_status": "pending"
+        },
+        {
+          "id": "5-1c",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v01_motion.txt",
+          "reference_ids": [
+            "GWANGHAE",
+            "OFFICIALS",
+            "TEMP-HALL"
+          ],
+          "estimated_duration_seconds": 3.4,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "narration": "1606년, 선조는 결국 적장자를 얻었습니다.\n새 왕비가 낳은 영창대군입니다.\n선조가 세자를 바꾸는 건, 이제 시간문제처럼 보였습니다.\n하지만 선조는 두 돌도 안 된 영창대군을 두고 세상을 떠납니다.\n편을 들던 신하들도, 두 돌 아기를 왕으로 세울 순 없었죠.\n왕위는 광해군에게 돌아갑니다.",
+      "claim_ids": [
+        "K02",
+        "K03",
+        "K04",
+        "K06",
+        "P12",
+        "K23",
+        "E04",
+        "P13",
+        "K16",
+        "K18",
+        "K17",
+        "E09"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_6-1a_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_6-1a_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "INMOK",
+            "QUEEN-CHAMBER",
+            "CLOTH-BUNDLE"
+          ],
+          "estimated_duration_seconds": 6.1,
+          "review_status": "pending"
+        },
+        {
+          "id": "6-1b",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_6-1b_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_6-1b_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "INMOK",
+            "GWANGHAE",
+            "QUEEN-CHAMBER",
+            "CLOTH-BUNDLE"
+          ],
+          "estimated_duration_seconds": 4.2,
+          "review_status": "pending"
+        },
+        {
+          "id": "6-1c",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_6-1c_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_6-1c_v01_motion.txt",
+          "reference_ids": [
+            "SEONJO",
+            "SICKROOM",
+            "OFFICIALS"
+          ],
+          "estimated_duration_seconds": 4.8,
+          "review_status": "pending"
+        },
+        {
+          "id": "6-1d",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_6-1d_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_6-1d_v01_motion.txt",
+          "reference_ids": [
+            "GWANGHAE",
+            "ACCESSION-HALL",
+            "OFFICIALS",
+            "MYEONBOK"
+          ],
+          "estimated_duration_seconds": 6.5,
+          "review_status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "7-1",
+      "narration": "준다고 할 땐 받을 수 없고,\n안 주려 할 땐 받게 된 왕위.\n결국 광해군은 왕이 될 운명이었나 봅니다.",
+      "claim_ids": [
+        "E05"
+      ],
+      "shots": [
+        {
+          "id": "7-1a",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_7-1a_v01_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_7-1a_v01_motion.txt",
+          "reference_ids": [
+            "GWANGHAE",
+            "PYEONJEON",
+            "ROYAL-SEAL-BOX"
+          ],
+          "estimated_duration_seconds": 7.4,
+          "review_status": "pending"
+        }
+      ]
+    }
+  ],
   "review_file": "episodes/SH-46/qa/review.json",
   "notion_page_id": "41aaeb6ca5a9813c890cea621db17005",
-  "workflow_stage": "planning"
+  "workflow_stage": "draft",
+  "scene_plan_approval": "2026-11-16 사용자 “이대로 진행” — 장면 18숏(전부 영상화, 약 324크레딧) 구성·참조(기준 시트 1장: SEONJO·GWANGHAE·INMOK, 나머지 글 참조) 확인. 22숏 초안에서 같은 장면 4쌍 병합(1-1a·3-1a·6-1d·7-1a, 모두 8초 이내). 고증은 joseon-16c 연장(선조대 보충 절, [재구성]). 이미지 검수 아님"
 }

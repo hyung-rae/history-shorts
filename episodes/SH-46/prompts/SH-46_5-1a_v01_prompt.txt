@@ -1,0 +1,14 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a wartime temporary royal court, 1593 CE (late 16th century), Joseon dynasty, Korea.
+Use the attached approved character reference sheet for SEONJO (faces, build, hair and clothes).
+Reference notes: TEMP-HALL: A wartime temporary royal court in a borrowed provincial mansion (1592-1593): a plain, cramped wooden hall with a worn wooden floor, paper lattice doors, a low simple dais with a plain straw mat, one oil lamp; no gold decoration, no folding screen. ROYAL-SEAL-BOX: A square dark red lacquered box with brass corner fittings, lid closed (the royal seal inside is not visible). SECRETARY: A royal secretary in a dark green round-collared danryeong robe with a belt, wearing a low, smooth, solid matte black cap with flat oval wings sticking straight out sideways, no chin strap.
+Create ONE still starting frame: King Seonjo sits on the low dais and slides the closed red-lacquered seal box across a small low table toward a royal secretary, who kneels before the table with his hands raised in alarm, eyes wide; Seonjo's face is calm and unreadable. Both mouths closed.
+Composition: Seonjo on the right in three-quarter view, the secretary on the left in profile, the seal box on the table in the center as the focal point; medium-wide.
+Lighting and palette: Dim daylight through paper doors with one lamp; muted crimson, dark green and wood brown.
+Keep natural anatomy, coherent perspective, believable silk, ramie, hemp, lacquer, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no huge late-Joseon wigs, no dangui or short late-Joseon jackets, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings, no sun-moon-five-peaks screen; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Image 1 is a character identity reference only, not a layout to copy. Seonjo = left pair. Depict only the people required by this scene. Any distant person smaller than one-quarter frame height must face away. All mouths closed.

@@ -1,0 +1,15 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: the west hall of the Jeongneung-dong temporary palace, February 1608 CE (early 17th century), Joseon dynasty, Korea.
+Use the attached approved character reference sheet for GWANGHAE (faces, build, hair and clothes).
+Reference notes: ACCESSION-HALL: The west hall of the Jeongneung-dong temporary palace, 1608: a modest wooden hall, a raised dais with a red-lacquered seat and a plain ink-landscape screen with no text, officials kneeling in rows on the floor. OFFICIALS: Joseon officials in dark green or dull red round-collared danryeong robes with small faint chest badges (no clear motif) and belts, wearing low, smooth, solid matte black caps with flat oval wings sticking straight out sideways, no chin straps. MYEONBOK: A king's ceremonial myeonbok: a dark blue-black ceremonial robe with small embroidered symbols, and a flat black rectangular board crown set on a black cap, with short strings of small beads hanging at the front and back.
+Age and costume note: Show Gwanghae at about thirty-three with the same face as the reference: a thin moustache and a short neat beard. He wears the ceremonial myeonbok and board crown, not the prince's robe.
+Create ONE still starting frame: Gwanghae sits upright on the red-lacquered seat on the dais, hands folded, gazing ahead with a calm, grave face; rows of officials kneel on the floor before the dais, bowing low toward him. His lips are closed.
+Composition: Low angle from the side of the hall: officials in the left foreground from behind, bowing (faces hidden); Gwanghae in the right midground facing three-quarter toward the camera, upper body about one-third of the frame height; screen behind him.
+Lighting and palette: Cool grey winter daylight with warm lamp accents on the dais; dark blue-black, dull red and dark green.
+Keep natural anatomy, coherent perspective, believable silk, ramie, hemp, lacquer, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no huge late-Joseon wigs, no dangui or short late-Joseon jackets, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings, no sun-moon-five-peaks screen; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Image 1 is a character identity reference only, not a layout to copy. Gwanghae = middle pair. Depict only the people required by this scene. Any distant person smaller than one-quarter frame height must face away. All mouths closed.

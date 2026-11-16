@@ -1,0 +1,15 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a royal audience hall at night, the 1580s CE (late 16th century), Joseon dynasty, Korea.
+Use the attached approved character reference sheet for SEONJO (faces, build, hair and clothes).
+Reference notes: PYEONJEON: A 16th-century Joseon royal audience hall: dark wooden pillars, a raised wooden dais with a simple red-lacquered seat, a folding screen of misty ink landscape with no text and no sun-moon motif, a polished wooden floor and paper lattice doors.
+Age and costume note: Show Seonjo in his early thirties with the same face as the reference, beard slightly shorter.
+Create ONE still starting frame: King Seonjo sits alone on the red-lacquered seat on the dais, his hands resting on his knees, gazing down at the empty floor with a brooding, uneasy look; lips pressed together. The hall around him is empty.
+Composition: Medium shot from the side front; Seonjo in the center-right, upper body about half the frame height; dark empty hall and pillars receding on the left.
+Lighting and palette: Night, a single standing lamp beside the dais casting warm light on one side of his face, the rest in deep blue shadow.
+Keep natural anatomy, coherent perspective, believable silk, ramie, hemp, lacquer, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no huge late-Joseon wigs, no dangui or short late-Joseon jackets, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings, no sun-moon-five-peaks screen; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Image 1 is a character identity reference only, not a layout to copy. Seonjo = left pair. Depict only the people required by this scene. Any distant person smaller than one-quarter frame height must face away. All mouths closed.

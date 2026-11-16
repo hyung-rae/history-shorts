@@ -1,0 +1,15 @@
+Vertical 9:16 historical illustration in grounded cinematic photorealistic CGI.
+Setting: a royal audience hall, 1608 CE (early 17th century), Joseon dynasty, Korea.
+Use the attached approved character reference sheet for GWANGHAE (faces, build, hair and clothes).
+Reference notes: PYEONJEON: A 16th-century Joseon royal audience hall: dark wooden pillars, a raised wooden dais with a simple red-lacquered seat, a folding screen of misty ink landscape with no text and no sun-moon motif, a polished wooden floor and paper lattice doors. ROYAL-SEAL-BOX: A square dark red lacquered box with brass corner fittings, lid closed (the royal seal inside is not visible).
+Age and costume note: Show Gwanghae at about thirty-three with the same face as the reference: a thin moustache and a short neat beard. He now wears the king's bright crimson royal robe with gold five-claw dragon roundels and a jade belt, with the same black ikseongwan.
+Create ONE still starting frame: King Gwanghae sits on the red-lacquered seat holding the closed red-lacquered seal box on his lap with both hands, looking straight ahead with a calm, resolute face; lips closed.
+Composition: Medium shot, centered, upper body about half the frame height; the seal box at the lower center; the misty landscape screen behind him.
+Lighting and palette: Late-afternoon golden light slanting in from the side, soft dust in the beam; warm crimson and gold.
+Keep natural anatomy, coherent perspective, believable silk, ramie, hemp, lacquer, wood, paper and stone, and grounded objects with contact shadows.
+Keep the upper 22-33% of the frame calm and low in detail for later subtitles; keep faces, eyes, hands, caps and key props away from the edges and leave room for a later subtle camera move.
+No generated text, readable characters, question marks, logos or watermarks; any paper shows only abstract unreadable strokes. No tears, no open talking mouths. No late-Joseon wide-sleeved robes or big ribbon ties, no huge late-Joseon wigs, no dangui or short late-Joseon jackets, no Qing or Ming costume copies, no wide-brimmed gat, no copy of present-day restored palace buildings, no sun-moon-five-peaks screen; no blood, no injury.
+
+OUTPUT: ONE portrait scene, not a reference sheet, no panels, no duplicate people. Generate 1080 x 1920 if supported; preserve portrait 9:16.
+
+Image 1 is a character identity reference only, not a layout to copy. Gwanghae = middle pair. Depict only the people required by this scene. Any distant person smaller than one-quarter frame height must face away. All mouths closed.

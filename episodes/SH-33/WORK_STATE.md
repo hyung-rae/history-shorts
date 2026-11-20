@@ -215,3 +215,5 @@ history/manifest.draft-03.json·history/storyboard.v1.3-13shots.csv·기존 모�
 - 기록: 대본_수정_학습 SH-33 재제작 절, 사용자_대본_스타일 결말 예문에 재제작 문구 추가, stage5_게시 2단계에 ‘업로드 전 0:00 프레임 확인’ 추가.
 - Notion: 본문에 ‘최종 대본 · 재제작 사용자 확정(2026-11-10)’ 절, 제작상태 업로드완료 → 영상 작업중(stage5 1단계), 대본버전·다음작업 갱신. 업로드URL·게시제목·완료일은 첫 업로드 기록으로 유지.
 - 2026-11-10 사용자: 재작업 완료, 비공개 업로드 후 2026-11-13 08:00 공개 예약(Studio 화면, 1:44, 제목 ‘훈민정음보다 며느리 걱정이 더 많았을(?) 세종’ — 업로드 정보 v03 추천 제목도 사용자가 ‘세종’으로 수정). 새 URL·기존 영상 처리 미확인 → 받으면 script-remake.txt를 script-final.txt로 재회수, completion-record·Notion 게시 정보 갱신.
+
+- 2026-11-20 Claude Code: 재제작본 회수(사용자 “나머지도 맞추고 커밋해줘”) → script-remake.txt를 script-final.txt로(원문 그대로), completion-record 업로드완료(iTLcU_FlCvo, 제목 ‘훈민정음보다 며느리 걱정이 더 많았을(?) 세종  #한국사 #세종 #훈민정음 #문종’, 2026-11-13). 첫 업로드본 xgo-_Du3fsQ는 채널에서 열리지 않음. 사료: 재제작에서 바뀐 줄은 C09(거짓 임신)·C19·C20·C23(송씨)·결말 편집 해석(C13 맥락)과 쉼표·삭제뿐이라 새 주장 없음(11-10 확인과 같음) → claims_rechecked true, --stage final pass. Notion 게시제목·URL·완료일 갱신.

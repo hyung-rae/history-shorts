@@ -172,3 +172,5 @@
 - publish/youtube-upload_v01.md 게시 줄 기록. Notion 제작상태=업로드완료·게시제목·업로드URL·완료일 갱신. 보충 컷 11장은 장면표 밖 추가 컷으로 영상에 사용.
 - 2026-11-07 Claude Code: 사용자가 고정 댓글 A를 게시 → publish/youtube-upload_v02.md(고정 댓글만 변경).
 - 2026-11-07 인계 패키지 deliveries/SH-35_images-v01_ef382db37c8e/ 삭제. 사용자 지시: “옛 패키지 4개랑 SH-35 패키지 지워줘” · Claude Code.
+
+- 2026-11-20 Claude Code: 채널 대조 → 게시 제목에서 #백제 삭제 확인, completion-record 제목 갱신(대본 변경 내역 동일, claims_rechecked 유지), --stage final pass. Notion 게시제목 갱신.

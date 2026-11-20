@@ -179,3 +179,5 @@
 - 사용자 “육조도 동영상 업로드 완료했어” + URL https://youtube.com/shorts/UZzK-CLjHM8. 제목은 YouTube oEmbed로 확인.
 - 최종 대본: 사용자가 이 세션에서 확정한 로컬 v1.3 내레이션(Notion 본문은 2-1a·2-1b 최종 수정 전이라 로컬을 원본으로 함)을 script-final.txt로 저장. 인계 대본과 내레이션 동일(머리말만 차이) → 재대조할 새 주장 없음, claims_rechecked true.
 - completion-record 업로드완료, --stage final pass, 업로드 정보 v03 게시 줄 기록, Notion 업로드완료·게시제목·업로드URL·완료일·대본 본문 갱신.
+
+- 2026-11-20 Claude Code: 채널 대조 → 게시본 ubnHxlRp5CQ로 completion-record 갱신(이전 UZzK-CLjHM8는 열리지 않음, 영상 내용 변경 여부는 미확인). 대본 변경 내역 동일, claims_rechecked 유지, --stage final pass. Notion URL 갱신.

@@ -108,5 +108,5 @@
 - 주의: ‘숙종 때 마침내, 전국으로 퍼졌습니다’ — ‘거의’가 빠져 DC13과 어긋남. 사용자 결정 “사실 과장이 일부 좀 들어가도 일단 넘어가자” → 게시 영상 수정 안 함.
 - 학습: docs/production/대본_수정_학습.md ‘SH-44 · v1 → 업로드 최종본’, 사용자_대본_스타일.md에 ‘앞 줄이 함축한 내용 다시 풀어 쓰지 않기’ 규칙 신설(3편 반복), 꾸밈말·단정형 규칙 출처 추가.
 - 2026-11-21 사용자 “유튜브 업로드 예약도 완료” → Notion 제작상태 업로드 예정.
-- 남은 일: 게시제목·업로드URL·공개일을 받아 `--status 업로드완료 … --refresh` → claims_rechecked 다시 true → `--stage final`, publish/ ‘게시’ 줄, Notion 기록.
-- 인계 패키지 deliveries/SH-44_handoff-01_7bcf42bde8a0/는 유지. 삭제는 사용자 승인 뒤에만(사용자 결정 2026-11-21).
+- 게시 기록: 제목 ‘바다 없는 산골에 전복 세금? 조선의 공납’, URL https://youtube.com/shorts/ur7PJK94_10, 2026-11-25(수) 20:00 예약 공개. completion-record 업로드완료(공개일 기준)·claims_rechecked true, `--stage final` pass, publish/ ‘게시’ 줄 기록. Notion은 공개 전까지 업로드 예정(게시제목·URL·완료일 기록).
+- 2026-11-21 인계 패키지 deliveries/SH-44_handoff-01_7bcf42bde8a0/ 삭제 — 사용자 “패키지 삭제해주고” (Claude Code). 업로드URL https://youtube.com/shorts/ur7PJK94_10 Notion 기록.

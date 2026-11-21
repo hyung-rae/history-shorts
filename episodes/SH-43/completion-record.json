@@ -1,0 +1,57 @@
+{
+  "project_id": "SH-43",
+  "status": "업로드완료",
+  "final_script": "episodes/SH-43/script-final.txt",
+  "claims_rechecked": true,
+  "script_changes": [
+    {
+      "type": "삭제",
+      "before": "# SH-43 문정왕후 2부 — 발 뒤의 어머니 · 확정 대본 v2\n\n- 확정: 2026-11-11 사용자 직접 수정본(“sh-43 대본은 아래 처럼 수정했어”, 원문 그대로, 임의 윤문 금지)\n- 원본·문장별 근거표: script-v2.md · 근거: claims.json\n- 예상 길이: 약 89초 (약 471음절 기준 추정, 낭독 실측 전)\n\n## 내레이션\n\n**1 · 발 뒤의 어머니**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**2 · 첫 번째 피바람**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**3 · 외척의 세상**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "탐관오리가 판을 치면서",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**4 · 벽에 붙은 글**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**5 · 발을 거두고도**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**6 · 왕을 꾸짖는 어머니**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**7 · 몰래 우는 왕**",
+      "after": ""
+    },
+    {
+      "type": "삭제",
+      "before": "**8 · 결말**",
+      "after": ""
+    }
+  ],
+  "title": "조선에서 가장 센 치맛바람? 문정왕후와 아들 명종",
+  "youtube_url": "https://youtube.com/shorts/gieTimOTfHs",
+  "date": "2026-11-23",
+  "claims_recheck_note": "2026-11-21 Claude Code: 바뀐 곳은 3단락 ‘탐관오리가 판을 치면서’ 한 줄 삭제뿐(새 주장 없음, 남은 줄 ‘백성들의 삶은 갈수록 힘들어졌습니다’는 확정본 근거 그대로). 게시 제목은 publish/ 기록의 앞부분(전체는 YouTube Studio 기준), 날짜는 예약 공개일 2026-11-23 20:00."
+}

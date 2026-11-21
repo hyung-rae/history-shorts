@@ -1,47 +1,50 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4",
+    "fingerprint": "6c1ee631b4fe3e2a8b1751d35df5e8a9986a3ad92d33cfce8be8b1bec8b0f6e5",
     "reviewer": "Claude Code (작성 세션 겸 검수, 독립 검수 아님)",
     "reviewed_at": "2026-11-16",
     "evidence": [
       "episodes/SH-46/qa/history-review-v2.md",
       "확정 v2 연결 claim 47개 pass(주의 9: E01·E07 해석, ‘일단·도망’ 표현, E02 못마땅, 15번 집계, E08 떠보기, K04 세자 교체 추정, E04 두 돌 계산, E09), 미사용 30개 unused, 수정필요 0",
       "날짜·숫자·나이·인과·관계는 고전종합DB 실록(S01·S02·S14·U16·T04·T16·T17)·한국민족문화대백과(광해군·의인왕후·영창대군·유영경·선조·이초·창빈 안씨)·우리역사넷(광해군·선조·명종)·한명기 칼럼 원문 대조, K24 출처를 백과 의인왕후(U18)로 보강",
-      "2026-11-16 사용자 최종 대본 반영: ‘위상’ 줄 삭제로 C09·P16 unused(연결 45 pass·미사용 32), 나머지는 표현 변경이라 판정 변화 없음(qa/history-review-v2.md 최종 대본 반영 절)"
+      "2026-11-16 사용자 최종 대본 반영: ‘위상’ 줄 삭제로 C09·P16 unused(연결 45 pass·미사용 32), 나머지는 표현 변경이라 판정 변화 없음(qa/history-review-v2.md 최종 대본 반영 절)",
+      "2026-11-21 재인계(handoff-02): 영상화 프롬프트 18개의 Motion·Camera 줄과 HANDOFF.md 안내만 변경, 대본·claims·이미지·기준 이미지 변경 없음 → 2026-11-16 판정 유지, 지문만 갱신(Claude Code)"
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4",
+    "fingerprint": "6c1ee631b4fe3e2a8b1751d35df5e8a9986a3ad92d33cfce8be8b1bec8b0f6e5",
     "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
     "reviewed_at": "2026-11-16",
     "evidence": [
       "episodes/SH-46/qa/image-review-v01.md",
       "episodes/SH-46/images/SH-46_scene-overview_v05.jpg",
-      "2026-11-16 사용자 “승인할게” — 장면 18장 승인 ②(6-1a v06은 앞서 “그래 이제 자연스럽다 확정해주고 …”로 확정)"
+      "2026-11-16 사용자 “승인할게” — 장면 18장 승인 ②(6-1a v06은 앞서 “그래 이제 자연스럽다 확정해주고 …”로 확정)",
+      "2026-11-21 재인계(handoff-02): 영상화 프롬프트 18개의 Motion·Camera 줄과 HANDOFF.md 안내만 변경, 대본·claims·이미지·기준 이미지 변경 없음 → 2026-11-16 판정 유지, 지문만 갱신(Claude Code)"
     ]
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4",
+    "fingerprint": "6c1ee631b4fe3e2a8b1751d35df5e8a9986a3ad92d33cfce8be8b1bec8b0f6e5",
     "reviewer": "Codex 점검 + Claude Code 확인 + 사용자 승인",
     "reviewed_at": "2026-11-16",
     "evidence": [
       "episodes/SH-46/qa/image-review-v01.md",
       "episodes/SH-46/images/SH-46_scene-overview_v05.jpg",
-      "2026-11-16 사용자 “승인할게” — 장면 18장 승인 ②(6-1a v06은 앞서 “그래 이제 자연스럽다 확정해주고 …”로 확정)"
+      "2026-11-16 사용자 “승인할게” — 장면 18장 승인 ②(6-1a v06은 앞서 “그래 이제 자연스럽다 확정해주고 …”로 확정)",
+      "2026-11-21 재인계(handoff-02): 영상화 프롬프트 18개의 Motion·Camera 줄과 HANDOFF.md 안내만 변경, 대본·claims·이미지·기준 이미지 변경 없음 → 2026-11-16 판정 유지, 지문만 갱신(Claude Code)"
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4",
+    "fingerprint": "6c1ee631b4fe3e2a8b1751d35df5e8a9986a3ad92d33cfce8be8b1bec8b0f6e5",
     "reviewer": "Claude Code (담당자 점검)",
-    "reviewed_at": "2026-11-16",
+    "reviewed_at": "2026-11-21",
     "evidence": [
-      "episodes/SH-46/HANDOFF.md(미확인 범위·해석·재구성·강보 아기 정책 위험·3-1c 순서 안내, waived 없음)",
-      "episodes/SH-46/publish/youtube-upload_v01.md(사실 표현 점검 포함, 사용자 확인 “응 확인했어”)",
-      "18숏 이미지·모션 짝 확인: 전부 영상화, 모든 모션에 무음 줄·다문 입·내레이션 줄 없음, 관 숏 ‘한 덩어리’ 문장, 6-1a·6-1b 아기 단어 없음",
+      "episodes/SH-46/HANDOFF.md(handoff-02 카메라 변경 안내·관 변형 시 고정 대안 추가, 기존 미확인 범위 유지, waived 없음)",
+      "episodes/SH-46/publish/youtube-upload_v01.md(변경 없음, 사용자 확인 “응 확인했어”)",
+      "18숏 모션 재작성: stage2 ‘카메라가 이야기하고 인물은 멈춘다’(사용자 결정 2026-11-21) — 숏마다 출발→도착 카메라·끝 위치, 같은 이동 연속 없음, 관 쓴 인물 얼굴 클로즈업 없음. 관 모양·‘한 덩어리’·머리 정지·턱끈 없음·무음·다문 입 줄 유지, 6-1a·6-1b 아기 단어 없음. 모아 보기 v05로 18장 구도 대조",
       "패키지 파일 목록은 build_handoff.py 출력 후 README·shots 확인"
     ]
   }

@@ -25,12 +25,17 @@
      Use the supplied image as the exact starting frame.
      <시작 장면 한 문장: 누가·어디서·무엇과>
      Motion: <작은 동작 1개>
-     Camera: very slow, smooth push-in, steady and level; no cuts, no fast moves.
+     Camera: <one slow move with a destination, e.g. slow push-in from the wide room toward the letter on the desk>, steady and level; no cuts, no fast moves. It ends <closer on / centred on the destination>.
      No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs, no new people.
      Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
      Target clip length: 8 seconds; keep the same slow movement going for the whole clip.
      ```
-     - **narration 줄 금지·무음·느린 카메라 기본**(사용자 결정 2026-11-12, SH-42 2-2a): 예전 양식의 `Approximate narration: about N seconds` 줄을 소리까지 만드는 영상 툴이 ‘화면 인물이 말한다’로 받아 인물이 독백하는 영상이 나왔다. 동작·카메라를 다 멈춰 둔 숏일수록 심했다. 내레이션 길이는 장면표·패키지 README에만 두고 영상화 프롬프트에는 쓰지 않는다. 위 양식처럼 무음 줄을 넣고, Motion 끝에 `Throughout the clip, small continuous natural movement: clothes and hair stir slightly.`를 붙인다. 사용자는 말하는 독백보다 느린 카메라 이동과 작은 움직임을 원한다. 그래서 아래 SH-39의 ‘카메라 고정’ 대신 아주 느린 푸시인을 기본으로 하고, 관 숏은 ‘한 덩어리’ 문장으로 관을 지킨다(SH-41 6-2b가 푸시인 + 그 문장으로 유지됨).
+     - **narration 줄 금지·무음·느린 카메라 기본**(사용자 결정 2026-11-12, SH-42 2-2a): 예전 양식의 `Approximate narration: about N seconds` 줄을 소리까지 만드는 영상 툴이 ‘화면 인물이 말한다’로 받아 인물이 독백하는 영상이 나왔다. 동작·카메라를 다 멈춰 둔 숏일수록 심했다. 내레이션 길이는 장면표·패키지 README에만 두고 영상화 프롬프트에는 쓰지 않는다. 위 양식처럼 무음 줄을 넣고, Motion 끝에 `Throughout the clip, small continuous natural movement: clothes and hair stir slightly.`를 붙인다. 사용자는 말하는 독백보다 느린 카메라 이동과 작은 움직임을 원한다. 그래서 아래 SH-39의 ‘카메라 고정’ 대신 느린 카메라 이동을 기본으로 하고(목적지는 아래 ‘카메라가 이야기하고 인물은 멈춘다’), 관 숏은 ‘한 덩어리’ 문장으로 관을 지킨다(SH-41 6-2b가 푸시인 + 그 문장으로 유지됨).
+     - **카메라가 이야기하고 인물은 멈춘다**(사용자 결정 2026-11-21, SH-32 영상 비교): 사용자는 SH-32(정조편)의 영상감이 가장 좋았다고 봤다. 그 편은 16숏 중 14숏에서 카메라에 목적지가 있었다. 사물로 들어가는 숏(`push-in toward the open box`·`toward the letter`), 문틈 사이로 들어가는 숏(`through the door gap`), 인물 뒤에서 옆으로 미끄러지며 주인공을 드러내는 숏(`lateral slide from behind the officials toward the grandson`), 줄지어 선 인물을 따라가 주인공만 또렷하게 하는 숏(`lateral move along the row toward Sim` → `Sim centred and sharp, others soft`), 뒤로 빠지는 숏(`pull-back`)이 있었다. 인물 동작은 눈을 들기·정지·먼지 정도였다. 관 쓴 인물이 여럿 나왔는데도 관 변형이 거의 없었다(사용자 확인). 반면 SH-44·SH-46은 목적지 없는 5% 푸시인이나 카메라 고정에 인물 표정·동작을 움직였다. 이후 원칙은 다음과 같다.
+       - Camera 줄에 **출발→도착**을 적는다(전체→인물, 인물→사물, 옆으로 미끄러지며 드러내기, 뒤로 빠지며 전체 보이기, 주인공만 또렷하게). 끝 위치도 한 구절로 적는다. 목적지 없는 `very slow push-in`만 쓰지 않는다.
+       - Motion은 눈·손끝·숨쉬기·옷자락·먼지·촛불처럼 작게 잡는다. 영상감은 카메라가 낸다.
+       - 장면표를 짤 때 숏마다 카메라 이동(종류·목적지)을 정한다. 한 편 안에서 같은 이동이 연달아 이어지지 않게 섞는다.
+       - 관 쓴 인물이 있어도 카메라는 움직인다. 다만 그 인물의 얼굴 클로즈업으로 끝나지 않게 하고(상반신까지), 사물로 넘어가거나 옆으로 지나가거나 뒤로 빠지는 이동을 우선한다. 관 모양·‘한 덩어리’·머리 고정 문장은 그대로 넣는다. 아래 관 항목의 **카메라 고정은 기본이 아니라 예외**로 쓴다. 관 쓴 인물이 걷는 숏, 그리고 그 숏에서 이미 관 변형이 난 뒤에만 쓴다.
      - **관·모자 보존**(사용자 결정 2026-11-08, SH-36 5-1a): 영상화 중 관 모양이 섞여 깨진 적이 있다(사모 + 갓 챙·높은 대우가 합쳐짐). 인물이 관·모자를 쓰면 Keep 줄 앞에 그 관 이름과 모양을 한 문장으로 고정한다. 예: `Keep his black gauze samo cap exactly as in the frame: one rigid rounded cap with small side wings, no brim, no tall crown, never changing shape.` 관이 잘 보이는 숏은 크게 숙이기·고개 돌리기·얼굴 클로즈업 푸시인을 피하고, 시선·손·작은 고개 끄덕임과 상반신까지의 푸시인으로 쓴다. 변형을 피하려고 관·갓을 이미지에서 빼지는 않는다(AGENTS.md 이미지, SH-44에서 모든 인물을 맨머리로 둔 뒤 사용자 결정 2026-11-20). 갓도 아래 형식으로 모양을 적는다. 이때 갓만 `brim`을 허용하고 사모·익선관에는 `No hat has a brim` 대신 인물별로 챙 없음을 적는다.
        - **관이 보이는 숏은 움직임 최소화**(사용자 결정 2026-11-08, SH-33 1-1a): 정면 시작 이미지에서 고개를 옆으로 돌리게 하자 영상 툴이 보지 못한 관의 옆·뒷모습을 지어냈다(익선관 날개 뒤에 덩어리가 하나 더 붙고 목 뒤로 끈이 생김). 금지 문구를 늘리거나 눈동자만 움직이게 하지 말고(어색함), 동작 자체를 숨쉬기·눈 깜박임·손가락 정도로 작게 잡아 관 각도가 시작 이미지 그대로 유지되게 한다. 익선관 예: `Keep the king's black two-tiered ikseongwan exactly as in the frame: one rigid cap with only its two upturned rear wings, no extra pieces, no ribbons or straps, never changing shape.`
        - **관 이름 대신 모양, 카메라 고정**(사용자 결정 2026-11-09, SH-39 1-1a): 관 이름(samo·ikseongwan)과 푸시인을 쓴 프롬프트에서 익선관·사모 둘 다 넓은 반투명 챙이 붙고 관이 높게 쌓인 갓처럼 변했다. 카메라를 `static, locked-off camera at the same framing. No zoom, no push-in.`으로 고정하고, 관 이름 없이 인물별 겉모습으로 적은 뒤 챙 없음을 명시하자 유지됐다(사용자 확인). 위 두 예시 대신 이 형식을 쓴다. 형식: `Keep every hat exactly as in the starting frame, never changing shape or size. The king's hat: a black cap with a rounded lower part and two rounded lobes standing upright at the back. The red-robed official's hat: a black cap with a rounded crown, slightly higher at the back, and two short flat wings sticking out sideways. No hat has a brim: no wide or transparent brim, no tall stacked crown, no extra layers.`
@@ -116,7 +121,7 @@ No generated text, question marks, logos, watermarks or unapproved historical sy
 Use the supplied image as the exact starting frame and visual reference.
 Preserve the face, age, costume, crown geometry, architecture and light direction.
 Primary motion: [one small subject or environmental movement].
-Camera: [one restrained move, or locked camera].
+Camera: [one slow move with a destination: from where toward what].
 End state: [clear achievable endpoint without changing the scene].
 Keep solid objects supported with stable contact shadows.
 No face morphing, extra limbs, floating props, magical scene transformations,

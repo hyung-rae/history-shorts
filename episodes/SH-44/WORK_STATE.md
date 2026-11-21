@@ -101,3 +101,12 @@
 - 모션 보정: 3-1f·6-1a에서 ‘child’ 단어 제거(stage2 정책 규칙, 동작·카메라 불변).
 - 지문 7bcf42bde8a0… review.json 네 역할 기록(handoff는 Claude Code 담당자 점검), `--stage handoff` pass. 패키지 deliveries/SH-44_handoff-01_7bcf42bde8a0/(20폴더, 이미지+모션). 이전 SH-44 패키지 없음.
 - Notion: 인계완료·인계패키지·인계일·이미지버전·다음작업 갱신. 커밋 없음.
+
+## 최종본 회수 (2026-11-21 · Claude Code)
+
+- 사용자 요청 “sh-44 최종 대본 회수”, 붙여 넣은 대본을 script-final.txt에 저장(맨 앞 ‘필재’는 내레이터 캐릭터 이름이라 제외, 사용자 확인 2026-11-21). prepare_final.py로 completion-record.json, 바뀐 문장 사료 재확인(qa/history-review-v1.md 회수 절) → claims_rechecked true, `--stage returned` pass.
+- 주의: ‘숙종 때 마침내, 전국으로 퍼졌습니다’ — ‘거의’가 빠져 DC13과 어긋남. 사용자 결정 “사실 과장이 일부 좀 들어가도 일단 넘어가자” → 게시 영상 수정 안 함.
+- 학습: docs/production/대본_수정_학습.md ‘SH-44 · v1 → 업로드 최종본’, 사용자_대본_스타일.md에 ‘앞 줄이 함축한 내용 다시 풀어 쓰지 않기’ 규칙 신설(3편 반복), 꾸밈말·단정형 규칙 출처 추가.
+- 2026-11-21 사용자 “유튜브 업로드 예약도 완료” → Notion 제작상태 업로드 예정.
+- 남은 일: 게시제목·업로드URL·공개일을 받아 `--status 업로드완료 … --refresh` → claims_rechecked 다시 true → `--stage final`, publish/ ‘게시’ 줄, Notion 기록.
+- 인계 패키지 deliveries/SH-44_handoff-01_7bcf42bde8a0/는 유지. 삭제는 사용자 승인 뒤에만(사용자 결정 2026-11-21).

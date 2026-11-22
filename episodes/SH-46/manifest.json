@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-46",
-  "version": "handoff-03",
+  "version": "handoff-04",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -421,17 +421,17 @@
         },
         {
           "id": "5-1c",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v04_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v04_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v05_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v05_motion.txt",
           "reference_ids": [
             "GWANGHAE",
             "OFFICIALS",
             "TEMP-HALL"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pending",
-          "image": "episodes/SH-46/images/SH-46_5-1c_v04.png",
-          "image_sha256": "79b1d6fe5fd3404267dc96e5f62f99e6f59c1597f154552a60b8d2abb7e6e172"
+          "review_status": "pass",
+          "image": "episodes/SH-46/images/SH-46_5-1c_v05.png",
+          "image_sha256": "f52a1213a59563d887d999bbe2a0d0fdf1ac4f70ae07950cdbb55128ffa6c65b"
         }
       ]
     },

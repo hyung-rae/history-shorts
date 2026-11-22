@@ -21,7 +21,7 @@ cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
 왕위를 물려주겠다고 나섭니다.",episodes/SH-46/images/SH-46_5-1a_v04.png,episodes/SH-46/prompts/SH-46_5-1a_v04_prompt.txt,episodes/SH-46/prompts/SH-46_5-1a_v04_motion.txt,4.6
 5-1,5-1b,"전쟁 중에만 열다섯 번.
 속내는 아마 광해군과 신하들을 떠본 거겠죠.",episodes/SH-46/images/SH-46_5-1b_v01.png,episodes/SH-46/prompts/SH-46_5-1b_v01_prompt.txt,episodes/SH-46/prompts/SH-46_5-1b_v01_motion.txt,5.1
-5-1,5-1c,"세자는 엎드려 빌고, 신하들은 쩔쩔맬 수밖에요.",episodes/SH-46/images/SH-46_5-1c_v04.png,episodes/SH-46/prompts/SH-46_5-1c_v04_prompt.txt,episodes/SH-46/prompts/SH-46_5-1c_v04_motion.txt,3.4
+5-1,5-1c,"세자는 엎드려 빌고, 신하들은 쩔쩔맬 수밖에요.",episodes/SH-46/images/SH-46_5-1c_v05.png,episodes/SH-46/prompts/SH-46_5-1c_v05_prompt.txt,episodes/SH-46/prompts/SH-46_5-1c_v05_motion.txt,3.4
 6-1,6-1a,"1606년, 선조는 결국 적장자를 얻었습니다.
 새 왕비가 낳은 영창대군입니다.",episodes/SH-46/images/SH-46_6-1a_v06.png,episodes/SH-46/prompts/SH-46_6-1a_v06_prompt.txt,episodes/SH-46/prompts/SH-46_6-1a_v06_motion.txt,6.1
 6-1,6-1b,선조가 세자를 바꾸는 건 이제 시간문제처럼 보였습니다.,episodes/SH-46/images/SH-46_6-1b_v02.png,episodes/SH-46/prompts/SH-46_6-1b_v02_prompt.txt,episodes/SH-46/prompts/SH-46_6-1b_v02_motion.txt,4.2

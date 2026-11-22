@@ -77,6 +77,29 @@
       "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=363625",
       "https://sillok.history.go.kr/id/wna_12712025_006"
     ],
-    "status": "pending_user_approval"
+    "status": "rejected"
+  },
+  {
+    "shot": "5-1c",
+    "version": "v05",
+    "date": "2026-11-22",
+    "tool": "image_gen",
+    "source": "episodes/SH-46/images/sources/SH-46_5-1c_v05.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_5-1c_v05.png",
+    "image_sha256": "f52a1213a59563d887d999bbe2a0d0fdf1ac4f70ae07950cdbb55128ffa6c65b",
+    "prompt": "episodes/SH-46/prompts/SH-46_5-1c_v05_prompt.txt",
+    "prompt_sha256": "ec4602e69be1bf82d9354c22c5408099e8d03b211bf32b4b5d247188ad865b1b",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1c_v03.png",
+        "sha256": "f02b21c6886475d48be4651d8afbc6c4ebee43bda0be54930670c750c8e72041"
+      }
+    ],
+    "status": "approved",
+    "approval": "2026-11-22 사용자 “그래 일단 이걸로하고 마무리하자”"
   }
 ]

@@ -97,7 +97,7 @@
       "kind": "text",
       "status": "pass",
       "subject": "관원(단령·사모)",
-      "description": "Joseon officials in dark green or dull red round-collared danryeong robes with small faint chest badges (no clear motif) and belts, wearing low, smooth, solid matte black caps with flat oval wings sticking straight out sideways, no chin straps."
+      "description": "Joseon officials in dark green or dull red round-collared danryeong robes with small faint chest badges (no clear motif) and belts, wearing opaque matte black samo with a rounded front crown, a distinctly higher rounded rear crown, and flat oval wings attached at the lower back of the rear crown, no chin straps."
     },
     {
       "id": "SECRETARY",
@@ -276,8 +276,8 @@
       "shots": [
         {
           "id": "3-1a",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v02_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v02_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v03_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_3-1a_v03_motion.txt",
           "reference_ids": [
             "SEONJO",
             "GWANGHAE",
@@ -286,8 +286,8 @@
           ],
           "estimated_duration_seconds": 4.8,
           "review_status": "pass",
-          "image": "episodes/SH-46/images/SH-46_3-1a_v02.png",
-          "image_sha256": "8229fe4f7ebe01373765bae89a7ae995954afd86dedcf2cff3f304219f59695d"
+          "image": "episodes/SH-46/images/SH-46_3-1a_v03.png",
+          "image_sha256": "be6f833eed0b9d1ae858030a91a4935895a1d06783c143c9d3940c26ef19903d"
         },
         {
           "id": "3-1b",
@@ -421,17 +421,17 @@
         },
         {
           "id": "5-1c",
-          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v02_prompt.txt",
-          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v02_motion.txt",
+          "image_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v04_prompt.txt",
+          "motion_prompt": "episodes/SH-46/prompts/SH-46_5-1c_v04_motion.txt",
           "reference_ids": [
             "GWANGHAE",
             "OFFICIALS",
             "TEMP-HALL"
           ],
           "estimated_duration_seconds": 3.4,
-          "review_status": "pass",
-          "image": "episodes/SH-46/images/SH-46_5-1c_v02.png",
-          "image_sha256": "026d583b1c720b26734989cbe1c09c3c61790bc3f33278c4f3cb8ec69fbea8b1"
+          "review_status": "pending",
+          "image": "episodes/SH-46/images/SH-46_5-1c_v04.png",
+          "image_sha256": "79b1d6fe5fd3404267dc96e5f62f99e6f59c1597f154552a60b8d2abb7e6e172"
         }
       ]
     },

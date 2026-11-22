@@ -1,0 +1,82 @@
+[
+  {
+    "shot": "3-1a",
+    "version": "v03",
+    "date": "2026-11-22",
+    "tool": "image_gen",
+    "source": "episodes/SH-46/images/sources/SH-46_3-1a_v03.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_3-1a_v03.png",
+    "image_sha256": "be6f833eed0b9d1ae858030a91a4935895a1d06783c143c9d3940c26ef19903d",
+    "prompt": "episodes/SH-46/prompts/SH-46_3-1a_v03_prompt.txt",
+    "prompt_sha256": "ddbec6a50baee4202e3bb4983df4a53738ddc55d8af753ecc5c331a3a283f66c",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_3-1a_v02.png",
+        "sha256": "8229fe4f7ebe01373765bae89a7ae995954afd86dedcf2cff3f304219f59695d"
+      },
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1a_v04.png",
+        "sha256": "fa8077b477813ec076dce3da7a5f942f1511cbd91a4c68143e55836718a3cbb0"
+      }
+    ],
+    "status": "approved",
+    "approval": "2026-11-22 사용자 “응 다 보정해줘” · 3-1a v03 확정 및 5-1c 보정 진행"
+  },
+  {
+    "shot": "5-1c",
+    "version": "v03",
+    "date": "2026-11-22",
+    "tool": "image_gen",
+    "source": "episodes/SH-46/images/sources/SH-46_5-1c_v03.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_5-1c_v03.png",
+    "image_sha256": "f02b21c6886475d48be4651d8afbc6c4ebee43bda0be54930670c750c8e72041",
+    "prompt": "episodes/SH-46/prompts/SH-46_5-1c_v03_prompt.txt",
+    "prompt_sha256": "ab77f9208b2827551498d001c0b3ab62c68c5b5d8da52a7bdb65b82644c67f8f",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1c_v02.png",
+        "sha256": "026d583b1c720b26734989cbe1c09c3c61790bc3f33278c4f3cb8ec69fbea8b1"
+      },
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1a_v04.png",
+        "sha256": "fa8077b477813ec076dce3da7a5f942f1511cbd91a4c68143e55836718a3cbb0"
+      }
+    ],
+    "status": "superseded"
+  },
+  {
+    "shot": "5-1c",
+    "version": "v04",
+    "date": "2026-11-22",
+    "tool": "image_gen",
+    "source": "episodes/SH-46/images/sources/SH-46_5-1c_v04.png",
+    "source_size": [
+      941,
+      1672
+    ],
+    "image": "episodes/SH-46/images/SH-46_5-1c_v04.png",
+    "image_sha256": "79b1d6fe5fd3404267dc96e5f62f99e6f59c1597f154552a60b8d2abb7e6e172",
+    "prompt": "episodes/SH-46/prompts/SH-46_5-1c_v04_prompt.txt",
+    "prompt_sha256": "bbc80d3d85833fc5d993f2c93a13dcc1f5c116769bf93751ea409418114538ae",
+    "references": [
+      {
+        "path": "episodes/SH-46/images/SH-46_5-1c_v03.png",
+        "sha256": "f02b21c6886475d48be4651d8afbc6c4ebee43bda0be54930670c750c8e72041"
+      }
+    ],
+    "historical_sources": [
+      "https://db.history.go.kr/joseon/item/level.do?levelId=jlawb_250r_0020_0010_0020",
+      "https://www.gogung.go.kr/gogung/pgm/psgudMng/view.do?menuNo=800065&psgudSn=363625",
+      "https://sillok.history.go.kr/id/wna_12712025_006"
+    ],
+    "status": "pending_user_approval"
+  }
+]

@@ -1,6 +1,6 @@
 # SH-46 작업 인계
 
-- 현재 작업자: 없음 — 인계완료(2026-11-16, 재인계 handoff-02 2026-11-21), 외부 영상 제작 대기
+- 현재 작업자: 없음 — 인계완료(2026-11-16, 재인계 handoff-02 2026-11-21, handoff-03 2026-11-22), 외부 영상 제작 대기
 - 기준 커밋: 0b1c4e2
 - 최근 작업: 2026-11-16 대본 v2 확정(사용자 “대본 이걸로 확정”, 약 93초 추정) — script.md(확정 내레이션)·script-v2.md(근거표·수정 기록). claims.json에 K24·E06~E09·U17 추가. 학습 기록 docs/production/대본_수정_학습.md SH-46 절, 스타일 규칙 3곳 출처 추가. 삭제: history/script-v1-draft.md(옛 초안, 원본 Git fb5a1b0), script-v2-draft.md → script-v2.md로 이름 변경. 후속 주제 후보 Notion 주제 후보 DB에 등록(광해군 즉위 뒤 — 임해군·영창대군·인목대비)
 - 최종 대본: 2026-11-16 사용자 최종본 “이게 sh-46 최종 대본이야 일단은” 반영(약 458음절·87초 추정). ‘위상’ 줄 삭제 → C09·P16 unused, 4단락 첫 줄을 4-1a(왕)+3-1c(세자)로 나눔(사용자 결정), 3-1c를 4-1 컷으로 이동. 변경 표는 script-v2.md ‘확정 뒤 최종 수정’, 학습 기록 행 추가
@@ -13,6 +13,7 @@
 - 업로드 정보 사용자 확인: 2026-11-16 “응 확인했어”
 - 인계: 2026-11-16 HANDOFF.md 미확인 범위 작성, manifest handoff-01, 지문 8daa9c0aa4743c3f963c236f142a8466495a0970f726a59d1f034e76b8fc6ef4로 review.json 네 역할 pass, `--stage handoff` pass. 패키지 deliveries/SH-46_handoff-01_8daa9c0aa474/(README + shots 18폴더, 이전 패키지 없음). Notion 인계완료
 - 재인계: 2026-11-21 사용자 요청 “이 기준으로 sh-46 패키징 다시”(stage2 ‘카메라가 이야기하고 인물은 멈춘다’, SH-32 방식). 영상화 프롬프트 18개의 Motion·Camera 줄만 다시 씀(파일명 유지, 옛 내용은 Git 75c8b5e), 이미지·대본 변경 없음. HANDOFF.md 카메라 안내 갱신, manifest handoff-02, 지문 6c1ee631b4fe…로 review.json 네 역할 갱신(history·image·consistency 판정 유지), `--stage handoff` pass. 패키지 deliveries/SH-46_handoff-02_6c1ee631b4fe/, 이전 패키지 SH-46_handoff-01_8daa9c0aa474 삭제. Notion 인계패키지·이미지버전·인계일 갱신(Claude Code)
+- 재인계 handoff-03: 2026-11-22 사용자 요청 “sh-46 패키징 다시”(stage2 ‘숏별 모델’ 신설 뒤). 영상화 프롬프트 18개 첫 줄에 `Flow model:` 줄만 추가(본문 변경 없음): Veo 3.1 Lite 2-1c 1숏, Omni 1.2 Flash 17숏, 예상 418크레딧. 작성 세션 초안은 3-1b도 Veo였으나 독립 검수(Claude Code 서브에이전트, 이미지 18장 열람)가 수행원 관이 화면 1/3로 커서 ‘애매하면 Omni’로 지적 → Omni로 수정. 지문 갱신은 사용자 선택 “2번(독립 검수)”으로 검수 에이전트가 review.json 기록(a525ae50…), `--stage handoff` pass. HANDOFF.md 모델 안내, manifest handoff-03. 패키지 deliveries/SH-46_handoff-03_a525ae50e2d4/, 이전 패키지 SH-46_handoff-02_6c1ee631b4fe 삭제
 - 다음 작업: 편 이미지 zip을 구글 드라이브에 백업(docs/협업과_Git.md) → 외부 영상 제작(6-1a·6-1b 영상 툴 통과 여부를 stage2 예외 줄에 기록) → 업로드 뒤 stage5
 - Notion 갱신 담당: Claude Code
 

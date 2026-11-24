@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-47",
+  "version": "draft-01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    1080,
+    1920
+  ],
+  "expected_cut_ids": [],
+  "files": {
+    "script": "episodes/SH-47/script.md",
+    "claims": "episodes/SH-47/claims.json",
+    "project_settings": "episodes/SH-47/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-47/storyboard.csv",
+    "handoff_readme": "episodes/SH-47/HANDOFF.md"
+  },
+  "reference_assets": [],
+  "cuts": [],
+  "review_file": "episodes/SH-47/qa/review.json",
+  "notion_page_id": "41faeb6ca5a981049777ff97cdde5079",
+  "workflow_stage": "planning"
+}

@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: One royal left hand and a dark red sleeve rest next to a folded hanji petition on a timber desk.
+Motion: the left fingertips flex slightly while the wrist and paper stay in place. Continue with small natural motion throughout.
+The scene contains only the visible objects and hand, if present. No one enters and no face appears.
+Camera: slow push from the desk edge toward the folded petition, steady and level, no cuts.
+
+No talking. Preserve faces, garments, headwear and lighting.
+Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds.

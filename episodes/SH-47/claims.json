@@ -293,6 +293,12 @@
       "url": "https://encykorea.aks.ac.kr/Article/E0018945",
       "locator": "한국민족문화대백과사전 「무군사」(집필 1995 오종록)",
       "type": "백과사전"
+    },
+    {
+      "id": "S50",
+      "url": "https://royal.khs.go.kr/ROYAL/contents/R102010000.do",
+      "locator": "국가유산청 궁능유적본부 「창덕궁 소개·역사」",
+      "type": "국가기관 자료"
     }
   ],
   "claims": [
@@ -970,6 +976,16 @@
       "quote": "『광해군일기』는 사료의 산일 뿐만 아니라 반정으로 집권한 서인 이 주도가 되어 편찬했기 때문에 그들의 주관이 작용했음을 감안해야 할 것이다.",
       "review_status": "unused",
       "note": "ITKC 국역 원전 쪽수(31~33집)는 정족산본(정초본) 영인 권차와 일치. 〈 〉 범례는 미확인."
+    },
+    {
+      "id": "C60",
+      "text": "임진왜란으로 불탄 창덕궁은 광해군 2년(1610)에 재건을 마쳤다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S50"
+      ],
+      "quote": "1592년(선조 25) 임진왜란으로 소실되었다가 1610년(광해군 2) 궁궐 중 처음으로 다시 지어졌으며",
+      "review_status": "unused"
     }
   ],
   "unverified": [

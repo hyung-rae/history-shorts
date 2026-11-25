@@ -1,30 +1,44 @@
 {
   "history": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "c1894487310d5a4ae6507843c8d852d202906ca9942f1e1d7eea6eea963b5517",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-25",
+    "evidence": [
+      "episodes/SH-47/qa/history-review-v2.md"
+    ]
   },
   "image": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "c1894487310d5a4ae6507843c8d852d202906ca9942f1e1d7eea6eea963b5517",
+    "reviewer": "Codex 점검 + 사용자 장면 승인",
+    "reviewed_at": "2026-11-25",
+    "evidence": [
+      "episodes/SH-47/qa/image-review-v01.md",
+      "episodes/SH-47/qa/image-review-v02.md",
+      "episodes/SH-47/images/SH-47_scene-overview_v04.jpg",
+      "사용자 “이미지 작업 여기서 마무리하고 광해군 1부는 패키징 작업하자”"
+    ]
   },
   "consistency": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "c1894487310d5a4ae6507843c8d852d202906ca9942f1e1d7eea6eea963b5517",
+    "reviewer": "Codex 점검 + 사용자 장면 승인",
+    "reviewed_at": "2026-11-25",
+    "evidence": [
+      "episodes/SH-47/qa/image-review-v02.md",
+      "2-1a v06 비율 사용자 승인. 18숏 모아 보기 및 실제 이미지와 모션 일치 확인. 도주 대본 차이는 HANDOFF.md에 기록."
+    ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "c1894487310d5a4ae6507843c8d852d202906ca9942f1e1d7eea6eea963b5517",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-25",
+    "evidence": [
+      "episodes/SH-47/HANDOFF.md",
+      "episodes/SH-47/publish/youtube-upload_v01.md",
+      "storyboard와 manifest의 이미지·프롬프트 18쌍, 해시와 내레이션 시간 확인."
+    ]
   }
 }

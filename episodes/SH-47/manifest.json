@@ -8,7 +8,13 @@
     1080,
     1920
   ],
-  "expected_cut_ids": [],
+  "expected_cut_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
   "files": {
     "script": "episodes/SH-47/script.md",
     "claims": "episodes/SH-47/claims.json",
@@ -17,9 +23,355 @@
     "storyboard": "episodes/SH-47/storyboard.csv",
     "handoff_readme": "episodes/SH-47/HANDOFF.md"
   },
-  "reference_assets": [],
-  "cuts": [],
+  "reference_assets": [
+    {
+      "id": "GW",
+      "kind": "person",
+      "path": "library/refs/joseon-16c/LIB-J16-GWANGHAE-INMOK_v01.png",
+      "sha256": "b8b0c4d13d1cd252b8dfbbd44bd4cabfdc56b4b7173867a078ec08aa1e3339ac",
+      "status": "pass",
+      "description": "SH-46 승인 시트 가운데 광해군. 세자·즉위·재위기 관복과 나이만 장면마다 맞춤."
+    },
+    {
+      "id": "IM",
+      "kind": "person",
+      "status": "pass",
+      "description": "임해군(1608년 30대 중후반) 동일 얼굴, 사적 외출용 좁은 챙 갓 차림과 얼굴을 가린 여장 상태.",
+      "path": "episodes/SH-47/images/SH-47_reference-sheet_v01.png",
+      "sha256": "92bac5614d7c91783345c0efcf2633ce8f28ad46e7e5b58a91a86fbf2eb6800a",
+      "approval_note": "사용자 “승인”"
+    },
+    {
+      "id": "PATROL",
+      "kind": "text",
+      "description": "근무 관원 단령·사모, 도주 장면의 순검 관원은 후면 위주. 업어 나르는 성인은 무명옷·머리띠. 역할 배치 재구성."
+    },
+    {
+      "id": "HALL",
+      "kind": "text",
+      "description": "선조대·광해군 초 목조 공간 재구성. 정릉동 행궁 서청은 소박한 실내로, 즉위에만 면류관."
+    },
+    {
+      "id": "RICE",
+      "kind": "text",
+      "description": "경기 쌀 가마니와 나무 말, 쌀 창고는 상징 재구성."
+    },
+    {
+      "id": "BOOK",
+      "kind": "text",
+      "description": "초기 동의보감 간행을 상징하는 목판·한지·실 제본. 생성 글자 없음."
+    },
+    {
+      "id": "SEONJO",
+      "kind": "text",
+      "description": "젊은 하성군 뒷모습, 사적 이동 차림의 좁은 챙 갓."
+    },
+    {
+      "id": "MING",
+      "kind": "text",
+      "description": "명나라 조정의 책봉 절차를 상징하는 접힌 외교 문서와 책상."
+    },
+    {
+      "id": "ISLAND",
+      "kind": "text",
+      "description": "교동 유배처 재구성. 닫힌 문과 바람만 보임."
+    },
+    {
+      "id": "YOUNG",
+      "kind": "text",
+      "description": "인목왕후와 영창대군 1회. 왕후 긴 청자색 저고리와 진홍 치마, 영창대군 검은 복건과 뒷모습."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1",
+      "narration": "여자 차림에 얼굴까지 가린 임해군.\n다른 사람 등에 업혀 빠져나가다 딱 걸립니다.\n친동생 광해군이 왕이 된 지 열흘 남짓.\n임해군은 왜 이렇게까지 달아나려 했을까요?",
+      "claim_ids": [
+        "C01",
+        "C04"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "reference_ids": [
+            "IM",
+            "PATROL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_1-1a_v03_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_1-1a_v03_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_1-1a_v03.png",
+          "image_sha256": "41cb6610ea89e6610d0209e69f029e9440a9c37b1c74baa942f2166223109401",
+          "review_status": "pass",
+          "estimated_duration_seconds": 6.1
+        },
+        {
+          "id": "1-2a",
+          "reference_ids": [
+            "GW",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_1-2a_v02_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_1-2a_v02_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_1-2a_v02.png",
+          "image_sha256": "b3203e0282e67af56f481942833964ae3c969051caccd0bd830fc8d9f7259830",
+          "review_status": "pass",
+          "estimated_duration_seconds": 6.2
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "narration": "광해군은 세자 때부터 두각을 드러냈습니다.\n임진왜란 땐 의병을 독려했고,\n즉위한 해엔 대동법을 처음 시행했죠.\n허준의 동의보감도 이때 나왔습니다.\n명나라가 군사를 보내라 하자, 파병에 반대했죠.\n백성을 돌보는 성군이었습니다.",
+      "claim_ids": [
+        "C50",
+        "C51",
+        "C52",
+        "C53"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "reference_ids": [
+            "GW",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_2-1a_v06_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_2-1a_v06_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_2-1a_v06.png",
+          "image_sha256": "187d2cd544322d7c1c91836210ef0d072db0ca280b9ab4925f188aebe65fc642",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.7
+        },
+        {
+          "id": "2-2a",
+          "reference_ids": [
+            "RICE"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_2-2a_v01_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_2-2a_v01.png",
+          "image_sha256": "3817a22c948d2397f44ddabec4b3725e706d79e89f6c5b04b1f91a2eb890f1e9",
+          "review_status": "pass",
+          "estimated_duration_seconds": 2.8
+        },
+        {
+          "id": "2-3a",
+          "reference_ids": [
+            "BOOK"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_2-3a_v02_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_2-3a_v02_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_2-3a_v02.png",
+          "image_sha256": "08c18a9d1d156c1ec930504c2758f6364fe702629a13a5dcad6a44835f2594b0",
+          "review_status": "pass",
+          "estimated_duration_seconds": 2.8
+        },
+        {
+          "id": "2-4a",
+          "reference_ids": [
+            "GW",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_2-4a_v05_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_2-4a_v05_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_2-4a_v05.png",
+          "image_sha256": "8500f46819b93ab215039a7a96d386afb704ab45cd183d401ae80eda0b624b39",
+          "review_status": "pass",
+          "estimated_duration_seconds": 3.6
+        },
+        {
+          "id": "2-5a",
+          "reference_ids": [
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_2-5a_v03_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_2-5a_v03_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_2-5a_v03.png",
+          "image_sha256": "be1b66b96825a0784f613b4c5637a4e30970f2925988a8d74d4dd6abe08e2a29",
+          "review_status": "pass",
+          "estimated_duration_seconds": 2.5
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "narration": "그런데 왕이 되고도 광해군은 안심할 수 없었습니다.\n아버지 선조처럼 왕위를 당연히 물려받을 자리는 아니었죠.\n광해군은 후궁이 낳은 둘째였습니다.\n명나라는 맏아들 임해군을 두고 왜 둘째가 왕이냐고 따집니다.",
+      "claim_ids": [
+        "C54",
+        "C55",
+        "C08"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "reference_ids": [
+            "GW",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_3-1a_v05_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_3-1a_v05_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_3-1a_v05.png",
+          "image_sha256": "35d28d03eaa4f6b49a6895da74a2571eb034a1aa6416f7976b20d497c994d2cf",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.0
+        },
+        {
+          "id": "3-2a",
+          "reference_ids": [
+            "SEONJO",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_3-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_3-2a_v01_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_3-2a_v01.png",
+          "image_sha256": "c1763cd69da60acfc920c50c1914abb1bda7d97068f69c667ec6cbf5eb01084c",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.5
+        },
+        {
+          "id": "3-3a",
+          "reference_ids": [
+            "GW",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_3-3a_v05_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_3-3a_v05_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_3-3a_v05.png",
+          "image_sha256": "0c56ba7ae9ca33efe39527aebdbc457e994e77c14706fd2e6b2ed06e91da0119",
+          "review_status": "pass",
+          "estimated_duration_seconds": 2.8
+        },
+        {
+          "id": "3-4a",
+          "reference_ids": [
+            "MING"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_3-4a_v02_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_3-4a_v02_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_3-4a_v02.png",
+          "image_sha256": "8820eb1f9e503b2266462221649143c2f152e1052d94cf05f6510f046e4c7918",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.7
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "narration": "다시, 임해군이 붙잡힌 그날.\n몰래 무기를 모았다는 고발에 임해군은 역모로 몰립니다.\n변장까지 했지만 결국 붙잡히고, 그날 섬 유배가 결정됩니다.\n이듬해 임해군은 유배지에서 죽습니다.\n광해군은 후하게 장례를 치르라 합니다.\n그런데 보고엔 사인이 빠져 있습니다.\n이 죽음, 혹시 계획된 걸까요?",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04",
+        "C05",
+        "C13",
+        "C15"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "reference_ids": [
+            "PATROL",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_4-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_4-1a_v02_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_4-1a_v02.png",
+          "image_sha256": "50173f70f65a56b8c329e6a0b56951416ea2abc7402e77c6ac5a6794c7338115",
+          "review_status": "pass",
+          "estimated_duration_seconds": 6.4
+        },
+        {
+          "id": "4-2a",
+          "reference_ids": [
+            "IM",
+            "PATROL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_4-2a_v03_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_4-2a_v03_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_4-2a_v03.png",
+          "image_sha256": "1567736bf51d69cffd419fcfcb37870f7346ad7de9f41981af2468691ab80c81",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.5
+        },
+        {
+          "id": "4-3a",
+          "reference_ids": [
+            "ISLAND"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_4-3a_v01_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_4-3a_v01_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_4-3a_v01.png",
+          "image_sha256": "fa2cac84414015e2c2256609945daca7c45cc690f098e7e1fb4b7746bc21a1cc",
+          "review_status": "pass",
+          "estimated_duration_seconds": 3.0
+        },
+        {
+          "id": "4-4a",
+          "reference_ids": [
+            "GW",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_4-4a_v06_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_4-4a_v06_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_4-4a_v06.png",
+          "image_sha256": "1506ad30f3e512275f0b771b3f4c37b72c2f2141e3c2444185d697eac3b777b6",
+          "review_status": "pass",
+          "estimated_duration_seconds": 3.0
+        },
+        {
+          "id": "4-5a",
+          "reference_ids": [
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_4-5a_v02_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_4-5a_v02_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_4-5a_v02.png",
+          "image_sha256": "f82ae0c49b01855d4b443601fdfa1c18b0b014408dbe1d3f748fd0c82e6f2ac5",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.9
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "narration": "맏아들 임해군은 이제 없습니다.\n하지만 광해군의 왕위를 위협할 사람이 또 있습니다.\n왕비가 낳은 이복동생 영창대군입니다.\n피바람은 이제 시작입니다.",
+      "claim_ids": [
+        "C13",
+        "C15",
+        "C36",
+        "C54",
+        "C55"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "reference_ids": [
+            "GW",
+            "HALL"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_5-1a_v06_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_5-1a_v06_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_5-1a_v06.png",
+          "image_sha256": "cfb2c829881cd4798cd6281d4bb1055c0c77bf941946d96e577f3ae2643db6bc",
+          "review_status": "pass",
+          "estimated_duration_seconds": 6.4
+        },
+        {
+          "id": "5-2a",
+          "reference_ids": [
+            "YOUNG"
+          ],
+          "image_prompt": "episodes/SH-47/prompts/SH-47_5-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-47/prompts/SH-47_5-2a_v01_motion.txt",
+          "image": "episodes/SH-47/images/SH-47_5-2a_v01.png",
+          "image_sha256": "231380727ac68efbae318845aa681974f419195548bbcf523fdb3def29ceb34e",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.1
+        }
+      ]
+    }
+  ],
   "review_file": "episodes/SH-47/qa/review.json",
   "notion_page_id": "41faeb6ca5a981049777ff97cdde5079",
-  "workflow_stage": "planning"
+  "workflow_stage": "handoff"
 }

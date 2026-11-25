@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: A young royal seen from behind stands facing a distant palace dais.
+Motion: the hem of the robe stirs slightly. Throughout the clip, keep small continuous natural movement.
+Exactly 1 people. Only people visible in the starting image may appear at any point, including in the background. No one enters from off-screen.
+Camera: slow push from behind the standing figure toward the distant dais, steady and level; no cuts.
+Keep the black gat's crown and circular brim fixed as one piece; the figure does not turn.
+No talking: mouths stay as in the starting frame. Keep faces, clothes, architecture and lighting consistent. No generated text.
+Silent characters. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

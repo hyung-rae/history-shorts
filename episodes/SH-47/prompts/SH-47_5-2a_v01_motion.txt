@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: A royal mother in celadon and crimson sits beside a small prince seen from behind in a quiet inner chamber.
+Motion: the curtain stirs slightly. Throughout the clip, keep small continuous natural movement.
+Exactly 2 people. Only people visible in the starting image may appear at any point, including in the background. No one enters from off-screen.
+Camera: slow move from the timber doorway toward the pair, steady and level; no cuts.
+Keep the child’s black cloth headwear fixed and his back toward the camera throughout; no face or profile turns into view.
+No talking: mouths stay as in the starting frame. Keep faces, clothes, architecture and lighting consistent. No generated text.
+Silent characters. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

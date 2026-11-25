@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: One Joseon court official sits at a timber desk reading a document with indistinct writing.
+Motion: the official lowers his gaze to the document. Continue with small natural motion throughout.
+Exactly 1 people. Only figures already visible in the supplied image may appear. No one enters from off-screen.
+Camera: slow slide from the edge of the desk toward the paper, steady and level, no cuts.
+The on-duty official wears a black samo with short horizontal side wings. Keep each visible hat in one rigid piece, fixed to the wearer’s head.
+No talking. Preserve faces, garments, headwear and lighting.
+Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds.

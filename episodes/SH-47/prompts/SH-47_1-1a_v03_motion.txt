@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: Disguised Imhaegun walks beside a private escort in plum clothes through a timber passage.
+Motion: the pair take one restrained step. Continue with small natural motion throughout.
+Exactly 2 people. Only figures already visible in the supplied image may appear. No one enters from off-screen.
+Camera: slow tracking from the timber post toward the two adults, steady and level, no cuts.
+The escort wears a narrow-brim black gat; Imhaegun wears a plain cloth wrap and face covering. Keep each visible hat in one rigid piece, fixed to the wearer’s head.
+No talking. Preserve faces, garments, headwear and lighting.
+Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds.

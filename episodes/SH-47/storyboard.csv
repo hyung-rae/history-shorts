@@ -1,1 +1,26 @@
-cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
+cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds,scene,reference_ids,flow_model
+1,1-1a,"여자 차림에 얼굴까지 가린 임해군.
+다른 사람 등에 업혀 빠져나가다 딱 걸립니다.",episodes/SH-47/images/SH-47_1-1a_v03.png,episodes/SH-47/prompts/SH-47_1-1a_v03_image.txt,episodes/SH-47/prompts/SH-47_1-1a_v03_motion.txt,6.1,변장한 임해군과 사복 호위 신하의 도주,IM PATROL,Veo 3.1 Lite
+1,1-2a,"친동생 광해군이 왕이 된 지 열흘 남짓.
+임해군은 왜 이렇게까지 달아나려 했을까요?",episodes/SH-47/images/SH-47_1-2a_v02.png,episodes/SH-47/prompts/SH-47_1-2a_v02_image.txt,episodes/SH-47/prompts/SH-47_1-2a_v02_motion.txt,6.2,"서청 즉위, 광해군과 관원 2명",GW HALL,Veo 3.1 Lite
+2,2-1a,"광해군은 세자 때부터 두각을 드러냈습니다.
+임진왜란 땐 의병을 독려했고,",episodes/SH-47/images/SH-47_2-1a_v06.png,episodes/SH-47/prompts/SH-47_2-1a_v06_image.txt,episodes/SH-47/prompts/SH-47_2-1a_v06_motion.txt,5.7,행재소의 세자 광해군,GW HALL,Veo 3.1 Lite
+2,2-2a,즉위한 해엔 대동법을 처음 시행했죠.,episodes/SH-47/images/SH-47_2-2a_v01.png,episodes/SH-47/prompts/SH-47_2-2a_v01_image.txt,episodes/SH-47/prompts/SH-47_2-2a_v01_motion.txt,2.8,경기 세곡 창고의 쌀 가마니,RICE,Veo 3.1 Lite
+2,2-3a,허준의 동의보감도 이때 나왔습니다.,episodes/SH-47/images/SH-47_2-3a_v02.png,episodes/SH-47/prompts/SH-47_2-3a_v02_image.txt,episodes/SH-47/prompts/SH-47_2-3a_v02_motion.txt,2.8,동의보감 목판본이 놓인 인쇄 작업대,BOOK,Veo 3.1 Lite
+2,2-4a,"명나라가 군사를 보내라 하자, 파병에 반대했죠.",episodes/SH-47/images/SH-47_2-4a_v05.png,episodes/SH-47/prompts/SH-47_2-4a_v05_image.txt,episodes/SH-47/prompts/SH-47_2-4a_v05_motion.txt,3.6,파병 요구 문서와 광해군 정면,GW HALL,Veo 3.1 Lite
+2,2-5a,백성을 돌보는 성군이었습니다.,episodes/SH-47/images/SH-47_2-5a_v03.png,episodes/SH-47/prompts/SH-47_2-5a_v03_image.txt,episodes/SH-47/prompts/SH-47_2-5a_v03_motion.txt,2.5,광해군의 왼손과 청원 문서,HALL,Veo 3.1 Lite
+3,3-1a,그런데 왕이 되고도 광해군은 안심할 수 없었습니다.,episodes/SH-47/images/SH-47_3-1a_v05.png,episodes/SH-47/prompts/SH-47_3-1a_v05_image.txt,episodes/SH-47/prompts/SH-47_3-1a_v05_motion.txt,4.0,홀로 앉은 광해군,GW HALL,Veo 3.1 Lite
+3,3-2a,아버지 선조처럼 왕위를 당연히 물려받을 자리는 아니었죠.,episodes/SH-47/images/SH-47_3-2a_v01.png,episodes/SH-47/prompts/SH-47_3-2a_v01_image.txt,episodes/SH-47/prompts/SH-47_3-2a_v01_motion.txt,4.5,"선조 회고, 비어 있는 왕좌를 마주한 젊은 하성군(상징)",SEONJO HALL,Veo 3.1 Lite
+3,3-3a,광해군은 후궁이 낳은 둘째였습니다.,episodes/SH-47/images/SH-47_3-3a_v05.png,episodes/SH-47/prompts/SH-47_3-3a_v05_image.txt,episodes/SH-47/prompts/SH-47_3-3a_v05_motion.txt,2.8,기둥 사이에 선 광해군,GW HALL,Veo 3.1 Lite
+3,3-4a,명나라는 맏아들 임해군을 두고 왜 둘째가 왕이냐고 따집니다.,episodes/SH-47/images/SH-47_3-4a_v02.png,episodes/SH-47/prompts/SH-47_3-4a_v02_image.txt,episodes/SH-47/prompts/SH-47_3-4a_v02_motion.txt,4.7,명 조정의 조선 책봉 문서(상징),MING,Veo 3.1 Lite
+4,4-1a,"다시, 임해군이 붙잡힌 그날.
+몰래 무기를 모았다는 고발에 임해군은 역모로 몰립니다.",episodes/SH-47/images/SH-47_4-1a_v02.png,episodes/SH-47/prompts/SH-47_4-1a_v02_image.txt,episodes/SH-47/prompts/SH-47_4-1a_v02_motion.txt,6.4,사모를 쓴 관원이 읽는 고발 문서,PATROL HALL,Veo 3.1 Lite
+4,4-2a,"변장까지 했지만 결국 붙잡히고, 그날 섬 유배가 결정됩니다.",episodes/SH-47/images/SH-47_4-2a_v03.png,episodes/SH-47/prompts/SH-47_4-2a_v03_image.txt,episodes/SH-47/prompts/SH-47_4-2a_v03_motion.txt,4.5,순검 관원에게 발각된 임해군과 호위 신하,IM PATROL,Veo 3.1 Lite
+4,4-3a,이듬해 임해군은 유배지에서 죽습니다.,episodes/SH-47/images/SH-47_4-3a_v01.png,episodes/SH-47/prompts/SH-47_4-3a_v01_image.txt,episodes/SH-47/prompts/SH-47_4-3a_v01_motion.txt,3.0,"교동 유배처의 닫힌 문, 이듬해",ISLAND,Veo 3.1 Lite
+4,4-4a,광해군은 후하게 장례를 치르라 합니다.,episodes/SH-47/images/SH-47_4-4a_v06.png,episodes/SH-47/prompts/SH-47_4-4a_v06_image.txt,episodes/SH-47/prompts/SH-47_4-4a_v06_motion.txt,3.0,사망 보고를 받는 왕과 관원 1명,GW HALL,Veo 3.1 Lite
+4,4-5a,"그런데 보고엔 사인이 빠져 있습니다.
+이 죽음, 혹시 계획된 걸까요?",episodes/SH-47/images/SH-47_4-5a_v02.png,episodes/SH-47/prompts/SH-47_4-5a_v02_image.txt,episodes/SH-47/prompts/SH-47_4-5a_v02_motion.txt,4.9,사망 보고만 남은 책상,HALL,Veo 3.1 Lite
+5,5-1a,"맏아들 임해군은 이제 없습니다.
+하지만 광해군의 왕위를 위협할 사람이 또 있습니다.",episodes/SH-47/images/SH-47_5-1a_v06.png,episodes/SH-47/prompts/SH-47_5-1a_v06_image.txt,episodes/SH-47/prompts/SH-47_5-1a_v06_motion.txt,6.4,빈 편전에 홀로 있는 광해군,GW HALL,Veo 3.1 Lite
+5,5-2a,"왕비가 낳은 이복동생 영창대군입니다.
+피바람은 이제 시작입니다.",episodes/SH-47/images/SH-47_5-2a_v01.png,episodes/SH-47/prompts/SH-47_5-2a_v01_image.txt,episodes/SH-47/prompts/SH-47_5-2a_v01_motion.txt,5.1,"인목왕후 곁 영창대군, 2부 예고",YOUNG,Veo 3.1 Lite

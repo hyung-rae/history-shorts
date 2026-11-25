@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: The red-robed king stands between timber pillars in an open palace corridor.
+Motion: the king shifts his gaze slightly. Continue with small natural motion throughout.
+Exactly 1 people. Only figures already visible in the supplied image may appear. No one enters from off-screen.
+Camera: slow straight push toward the front-facing figure, steady and level, no cuts.
+The black ikseongwan has a rounded stepped body and two broad rounded upright rear wings close together, matching the approved SH-47 2-1a v06 wing height and width. The royal head faces forward throughout. Keep each visible hat in one rigid piece, fixed to the wearer’s head.
+No talking. Preserve faces, garments, headwear and lighting.
+Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds.

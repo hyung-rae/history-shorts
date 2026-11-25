@@ -2,7 +2,7 @@
   "project_id": "SH-47",
   "status": "최종본 반영",
   "final_script": "episodes/SH-47/script-final.txt",
-  "claims_rechecked": false,
+  "claims_rechecked": true,
   "script_changes": [
     {
       "type": "수정",
@@ -53,6 +53,17 @@
       "type": "수정",
       "before": "왕비가 낳은 이복동생 영창대군입니다.\n피바람은 이제 시작입니다.",
       "after": "왕비가 낳은 어린 이복동생, 영창대군입니다.\n정통성을 품은 이 작은 존재가\n또 한 번의 파장을 부릅니다.\n궁궐의 피바람은 멈추지 않고, 다음 비극으로 이어집니다."
+    }
+  ],
+  "claim_review_exceptions": [
+    {
+      "status": "waived",
+      "claim_id": "C04",
+      "scope": "최종 대본 훅의 장소 표현 ‘궁’",
+      "decided_by": "사용자",
+      "date": "2026-11-26",
+      "decision": "사실 장소보다는 빠져나간다에 초점을 두면 어느정도 넘어가는걸로 하자",
+      "evidence": "광해군일기 즉위년 2월 14일 기사 목록(S03)은 임해군이 집을 나가다 발각됐다고 정리한다."
     }
   ]
 }

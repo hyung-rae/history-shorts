@@ -1,0 +1,105 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://sillok.history.go.kr/id/wsa_12906019_001",
+      "locator": "숙종실록 38권, 숙종 29년 6월 19일 1번째",
+      "type": "실록"
+    },
+    {
+      "id": "S02",
+      "url": "https://contents.history.go.kr/front/kc/printViewPopup.do?levelId=kc_i300700",
+      "locator": "한국사연대기 「경신환국」 4절 및 군권 갈등 설명",
+      "type": "국사편찬위원회 해설"
+    },
+    {
+      "id": "S03",
+      "url": "https://sillok.history.go.kr/id/ksa_10603028_003",
+      "locator": "숙종실록 9권, 숙종 6년 3월 28일 3번째",
+      "type": "실록"
+    },
+    {
+      "id": "S04",
+      "url": "https://sillok.history.go.kr/id/ksa_13104101_002",
+      "locator": "숙종실록 41권, 숙종 31년 윤4월 1일 2번째",
+      "type": "실록"
+    },
+    {
+      "id": "S05",
+      "url": "https://sillok.history.go.kr/id/ksa_11501015_003",
+      "locator": "숙종실록 20권, 숙종 15년 1월 15일 3번째",
+      "type": "실록"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "청 사신이 가까이 왔는데 보고가 지체되자 숙종은 군사의 처형을 명했고 주위 사람들이 떨었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01"
+      ],
+      "quote": "임금이 크게 노하여 말을 전하는 군사를 목베어 조리돌리기를 명하고",
+      "review_status": "pending",
+      "note": "1703년. 배웅을 위한 교외 연회. 실록에 주위 사람들이 다리를 떨었다고 이어서 나온다."
+    },
+    {
+      "id": "C02",
+      "text": "사신을 배웅한 뒤 숙종은 목숨이 중하다며 곤장형으로 낮췄다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01"
+      ],
+      "quote": "사람의 목숨은 매우 중하며",
+      "review_status": "pending",
+      "note": "처형 명령과 실제 처분을 구분한다."
+    },
+    {
+      "id": "C03",
+      "text": "허적의 잔칫날 비가 오자 숙종은 왕실 천막을 빌려주려다 허적이 이미 가져갔음을 알고 노했다는 일화가 전한다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02"
+      ],
+      "quote": "숙종은 크게 화가 났다.",
+      "review_status": "pending",
+      "note": "국사편찬위원회 해설이 전하는 일화. 직접 확인한 3월 28일 실록 기사의 인사 명에는 천막 일이 나오지 않는다."
+    },
+    {
+      "id": "C04",
+      "text": "숙종은 훈련대장 등의 군직을 바꾸었고 경신환국으로 남인이 권력을 잃었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S03",
+        "S02"
+      ],
+      "quote": "광성 부원군 김만기를 훈련 대장으로 삼으니",
+      "review_status": "pending",
+      "note": "천막과 인사 개편 사이를 며칠 뒤로 연결한다. 천막의 단일 원인화는 피한다."
+    },
+    {
+      "id": "C05",
+      "text": "이돈이 장희재의 사형 감면을 주도한 남구만을 두둔하자 숙종은 이돈과 말을 꺼내려던 권지를 삭출했다. 숙종이 책상을 밀치며 큰소리를 내자 둘은 황급히 물러났다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S04"
+      ],
+      "quote": "임금이 책상을 밀치고 대단히 노하여 언성을 높이고",
+      "review_status": "pending",
+      "note": "1705년. 이돈을 삭출한 뒤 먼 곳으로 유배하라는 명도 내렸으나 내레이션은 대면 장면에서 닫는다."
+    },
+    {
+      "id": "C06",
+      "text": "‘불같은 왕의 마음을 사로잡은 꽃’은 사례들에서 장희빈으로 이어지는 예고용 비유다.",
+      "classification": "editorial",
+      "source_ids": [
+        "S05",
+        "S01",
+        "S04"
+      ],
+      "quote": "장씨에 대한 총애가 날로 성하였는데",
+      "review_status": "pending",
+      "note": "기사로 확인하는 범위는 장씨의 총애. 제목의 ‘분노조절장애 왕?’도 현대 의학적 진단을 뜻하지 않는 편집 표현이다."
+    }
+  ]
+}

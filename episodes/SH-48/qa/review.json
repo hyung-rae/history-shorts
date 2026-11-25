@@ -1,30 +1,44 @@
 {
   "history": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "8397548dce14fe386bacf7f018161c789b59d6af897e528e78ca23b6dd683b02",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-25",
+    "evidence": [
+      "episodes/SH-48/qa/history-review-v1.md"
+    ]
   },
   "image": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "8397548dce14fe386bacf7f018161c789b59d6af897e528e78ca23b6dd683b02",
+    "reviewer": "Codex 점검 + 사용자 장면 승인",
+    "reviewed_at": "2026-11-25",
+    "evidence": [
+      "episodes/SH-48/qa/image-review-v01.md",
+      "episodes/SH-48/images/SH-48_scene-overview_v01.jpg",
+      "사용자 “이미지 이걸로 확정하고 패키징 작업하자”"
+    ]
   },
   "consistency": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "8397548dce14fe386bacf7f018161c789b59d6af897e528e78ca23b6dd683b02",
+    "reviewer": "Codex 점검 + 사용자 장면 승인",
+    "reviewed_at": "2026-11-25",
+    "evidence": [
+      "episodes/SH-48/qa/image-review-v01.md",
+      "광해군의 2-1a v02·영창대군 v02 상투 참조, 실제 화면 인원·관모와 모션 18쌍 대조.",
+      "사용자 “이미지 이걸로 확정하고 패키징 작업하자”"
+    ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "8397548dce14fe386bacf7f018161c789b59d6af897e528e78ca23b6dd683b02",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-25",
+    "evidence": [
+      "episodes/SH-48/HANDOFF.md",
+      "episodes/SH-48/publish/youtube-upload_v01.md",
+      "storyboard와 manifest의 숏 순서·내레이션·이미지 해시·모션 파일 18쌍을 대조. 업로드 문안과 재구성 범위를 직접 검토."
+    ]
   }
 }

@@ -1,0 +1,8 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame. An empty stoneware bowl rests outside a closed wooden threshold.
+Motion: A single loose straw tip near the still bowl shifts slightly in the draft. Keep the same small natural movement going throughout.
+The scene remains empty of people throughout. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: slow push from ground-level view of the threshold toward the empty bowl, ending with door sill and bowl both visible, steady and level; no cuts, no fast moves.
+No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs.
+Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

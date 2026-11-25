@@ -1,0 +1,9 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame. One grey-robed figure stands with his back to camera by a moored boat.
+Motion: The figure stays standing with his back to camera and never turns. Nobody walks or moves across the floor or ground. River ripples move slowly beside the moored boat. Keep the same small natural movement going throughout.
+Exactly one person. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: slow pullback from the figure by the moored boat to a wider view including the tether and the single wooden post, keeping his back toward camera, steady and level; no cuts, no fast moves.
+The head stays still and uncovered. The single compact hair topknot keeps its starting shape and position.
+No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, buildings and light unchanged. No text, no signs.
+Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

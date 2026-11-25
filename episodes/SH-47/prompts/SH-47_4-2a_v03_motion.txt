@@ -1,7 +1,7 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
 Starting scene: The disguised adult and his private escort have stopped in a timber passage in front of a patrol official.
-Motion: the escort shifts his eyes toward the patrol official. Continue with small natural motion throughout.
+Motion: Keep movement from all three figures to an absolute minimum. Each holds the exact starting pose and position for all 8 seconds, feet planted, head and hands still. Only the escort shifts his eyes slightly toward the patrol official. Let the camera provide the visible motion.
 Exactly 3 people. Only figures already visible in the supplied image may appear. No one enters from off-screen.
 Camera: slow slide from behind the official toward the halted pair, steady and level, no cuts.
 The on-duty official wears a black samo with short horizontal side wings. The plum-robed escort keeps his narrow-brim black gat; the disguised adult keeps his head and lower face covered. Keep each visible hat in one rigid piece, fixed to the wearer’s head.

@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "c1894487310d5a4ae6507843c8d852d202906ca9942f1e1d7eea6eea963b5517",
+    "fingerprint": "630f2b72408e51c504ca292cc3fd55523e35ba406bf11291843ee49b8948aa89",
     "reviewer": "Codex",
     "reviewed_at": "2026-11-25",
     "evidence": [
@@ -10,7 +10,7 @@
   },
   "image": {
     "status": "pass",
-    "fingerprint": "c1894487310d5a4ae6507843c8d852d202906ca9942f1e1d7eea6eea963b5517",
+    "fingerprint": "630f2b72408e51c504ca292cc3fd55523e35ba406bf11291843ee49b8948aa89",
     "reviewer": "Codex 점검 + 사용자 장면 승인",
     "reviewed_at": "2026-11-25",
     "evidence": [
@@ -22,23 +22,25 @@
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "c1894487310d5a4ae6507843c8d852d202906ca9942f1e1d7eea6eea963b5517",
+    "fingerprint": "630f2b72408e51c504ca292cc3fd55523e35ba406bf11291843ee49b8948aa89",
     "reviewer": "Codex 점검 + 사용자 장면 승인",
     "reviewed_at": "2026-11-25",
     "evidence": [
       "episodes/SH-47/qa/image-review-v02.md",
-      "2-1a v06 비율 사용자 승인. 18숏 모아 보기 및 실제 이미지와 모션 일치 확인. 도주 대본 차이는 HANDOFF.md에 기록."
+      "2-1a v06 비율 사용자 승인. 18숏 모아 보기 및 실제 이미지와 모션 일치 확인. 도주 대본 차이는 HANDOFF.md에 기록.",
+      "2026-11-25 Codex: 4-2a v03 시작 이미지에서 3인의 정지 자세·손·관모를 대조하고 시선만 움직이도록 Motion 줄을 수정. 다른 입력은 그대로다."
     ]
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "c1894487310d5a4ae6507843c8d852d202906ca9942f1e1d7eea6eea963b5517",
+    "fingerprint": "630f2b72408e51c504ca292cc3fd55523e35ba406bf11291843ee49b8948aa89",
     "reviewer": "Codex",
     "reviewed_at": "2026-11-25",
     "evidence": [
       "episodes/SH-47/HANDOFF.md",
       "episodes/SH-47/publish/youtube-upload_v01.md",
-      "storyboard와 manifest의 이미지·프롬프트 18쌍, 해시와 내레이션 시간 확인."
+      "storyboard와 manifest의 이미지·프롬프트 18쌍, 해시와 내레이션 시간 확인.",
+      "2026-11-25 Codex: 변경된 4-2a v03 모션과 이미지 짝·기존 인계 안내를 확인하고 새 지문으로 패키지를 재생성."
     ]
   }
 }

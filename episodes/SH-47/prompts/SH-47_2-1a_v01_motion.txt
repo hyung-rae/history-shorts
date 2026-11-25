@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: 1592 provincial wartime headquarters; the young crown prince in dark navy round-collar robes and black upturned-wing hat sits beside folded dispatches.
+Motion: the prince shifts his gaze toward the dispatches. Throughout the clip, small continuous natural movement in loose cloth or ambient light.
+Only people visible in the starting image may appear at any point, including in the background. No one enters from off-screen.
+Camera: steady slow movement from the window frame toward the prince, ending closer to the destination. No cuts.
+Keep the black two-tier hat and its two upturned rear wings as one rigid piece, fixed to the head with the starting silhouette.
+No talking: mouths stay as in the starting frame. Keep faces, clothes, architecture and lighting consistent. No generated text.
+Silent characters. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

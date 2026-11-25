@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: 1608 reconstructed timber service passage near the temporary royal residence; a covered adult in period women's dress held securely on a carrier's back, a patrol officer already in view.
+Motion: the cloth edge trembles slightly. Throughout the clip, small continuous natural movement in loose cloth or ambient light.
+Only people visible in the starting image may appear at any point, including in the background. No one enters from off-screen.
+Camera: steady slow movement from the passage entrance toward the covered face, ending closer to the destination. No cuts.
+Keep the black samo and its two side wings as one rigid piece, fixed to the official’s head.
+No talking: mouths stay as in the starting frame. Keep faces, clothes, architecture and lighting consistent. No generated text.
+Silent characters. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

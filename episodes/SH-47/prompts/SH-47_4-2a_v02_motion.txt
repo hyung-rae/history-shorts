@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: A masked rider in an oatmeal jacket sits on a carrier's back as a patrol officer confronts them in a timber passage.
+Motion: the carrier shifts weight slightly without taking a step. Throughout the clip, keep small continuous natural movement.
+Exactly 3 people. Only people visible in the starting image may appear at any point, including in the background. No one enters from off-screen.
+Camera: slow slide from behind the officer toward the covered figure, steady and level; no cuts.
+Keep each official's black winged samo fixed to the head as one rigid piece.
+No talking: mouths stay as in the starting frame. Keep faces, clothes, architecture and lighting consistent. No generated text.
+Silent characters. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

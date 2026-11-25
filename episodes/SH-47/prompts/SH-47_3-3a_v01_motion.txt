@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Starting scene: A red-robed king wearing a black ikseongwan stands between two timber pillars.
+Motion: the king's eyes shift slightly. Throughout the clip, keep small continuous natural movement.
+Exactly 1 people. Only people visible in the starting image may appear at any point, including in the background. No one enters from off-screen.
+Camera: slow slide from the near pillar toward the king’s face, steady and level; no cuts.
+Keep the black ikseongwan and both upturned rear wings fixed to the head as one rigid piece.
+No talking: mouths stay as in the starting frame. Keep faces, clothes, architecture and lighting consistent. No generated text.
+Silent characters. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

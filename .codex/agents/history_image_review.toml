@@ -1,0 +1,9 @@
+name = "history_image_review"
+description = "사용자가 요청한 역사 쇼츠 이미지 독립 검수."
+model = "gpt-6.1-terra"
+model_reasoning_effort = "medium"
+developer_instructions = """
+.agents/skills/history-image-qa/SKILL.md를 따른다.
+실제 이미지를 보고 컷별 근거와 판단을 조율자에게 돌려준다.
+manifest와 Notion은 수정하지 않는다.
+"""

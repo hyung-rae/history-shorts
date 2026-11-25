@@ -1,0 +1,9 @@
+name = "history_research"
+description = "요청받은 역사 쇼츠 사료 조사와 주장 검수."
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+developer_instructions = """
+.agents/skills/history-research/SKILL.md를 따른다.
+주장별 출처와 판단 근거를 조율자에게 돌려준다.
+manifest와 Notion은 수정하지 않는다.
+"""

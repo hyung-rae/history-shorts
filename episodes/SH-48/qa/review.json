@@ -1,16 +1,17 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "8397548dce14fe386bacf7f018161c789b59d6af897e528e78ca23b6dd683b02",
+    "fingerprint": "127d46426c0ff449ec28cac7e31764ba184256712ab58be3ca32cabfafe7a1d5",
     "reviewer": "Codex",
-    "reviewed_at": "2026-11-25",
+    "reviewed_at": "2026-11-26",
     "evidence": [
-      "episodes/SH-48/qa/history-review-v1.md"
+      "episodes/SH-48/qa/history-review-v1.md",
+      "episodes/SH-48/qa/history-review-v2.md"
     ]
   },
   "image": {
     "status": "pass",
-    "fingerprint": "8397548dce14fe386bacf7f018161c789b59d6af897e528e78ca23b6dd683b02",
+    "fingerprint": "127d46426c0ff449ec28cac7e31764ba184256712ab58be3ca32cabfafe7a1d5",
     "reviewer": "Codex 점검 + 사용자 장면 승인",
     "reviewed_at": "2026-11-25",
     "evidence": [
@@ -21,7 +22,7 @@
   },
   "consistency": {
     "status": "pass",
-    "fingerprint": "8397548dce14fe386bacf7f018161c789b59d6af897e528e78ca23b6dd683b02",
+    "fingerprint": "127d46426c0ff449ec28cac7e31764ba184256712ab58be3ca32cabfafe7a1d5",
     "reviewer": "Codex 점검 + 사용자 장면 승인",
     "reviewed_at": "2026-11-25",
     "evidence": [
@@ -32,13 +33,13 @@
   },
   "handoff": {
     "status": "pass",
-    "fingerprint": "8397548dce14fe386bacf7f018161c789b59d6af897e528e78ca23b6dd683b02",
+    "fingerprint": "127d46426c0ff449ec28cac7e31764ba184256712ab58be3ca32cabfafe7a1d5",
     "reviewer": "Codex",
-    "reviewed_at": "2026-11-25",
+    "reviewed_at": "2026-11-26",
     "evidence": [
       "episodes/SH-48/HANDOFF.md",
-      "episodes/SH-48/publish/youtube-upload_v01.md",
-      "storyboard와 manifest의 숏 순서·내레이션·이미지 해시·모션 파일 18쌍을 대조. 업로드 문안과 재구성 범위를 직접 검토."
+      "episodes/SH-48/publish/youtube-upload_v02.md",
+      "v2 내레이션과 장면표 동기화. 2-1a·2-2a·5-4a·6-1a 시간 재계산, 승인된 이미지·모션 18쌍 유지."
     ]
   }
 }

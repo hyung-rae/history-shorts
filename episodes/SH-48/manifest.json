@@ -2,7 +2,7 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-48",
-  "version": "draft-01",
+  "version": "draft-02",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
@@ -138,7 +138,7 @@
     },
     {
       "id": "2",
-      "narration": "형 임해군이 유배지에서 죽은 뒤에도\n광해군의 왕위는 안전하지 않았습니다.\n적장자인 동생 영창대군이 있었으니까요.",
+      "narration": "형 임해군은 유배지에서 죽었습니다.\n그래도 광해군은 안심할 수 없었죠.\n왕비가 낳은 동생 영창대군이 있었으니까요.",
       "claim_ids": [
         "C13",
         "C54",
@@ -157,7 +157,7 @@
           "image": "episodes/SH-48/images/SH-48_2-1a_v02.png",
           "image_sha256": "64a690c2f11f82cb39d0df29b388f48b7cb822434cdb2c143d948086cdfba35b",
           "review_status": "pass",
-          "estimated_duration_seconds": 5.9
+          "estimated_duration_seconds": 5.5
         },
         {
           "id": "2-2a",
@@ -170,7 +170,7 @@
           "image": "episodes/SH-48/images/SH-48_2-2a_v01.png",
           "image_sha256": "5d983f68703eaa8e009e1a34dcb2e9027e21109f76a7d9c9c68c60288e5a517e",
           "review_status": "pass",
-          "estimated_duration_seconds": 3.2
+          "estimated_duration_seconds": 3.4
         }
       ]
     },
@@ -300,7 +300,7 @@
     },
     {
       "id": "5",
-      "narration": "그렇게 아버지와 아들을 잃은 인목대비.\n광해군은 대비라는 칭호를 빼앗고\n인목대비마저 궁에 가둡니다.\n결국 신하들이 반정을 일으킵니다.\n동생을 죽이고 대비를 가둔 게 패륜이라며\n광해군을 왕위에서 끌어내립니다.",
+      "narration": "그렇게 아버지와 아들을 잃은 인목대비.\n광해군은 대비라는 칭호를 빼앗고\n인목대비마저 궁에 가둡니다.\n결국 신하들이 반정을 일으킵니다.\n인목대비는 아들의 죽음과 자신을 가둔 일을 들어\n광해군을 왕위에서 끌어내립니다.",
       "claim_ids": [
         "C26",
         "C32",
@@ -310,8 +310,7 @@
         "C44",
         "C45",
         "C46",
-        "C48",
-        "C49"
+        "C48"
       ],
       "shots": [
         {
@@ -362,13 +361,13 @@
           "image": "episodes/SH-48/images/SH-48_5-4a_v01.png",
           "image_sha256": "451228eeeee6b24dad501543a80ac63237cc416acad0430debdf6cf18d07514f",
           "review_status": "pass",
-          "estimated_duration_seconds": 5.9
+          "estimated_duration_seconds": 6.4
         }
       ]
     },
     {
       "id": "6",
-      "narration": "맏아들인 형과 적장자인 동생.\n둘 다 광해군이 갖지 못한 이름이었죠.\n왕이라는 이름만은 지키고 싶었던 걸까요?\n하지만 끝내 그 이름마저 빼앗깁니다.",
+      "narration": "형은 맏아들, 동생은 왕비의 아들.\n둘 다 광해군이 갖지 못한 이름이었죠.\n왕이라는 이름만은 지키고 싶었던 걸까요?\n하지만 끝내 그 이름마저 빼앗깁니다.",
       "claim_ids": [
         "C08",
         "C36",
@@ -388,7 +387,7 @@
           "image": "episodes/SH-48/images/SH-48_6-1a_v01.png",
           "image_sha256": "1448171183be58e1b09c55184bbac618162ab14b1d1c76b81eb9155de2524e52",
           "review_status": "pass",
-          "estimated_duration_seconds": 5.1
+          "estimated_duration_seconds": 5.3
         },
         {
           "id": "6-2a",

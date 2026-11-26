@@ -1,10 +1,12 @@
 {
   "history": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "8e58404af6d9ea9ad0aeef3be5f15baf9f2fcae2b8026f88243418a2f6043aef",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-26",
+    "evidence": [
+      "episodes/SH-49/qa/history-review-v2.md"
+    ]
   },
   "image": {
     "status": "pending",

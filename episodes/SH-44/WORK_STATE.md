@@ -110,3 +110,8 @@
 - 2026-11-21 사용자 “유튜브 업로드 예약도 완료” → Notion 제작상태 업로드 예정.
 - 게시 기록: 제목 ‘바다 없는 산골에 전복 세금? 조선의 공납’, URL https://youtube.com/shorts/ur7PJK94_10, 2026-11-25(수) 20:00 예약 공개. completion-record 업로드완료(공개일 기준)·claims_rechecked true, `--stage final` pass, publish/ ‘게시’ 줄 기록. Notion은 공개 전까지 업로드 예정(게시제목·URL·완료일 기록).
 - 2026-11-21 인계 패키지 deliveries/SH-44_handoff-01_7bcf42bde8a0/ 삭제 — 사용자 “패키지 삭제해주고” (Claude Code). 업로드URL https://youtube.com/shorts/ur7PJK94_10 Notion 기록.
+
+## 공개 확인 · 2026-11-26 (Codex)
+
+- YouTube 채널 Shorts 탭에서 해당 영상의 공개와 전체 게시 제목을 확인했다. 예약 기록의 공개일을 유지하고 완료 기록과 업로드 정보의 게시 줄에 전체 제목을 반영했다.
+- 최종 검사 통과 후 Notion 제작상태를 업로드완료로 갱신하고 게시제목·업로드URL·완료일·다음작업을 반영했다.

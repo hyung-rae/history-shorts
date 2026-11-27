@@ -1,0 +1,32 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": "a16fd52ab61329785021ec3aee58d9a833ee48f2d864e11ea0c0131c9d36414c",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-27",
+    "evidence": [
+      "episodes/SH-50/qa/history-review-v1.md"
+    ]
+  },
+  "image": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "consistency": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  },
+  "handoff": {
+    "status": "pending",
+    "fingerprint": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "evidence": []
+  }
+}

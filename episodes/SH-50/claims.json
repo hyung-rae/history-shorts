@@ -1,0 +1,139 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://sillok.history.go.kr/id/kda_13202017_001",
+      "locator": "세종실록 127권, 세종 32년 2월 17일 1번째 기사",
+      "type": "실록"
+    },
+    {
+      "id": "S02",
+      "url": "https://sillok.history.go.kr/id/kca_11806003_001",
+      "locator": "태종실록 35권, 태종 18년 6월 3일 1번째 기사",
+      "type": "실록"
+    },
+    {
+      "id": "S03",
+      "url": "https://sillok.history.go.kr/id/kda_10409021_004",
+      "locator": "세종실록 17권, 세종 4년 9월 21일 4번째 기사",
+      "type": "실록"
+    },
+    {
+      "id": "S04",
+      "url": "https://sillok.history.go.kr/id/kda_10411001_001",
+      "locator": "세종실록 18권, 세종 4년 11월 1일 1번째 기사",
+      "type": "실록"
+    },
+    {
+      "id": "S05",
+      "url": "https://sillok.history.go.kr/id/wda_000",
+      "locator": "세종실록 총서, 1418년 6월 왕세자 책봉 및 8월 왕위 이양",
+      "type": "실록"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "세종은 아파도 책을 읽었고 태종은 책을 거두어 감추게 했다. 세종은 남은 한 권을 날마다 외웠다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01"
+      ],
+      "quote": "태종이 근심하여 명하여 서적을 거두어 감추게 하였는데",
+      "note": "실록의 세종 훙서 기사에 즉위 전 일화로 실린다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C02",
+      "text": "태종은 충녕대군이 학문을 좋아하고 나랏일에 관해 적절하고 뜻밖의 의견을 낸다고 평가했다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02"
+      ],
+      "quote": "매양 큰 일에 헌의하는 것이 진실로 합당하고, 또 생각 밖에서 나왔다.",
+      "note": "충녕을 세자로 정할 때 태종이 한 평가다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C03",
+      "text": "태종에게 세종이 나라를 맡길 만큼 든든한 아들로 보였을 수 있다.",
+      "classification": "editorial",
+      "source_ids": [
+        "S02"
+      ],
+      "quote": "충녕 대군이 대위를 맡을 만하니",
+      "note": "왕위를 맡길 자질 평가는 기록에 있으며, 든든했다는 감정은 대본의 질문형 해석이다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C04",
+      "text": "세종은 원경왕후 상중에 고기를 피했고, 태종은 왕의 건강이 나라의 안위와 관련된다며 고기를 권했다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S03"
+      ],
+      "quote": "주상의 한 몸이 종사의 안위에 관계되는 것이니",
+      "note": "1422년 신하들이 원경왕후 초상 때의 일을 회고했다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C05",
+      "text": "부모의 상중에 고기를 피하는 것이 예법이었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "quote": "상중에 고기 먹는 것이 예로 보아 어떨까.",
+      "note": "실록에는 상중 식사의 원칙과 건강을 고려한 예외를 놓고 논의한 기록이 있다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C06",
+      "text": "태종은 세종이 평소 고기 없이는 밥을 잘 못 먹으니 자기 상중에는 예법을 융통성 있게 지키라고 당부했다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S04"
+      ],
+      "quote": "주상은 고기가 아니면 진지를 들지 못하니, 내가 죽은 후 권도를 좇아 상제를 마치라.",
+      "note": "태종 사후 신하들이 유언을 전한 기록이다. 대본은 취지를 구어체로 풀었다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C07",
+      "text": "태종이 상중에 세종의 몸이 상하는 것을 염려하고, 곁에 없어도 아들의 밥을 챙기고 싶어 했다는 해석.",
+      "classification": "editorial",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "quote": "주상은 고기가 아니면 진지를 들지 못하니",
+      "note": "태종의 속마음은 일화를 바탕으로 짐작하는 문장이다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C08",
+      "text": "태종은 1418년 충녕대군을 왕세자로 삼고 같은 해 왕위를 물려주었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02",
+        "S05"
+      ],
+      "quote": "아들 도(祹)를 세워 왕세자를 삼고 / 이제 이 자리를 세자에게 전위하고자 하노라.",
+      "note": "세종실록 총서의 6월 왕세자 책봉 및 8월 옥새 전달과 즉위 기록.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C09",
+      "text": "태종 사후 세종은 고기를 피했고 병이 깊어졌다. 신하들이 태종의 유언을 들어 거듭 권하자 세종은 그날 고기반찬을 먹었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S04"
+      ],
+      "quote": "정부와 육조에서 육찬 자시기를 청하여 두세 번에 이르렀으나 듣지 아니하고 … 이에 육찬을 진어하였다.",
+      "note": "소찬과 병세의 인과는 단정하지 않는다. 이날 고기를 먹었다는 범위만 말한다.",
+      "review_status": "pass"
+    }
+  ]
+}

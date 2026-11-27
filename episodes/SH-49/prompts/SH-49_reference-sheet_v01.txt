@@ -1,0 +1,8 @@
+SH-49 / SUKJONG / reference v01
+Attach the locally approved SH-41_REF-CAST_v01.png as a likeness seed. Use only the two portraits of the king in the left half of that sheet. The output contains four human views and no animal or other character.
+
+One landscape character reference board in grounded cinematic photorealistic CGI, on a neutral pale gray background, with even soft light. Left half: the same man in 1689, age 27–28, front and three-quarter views. Right half: the same man in 1703, age 41–42, front and three-quarter views. All views are from the cap to below the jade belt, at the same scale, with enough spacing for crop and reference attachment. No labels or graphics.
+
+Keep the seed’s oval face, full cheeks, brow shape, nose and eye spacing in both ages. At 27–28, smoother eyes and cheeks, with a short neat black moustache and short dark beard. At 41–42, fuller dark trimmed beard and slightly deeper expression lines with little or no gray. Both ages have a composed face with closed lips.
+
+Both wear the same crimson round-collared royal gonryongpo with restrained five-claw gold dragon roundels, a jade belt and a rigid low black ikseongwan fitted to the head, with one rounded lower body, two small rounded upright lobes at the crown, and a clear unobstructed cheek and chin line. Keep the robe’s sleeves moderately narrow and the cloth texture understated. Show the same cap geometry from both angles, with no brim, side wings or trailing parts. Keep facial anatomy, medallion symmetry and fabric structure consistent.

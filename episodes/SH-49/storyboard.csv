@@ -1,1 +1,39 @@
-cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds
+cut_id,shot_id,narration,image,image_prompt,motion_prompt,estimated_seconds,scene,reference_ids,flow_model
+1,1-1a,"왕과 왕비 사이에서 태어난 금쪽같은 외아들.
+조선의 왕 숙종입니다.",episodes/SH-49/images/SH-49_1-1a_v01.png,episodes/SH-49/prompts/SH-49_1-1a_v01_image.txt,episodes/SH-49/prompts/SH-49_1-1a_v01_motion.txt,5.5,1661년 궁궐의 강보,BIRTH,Veo 3.1 Lite
+1,1-2a,"어쩌면 궁궐에서도 금쪽이였던 걸까요?
+어른이 된 숙종이 한번 화를 내면
+신하들은 말 한마디 꺼내기 어려웠습니다.",episodes/SH-49/images/SH-49_1-2a_v01.png,episodes/SH-49/prompts/SH-49_1-2a_v01_image.txt,episodes/SH-49/prompts/SH-49_1-2a_v01_motion.txt,8.0,성년 숙종과 침묵하는 신하,SUKJONG COURT,Veo 3.1 Lite
+1,1-3a,"어느 날, 청나라 사신을 배웅하러 나간 숙종이
+보고가 늦었다고 군사를 죽이라고 합니다.",episodes/SH-49/images/SH-49_1-3a_v01.png,episodes/SH-49/prompts/SH-49_1-3a_v01_image.txt,episodes/SH-49/prompts/SH-49_1-3a_v01_motion.txt,6.8,교외 막차에서 명을 내린 숙종,SUKJONG PAVILION,Veo 3.1 Lite
+1,1-4a,"사신이 코앞까지 왔는데
+군사는 아직 안 왔다고 보고한 겁니다.",episodes/SH-49/images/SH-49_1-4a_v01.png,episodes/SH-49/prompts/SH-49_1-4a_v01_image.txt,episodes/SH-49/prompts/SH-49_1-4a_v01_motion.txt,6.0,보고하는 군사 너머로 다가온 청 사신,PAVILION MESSENGER QING,Veo 3.1 Lite
+1,1-5a,"숙종이 호통을 치자
+사형을 말리는 신하는 한 명도 없었죠.",episodes/SH-49/images/SH-49_1-5a_v02.png,episodes/SH-49/prompts/SH-49_1-5a_v02_image.txt,episodes/SH-49/prompts/SH-49_1-5a_v02_motion.txt,6.5,신하 앞에서 호통치는 숙종의 클로즈업,SUKJONG PAVILION RETINUE,Veo 3.1 Lite
+1,1-6a,그런데 배웅 잔치가 끝나고,episodes/SH-49/images/SH-49_1-6a_v01.png,episodes/SH-49/prompts/SH-49_1-6a_v01_image.txt,episodes/SH-49/prompts/SH-49_1-6a_v01_motion.txt,3.5,배웅 연회가 끝난 빈 장전,PAVILION BANQUET,Veo 3.1 Lite
+1,1-7a,"숙종은 첫 잘못에 목숨을 뺏을 순 없다며
+형을 곤장으로 낮춥니다.",episodes/SH-49/images/SH-49_1-7a_v02.png,episodes/SH-49/prompts/SH-49_1-7a_v02_image.txt,episodes/SH-49/prompts/SH-49_1-7a_v02_motion.txt,6.5,숙종의 등 너머로 보이는 감형 명령을 듣는 신하,SUKJONG PAVILION RETINUE,Veo 3.1 Lite
+1,1-8a,잔치를 치르고 나니 기분이 좀 풀렸을까요?,episodes/SH-49/images/SH-49_1-8a_v01.png,episodes/SH-49/prompts/SH-49_1-8a_v01_image.txt,episodes/SH-49/prompts/SH-49_1-8a_v01_motion.txt,5.3,잔치 자리의 백자 잔과 감형 뒤 질문,PAVILION BANQUET,Veo 3.1 Lite
+2,2-1a,"그해 후궁의 장례를 준비할 때도 숙종의 화가 터집니다.
+관에 쓸 나무가 마음에 안 든 모양입니다.",episodes/SH-49/images/SH-49_2-1a_v01.png,episodes/SH-49/prompts/SH-49_2-1a_v01_image.txt,episodes/SH-49/prompts/SH-49_2-1a_v01_motion.txt,7.6,후궁 장례에 쓸 판재,TIMBER,Veo 3.1 Lite
+2,2-2a,"그런데 나무 값은 올랐고 나랏돈은 모자랐습니다.
+좋은 나무를 구하기 어려웠던 거죠.",episodes/SH-49/images/SH-49_2-2a_v01.png,episodes/SH-49/prompts/SH-49_2-2a_v01_image.txt,episodes/SH-49/prompts/SH-49_2-2a_v01_motion.txt,7.0,적은 예산과 값이 오른 목재,TIMBER COINS,Veo 3.1 Lite
+2,2-3a,"숙종은 그 사정을 듣고도
+버럭 화를 내며 책상을 내리칩니다.",episodes/SH-49/images/SH-49_2-3a_v02.png,episodes/SH-49/prompts/SH-49_2-3a_v02_image.txt,episodes/SH-49/prompts/SH-49_2-3a_v02_motion.txt,6.0,높은 사선에서 본 숙종의 손과 반듯한 안상,SUKJONG LECTURE DESKS,Veo 3.1 Lite
+2,2-4a,"그러자 곁에 있던 신하가 왕에게 한마디 합니다.
+화를 내실 때마다 몇 번이나 말씀드렸는데
+또 이렇게 화를 내시냐고요.",episodes/SH-49/images/SH-49_2-4a_v01.png,episodes/SH-49/prompts/SH-49_2-4a_v01_image.txt,episodes/SH-49/prompts/SH-49_2-4a_v01_motion.txt,8.0,왕의 화를 지적하는 이관명,LECTURE IGM,Veo 3.1 Lite
+3,3-1a,"그보다 앞서, 왕비 문제로 신하들과 맞섰을 때도 그랬습니다.
+숙종이 인현왕후를 궁에서 내보내겠다고 합니다.",episodes/SH-49/images/SH-49_3-1a_v01.png,episodes/SH-49/prompts/SH-49_3-1a_v01_image.txt,episodes/SH-49/prompts/SH-49_3-1a_v01_motion.txt,7.8,"1689년, 더 젊은 숙종의 폐위 논의",SUKJONG AUDIENCE,Veo 3.1 Lite
+3,3-2a,몇몇 신하가 그 결정을 거둬 달라고 나서죠.,episodes/SH-49/images/SH-49_3-2a_v01.png,episodes/SH-49/prompts/SH-49_3-2a_v01_image.txt,episodes/SH-49/prompts/SH-49_3-2a_v01_motion.txt,5.0,결정을 거둬 달라는 대신들,AUDIENCE DELEGATION,Veo 3.1 Lite
+3,3-3a,"한 신하가 왕을 말립니다.
+숙종은 그 말이 끝나기도 전에
+벼슬을 빼앗으라고 합니다.",episodes/SH-49/images/SH-49_3-3a_v02.png,episodes/SH-49/prompts/SH-49_3-3a_v02_image.txt,episodes/SH-49/prompts/SH-49_3-3a_v02_motion.txt,7.8,숙종의 옆얼굴과 이우정의 파직 명령 직후 반응,SUKJONG AUDIENCE IWJ,Veo 3.1 Lite
+3,3-4a,다른 신하들이 입을 열자,episodes/SH-49/images/SH-49_3-4a_v01.png,episodes/SH-49/prompts/SH-49_3-4a_v01_image.txt,episodes/SH-49/prompts/SH-49_3-4a_v01_motion.txt,4.4,말을 꺼내려는 강선과 이만원,AUDIENCE GANG YMW,Veo 3.1 Lite
+3,3-5a,"이번엔 숙종이 책상을 밀칩니다.
+두 사람의 벼슬도 빼앗으라고 하죠.",episodes/SH-49/images/SH-49_3-5a_v02.png,episodes/SH-49/prompts/SH-49_3-5a_v02_image.txt,episodes/SH-49/prompts/SH-49_3-5a_v02_motion.txt,6.0,옆으로 밀린 궤안과 두 번째 파직 명령,SUKJONG AUDIENCE DESKS,Veo 3.1 Lite
+3,3-6a,신하들은 더 말을 잇지 못하고 물러납니다.,episodes/SH-49/images/SH-49_3-6a_v01.png,episodes/SH-49/prompts/SH-49_3-6a_v01_image.txt,episodes/SH-49/prompts/SH-49_3-6a_v01_motion.txt,4.6,신하들이 물러난 뒤의 열린 문,AUDIENCE,Veo 3.1 Lite
+4,4-1a,얼마 뒤 인현왕후는 왕비 자리에서 쫓겨납니다.,episodes/SH-49/images/SH-49_4-1a_v01.png,episodes/SH-49/prompts/SH-49_4-1a_v01_image.txt,episodes/SH-49/prompts/SH-49_4-1a_v01_motion.txt,5.1,궁문을 등진 인현왕후,INHYEON GATE,Veo 3.1 Lite
+4,4-2a,"숙종이 그 자리에 올린 사람은
+이 불같은 왕의 마음을 사로잡은 꽃.
+바로, 장희빈입니다.",episodes/SH-49/images/SH-49_4-2a_v01.png,episodes/SH-49/prompts/SH-49_4-2a_v01_image.txt,episodes/SH-49/prompts/SH-49_4-2a_v01_motion.txt,7.7,빛이 닿는 장희빈의 마지막 공개,JANG INNER,Veo 3.1 Lite

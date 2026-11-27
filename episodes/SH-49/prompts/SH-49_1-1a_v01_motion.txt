@@ -1,0 +1,10 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+An ivory swaddle rests diagonally on a red floor cushion in an empty timber room.
+Motion: The small lit patch on the wood beside the cushion flickers faintly. Maintain this small continuous natural movement throughout.
+Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+The scene remains empty of people throughout.
+Camera: Slow push from the window-lit floor toward the red cushion, ending with the entire swaddle visible. Keep it steady and level with no cuts or fast moves.
+Keep the materials, architecture and light direction as in the frame. No text or signs.
+Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; keep the same slow movement going for the whole clip.

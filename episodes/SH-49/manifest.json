@@ -2,13 +2,18 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-49",
-  "version": "draft-01",
+  "version": "handoff-03",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
     1920
   ],
-  "expected_cut_ids": [],
+  "expected_cut_ids": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
   "files": {
     "script": "episodes/SH-49/script.md",
     "claims": "episodes/SH-49/claims.json",
@@ -17,9 +22,435 @@
     "storyboard": "episodes/SH-49/storyboard.csv",
     "handoff_readme": "episodes/SH-49/HANDOFF.md"
   },
-  "reference_assets": [],
-  "cuts": [],
+  "reference_assets": [
+    {
+      "id": "SUKJONG",
+      "kind": "person",
+      "description": "숙종. SH-41 승인 시트의 왼쪽 두 왕 인물만 얼굴 원형으로 써서 1689년 20대 후반·1703년 40대 초반을 한 기준 시트에 정면·3/4로 제작한다. 나이 표현과 실제 얼굴은 재구성.",
+      "status": "pass",
+      "prompt": "episodes/SH-49/prompts/SH-49_reference-sheet_v02.txt",
+      "path": "episodes/SH-49/images/refs/SH-49_REF-SUKJONG_v02.png",
+      "sha256": "e77d6c12d26d066d1b3f5806bff580c053e56e885183f4de6b468e585dbe8ab2",
+      "approval_note": "2026-11-26 사용자 “진행하자”"
+    },
+    {
+      "id": "BIRTH",
+      "kind": "text",
+      "description": "1661년 왕실 내전과 보료 위 강보는 탄생을 나타내는 재구성. 등장인물의 얼굴과 손은 보이지 않는다."
+    },
+    {
+      "id": "COURT",
+      "kind": "text",
+      "description": "성년 숙종 도입용 소규모 편전과 이름 없는 신하 1인. 낮은 단과 단령·사모."
+    },
+    {
+      "id": "PAVILION",
+      "kind": "text",
+      "description": "1703년 한성 교외 막차와 별도 전송 장전. 실록에 명시된 임시 공간이며 직물·가구 배치는 재구성."
+    },
+    {
+      "id": "MESSENGER",
+      "kind": "text",
+      "description": "말을 전한 군사 1회. 화면을 등진 무명 군복과 좁은 천 머리띠는 재구성."
+    },
+    {
+      "id": "QING",
+      "kind": "text",
+      "description": "청 사신 일행은 1703년 교외 길목의 먼 뒷모습 2명으로 축약. 어두운 포와 낮은 원뿔형 여름 관모의 윤곽만 표현."
+    },
+    {
+      "id": "RETINUE",
+      "kind": "text",
+      "description": "배웅 수종 신하 2명. 녹색·회청 단령과 날개 달린 사모."
+    },
+    {
+      "id": "BANQUET",
+      "kind": "text",
+      "description": "배웅 잔치 뒤 빈 낮은 상과 백자 잔. 소품과 배치는 상징적 재구성."
+    },
+    {
+      "id": "TIMBER",
+      "kind": "text",
+      "description": "나무 시장의 미가공 판재. 재료와 가격을 설명하는 삽입 장면이며 납품품을 실물처럼 특정하지 않는다."
+    },
+    {
+      "id": "COINS",
+      "kind": "text",
+      "description": "네모난 구멍의 동전 몇 닢. 판재를 마련할 예산이 적었다는 신하의 설명에 대응하는 상징 소품."
+    },
+    {
+      "id": "LECTURE",
+      "kind": "text",
+      "description": "1703년 주강 자리. 한성 궁궐, 창호 측광과 낮은 안상. 전각과 평면은 재구성."
+    },
+    {
+      "id": "DESKS",
+      "kind": "text",
+      "description": "낮은 목제 안상과 궤안. 1703년에는 책상과 자리의 선이 반듯하고, 1689년에는 책상이 자리 선과 비스듬히 어긋난다."
+    },
+    {
+      "id": "IGM",
+      "kind": "text",
+      "description": "주강에서 숙종에게 간언한 시독관 이관명 1회. 담홍 계열 단령·사모, 얼굴은 재구성."
+    },
+    {
+      "id": "AUDIENCE",
+      "kind": "text",
+      "description": "1689년 인견 장면. 낮은 단·어두운 산수 병풍·문과 바닥 자리. 특정 전각과 구조는 재구성."
+    },
+    {
+      "id": "DELEGATION",
+      "kind": "text",
+      "description": "폐위에 앞서 뜻을 거둬 달라 청한 신하들 중 일부를 나타낸 세 인물. 단령·사모."
+    },
+    {
+      "id": "IWJ",
+      "kind": "text",
+      "description": "형조 판서 이우정 1회. 탁한 담홍색 단령·사모, 얼굴은 재구성."
+    },
+    {
+      "id": "GANG",
+      "kind": "text",
+      "description": "다시 발언하려던 교리 강선 1회. 청록 단령과 사모, 얼굴은 재구성."
+    },
+    {
+      "id": "YMW",
+      "kind": "text",
+      "description": "강선과 함께 파직 명을 받은 헌납 이만원 1회. 회자색 단령과 사모, 얼굴은 재구성."
+    },
+    {
+      "id": "INHYEON",
+      "kind": "text",
+      "description": "폐위 뒤 궁문을 등진 인현왕후 1회. 20대 초반, 절제된 궁중 사복과 뒷모습. 머리·복식과 퇴궐 자세는 재구성."
+    },
+    {
+      "id": "GATE",
+      "kind": "text",
+      "description": "인현왕후의 퇴궐을 나타낸 궁문. 어느 문인지와 출궁 방식은 재현하지 않는다."
+    },
+    {
+      "id": "JANG",
+      "kind": "text",
+      "description": "장희빈은 마지막 숏 1회. 왕비가 된 직후를 나타내는 내전 인물상, 적의나 책봉 의식의 재현 없이 평상 차림에서 이름을 공개한다. 얼굴·색·머리는 재구성."
+    },
+    {
+      "id": "INNER",
+      "kind": "text",
+      "description": "장희빈의 마지막 내전. 낮은 보료와 창호, 절제된 온기. 상징적 재구성."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1",
+      "narration": "왕과 왕비 사이에서 태어난 금쪽같은 외아들.\n조선의 왕 숙종입니다.\n어쩌면 궁궐에서도 금쪽이였던 걸까요?\n어른이 된 숙종이 한번 화를 내면\n신하들은 말 한마디 꺼내기 어려웠습니다.\n어느 날, 청나라 사신을 배웅하러 나간 숙종이\n보고가 늦었다고 군사를 죽이라고 합니다.\n사신이 코앞까지 왔는데\n군사는 아직 안 왔다고 보고한 겁니다.\n숙종이 호통을 치자\n사형을 말리는 신하는 한 명도 없었죠.\n그런데 배웅 잔치가 끝나고\n숙종은 첫 잘못에 목숨을 뺏을 순 없다며\n형을 곤장으로 낮춥니다.\n잔치를 치르고 나니 기분이 좀 풀렸을까요?",
+      "claim_ids": [
+        "C14",
+        "C15",
+        "C01",
+        "C08",
+        "C09",
+        "C02",
+        "C11"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "reference_ids": [
+            "BIRTH"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_1-1a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_1-1a_v01.png",
+          "estimated_duration_seconds": 5.5,
+          "image_sha256": "fea135acfb3cc82c392fb78d62e7c89295749493aaf4dbd5a04235945ca69f4f",
+          "review_status": "pass"
+        },
+        {
+          "id": "1-2a",
+          "reference_ids": [
+            "SUKJONG",
+            "COURT"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_1-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_1-2a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_1-2a_v01.png",
+          "estimated_duration_seconds": 8.0,
+          "image_sha256": "631f5854dce5e6db1ba90fc47a98102a8a6e3eb0bed5e356b312e876f3e30501",
+          "review_status": "pass"
+        },
+        {
+          "id": "1-3a",
+          "reference_ids": [
+            "SUKJONG",
+            "PAVILION"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_1-3a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_1-3a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_1-3a_v01.png",
+          "estimated_duration_seconds": 6.8,
+          "image_sha256": "4286f25d14f5c1f4a55f6940489bf4d429feebf4efc9c85d69ecb82a1447293f",
+          "review_status": "pass"
+        },
+        {
+          "id": "1-4a",
+          "reference_ids": [
+            "PAVILION",
+            "MESSENGER",
+            "QING"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_1-4a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_1-4a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_1-4a_v01.png",
+          "estimated_duration_seconds": 6.0,
+          "image_sha256": "22bb7a0740519bea8edf28d88fe2a4d9c8b31b810412bc092431567d32fbbf39",
+          "review_status": "pass"
+        },
+        {
+          "id": "1-5a",
+          "reference_ids": [
+            "SUKJONG",
+            "PAVILION",
+            "RETINUE"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_1-5a_v02_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_1-5a_v02_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_1-5a_v02.png",
+          "estimated_duration_seconds": 6.5,
+          "image_sha256": "22302ed8e80fe7d58c43679d3d5fd2880abadafb7a2b4daf332ff9b904fd24fa",
+          "review_status": "pass"
+        },
+        {
+          "id": "1-6a",
+          "reference_ids": [
+            "PAVILION",
+            "BANQUET"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_1-6a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_1-6a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_1-6a_v01.png",
+          "estimated_duration_seconds": 3.5,
+          "image_sha256": "7b688a33ba845941a9f71dbb7979d5f8ebc26c7b556174d65a1db99e35be8166",
+          "review_status": "pass"
+        },
+        {
+          "id": "1-7a",
+          "reference_ids": [
+            "SUKJONG",
+            "PAVILION",
+            "RETINUE"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_1-7a_v02_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_1-7a_v02_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_1-7a_v02.png",
+          "estimated_duration_seconds": 6.5,
+          "image_sha256": "8275b98ca5882a031eff8e02ff2c8acf0127aa03add2fc688e7d7170a6817b70",
+          "review_status": "pass"
+        },
+        {
+          "id": "1-8a",
+          "reference_ids": [
+            "PAVILION",
+            "BANQUET"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_1-8a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_1-8a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_1-8a_v01.png",
+          "estimated_duration_seconds": 5.3,
+          "image_sha256": "e76a30ea22ca679d4945e662dadd216225e8e930f89acf603a6fd0a5a2c5fc86",
+          "review_status": "pass"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "narration": "그해 후궁의 장례를 준비할 때도 숙종의 화가 터집니다.\n관에 쓸 나무가 마음에 안 든 모양입니다.\n그런데 나무 값은 올랐고 나랏돈은 모자랐습니다.\n좋은 나무를 구하기 어려웠던 거죠.\n숙종은 그 사정을 듣고도\n버럭 화를 내며 책상을 내리칩니다.\n그러자 곁에 있던 신하가 왕에게 한마디 합니다.\n화를 내실 때마다 몇 번이나 말씀드렸는데\n또 이렇게 화를 내시냐고요.",
+      "claim_ids": [
+        "C07",
+        "C13",
+        "C08"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "reference_ids": [
+            "TIMBER"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_2-1a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_2-1a_v01.png",
+          "estimated_duration_seconds": 7.6,
+          "image_sha256": "9451ed7b9536a512c1210689dea8d023882cedb0c6ae82941182f43664d03bcf",
+          "review_status": "pass"
+        },
+        {
+          "id": "2-2a",
+          "reference_ids": [
+            "TIMBER",
+            "COINS"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_2-2a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_2-2a_v01.png",
+          "estimated_duration_seconds": 7.0,
+          "image_sha256": "bc958af8ecc77051df977166062f868768502e7e2a4544ad1179353381292387",
+          "review_status": "pass"
+        },
+        {
+          "id": "2-3a",
+          "reference_ids": [
+            "SUKJONG",
+            "LECTURE",
+            "DESKS"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_2-3a_v02_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_2-3a_v02_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_2-3a_v02.png",
+          "estimated_duration_seconds": 6.0,
+          "image_sha256": "3bd535d309e2e9edfb2b315421cb90cc235e16a4bd2285b0b590b30ad4684c69",
+          "review_status": "pass"
+        },
+        {
+          "id": "2-4a",
+          "reference_ids": [
+            "LECTURE",
+            "IGM"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_2-4a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_2-4a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_2-4a_v01.png",
+          "estimated_duration_seconds": 8.0,
+          "image_sha256": "bf222d3213ba4be61fa1c0e0e627e14711088766e5cc59040b250b7b1e352a76",
+          "review_status": "pass"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "narration": "그보다 앞서, 왕비 문제로 신하들과 맞섰을 때도 그랬습니다.\n숙종이 인현왕후를 궁에서 내보내겠다고 합니다.\n몇몇 신하가 그 결정을 거둬 달라고 나서죠.\n한 신하가 왕을 말립니다.\n숙종은 그 말이 끝나기도 전에\n벼슬을 빼앗으라고 합니다.\n다른 신하들이 입을 열자\n이번엔 숙종이 책상을 밀칩니다.\n두 사람의 벼슬도 빼앗으라고 하죠.\n신하들은 더 말을 잇지 못하고 물러납니다.",
+      "claim_ids": [
+        "C09"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "reference_ids": [
+            "SUKJONG",
+            "AUDIENCE"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_3-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_3-1a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_3-1a_v01.png",
+          "estimated_duration_seconds": 7.8,
+          "image_sha256": "c1474aeed69b62e0a74bbb251c9f84f91cf4a35241c6d5015c44f2502d494840",
+          "review_status": "pass"
+        },
+        {
+          "id": "3-2a",
+          "reference_ids": [
+            "AUDIENCE",
+            "DELEGATION"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_3-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_3-2a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_3-2a_v01.png",
+          "estimated_duration_seconds": 5.0,
+          "image_sha256": "dd7cc841ce74f34717b38ebd878b4a9a76689307f6d7b305f80f3f56838d8814",
+          "review_status": "pass"
+        },
+        {
+          "id": "3-3a",
+          "reference_ids": [
+            "SUKJONG",
+            "AUDIENCE",
+            "IWJ"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_3-3a_v02_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_3-3a_v02_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_3-3a_v02.png",
+          "estimated_duration_seconds": 7.8,
+          "image_sha256": "a7f2df32c3699dd10ec75faec1ded6984eb046b8882ce4dec7f6221312be63e6",
+          "review_status": "pass"
+        },
+        {
+          "id": "3-4a",
+          "reference_ids": [
+            "AUDIENCE",
+            "GANG",
+            "YMW"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_3-4a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_3-4a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_3-4a_v01.png",
+          "estimated_duration_seconds": 4.4,
+          "image_sha256": "64e7391bf6b8c9b73f31e480eee51a0839e41b181bc04ea0fd020e6d957dedd2",
+          "review_status": "pass"
+        },
+        {
+          "id": "3-5a",
+          "reference_ids": [
+            "SUKJONG",
+            "AUDIENCE",
+            "DESKS"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_3-5a_v02_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_3-5a_v02_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_3-5a_v02.png",
+          "estimated_duration_seconds": 6.0,
+          "image_sha256": "069d087bfdf1cf74869f323753b5355bfc0725a56e1ab0aed827370ec7547b6f",
+          "review_status": "pass"
+        },
+        {
+          "id": "3-6a",
+          "reference_ids": [
+            "AUDIENCE"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_3-6a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_3-6a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_3-6a_v01.png",
+          "estimated_duration_seconds": 4.6,
+          "image_sha256": "9c91d5a7c13fd1fd7af8d36a90cc1447aa826158b9314699a5f1a9fd40da58bc",
+          "review_status": "pass"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "narration": "얼마 뒤 인현왕후는 왕비 자리에서 쫓겨납니다.\n숙종이 그 자리에 올린 사람은\n이 불같은 왕의 마음을 사로잡은 꽃.\n바로, 장희빈입니다.",
+      "claim_ids": [
+        "C10",
+        "C06"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "reference_ids": [
+            "INHYEON",
+            "GATE"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_4-1a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_4-1a_v01.png",
+          "estimated_duration_seconds": 5.1,
+          "image_sha256": "ac5bd3f1acdb70efcd37b48f9f681b8d94df7dd6983ff74e75f20d349ed89f7e",
+          "review_status": "pass"
+        },
+        {
+          "id": "4-2a",
+          "reference_ids": [
+            "JANG",
+            "INNER"
+          ],
+          "image_prompt": "episodes/SH-49/prompts/SH-49_4-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-49/prompts/SH-49_4-2a_v01_motion.txt",
+          "image": "episodes/SH-49/images/SH-49_4-2a_v01.png",
+          "estimated_duration_seconds": 7.7,
+          "image_sha256": "32e396d93e959c9a8740a3c6dc9b5271ac3f261031bdd4f4c3dc8acdb784edc8",
+          "review_status": "pass"
+        }
+      ]
+    }
+  ],
   "review_file": "episodes/SH-49/qa/review.json",
   "notion_page_id": "423aeb6ca5a98139b2bee2a9f811f874",
-  "workflow_stage": "planning"
+  "workflow_stage": "handoff"
 }

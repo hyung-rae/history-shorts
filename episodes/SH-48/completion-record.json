@@ -1,0 +1,56 @@
+{
+  "project_id": "SH-48",
+  "status": "최종본 반영",
+  "final_script": "episodes/SH-48/script-final.txt",
+  "claims_rechecked": true,
+  "title": "광해군은 왜 아홉 살 동생을 섬에 보냈을까?",
+  "youtube_url": "https://youtube.com/shorts/VwJ94t2ejXY?feature=share",
+  "date": "2026-12-02",
+  "script_changes": [
+    {
+      "type": "삭제",
+      "before": "# SH-48 광해군 2부 — 영창대군과 인목대비\n\n- 확정 원본: script-v2.md (2026-11-26)\n\n## 내레이션\n\n**1 · 섬에 갇힌 아이**",
+      "after": ""
+    },
+    {
+      "type": "수정",
+      "before": "**2 · 왕비가 낳은 아들**\n형 임해군은 유배지에서 죽었습니다.\n그래도 광해군은 안심할 수 없었죠.\n왕비가 낳은 동생 영창대군이 있었으니까요.",
+      "after": "임해군이 유배지에서 죽은 뒤에도\n광해군의 왕위는 안전하지 않았습니다.\n적장자인 동생 영창대군이 있었으니까요."
+    },
+    {
+      "type": "삭제",
+      "before": "**3 · 강도 사건**",
+      "after": ""
+    },
+    {
+      "type": "추가",
+      "before": "",
+      "after": "이 사건이 바로 계축옥사입니다."
+    },
+    {
+      "type": "삭제",
+      "before": "**4 · 강화도의 아이**",
+      "after": ""
+    },
+    {
+      "type": "수정",
+      "before": "아이가 눕지도 못했다고 하죠.",
+      "after": "눕지도 못했다고 하죠."
+    },
+    {
+      "type": "삭제",
+      "before": "**5 · 어머니 인목대비**",
+      "after": ""
+    },
+    {
+      "type": "수정",
+      "before": "인목대비는 아들의 죽음과 자신을 가둔 일을 들어",
+      "after": "동생을 죽이고 대비를 가둔 게 패륜이라며"
+    },
+    {
+      "type": "수정",
+      "before": "**6 · 결말**\n형은 맏아들, 동생은 왕비의 아들.",
+      "after": "맏아들인 형과 적장자인 동생."
+    }
+  ]
+}

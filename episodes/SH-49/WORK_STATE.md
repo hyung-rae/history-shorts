@@ -41,3 +41,10 @@
 - 장면 모아 보기 · `images/SH-49_scene-overview_v03.jpg`. 점검표 · `qa/image-review-v03.md`.
 - 재인계 · `deliveries/SH-49_handoff-03_23ff3231119b/`. handoff 검사 통과, 20숏 40개 파일 대조 완료. 이전 인계 패키지 `deliveries/SH-49_handoff-02_393b7621a7da/`를 삭제했다.
 - Notion · 2026-11-27 인계완료, 장면 세트 v03과 새 패키지 경로를 기록했다.
+
+## Flow 모션 재작성 및 재인계 (2026-11-29)
+
+- Codex가 현행 Flow 가이드(Git `acb600c`)로 선택 이미지 20장의 영상화 프롬프트를 다시 썼다. 확정 대본 v2, 장면표 및 승인 이미지 세트 v03을 사용했다. 영상화 20숏, 정지 0숏, Veo 초회 200크레딧.
+- `qa/handoff-review-v04.md`에서 인원·관모·손의 접촉과 숏별 움직임을 대조했다. handoff 검사 통과. 실제 Flow 영상화 결과는 미확인.
+- `deliveries/SH-49_handoff-04_e1458b764f64/`의 README, 20숏 순서, 이미지·모션 파일 40개를 확인하고 Notion 인계패키지와 인계일을 갱신했다.
+- 2026-11-29 Codex가 재인계 후 이전 패키지 `deliveries/SH-49_handoff-03_23ff3231119b/`를 삭제했다.

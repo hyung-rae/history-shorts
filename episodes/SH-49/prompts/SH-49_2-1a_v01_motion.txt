@@ -1,10 +1,9 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
-Two rough boards rest on a low timber trestle beside a strip of cloth hanging over its edge.
-Motion: The hanging bottom of the cloth stirs faintly. Maintain this small continuous natural movement throughout.
-Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Two rough wooden boards lie on a workbench at the open front of an empty timber shed.
+Motion: The lower edge of the draped cloth stirs slightly; the boards stay flat on their supports.
 The scene remains empty of people throughout.
-Camera: Slow push from the trestle toward the unfinished board ends, keeping the two edges and cloth visible at the end. Keep it steady and level with no cuts or fast moves.
-Keep the materials, architecture and light direction as in the frame. No text or signs.
-Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
-Target clip length: 8 seconds; keep the same slow movement going for the whole clip.
+Camera: Ease back from the rough board ends to the workbench and shed opening, ending with both boards and their support in view. Keep it steady; no cuts or fast moves.
+Keep faces, clothes, architecture and light direction unchanged. No text, no signs.
+Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; sustain the small natural motion and settle at the planned end framing.

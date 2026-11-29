@@ -1,11 +1,10 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
-A crimson-robed king sits on the dais opposite a kneeling official seen from behind on the right.
-Motion: The king’s fingers gently tense on one knee. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
-Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
-Exactly two people. The king stays seated and the official stays kneeling with his back toward camera. Nobody walks or moves across the floor or ground.
-Camera: Slow pull-back from the two figures toward a wider view of the dais and the space between them. Keep it steady and level with no cuts or fast moves.
-The king’s close-fitting matte black cap has a rounded base and two small upright lobes visible on top, without a brim, side wings or trailing pieces. The official’s black cap has flat side wings, with the far side kept as hidden as in the frame and no chin straps. Each cap is one rigid solid piece fixed to its wearer’s head, moving only together with the head, never sliding, bending, stretching or growing. Anyone wearing a hat keeps the head almost still: no turning, nodding, tilting or bowing.
-No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, solid props, buildings and light unchanged. No text or signs.
+A red-robed king sits on a raised seat while a plum-robed official kneels in the foreground with his back to the camera.
+Motion: The seated king blinks once. The official stays kneeling and facing away in his starting pose. Nobody walks or moves across the floor or ground.
+Exactly 2 people. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: Pull back slowly from the two figures, ending with both figures and the raised seat in view. Keep it steady; no cuts or fast moves.
+Keep: The king's rounded brimless black cap keeps its two upright lobes. The official's rounded brimless black cap keeps the flat side wing visible from behind. His face stays hidden. Each visible hat is one rigid piece fixed to its wearer's head. Heads stay almost still without turning, nodding, tilting or bowing.
+No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, architecture and light direction unchanged. No text, no signs.
 Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
-Target clip length: 8 seconds; keep the same slow movement going for the whole clip.
+Target clip length: 8 seconds; sustain the small natural motion and settle at the planned end framing.

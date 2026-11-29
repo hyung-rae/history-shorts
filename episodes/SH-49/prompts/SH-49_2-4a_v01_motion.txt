@@ -1,11 +1,10 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
-A claret-robed official kneels upright beside the visible corner of a low desk on the left.
-Motion: His shoulders lift barely perceptibly with one measured breath. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
-Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
-Exactly one person. The official stays kneeling with hands on his thighs. Nobody walks or moves across the floor or ground.
-Camera: Slow pull-back from the official’s upper body to include the desk corner, the figure and the mat. Keep it steady and level with no cuts or fast moves.
-Every official’s rounded black cap has flat oval wings extending sideways in the exact visible profile, without a brim or chin straps. Each cap is one rigid solid piece fixed to its wearer’s head, moving only together with the head, never sliding, bending, stretching or growing. Anyone wearing a hat keeps the head almost still: no turning, nodding, tilting or bowing.
-No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, solid props, buildings and light unchanged. No text or signs.
+A maroon-robed official kneels by lattice windows with both hands resting on his knees.
+Motion: His eyebrows lift slightly. His hands, head angle and kneeling posture stay as shown. Nobody walks or moves across the floor or ground.
+Exactly 1 person. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: Ease sideways from the window side toward the kneeling official, ending with his upper body and both hands in view. Keep it steady; no cuts or fast moves.
+Keep: His rounded black cap retains two flat oval side wings and no brim or chin straps. Each visible hat is one rigid piece fixed to its wearer's head. Heads stay almost still without turning, nodding, tilting or bowing.
+No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, architecture and light direction unchanged. No text, no signs.
 Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
-Target clip length: 8 seconds; keep the same slow movement going for the whole clip.
+Target clip length: 8 seconds; sustain the small natural motion and settle at the planned end framing.

@@ -1,6 +1,10 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
-Camera: Locked reverse angle behind the seated king. Preserve the full starting composition and warm light.
-Exactly two people. The king remains seated with his back toward the camera. The official stays standing with his gaze lowered and his hands within his sleeves. Both breathe subtly. The loose edge of the canvas shifts very slightly.
-Each hat is one rigid piece fixed to its wearer's head. The king's close-fitting brimless black cap retains its two rounded rear lobes. The official's black cap retains its two horizontal wings. Both heads stay almost still.
-Only people visible in the starting image may appear, including in the background. No one enters, nods, walks, speaks or makes new gestures. Keep faces, clothes, props, background tents and shadows stable. No text. Quiet canvas and outdoor ambience only.
+Seen from behind, the seated red-robed king faces a standing green-robed official framed by the canopy opening.
+Motion: The standing official's sleeve hem stirs faintly. He stays standing with arms tucked as shown, and the king stays seated facing away. Nobody walks or moves across the floor or ground.
+Exactly 2 people. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: Ease forward from behind the seated king toward the green-robed official, ending with the official framed by the opening and the king's shoulder and cap still at the near edge. Keep it steady; no cuts or fast moves.
+Keep: The king's brimless black cap retains the two upright lobes visible from behind. The official's rounded black cap retains its two flat side wings and no brim. The king's face stays out of view. Each visible hat is one rigid piece fixed to its wearer's head. Heads stay almost still without turning, nodding, tilting or bowing.
+No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, architecture and light direction unchanged. No text, no signs.
+Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; sustain the small natural motion and settle at the planned end framing.

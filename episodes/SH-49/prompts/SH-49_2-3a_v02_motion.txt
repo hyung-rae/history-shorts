@@ -1,6 +1,10 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
-Sukjong's right palm already lies flat on the low wooden desk. His fingers briefly tense without leaving the surface and his shoulders settle slightly. The desk and closed folio stay in place. The partially visible officials hold their postures.
-Camera: Locked camera. Retain the angle, framing, depth of field and light.
-Keep each visible hat rigid and fixed to its wearer's head. Preserve the king's tight brimless black cap with two short rounded upright lobes and each official's side-winged cap as visible in the starting image. Heads stay almost motionless.
-Only people visible in the starting image may appear. Keep identities, hands, wardrobe and props consistent. Small breathing and cloth movement continue for the clip. No cuts, fast movement, new gestures, texts or signs. Ambient sound only, no audible dialogue.
+From a high side angle, a seated king leans over a straight desk with his right palm already flat, while two officials are partly visible below.
+Motion: His planted fingers press slightly against the wood and stay spread. The king and both officials hold their starting positions. Nobody walks or moves across the floor or ground.
+Exactly 3 people. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: Draw back slowly along the existing high-angle sightline, ending wide enough to show the planted hand, the straight desk edge and both foreground silhouettes. Keep it steady; no cuts or fast moves.
+Keep: Keep the right palm in full contact and all five fingers intact. The desk and closed book stay fixed. The king's rounded brimless black cap retains its two upright lobes. Both cropped officials keep the visible flat side wing of each rounded black cap. Each visible hat is one rigid piece fixed to its wearer's head. Heads stay almost still without turning, nodding, tilting or bowing.
+No talking: keep the starting mouth shapes almost still, including any open mouth. Keep faces, clothes, architecture and light direction unchanged. No text, no signs.
+Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; sustain the small natural motion and settle at the planned end framing.

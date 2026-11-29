@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "23ff3231119b4ba0efa8c5258a44e6dcd92a82815fce42ef678d71e33184887f",
+    "fingerprint": "e1458b764f64ea89ad426b69047896cb5b1017633448c5b3da4858786e4ef7d2",
     "reviewer": "Codex",
     "reviewed_at": "2026-11-26",
     "evidence": [
@@ -17,28 +17,29 @@
       "episodes/SH-49/images/SH-49_scene-overview_v03.jpg",
       "2026-11-27 사용자 “이걸로 확정”"
     ],
-    "fingerprint": "23ff3231119b4ba0efa8c5258a44e6dcd92a82815fce42ef678d71e33184887f"
+    "fingerprint": "e1458b764f64ea89ad426b69047896cb5b1017633448c5b3da4858786e4ef7d2"
   },
   "consistency": {
     "status": "pass",
-    "reviewer": "Codex 점검 + 사용자 승인",
-    "reviewed_at": "2026-11-27",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-29",
     "evidence": [
       "episodes/SH-49/qa/image-review-v03.md",
       "episodes/SH-49/images/SH-49_scene-overview_v03.jpg",
-      "2026-11-27 사용자 “이걸로 확정”"
+      "2026-11-27 사용자 “이걸로 확정”",
+      "episodes/SH-49/qa/handoff-review-v04.md"
     ],
-    "fingerprint": "23ff3231119b4ba0efa8c5258a44e6dcd92a82815fce42ef678d71e33184887f"
+    "fingerprint": "e1458b764f64ea89ad426b69047896cb5b1017633448c5b3da4858786e4ef7d2"
   },
   "handoff": {
     "status": "pass",
     "reviewer": "Codex",
-    "reviewed_at": "2026-11-27",
+    "reviewed_at": "2026-11-29",
     "evidence": [
-      "episodes/SH-49/qa/handoff-review-v03.md",
+      "episodes/SH-49/qa/handoff-review-v04.md",
       "episodes/SH-49/HANDOFF.md",
       "episodes/SH-49/publish/youtube-upload_v01.md"
     ],
-    "fingerprint": "23ff3231119b4ba0efa8c5258a44e6dcd92a82815fce42ef678d71e33184887f"
+    "fingerprint": "e1458b764f64ea89ad426b69047896cb5b1017633448c5b3da4858786e4ef7d2"
   }
 }

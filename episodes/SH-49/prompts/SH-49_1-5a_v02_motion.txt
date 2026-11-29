@@ -1,6 +1,10 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
-Sukjong is mid-shout, leaning forward. A bowed official is partly visible in the foreground. Sukjong's jaw makes one small movement and gently settles as his brow stays tense. The official stays bowed and almost still.
-Camera: Locked camera. Retain the angle, framing, depth of field and light.
-Keep each visible hat rigid and fixed to its wearer's head. Preserve the king's tight brimless black cap with two short rounded upright lobes and each official's side-winged cap as visible in the starting image. Heads stay almost motionless.
-Only people visible in the starting image may appear. Keep identities, hands, wardrobe and props consistent. Small breathing and cloth movement continue for the clip. No cuts, fast movement, new gestures, texts or signs. Ambient sound only, no audible dialogue.
+A forward-leaning king in a red dragon robe fills the pavilion frame, his brow drawn and mouth already open, with a bowed official partially visible at the lower edge.
+Motion: The king's brow tightens slightly. Both hold their starting postures and the king's jaw stays almost still. Nobody walks or moves across the floor or ground.
+Exactly 2 people. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: Draw back very slightly from the existing close framing, ending on the king's upper torso with his full cap and the cropped official still in view. Keep it steady; no cuts or fast moves.
+Keep: The king's rounded brimless black cap keeps its two prominent upright lobes. The bowed official's black cap keeps the single visible flat wing and the rest of his head stays cropped. Each visible hat is one rigid piece fixed to its wearer's head. Heads stay almost still without turning, nodding, tilting or bowing.
+No talking: keep the starting mouth shapes almost still, including any open mouth. Keep faces, clothes, architecture and light direction unchanged. No text, no signs.
+Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
+Target clip length: 8 seconds; sustain the small natural motion and settle at the planned end framing.

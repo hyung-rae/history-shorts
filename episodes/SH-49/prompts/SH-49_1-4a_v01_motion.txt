@@ -1,11 +1,10 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
-A cloth-banded messenger kneels with his back to the viewer while two small figures stand at the road bend beyond the opened canvas.
-Motion: One tied-back canvas edge shifts slightly in the breeze. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
-Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
-Exactly three people. The messenger remains kneeling with his back toward the camera; the two distant figures stand in place and retain their starting angles and silhouettes. Nobody walks or moves across the floor or ground.
-Camera: Slow centered push from the canvas opening toward the road bend, ending with both distant silhouettes framed beyond the kneeling messenger. Keep it steady and level with no cuts or fast moves.
-The messenger’s soft tied cloth band stays fitted across the head; keep its hanging ties where they start. The distant figures’ low cone-shaped caps stay at the starting angle, fixed rigidly to their heads.
-No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, solid props, buildings and light unchanged. No text or signs.
+A gray-clad messenger kneels beneath the pavilion, facing two distant dark-robed figures on the road.
+Motion: The hanging canopy edge stirs faintly. The messenger stays kneeling and the two figures stay in their places facing away. Nobody walks or moves across the floor or ground.
+Exactly 3 people. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: Glide slowly sideways just inside the canopy, ending with the two distant silhouettes framed through the opening and the messenger still foregrounded. Keep it steady; no cuts or fast moves.
+Keep: Keep the messenger's tied cloth headband and topknot. Keep each distant figure's low reddish conical hat with its visible rim, and retain both back views without enlarging their faces. Each visible hat is one rigid piece fixed to its wearer's head. Heads stay almost still without turning, nodding, tilting or bowing.
+No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, architecture and light direction unchanged. No text, no signs.
 Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
-Target clip length: 8 seconds; keep the same slow movement going for the whole clip.
+Target clip length: 8 seconds; sustain the small natural motion and settle at the planned end framing.

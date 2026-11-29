@@ -1,11 +1,10 @@
 Flow model: Veo 3.1 Lite (720p, 8 seconds)
 Use the supplied image as the exact starting frame.
-The young king sits with his right hand gripping the near corner of a low desk lying diagonally across the blue border of a woven mat.
-Motion: The king’s right fingertips tighten slightly at the desk corner. His wrist and the desk stay planted. Throughout the clip, small continuous natural movement: clothes and hair stir slightly.
-Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
-Exactly one person. The king stays seated; his left hand remains on his knee and his right hand on the desk. Nobody walks or moves across the floor or ground.
-Camera: Slow slide along the straight blue mat border toward the near desk corner, ending with his hand, red cuff and the crossing lines in focus. Keep it steady and level with no cuts or fast moves.
-The king’s close-fitting matte black cap has a rounded base and two small upright lobes visible on top, without a brim, side wings or trailing pieces. Each cap is one rigid solid piece fixed to its wearer’s head, moving only together with the head, never sliding, bending, stretching or growing. Anyone wearing a hat keeps the head almost still: no turning, nodding, tilting or bowing.
-No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, solid props, buildings and light unchanged. No text or signs.
+A seated young king holds the near corner of a low wooden desk that already sits diagonally across a blue-edged mat.
+Motion: His grip tightens slightly at the corner. His hand stays in contact and his other hand remains on his knee. Nobody walks or moves across the floor or ground.
+Exactly 1 person. Only people visible in the starting image may appear at any point in the clip, including in the background. No one enters from off-screen.
+Camera: Push slowly on the existing diagonal toward the near corner and the planted hand, ending with the desk edge and blue mat border visible together. Keep it steady; no cuts or fast moves.
+Keep: The desk stays grounded at the same diagonal and both hands retain their shape. His rounded black cap keeps its upright lobes and brimless profile. Each visible hat is one rigid piece fixed to its wearer's head. Heads stay almost still without turning, nodding, tilting or bowing.
+No talking: every mouth stays as in the starting frame, with at most a tiny movement. Keep faces, clothes, architecture and light direction unchanged. No text, no signs.
 Silent characters: nobody speaks. Audio: quiet ambient sound only, no voices.
-Target clip length: 8 seconds; keep the same slow movement going for the whole clip.
+Target clip length: 8 seconds; sustain the small natural motion and settle at the planned end framing.

@@ -2,5 +2,15 @@
   "guide_version": "channel-v1.1",
   "project_id": "SH-50",
   "title": "태종은 왜 유언으로 아들에게 고기를 먹으라고 할까?",
-  "reference_status": "pending"
+  "reference_status": "approved",
+  "era": "15세기 초 조선, 1410년대 후반~1422년",
+  "era_guide": "library/eras/joseon-15c.md",
+  "scene_plan_status": "approved",
+  "visual_choices": {
+    "identity": "태종은 SH-35 얼굴 기준에서 50대로, 세종은 LIB-J15-SEJONG 얼굴 기준에서 20대 초중반으로 재구성.",
+    "taejong_headwear": "익선관은 앞 낮고 뒤 높은 검은 2단 몸체. 뒤쪽에 위를 향하는 짧고 얇은 양각 두 개를 몸체 가까이 붙인다. SH-35의 길고 높게 솟은 양각은 전용하지 않는다.",
+    "mourning": "상복은 실록의 최복을 토대로 옅은 삼베와 낮은 상관으로 재구성. 두 국상의 세부 복제와 11월 식사 당일 착장을 특정하지 않는다.",
+    "palette": "유언의 갈색 저채도 → 책과 옥새의 창호 측광 → 담회색 상중 → 금빛 소반."
+  },
+  "scene_plan_approval": "2026-11-29 사용자 ‘응 진행하자’"
 }

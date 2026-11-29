@@ -1,7 +1,7 @@
 {
   "history": {
     "status": "pass",
-    "fingerprint": "a16fd52ab61329785021ec3aee58d9a833ee48f2d864e11ea0c0131c9d36414c",
+    "fingerprint": "469a68c2e71d5dfce917309768fedba8db0f7b1f5d18d08dd047c615925d6a5e",
     "reviewer": "Codex",
     "reviewed_at": "2026-11-27",
     "evidence": [
@@ -9,24 +9,36 @@
     ]
   },
   "image": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "469a68c2e71d5dfce917309768fedba8db0f7b1f5d18d08dd047c615925d6a5e",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-29",
+    "evidence": [
+      "episodes/SH-50/qa/image-review-v01.md",
+      "episodes/SH-50/images/SH-50_scene-overview_v02.jpg",
+      "2026-11-29 사용자 “승인할게”"
+    ]
   },
   "consistency": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "469a68c2e71d5dfce917309768fedba8db0f7b1f5d18d08dd047c615925d6a5e",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-11-29",
+    "evidence": [
+      "episodes/SH-50/qa/image-review-v01.md",
+      "episodes/SH-50/images/SH-50_scene-overview_v02.jpg",
+      "2026-11-29 사용자 “승인할게”"
+    ]
   },
   "handoff": {
-    "status": "pending",
-    "fingerprint": null,
-    "reviewer": null,
-    "reviewed_at": null,
-    "evidence": []
+    "status": "pass",
+    "fingerprint": "469a68c2e71d5dfce917309768fedba8db0f7b1f5d18d08dd047c615925d6a5e",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-11-29",
+    "evidence": [
+      "episodes/SH-50/HANDOFF.md",
+      "episodes/SH-50/publish/youtube-upload_v01.md",
+      "장면표·manifest 15쌍 및 숏별 초수 합계 75.9초 대조"
+    ]
   }
 }

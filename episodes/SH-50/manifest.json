@@ -2,13 +2,20 @@
   "schema_version": 2,
   "scope": "images-and-external-handoff",
   "episode_id": "SH-50",
-  "version": "draft-01",
+  "version": "handoff-01",
   "guide_version": "channel-v1.1",
   "deliverable_size": [
     1080,
     1920
   ],
-  "expected_cut_ids": [],
+  "expected_cut_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
   "files": {
     "script": "episodes/SH-50/script.md",
     "claims": "episodes/SH-50/claims.json",
@@ -17,9 +24,423 @@
     "storyboard": "episodes/SH-50/storyboard.csv",
     "handoff_readme": "episodes/SH-50/HANDOFF.md"
   },
-  "reference_assets": [],
-  "cuts": [],
+  "reference_assets": [
+    {
+      "id": "TAEJONG",
+      "kind": "person",
+      "status": "pass",
+      "description": "태종의 얼굴 원형은 SH-35 승인본. 1417~1422년 50대 초중반으로 노화. 익선관은 앞이 낮고 뒤가 높은 2단 몸체와 뒤쪽으로 짧게 붙은 작은 양각으로 이번 편에서 다시 설계.",
+      "source_path": "episodes/SH-35/images/refs/SH-35_REF-TAEJONG_v01.png",
+      "prompt": "episodes/SH-50/prompts/SH-50_reference-sheet_v02.txt",
+      "expected_path": "episodes/SH-50/images/refs/SH-50_REF-TAEJONG_v02.png",
+      "source_sha256": "2a486bcaac0be6230ec60b410e700c0cafd312302f58e9b5efe1bbaa716687be",
+      "candidate_path": "episodes/SH-50/images/refs/SH-50_REF-TAEJONG_v02.png",
+      "candidate_sha256": "406e98bbc3c4b249816decfff732445bdd2c95ff078bb8cfa76940f845f2fc02",
+      "path": "episodes/SH-50/images/refs/SH-50_REF-TAEJONG_v02.png",
+      "sha256": "406e98bbc3c4b249816decfff732445bdd2c95ff078bb8cfa76940f845f2fc02",
+      "approval_note": "2026-11-29 사용자 “진행하자”"
+    },
+    {
+      "id": "SEJONG",
+      "kind": "person",
+      "status": "pass",
+      "description": "라이브러리 승인 세종의 얼굴 골격을 이른 20대로 되돌린 한 인물. 충녕대군, 왕세자, 1420~1422년 상중의 세종을 같은 얼굴에 복식으로 구분.",
+      "library_source_id": "LIB-J15-SEJONG",
+      "source_path": "library/refs/joseon-15c/LIB-J15-SEJONG_v01.png",
+      "prompt": "episodes/SH-50/prompts/SH-50_reference-sejong_v03.txt",
+      "expected_path": "episodes/SH-50/images/refs/SH-50_REF-SEJONG_v03.png",
+      "source_sha256": "7becacb58522a323f3d4066447eba3c38f78f8b27d0e453e7bab36141f66415d",
+      "candidate_path": "episodes/SH-50/images/refs/SH-50_REF-SEJONG_v03.png",
+      "candidate_sha256": "523ce7d803cb8101e4a19e857aa1ef328f9cfd20e233187c4937291a7cd66edb",
+      "path": "episodes/SH-50/images/refs/SH-50_REF-SEJONG_v03.png",
+      "sha256": "523ce7d803cb8101e4a19e857aa1ef328f9cfd20e233187c4937291a7cd66edb",
+      "approval_note": "2026-11-29 사용자 “진행하자”",
+      "wardrobe_inputs": {
+        "grand-prince": {
+          "path": "episodes/SH-50/images/refs/SH-50_REF-SEJONG_grand-prince_v03.png",
+          "sha256": "f7925b2bdc2dccaa9cca361224b81814f0e3cbfe7a75c8d7f89b657075da3210"
+        },
+        "crown-prince": {
+          "path": "episodes/SH-50/images/refs/SH-50_REF-SEJONG_crown-prince_v03.png",
+          "sha256": "9051d0ae1dd7daf1353b3ada8626f1dc12b182740223fb1cb79ac7e8712ec2b0"
+        },
+        "mourning": {
+          "path": "episodes/SH-50/images/refs/SH-50_REF-SEJONG_mourning_v03.png",
+          "sha256": "2c9283a572d86421f092a0aa64093e4c8493508bb61a581235b0c1fbd132b452"
+        }
+      }
+    },
+    {
+      "id": "HALL",
+      "kind": "text",
+      "description": "15세기 초 단출한 목조 궁실. 전각·평면과 휘장은 재구성. 낮은 가구, 종이 창, 절제된 단청."
+    },
+    {
+      "id": "BOOKS",
+      "kind": "text",
+      "description": "실 묶음 책과 낮은 책상, 평범한 목제 궤. 남은 한 권은 때가 탄 표지. 글자는 읽을 수 없는 흔적."
+    },
+    {
+      "id": "SEAL",
+      "kind": "text",
+      "description": "1418년 왕위 이양의 옥새. 전달은 실록 근거. 수수한 소형 인장, 받침 천과 쟁반은 장면 재구성. 정확한 인장 모양과 글자를 단정하지 않음."
+    },
+    {
+      "id": "MEALS",
+      "kind": "text",
+      "description": "낮은 소반, 소박한 사기 그릇과 곡식·푸성귀. 고기 접시는 얇은 몇 점만. 음식 종류·그릇 배치는 재구성."
+    },
+    {
+      "id": "MOURNING",
+      "kind": "text",
+      "description": "상중의 세종. 최복 기록을 근거로 거친 옅은 삼베옷과 작은 접은 삼베 상관으로 재구성. 1420년과 1422년의 세부 의례 단계와 복제를 특정하지 않음."
+    },
+    {
+      "id": "OFFICIAL",
+      "kind": "text",
+      "description": "1422년 유언을 들어 권한 여러 신하 가운데 한 사람을 대표로 재구성. 소복과 날개 있는 검은 사모의 단순한 형태. 이름은 특정하지 않음."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1",
+      "narration": "태종이 유언을 남깁니다.\n자기가 죽은 뒤에도 아들 세종에게 고기를 먹이라는 겁니다.\n왜 이런 당부를 남길까요?",
+      "claim_ids": [
+        "C06"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "narration": "태종이 유언을 남깁니다.\n자기가 죽은 뒤에도 아들 세종에게 고기를 먹이라는 겁니다.",
+          "scene": "유언 훅 · 태종의 굳은 손",
+          "reference_ids": [
+            "TAEJONG",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_1-1a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_1-1a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_1-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "d29417a0f84931b94b93e28193457f12798a8c39254f2de4dc8c1ae391ee5371",
+          "estimated_duration_seconds": 5.4
+        },
+        {
+          "id": "1-2a",
+          "narration": "왜 이런 당부를 남길까요?",
+          "scene": "고기 한 접시 · 질문",
+          "reference_ids": [
+            "MEALS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_1-2a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_1-2a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_1-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_1-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "398a8d9da0d4bd1d634b0157ac7a6d28c8f611590ab0423647653d2c0d986160",
+          "estimated_duration_seconds": 2.1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "narration": "태종의 아들 사랑은 끔찍합니다.\n세종이 왕이 되기 전엔 책까지 숨기게 하죠.\n아들이 몸이 아픈데도 책을 손에서 놓지 않아서입니다.\n그런데 세종은 남은 한 권을 달달 외웁니다.",
+      "claim_ids": [
+        "C07",
+        "C01"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "narration": "태종의 아들 사랑은 끔찍합니다.\n세종이 왕이 되기 전엔 책까지 숨기게 하죠.",
+          "scene": "아들을 아낀 태종 · 거둬들인 책",
+          "reference_ids": [
+            "TAEJONG",
+            "BOOKS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_2-1a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_2-1a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_2-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "287225e54c5383e4c99d1e273ec964ede49ef49af8b179818bb243277b1022b0",
+          "estimated_duration_seconds": 5.4
+        },
+        {
+          "id": "2-2a",
+          "narration": "아들이 몸이 아픈데도 책을 손에서 놓지 않아서입니다.\n그런데 세종은 남은 한 권을 달달 외웁니다.",
+          "scene": "아픈 충녕 · 남은 책 한 권",
+          "reference_ids": [
+            "SEJONG",
+            "BOOKS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_2-2a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_2-2a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_2-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "4ba162152508e66794798b404d9b98e84fead453fb325fa673a1fac11d3f21be",
+          "estimated_duration_seconds": 5.6
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "narration": "태종은 아들이 공부에 힘쓰는 모습을 기특하게 봅니다.\n나라에 큰일이 생길 때면 세종의 의견도 눈여겨봅니다.\n태종도 미처 생각하지 못한 의견을 내놓을 때가 있거든요.\n이 아들이라면 나라를 맡겨도 되겠다고 생각한 걸까요?\n태종은 세종을 세자로 삼고\n그해 왕위도 물려줍니다.",
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C08"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "narration": "태종은 아들이 공부에 힘쓰는 모습을 기특하게 봅니다.\n나라에 큰일이 생길 때면 세종의 의견도 눈여겨봅니다.",
+          "scene": "학문과 나랏일 · 아들의 의견",
+          "reference_ids": [
+            "TAEJONG",
+            "SEJONG",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_3-1a_v02.png",
+          "planned_image": "episodes/SH-50/images/SH-50_3-1a_v02.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_3-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_3-1a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "23b5bf0250b639db9d292a581a3e5441d3516f59fd230cd019e759c9954f55f1",
+          "estimated_duration_seconds": 5.6
+        },
+        {
+          "id": "3-2a",
+          "narration": "태종도 미처 생각하지 못한 의견을 내놓을 때가 있거든요.\n이 아들이라면 나라를 맡겨도 되겠다고 생각한 걸까요?",
+          "scene": "나라를 맡길까 · 태종의 판단",
+          "reference_ids": [
+            "TAEJONG",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_3-2a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_3-2a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_3-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_3-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "8be864d8758ca6bdc927b84ded3300f247b24544f7331e482910c15f3de14c70",
+          "estimated_duration_seconds": 6
+        },
+        {
+          "id": "3-3a",
+          "narration": "태종은 세종을 세자로 삼고\n그해 왕위도 물려줍니다.",
+          "scene": "같은 해 왕위를 물려줌 · 옥새",
+          "reference_ids": [
+            "TAEJONG",
+            "SEJONG",
+            "SEAL",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_3-3a_v02.png",
+          "planned_image": "episodes/SH-50/images/SH-50_3-3a_v02.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_3-3a_v02_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_3-3a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "3dfbb2ee3add99e9d9e696f2a99d9d4d9f24d8d579b472cf6635466ff0c0be22",
+          "estimated_duration_seconds": 3.8
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "narration": "왕이 된 세종이 어머니를 여의고 고기를 끊습니다.\n당시엔 부모가 돌아가신 뒤 한동안 고기를 피하는 게 예법이죠.\n태종은 그런 아들에게 고기를 권합니다.\n왕이 건강해야 나라도 편하다는 겁니다.",
+      "claim_ids": [
+        "C04",
+        "C05"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "narration": "왕이 된 세종이 어머니를 여의고 고기를 끊습니다.\n당시엔 부모가 돌아가신 뒤 한동안 고기를 피하는 게 예법이죠.",
+          "scene": "어머니를 여읜 세종 · 고기 없는 소반",
+          "reference_ids": [
+            "SEJONG",
+            "MOURNING",
+            "MEALS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_4-1a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_4-1a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_4-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "94a8fa35c0d4d8c6bcbdb4a9a14b126a091050f59845d98692e84681920637d7",
+          "estimated_duration_seconds": 6.6
+        },
+        {
+          "id": "4-2a",
+          "narration": "태종은 그런 아들에게 고기를 권합니다.\n왕이 건강해야 나라도 편하다는 겁니다.",
+          "scene": "태종의 권유 · 아들 쪽 고기 접시",
+          "reference_ids": [
+            "TAEJONG",
+            "SEJONG",
+            "MOURNING",
+            "MEALS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_4-2a_v02.png",
+          "planned_image": "episodes/SH-50/images/SH-50_4-2a_v02.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_4-2a_v02_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_4-2a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "20891224164537ff85e0b79285e0d51a32e03da3413ca9951ef17cb5cd84be94",
+          "estimated_duration_seconds": 4.7
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "narration": "태종이 세상을 떠나자 세종은 다시 고기를 끊습니다.\n세종의 몸이 쇠약해지자 신하들은 태종의 유언을 꺼냅니다.\n평소 고기 없인 밥을 잘 못 먹으니\n이번만큼은 고기를 챙겨 먹으라는 당부였죠.\n신하들이 거듭 권하자 세종은 그날 고기를 먹습니다.\n아들이 슬퍼하다 몸까지 상할까 걱정한 걸까요?",
+      "claim_ids": [
+        "C09",
+        "C06",
+        "C07"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "narration": "태종이 세상을 떠나자 세종은 다시 고기를 끊습니다.",
+          "scene": "아버지를 여읜 세종 · 다시 고기 없는 밥상",
+          "reference_ids": [
+            "SEJONG",
+            "MOURNING",
+            "MEALS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_5-1a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_5-1a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_5-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "04c55af62d3b1b6e61115fcd20e9bc7421df11d10b893ad9a53ae48489fc0e69",
+          "estimated_duration_seconds": 3.3
+        },
+        {
+          "id": "5-2a",
+          "narration": "세종의 몸이 쇠약해지자 신하들은 태종의 유언을 꺼냅니다.",
+          "scene": "쇠약한 세종과 유언을 꺼낸 신하",
+          "reference_ids": [
+            "SEJONG",
+            "MOURNING",
+            "OFFICIAL",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_5-2a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_5-2a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_5-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_5-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "89d12469c2776f25e93958a769ac5005f2bdcaacb1ee65541c08e540c4f00f16",
+          "estimated_duration_seconds": 3.8
+        },
+        {
+          "id": "5-3a",
+          "narration": "평소 고기 없인 밥을 잘 못 먹으니\n이번만큼은 고기를 챙겨 먹으라는 당부였죠.",
+          "scene": "유언의 뜻 · 고기 소반이 놓인 순간",
+          "reference_ids": [
+            "MEALS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_5-3a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_5-3a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_5-3a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_5-3a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "b0096282028654a71a5e99c941af591c6aefce104f00b688a43ec0246eb24ef8",
+          "estimated_duration_seconds": 5.2
+        },
+        {
+          "id": "5-4a",
+          "narration": "신하들이 거듭 권하자 세종은 그날 고기를 먹습니다.\n아들이 슬퍼하다 몸까지 상할까 걱정한 걸까요?",
+          "scene": "그날 고기를 먹는 세종",
+          "reference_ids": [
+            "SEJONG",
+            "MOURNING",
+            "MEALS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_5-4a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_5-4a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_5-4a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_5-4a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "7bd946734752be7540b10fb7ff9015ec04c493b8a4cf0f878ec941ac33f2e755",
+          "estimated_duration_seconds": 7.1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "narration": "나라를 맡긴 아들인데,\n아버지 눈엔 여전히 밥부터 챙겨주고 싶은 아들인가 봅니다.\n이제 곁에서 챙겨줄 수 없으니\n그 밥 걱정까지 유언에 담아두고 갑니다.",
+      "claim_ids": [
+        "C08",
+        "C07",
+        "C06"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "narration": "나라를 맡긴 아들인데,\n아버지 눈엔 여전히 밥부터 챙겨주고 싶은 아들인가 봅니다.",
+          "scene": "왕이자 아들 · 밥상 앞 세종",
+          "reference_ids": [
+            "SEJONG",
+            "MOURNING",
+            "MEALS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_6-1a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_6-1a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_6-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "efa0fdab3113ee0605801244bddcad6896458927b8049c71c5fab8caf4f0f8b8",
+          "estimated_duration_seconds": 5.7
+        },
+        {
+          "id": "6-2a",
+          "narration": "이제 곁에서 챙겨줄 수 없으니\n그 밥 걱정까지 유언에 담아두고 갑니다.",
+          "scene": "아버지가 남긴 밥 걱정 · 마지막 소반",
+          "reference_ids": [
+            "MEALS",
+            "HALL"
+          ],
+          "image": "episodes/SH-50/images/SH-50_6-2a_v01.png",
+          "planned_image": "episodes/SH-50/images/SH-50_6-2a_v01.png",
+          "image_prompt": "episodes/SH-50/prompts/SH-50_6-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-50/prompts/SH-50_6-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "image_sha256": "8be420fbd219285a2605e6047c4f06acce2c66f722deebc9fd9f63cc50ba8501",
+          "estimated_duration_seconds": 5.6
+        }
+      ]
+    }
+  ],
   "review_file": "episodes/SH-50/qa/review.json",
   "notion_page_id": "425aeb6c-a5a9-813a-9605-f853609f24c5",
-  "workflow_stage": "planning"
+  "workflow_stage": "handoff",
+  "scene_plan_approval": "2026-11-29 사용자 ‘응 진행하자’",
+  "scene_image_approval": "2026-11-29 사용자 “승인할게” · 장면 모아 보기 v02"
 }

@@ -1,6 +1,6 @@
 {
   "project_id": "SH-46",
-  "status": "최종본 반영",
+  "status": "업로드완료",
   "final_script": "episodes/SH-46/script-final.txt",
   "claims_rechecked": true,
   "script_changes": [
@@ -54,5 +54,8 @@
       "before": "**7 · 결말**\n준다고 할 땐 받을 수 없고,\n안 주려 할 땐 받게 된 왕위.\n결국 광해군은 왕이 될 운명이었나 봅니다.",
       "after": "하지만 선조는 두 돌도 안 된 영창대군을 남기고 세상을 떠납니다.\n편을 들던 신하들도 어린 아기를 왕으로 세울 순 없었습니다.\n\n선조의 바람대로는 흘러가지 않았죠.\n결국 왕이 된 건 광해군이었습니다.\n그리고 곧 궁에는 피바람이 불죠."
     }
-  ]
+  ],
+  "title": "주겠다는 왕위를 왜 받을 수 없었을까? #선조 #광해 #광해군 #임진왜란",
+  "youtube_url": "https://youtube.com/shorts/1aB4byFVZ2c",
+  "date": "2026-11-27"
 }

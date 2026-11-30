@@ -75,3 +75,7 @@
 
 - 사용자 결정 “사실 장소보다는 빠져나간다에 초점을 두면 어느정도 넘어가는걸로 하자”에 따라 훅의 장소 표현만 예외 승인(waived). 사료상 장소 차이와 승인 범위는 `completion-record.json`에 남겼다. 검토를 마쳐 `claims_rechecked`를 true로 기록했다.
 - 인계 대본→업로드 최종본의 변화와 학습 내용을 `docs/production/대본_수정_학습.md` 및 사용자 대본 스타일에 반영했다.
+
+## 업로드 완료 (2026-11-30)
+
+- 사용자에게 광해군 1부 업로드 완료를 확인했다. Codex가 `completion-record.json`과 `publish/youtube-upload_v02.md`에 게시 제목·[영상 URL](https://youtube.com/shorts/co0E-Q-mytg)·공개일을 기록했다. `--stage final` 통과 후 Notion을 업로드완료로 갱신했다.

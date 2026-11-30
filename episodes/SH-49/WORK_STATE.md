@@ -48,3 +48,18 @@
 - `qa/handoff-review-v04.md`에서 인원·관모·손의 접촉과 숏별 움직임을 대조했다. handoff 검사 통과. 실제 Flow 영상화 결과는 미확인.
 - `deliveries/SH-49_handoff-04_e1458b764f64/`의 README, 20숏 순서, 이미지·모션 파일 40개를 확인하고 Notion 인계패키지와 인계일을 갱신했다.
 - 2026-11-29 Codex가 재인계 후 이전 패키지 `deliveries/SH-49_handoff-03_23ff3231119b/`를 삭제했다.
+
+## 최종 대본 회수 (2026-11-30)
+
+- Codex가 사용자 제공 내레이션을 `script-final.txt`에 원문 그대로 저장했다. `completion-record.json`에 인계 대본 대비 변경을 기록했고 `--stage returned`를 통과했다.
+- 현종·명성왕후와 제19대 왕 표기는 C14, 후궁 장례와 신하의 간언은 C07·C08, 폐위 논의 및 희빈 장씨의 왕비 책봉은 C09·C10과 대조했다. 폐위 논의는 1689년, 사신 전송과 명빈 장례는 1703년이다.
+- 사형 명령과 곤장 감형은 C01·C02로 확인했다. [숙종실록 29년 6월 19일 기사](https://sillok.history.go.kr/id/wsa_12906019_001)는 전송 연회가 끝나고 얼마 뒤 감형했다고 기록한다. 최종 대본의 ‘처형 직전’은 확인되지 않아 회수 기록의 사료 검토 항목에 남겼고 `--stage final`은 보류했다.
+- Notion에 기존 편성 2026-12-04(금) 20:00 KST가 기록돼 있다. 게시제목과 업로드URL은 공란이며 실제 예약 여부는 미확인이다.
+- Notion 제작상태를 최종본 반영으로 갱신하고 사료 확인이 필요한 표현을 차단사유에 기록했다.
+
+## 업로드 예약 (2026-11-30)
+
+- 사용자가 YouTube 예약 등록을 완료했다. Codex가 Notion 제작상태를 업로드 예정으로 갱신하고 [영상 URL](https://youtube.com/shorts/9-XpDT_VyVc)을 등록했다. `completion-record.json`과 `publish/youtube-upload_v02.md`에도 URL을 기록했다.
+- 기존 Notion 편성은 2026-12-04(금) 20:00 KST다. YouTube에 입력한 시각과 게시 제목은 확인 대기다.
+- 최종 대본은 회수 완료. ‘처형 직전’ 표현의 사료 확인이 남아 `--stage final`은 보류 상태다.
+- 2026-11-30 Codex가 사용자 지시 “응 패키지 지워주고”에 따라 `deliveries/SH-49_handoff-04_e1458b764f64/`를 삭제하고 Notion 인계패키지 경로를 비웠다. 제작상태는 업로드 예정이다.

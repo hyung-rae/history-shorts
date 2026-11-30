@@ -1,6 +1,6 @@
 {
   "project_id": "SH-47",
-  "status": "최종본 반영",
+  "status": "업로드완료",
   "final_script": "episodes/SH-47/script-final.txt",
   "claims_rechecked": true,
   "script_changes": [
@@ -65,5 +65,8 @@
       "decision": "사실 장소보다는 빠져나간다에 초점을 두면 어느정도 넘어가는걸로 하자",
       "evidence": "광해군일기 즉위년 2월 14일 기사 목록(S03)은 임해군이 집을 나가다 발각됐다고 정리한다."
     }
-  ]
+  ],
+  "title": "임해군은 왜 여자 차림으로 달아났을까? #광해 #광해군 #선조 #임해군",
+  "youtube_url": "https://youtube.com/shorts/co0E-Q-mytg",
+  "date": "2026-11-30"
 }

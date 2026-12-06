@@ -1,4 +1,4 @@
-<b>공개 월·수·금 20:00 KST</b> · <mention url="https://app.notion.com/p/e0d4a57c70b14812a2d1e5b2dcce66f6" type="database">쇼츠 프로젝트</mention>
+<b>매주 금요일 20:00 KST · 주 1편 공개</b> · <mention url="https://app.notion.com/p/e0d4a57c70b14812a2d1e5b2dcce66f6" type="database">쇼츠 프로젝트</mention>
 
 <tabs>
 <tab>

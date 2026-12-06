@@ -1,0 +1,9 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+A closed wooden palanquin and long carrying poles are supported on timber trestles inside the exhibit bay.
+Motion: Dust drifts gently in an illuminated strip behind the cabin. The supports and poles stay rigid.
+The scene remains empty of people throughout.
+Camera: Use a slow pullback from the cabin and pole joint to reveal the carrying pole and its support, steady and level, with no cuts or fast moves. End wide enough to read the complete palanquin.
+No talking: every visible mouth stays as in the starting frame. Keep the cabin, closed door, supports and poles in their fixed positions. Preserve starting faces, clothes, structures and lighting. Add no lettering or graphic marks.
+Audio: quiet ambient sound only, no voices or music.
+Target clip length: 8 seconds; sustain the slow camera movement and preserve the same scene through the end.

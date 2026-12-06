@@ -1,0 +1,9 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+A blank wood signboard above the tiled booth entrance and pale blank cloth hanging at the right stand under the iron hall roof.
+Motion: A few dust motes drift in the column light; the signboard and flag base stay still.
+The scene remains empty of people throughout.
+Camera: Use a slow, nearly front-on push from the entrance framing toward the signboard and flag base, steady and level, with no cuts or fast moves. End on both fixed sign and flag planes.
+No talking: every visible mouth stays as in the starting frame. Keep both surfaces blank as supplied, with their edges and positions stable for subsequent tracked overlays. Preserve starting faces, clothes, structures and lighting. Add no lettering or graphic marks.
+Audio: quiet ambient sound only, no voices or music.
+Target clip length: 8 seconds; sustain the slow camera movement and preserve the same scene through the end.

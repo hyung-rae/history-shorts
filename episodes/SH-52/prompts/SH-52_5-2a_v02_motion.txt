@@ -1,0 +1,9 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+A studded red textile coat of armour is displayed on a plain upright support against dark timbers.
+Motion: A few dust motes pass through a narrow patch of side light; the displayed garment stays fixed.
+The scene remains empty of people throughout.
+Camera: Use a slow lateral slide along the red coat toward the rows of brass-toned studs, steady and level, with no cuts or fast moves. End on the rows and cloth edge.
+No talking: every visible mouth stays as in the starting frame. Keep the existing number, spacing and positions of the visible studs and trim. Preserve starting faces, clothes, structures and lighting. Add no lettering or graphic marks.
+Audio: quiet ambient sound only, no voices or music.
+Target clip length: 8 seconds; sustain the slow camera movement and preserve the same scene through the end.

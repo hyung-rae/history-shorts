@@ -1,0 +1,191 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.gogung.go.kr/gogung/bbs/BMSR00002/view.do?boardId=7041&menuNo=800040",
+      "locator": "2부 미국 시카고 컬럼비아 만국박람회",
+      "type": "국립고궁박물관 전시 안내"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.gogung.go.kr/gogung/cmmn/file/fileDown.do?atchFileId=e9d54abffd884789b94ddc1d7797fe8d&fileSn=1#page=2",
+      "locator": "전시 서문, 2부 유물 목록 및 이미지 설명",
+      "type": "국립고궁박물관 전시 리플릿"
+    },
+    {
+      "id": "S03",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792310",
+      "locator": "한국어 본문 2부, AI 복원 영상, 전시 개요",
+      "type": "국립고궁박물관 보도자료"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0701040000.do?arcId=21408&catCustomType=post&catId=93&schM=view",
+      "locator": "1893년 시카고 박람회 조선관과 전시품 소개",
+      "type": "국립중앙박물관 보도자료"
+    },
+    {
+      "id": "S05",
+      "url": "https://pem.org/blog/korean-art-and-music-comes-to-pem",
+      "locator": "1893년 출품 악기 소개 및 장고 E9804 소장품 설명",
+      "type": "피바디에섹스박물관 큐레이터 글"
+    },
+    {
+      "id": "S06",
+      "url": "https://collections.penn.museum/collections/object/326409",
+      "locator": "16810B, Description 및 Credit Line",
+      "type": "펜 박물관 소장품"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.fnnews.com/news/202612042010598051",
+      "locator": "전시 언론공개회 보도, 연회 초대장 대죠션 표기",
+      "type": "파이낸셜뉴스 전시 현장 기사"
+    },
+    {
+      "id": "S08",
+      "url": "https://contents.history.go.kr/data/pdf/km/km_021.pdf#page=28",
+      "locator": "28쪽 조선관 사진 및 설명",
+      "type": "국사편찬위원회 한국사 콘텐츠"
+    },
+    {
+      "id": "S09",
+      "url": "https://guides.lib.uchicago.edu/c.php?g=297706&p=11506003",
+      "locator": "First Koreans in Chicago, 1893년 전시 및 고종의 대표단 파견",
+      "type": "시카고대 도서관 가이드"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001224353",
+      "locator": "이민식, 한국사상과 문화 41 (2008), 147–168쪽, 초록",
+      "type": "연회 자료 연구"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "1893년 시카고 만국박람회에서 대표단과 온 악공들이 조선 왕실 음악을 연주했다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "quote": "박람회장에서 조선 왕실의 음악을 연주했으며",
+      "note": "악공의 자리·복식·편성·정확한 연주 자세는 화면 재구성.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C02",
+      "text": "고종 때의 1893년 시카고 만국박람회는 조선 정부가 공식 참가한 첫 만국박람회였다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S03",
+        "S09"
+      ],
+      "quote": "조선 정부가 처음으로 공식 참가한 1893년 시카고 만국박람회",
+      "note": "정부의 공식 참가 기준.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C03",
+      "text": "조선관은 가장 큰 건물인 제조와 교양관 안의 작은 전시 공간이었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S08"
+      ],
+      "quote": "‘제조와 교양관 Manufactures and Liberal Arts’안에 작은 규모의 조선관을 열었다.",
+      "note": "기와 부스와 대형 실내 구조의 대비. 정확한 주변 부스 배치는 재구성.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C04",
+      "text": "조선관 앞에 KOREA 간판과 태극기가 걸렸다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02",
+        "S08"
+      ],
+      "quote": "A signboard bearing the name “Korea” and a Taegeukgi",
+      "note": "문자와 깃발 세부는 사진 확인 후 편집 합성. 현대 표준 태극기 도안 자동 적용 금지.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C05",
+      "text": "조선이 가져온 악기에는 장구가 있었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S05"
+      ],
+      "quote": "Janggo (drum), 19th century",
+      "note": "PEM E9804 형태 참고. 이번 국내 특별전에서 장구가 전시된다고 연결하지 않는다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C06",
+      "text": "출품품에 여러 색 띠와 중앙 구멍이 있는 연과 얼레가 있었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S06"
+      ],
+      "quote": "There is a hole in the middle, which is 8 inches in diameter.",
+      "note": "연 16810B, 얼레 16809. 당시의 정확한 진열 자세와 둘의 실 연결 여부는 확인되지 않았다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C07",
+      "text": "가마와 갑옷이 시카고 조선관에 전시되었다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S04",
+        "S02"
+      ],
+      "quote": "가마, 의복, 수공예품, 곡물 외에도 조총과 갑옷",
+      "note": "가마의 정확한 형식과 배치 재구성. 갑옷은 필드박물관 32511을 시각 기준으로 삼는다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C08",
+      "text": "9월 연회에서 한글 국호 ‘ᄃᆡ죠션(대조선)’을 썼고, 초대장에도 그 표기가 실렸다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S10"
+      ],
+      "quote": "‘ᄃᆡ죠션(대조선)’이라는 한글 국호",
+      "note": "국립고궁박물관 전시 안내의 옛한글. 초대장에 실렸다는 점은 이민식의 연구로 대조했다. 원본 글씨체와 배치는 재현하지 않았다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C09",
+      "text": "조선은 박람회 관계자와 각국 인사를 시카고 오디토리엄 호텔 연회에 초청했다.",
+      "classification": "recorded_fact",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S10"
+      ],
+      "quote": "박람회에 참여한 각국 인사를 오디토리엄 호텔로 초청",
+      "note": "식탁과 참석자의 구체적 모습은 재구성. 특정 참석자 얼굴을 단정하지 않는다.",
+      "review_status": "pass"
+    },
+    {
+      "id": "C10",
+      "text": "시카고 출품품과 기록을 국립고궁박물관 특별전에서 볼 수 있다는 관람 안내.",
+      "classification": "editorial",
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "quote": "2027년 2월 21일(일)까지 박물관 2층 기획전시실1",
+      "note": "편집상 관람 권유. 2026.12.5.–2027.2.21. 전시 전체 범위는 시카고(1893)와 파리(1900).",
+      "review_status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Flow model: Veo 3.1 Lite (720p, 8 seconds)
+Use the supplied image as the exact starting frame.
+Two seated guests frame the foreground in back view, overlooking the other guests at a warmly lit hotel banquet.
+Motion: A seated guest's shoulder rises slightly with a breath and settles; all guests remain seated facing the table. Nobody walks or moves across the floor or ground.
+Only people visible in the starting image may appear, including in the background. No one enters from off-screen. Keep all existing people seated in the same positions and their faces out of view.
+Camera: Slowly pull back a few centimetres within the same sightline, keeping the two nearest backs as left and right anchors. Reveal more of the table edge without revealing new people. No cuts.
+No talking: every visible mouth stays as in the starting frame. Keep all furniture and glasses in the same positions. Preserve starting faces, clothes, structures and lighting. Add no lettering or graphic marks.
+Audio: quiet ambient sound only, no voices or music.
+Target clip length: 8 seconds; sustain the slow camera movement and preserve the same scene through the end.

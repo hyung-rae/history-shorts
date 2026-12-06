@@ -1,0 +1,6 @@
+# 19세기 후반 조선 고증
+
+- [확인] 1893년 시카고 컬럼비아 만국박람회의 조선관은 박람회에서 가장 큰 제조와 교양관 안에 설치된 작은 전시 공간이었다. 사진에 낮은 기와 처마와 기둥이 보인다. [국립고궁박물관 특별전 2부](https://www.gogung.go.kr/gogung/bbs/BMSR00002/view.do?boardId=7041&menuNo=800040) · [국사편찬위원회 사진 자료 28쪽](https://contents.history.go.kr/data/pdf/km/km_021.pdf#page=28)
+- [확인] 1893년 시카고의 조선 궁중 악기 가운데 박람회 출처가 기록된 장구는 피바디에섹스박물관 E9804다. 같은 박람회와 연결되는 용고 E9805는 검은 원통 몸체에 여러 색 용무늬를 그렸다. [피바디에섹스박물관 장구](https://pem.org/blog/korean-art-and-music-comes-to-pem) · [국립고궁박물관 전시 리플릿](https://www.gogung.go.kr/gogung/cmmn/file/fileDown.do?atchFileId=e9d54abffd884789b94ddc1d7797fe8d&fileSn=1#page=2)
+- [확인] 펜 박물관 팔괘연 16810B는 52×43.5cm로, 여러 색 가로띠와 위쪽 검은 꼭지, 지름 약 20cm인 중앙 구멍, 얇은 대나무 살 네 개가 있다. 같은 전시에 소개된 얼레는 목제이며 소장품 번호는 16809다. [펜 박물관 연 소장품 기록](https://collections.penn.museum/collections/object/326409) · [국립고궁박물관 전시 리플릿](https://www.gogung.go.kr/gogung/cmmn/file/fileDown.do?atchFileId=e9d54abffd884789b94ddc1d7797fe8d&fileSn=1#page=2)
+- [확인] 시카고 필드박물관 갑옷 32511은 붉은 바탕에 줄지은 금속 장식과 털 가장자리가 있다. 조선관에 가마를 출품한 기록도 있다. [국립고궁박물관 전시 리플릿](https://www.gogung.go.kr/gogung/cmmn/file/fileDown.do?atchFileId=e9d54abffd884789b94ddc1d7797fe8d&fileSn=1#page=2) · [국립중앙박물관 조선관 해설](https://www.museum.go.kr/MUSEUM/contents/M0701040000.do?arcId=21408&catCustomType=post&catId=93&schM=view)

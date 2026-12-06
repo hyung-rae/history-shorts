@@ -1,0 +1,46 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": "5bdccaf5ea9c1b8a493627bcd07b712554f35060bf4a4434a5bcabd70d83d7df",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-12-07T00:48:04+09:00",
+    "evidence": [
+      "episodes/SH-52/qa/history-review-v2.md",
+      "episodes/SH-52/script-v2.md"
+    ]
+  },
+  "image": {
+    "status": "pass",
+    "fingerprint": "5bdccaf5ea9c1b8a493627bcd07b712554f35060bf4a4434a5bcabd70d83d7df",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-12-06T12:46:13+09:00",
+    "evidence": [
+      "episodes/SH-52/qa/image-review-v01.md",
+      "episodes/SH-52/images/SH-52_scene-overview_v01.jpg",
+      "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+    ]
+  },
+  "consistency": {
+    "status": "pass",
+    "fingerprint": "5bdccaf5ea9c1b8a493627bcd07b712554f35060bf4a4434a5bcabd70d83d7df",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-12-06T12:46:13+09:00",
+    "evidence": [
+      "episodes/SH-52/qa/image-review-v01.md",
+      "episodes/SH-52/images/SH-52_scene-overview_v01.jpg",
+      "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+    ]
+  },
+  "handoff": {
+    "status": "pass",
+    "fingerprint": "5bdccaf5ea9c1b8a493627bcd07b712554f35060bf4a4434a5bcabd70d83d7df",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-12-07T00:48:04+09:00",
+    "evidence": [
+      "episodes/SH-52/HANDOFF.md",
+      "episodes/SH-52/publish/youtube-upload_v01.md",
+      "episodes/SH-52/storyboard.csv",
+      "장면 순서 12장과 모션 파일, 이미지 규격·해시 및 재구성 안내 확인"
+    ]
+  }
+}

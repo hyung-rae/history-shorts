@@ -1,0 +1,394 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-52",
+  "version": "handoff-01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    936,
+    1664
+  ],
+  "expected_cut_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "files": {
+    "script": "episodes/SH-52/script.md",
+    "claims": "episodes/SH-52/claims.json",
+    "project_settings": "episodes/SH-52/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-52/storyboard.csv",
+    "handoff_readme": "episodes/SH-52/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "BOOTH",
+      "kind": "text",
+      "description": "1893년 제조와 교양관 안의 소규모 기와지붕 부스. 국사편찬위원회 한국사 콘텐츠 28쪽 사진. 정확한 전시품 배열은 재구성."
+    },
+    {
+      "id": "HALL",
+      "kind": "text",
+      "description": "시카고 만국박람회 제조와 교양관 실내. 높은 철골 트러스와 채광창 아래 국가별 전시 공간."
+    },
+    {
+      "id": "SIGN",
+      "kind": "text",
+      "description": "역사 사진과 박물관 리플릿이 뒷받침하는 KOREA 간판과 당시 태극기. 고정 장착면을 찍고 후반에 위치·글자·깃발 문양 확인 후 합성."
+    },
+    {
+      "id": "YONGGO",
+      "kind": "text",
+      "description": "피바디에섹스박물관 E9805. 검은 원통형 용고 몸통, 용 무늬, 가죽 북면. 연주 장면의 위치·받침은 재구성."
+    },
+    {
+      "id": "MUSIC",
+      "kind": "text",
+      "description": "공식 대표단 악공의 궁중 음악. 해금과 장구는 1893년 관련 소장품. 연주자 얼굴보다 악기와 손에 초점."
+    },
+    {
+      "id": "JANGGU",
+      "kind": "text",
+      "description": "피바디에섹스박물관 E9804. 잘록한 허리의 목제 몸통과 양 가죽 면, 조임줄이 장구를 구분하는 요소."
+    },
+    {
+      "id": "KITE",
+      "kind": "text",
+      "description": "펜 박물관 16810B. 52×43.5cm 직사각 팔괘연, 색지 가로띠와 위쪽 꼭지, 약 20cm 중앙 구멍, 뒷면의 가는 대나무 살."
+    },
+    {
+      "id": "REEL",
+      "kind": "text",
+      "description": "펜 박물관 16809. 나무로 만든 얼레에 감긴 붉은색·녹색 계열 비단실. 받침과 당시 전시 자세는 재구성."
+    },
+    {
+      "id": "PALANQUIN",
+      "kind": "text",
+      "description": "조선관 출품품인 사람을 태우는 가마. 목제 객실과 긴 멜대의 소박한 형태로 재구성. 실제 출품품의 구체적 형식은 미확인."
+    },
+    {
+      "id": "ARMOR",
+      "kind": "text",
+      "description": "필드박물관 32511. 붉은 바탕, 줄지은 황금빛 금속 장식, 털 가장자리. 전시장 받침과 주변 배치는 재구성."
+    },
+    {
+      "id": "INVITE",
+      "kind": "text",
+      "description": "연회 초대장의 한글 국호는 ‘ᄃᆡ죠션(대조선)’. 카드와 봉투는 재구성 소품이고 국호는 편집 자막으로 표시한다."
+    },
+    {
+      "id": "HOTEL",
+      "kind": "text",
+      "description": "1893년 9월 시카고 오디토리엄 호텔 연회. 실내·참석자·상차림의 구체적 배치는 재구성."
+    },
+    {
+      "id": "EXHIBIT",
+      "kind": "text",
+      "description": "「만국박람회, 세계 앞에 선 조선과 대한제국」, 국립고궁박물관 2층 기획전시실1, 2026.12.5.–2027.2.21. 연 이미지 위 편집 자막."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1",
+      "narration": "1893년, 미국 시카고에서 조선 음악이 울려 퍼졌습니다.",
+      "claim_ids": [
+        "C01"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "narration": "1893년, 미국 시카고에서 조선 음악이 울려 퍼졌습니다.",
+          "scene": "용고 북면과 채 끝 · 시카고의 첫 소리",
+          "reference_ids": [
+            "BOOTH",
+            "YONGGO"
+          ],
+          "image": "episodes/SH-52/images/SH-52_1-1a_v02.png",
+          "planned_image": "episodes/SH-52/images/SH-52_1-1a_v02.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_1-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_1-1a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.2,
+          "image_sha256": "12985dba5a54d47167e998001bdfdc9d056da0cf46aa8d27755f0087abf92cd2",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "narration": "고종 때 조선이 처음으로 공식 참가한 만국박람회였습니다.\n박람회에서 가장 큰 건물 안에 조선관이 있었습니다.\n그 안의 작은 전시 공간.\n입구에는 ‘KOREA’ 간판과 태극기가 걸렸죠.",
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "narration": "고종 때 조선이 처음으로 공식 참가한 만국박람회였습니다.\n박람회에서 가장 큰 건물 안에 조선관이 있었습니다.",
+          "scene": "철골 전시관 안의 작은 기와지붕 부스",
+          "reference_ids": [
+            "HALL",
+            "BOOTH"
+          ],
+          "image": "episodes/SH-52/images/SH-52_2-1a_v01.png",
+          "planned_image": "episodes/SH-52/images/SH-52_2-1a_v01.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_2-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 7.2,
+          "image_sha256": "fac2a2ab56f2a398ed7a0874f3f87e69e6fcd9667ca5f35bfcf6aeb542589017",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        },
+        {
+          "id": "2-2a",
+          "narration": "그 안의 작은 전시 공간.\n입구에는 ‘KOREA’ 간판과 태극기가 걸렸죠.",
+          "scene": "조선관 입구 · 간판과 태극기 합성 자리",
+          "reference_ids": [
+            "BOOTH",
+            "SIGN"
+          ],
+          "image": "episodes/SH-52/images/SH-52_2-2a_v01.png",
+          "planned_image": "episodes/SH-52/images/SH-52_2-2a_v01.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_2-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.8,
+          "image_sha256": "9af2d85efabe02b7c43be455788c3f38140e7bdb2125ce166ff949caba4a3db0",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "narration": "대표단과 함께 온 악공들은 궁중 음악을 연주했습니다.\n조선이 가져온 악기 중에는 장구도 있었습니다.",
+      "claim_ids": [
+        "C01",
+        "C05"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "narration": "대표단과 함께 온 악공들은 궁중 음악을 연주했습니다.",
+          "scene": "조선관 앞 악공 · 해금의 활과 두 줄",
+          "reference_ids": [
+            "BOOTH",
+            "MUSIC"
+          ],
+          "image": "episodes/SH-52/images/SH-52_3-1a_v02.png",
+          "planned_image": "episodes/SH-52/images/SH-52_3-1a_v02.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_3-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_3-1a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.0,
+          "image_sha256": "091f9ffa9902976e982cd70912737f90d48b7bb8778877838ecb2b2f4ea39a2f",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        },
+        {
+          "id": "3-2a",
+          "narration": "조선이 가져온 악기 중에는 장구도 있었습니다.",
+          "scene": "장구 · 잘록한 허리와 조임줄",
+          "reference_ids": [
+            "JANGGU",
+            "BOOTH"
+          ],
+          "image": "episodes/SH-52/images/SH-52_3-2a_v02.png",
+          "planned_image": "episodes/SH-52/images/SH-52_3-2a_v02.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_3-2a_v02_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_3-2a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.0,
+          "image_sha256": "831854c959342ed146ebd3d883e87185cbd5ea14497b782fec632e058f64108a",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "narration": "연도 있었습니다.\n색색의 띠가 둘러 있고, 한가운데가 뚫린 연입니다.\n연실을 감는 얼레도 함께 가져갔죠.",
+      "claim_ids": [
+        "C06"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "narration": "연도 있었습니다.\n색색의 띠가 둘러 있고, 한가운데가 뚫린 연입니다.",
+          "scene": "팔괘연 · 색지 띠와 뚫린 중앙",
+          "reference_ids": [
+            "KITE",
+            "BOOTH"
+          ],
+          "image": "episodes/SH-52/images/SH-52_4-1a_v02.png",
+          "planned_image": "episodes/SH-52/images/SH-52_4-1a_v02.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_4-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_4-1a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.8,
+          "image_sha256": "55ee8eeb3ba0a636e8b7e4201db602b1f42ba3fcb4fccb8b3c588c076fbd4068",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        },
+        {
+          "id": "4-2a",
+          "narration": "연실을 감는 얼레도 함께 가져갔죠.",
+          "scene": "얼레 · 나무 축에 감긴 비단 색실",
+          "reference_ids": [
+            "REEL",
+            "BOOTH"
+          ],
+          "image": "episodes/SH-52/images/SH-52_4-2a_v02.png",
+          "planned_image": "episodes/SH-52/images/SH-52_4-2a_v02.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_4-2a_v02_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_4-2a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.0,
+          "image_sha256": "6877208981305bb752638aa49d3c764d4e646116da59471c10644d24078bc039",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "narration": "사람을 태우는 가마도,\n몸을 지키는 갑옷도 전시장에 나왔습니다.",
+      "claim_ids": [
+        "C07"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "narration": "사람을 태우는 가마도,",
+          "scene": "가마 · 긴 멜대와 닫힌 목제 객실",
+          "reference_ids": [
+            "PALANQUIN",
+            "BOOTH"
+          ],
+          "image": "episodes/SH-52/images/SH-52_5-1a_v02.png",
+          "planned_image": "episodes/SH-52/images/SH-52_5-1a_v02.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_5-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_5-1a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 3.0,
+          "image_sha256": "d7bd9cf76343bc331d4f5549d9b03ecf462bfb3ac79381389918f02233145bfe",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        },
+        {
+          "id": "5-2a",
+          "narration": "몸을 지키는 갑옷도 전시장에 나왔습니다.",
+          "scene": "붉은 갑옷 · 나란한 금속 장식",
+          "reference_ids": [
+            "ARMOR",
+            "BOOTH"
+          ],
+          "image": "episodes/SH-52/images/SH-52_5-2a_v02.png",
+          "planned_image": "episodes/SH-52/images/SH-52_5-2a_v02.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_5-2a_v02_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_5-2a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 3.1,
+          "image_sha256": "e97f327cf1b180997ac514116e9cc564dbbae225ec708a22b55458149f022b56",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "narration": "그해 9월, 조선은 한글로 ‘대조선’을 내걸었습니다.\n박람회 관계자와 여러 나라 손님을 초대해 연회를 열었죠.",
+      "claim_ids": [
+        "C08",
+        "C09"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "narration": "그해 9월, 조선은 한글로 ‘대조선’을 내걸었습니다.",
+          "scene": "연회 초대장 · 대조선 국호 등장",
+          "reference_ids": [
+            "INVITE",
+            "HOTEL"
+          ],
+          "image": "episodes/SH-52/images/SH-52_6-1a_v01.png",
+          "planned_image": "episodes/SH-52/images/SH-52_6-1a_v01.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_6-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.6,
+          "image_sha256": "2f3ef2338979c7455c789bc9e321c6d0877c46ce6cefc672550dc011a4c90eb9",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        },
+        {
+          "id": "6-2a",
+          "narration": "박람회 관계자와 여러 나라 손님을 초대해 연회를 열었죠.",
+          "scene": "오디토리엄 호텔 연회 · 초청 인사들",
+          "reference_ids": [
+            "HOTEL"
+          ],
+          "image": "episodes/SH-52/images/SH-52_6-2a_v01.png",
+          "planned_image": "episodes/SH-52/images/SH-52_6-2a_v01.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_6-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_6-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.8,
+          "image_sha256": "ffc2ad99569541fa2654c59cfabb21268549f62560e8ada1d83398d00babc216",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "narration": "시카고에서 조선이 무엇을 보여줬는지, 국립고궁박물관 특별전에서 만나보세요.",
+      "claim_ids": [
+        "C10"
+      ],
+      "shots": [
+        {
+          "id": "7-1a",
+          "narration": "시카고에서 조선이 무엇을 보여줬는지, 국립고궁박물관 특별전에서 만나보세요.",
+          "scene": "팔괘연에서 국립고궁박물관 전시 안내로",
+          "reference_ids": [
+            "KITE",
+            "EXHIBIT"
+          ],
+          "image": "episodes/SH-52/images/SH-52_7-1a_v02.png",
+          "planned_image": "episodes/SH-52/images/SH-52_7-1a_v02.png",
+          "image_prompt": "episodes/SH-52/prompts/SH-52_7-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-52/prompts/SH-52_7-1a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 7.0,
+          "image_sha256": "f7dfb10a5ab1b9de7b3b27a9942a4f0e1ead4236dfdb9027931852b045d1fa4a",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 모아 보기 12장)"
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-52/qa/review.json",
+  "notion_page_id": "42baeb6c-a5a9-8104-b9fa-c7c2352e6c1f",
+  "workflow_stage": "handoff"
+}

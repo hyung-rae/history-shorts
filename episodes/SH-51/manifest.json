@@ -1,0 +1,400 @@
+{
+  "schema_version": 2,
+  "scope": "images-and-external-handoff",
+  "episode_id": "SH-51",
+  "version": "handoff-01",
+  "guide_version": "channel-v1.1",
+  "deliverable_size": [
+    936,
+    1664
+  ],
+  "expected_cut_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "files": {
+    "script": "episodes/SH-51/script.md",
+    "claims": "episodes/SH-51/claims.json",
+    "project_settings": "episodes/SH-51/project-settings.json",
+    "channel_guide": "standards/channel-v1.1.json",
+    "storyboard": "episodes/SH-51/storyboard.csv",
+    "handoff_readme": "episodes/SH-51/HANDOFF.md"
+  },
+  "reference_assets": [
+    {
+      "id": "MOTHER",
+      "kind": "image",
+      "status": "pass",
+      "description": "원이 엄마. 20대 후반~30대 초반으로 시각화. 단정한 낮은 얹은머리와 소박한 비녀, 엉덩이까지 내려오는 빛바랜 베이지 저고리와 회청색 치마. 얼굴과 색은 재구성.",
+      "image_prompt": "episodes/SH-51/prompts/SH-51_reference-mother_v01.txt",
+      "path": "episodes/SH-51/images/SH-51_reference-mother_v01.png",
+      "sha256": "0c799a4ac273b04bbdb5fe782fc73f44cdf4cdb6685f83a4fd882372e993ce9d",
+      "approval_note": "2026-12-06 사용자 ‘기준 이미지 승인, 13장 진행’"
+    },
+    {
+      "id": "HUSBAND",
+      "kind": "image",
+      "status": "pass",
+      "description": "이응태. 30세 전후, 옅은 콧수염과 짧은 턱수염, 아이보리 직령. 마루와 안방의 사적인 회상에서 검정 탕건 착용. 얼굴과 복식 색은 재구성.",
+      "image_prompt": "episodes/SH-51/prompts/SH-51_reference-husband_v01.txt",
+      "path": "episodes/SH-51/images/SH-51_reference-husband_v01.png",
+      "sha256": "ef7c1a5350adbf7a00251a4511455287943ea61037bda24b804817d42d5cf2d8",
+      "approval_note": "2026-12-06 사용자 ‘기준 이미지 승인, 13장 진행’"
+    },
+    {
+      "id": "LETTER",
+      "kind": "text",
+      "description": "가로 약 58cm 세로 약 34cm 한지에 붓으로 쓴 편지. 종이·먹·붓의 재질이 읽히게 만들고 화면의 먹획은 판독하기 어렵게 잡는다."
+    },
+    {
+      "id": "ROOM",
+      "kind": "text",
+      "description": "목재와 창호지가 보이는 안동 사대부가 안방. 낮은 서안, 등잔 하나, 한지, 평평한 바닥 자리가 있는 재구성 공간."
+    },
+    {
+      "id": "HOUSE",
+      "kind": "text",
+      "description": "흙마당과 낮은 목제 마루가 보이는 조선 중기 안동 사대부가의 재구성."
+    }
+  ],
+  "cuts": [
+    {
+      "id": "1",
+      "narration": "원이 아버지에게",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C08",
+        "E01"
+      ],
+      "shots": [
+        {
+          "id": "1-1a",
+          "narration": "원이 아버지에게",
+          "scene": "편지와 붓끝, 첫 자막",
+          "reference_ids": [
+            "LETTER",
+            "ROOM"
+          ],
+          "image": "episodes/SH-51/images/SH-51_1-1a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_1-1a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_1-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_1-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.5,
+          "image_sha256": "a409b65aa530f7e1c9ff8c5e5ba8e7c50d65e039ef43c10ccd32c2d10cc0f76a",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "narration": "늘 내게 그러셨지요.\n우리 둘 다 머리 희도록 살다가 함께 죽자고.\n그런데 어찌 나를 두고 먼저 가셨어요?\n나와 아이는 이제 누구 말을 듣고 어떻게 살라고요?",
+      "claim_ids": [
+        "C02",
+        "C08",
+        "E01"
+      ],
+      "shots": [
+        {
+          "id": "2-1a",
+          "narration": "늘 내게 그러셨지요.\n우리 둘 다 머리 희도록 살다가 함께 죽자고.",
+          "scene": "부부의 약속을 떠올리는 마루",
+          "reference_ids": [
+            "MOTHER",
+            "HUSBAND",
+            "HOUSE"
+          ],
+          "image": "episodes/SH-51/images/SH-51_2-1a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_2-1a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_2-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_2-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 6.5,
+          "image_sha256": "89d1d98545384bff89ff53ecfef5dd02c2adf653be9b2dcb410b319d02ede8df",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        },
+        {
+          "id": "2-2a",
+          "narration": "그런데 어찌 나를 두고 먼저 가셨어요?",
+          "scene": "남편이 앉았던 자리",
+          "reference_ids": [
+            "HOUSE"
+          ],
+          "image": "episodes/SH-51/images/SH-51_2-2a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_2-2a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_2-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_2-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.5,
+          "image_sha256": "8b88f8844535c8e97c1d818e8bfab8882b1dfb908ffafa2d868a81bf83af705d",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        },
+        {
+          "id": "2-3a",
+          "narration": "나와 아이는 이제 누구 말을 듣고 어떻게 살라고요?",
+          "scene": "마루에서 빈 마당을 바라보는 원이 엄마",
+          "reference_ids": [
+            "MOTHER",
+            "HOUSE"
+          ],
+          "image": "episodes/SH-51/images/SH-51_2-3a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_2-3a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_2-3a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_2-3a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.5,
+          "image_sha256": "407e92a9ff9f5047f45e43579ee3d6cc052783bfc33ad8a9d0101d0ae23d9eab",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "narration": "같이 누울 때마다 내가 물었지요.\n여보, 다른 사람들도 우리처럼 서로 아끼고 사랑할까요?",
+      "claim_ids": [
+        "C03",
+        "C08",
+        "E01"
+      ],
+      "shots": [
+        {
+          "id": "3-1a",
+          "narration": "같이 누울 때마다 내가 물었지요.\n여보, 다른 사람들도 우리처럼 서로 아끼고 사랑할까요?",
+          "scene": "나란히 누워 서로 바라보는 부부",
+          "reference_ids": [
+            "MOTHER",
+            "HUSBAND",
+            "ROOM"
+          ],
+          "image": "episodes/SH-51/images/SH-51_3-1a_v02.png",
+          "planned_image": "episodes/SH-51/images/SH-51_3-1a_v02.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_3-1a_v02_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_3-1a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 8,
+          "image_sha256": "d5c39bf76a3588617930bd8508c2bd55d6be723fdce13710f5b069cfe80bc7ea",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "narration": "당신을 보내고 나는 아무래도 살아갈 수가 없어요.\n어서 당신 곁에 가고 싶어요. 나를 데려가 주세요.\n이 마음을 어디에 두고, 아이를 데리고 당신을 그리며 살아갈까요?",
+      "claim_ids": [
+        "C04",
+        "C08",
+        "E01"
+      ],
+      "shots": [
+        {
+          "id": "4-1a",
+          "narration": "당신을 보내고 나는 아무래도 살아갈 수가 없어요.\n어서 당신 곁에 가고 싶어요. 나를 데려가 주세요.",
+          "scene": "등잔 옆, 눌러 담은 슬픔",
+          "reference_ids": [
+            "MOTHER",
+            "ROOM",
+            "LETTER"
+          ],
+          "image": "episodes/SH-51/images/SH-51_4-1a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_4-1a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_4-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_4-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 7.5,
+          "image_sha256": "4eec807c94d6a7db2a953a55bd968528ec8f1130f75944bb7f3925e2c5f9077a",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        },
+        {
+          "id": "4-2a",
+          "narration": "이 마음을 어디에 두고, 아이를 데리고 당신을 그리며 살아갈까요?",
+          "scene": "편지 곁에 내려앉은 손",
+          "reference_ids": [
+            "MOTHER",
+            "LETTER",
+            "ROOM"
+          ],
+          "image": "episodes/SH-51/images/SH-51_4-2a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_4-2a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_4-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_4-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 7,
+          "image_sha256": "76fa877ae410e14681fa3a8c8765d51f299e174c446daca88618c2f1b214ee49",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "narration": "이 편지를 읽고 내 꿈에 오셔서 이야기해 주세요.\n당신이 이 편지를 읽고 무슨 말을 하실지 듣고 싶어 이렇게 씁니다.",
+      "claim_ids": [
+        "C05",
+        "C08",
+        "E01"
+      ],
+      "shots": [
+        {
+          "id": "5-1a",
+          "narration": "이 편지를 읽고 내 꿈에 오셔서 이야기해 주세요.",
+          "scene": "달빛 드는 빈 문간, 꿈에 오기를",
+          "reference_ids": [
+            "HOUSE"
+          ],
+          "image": "episodes/SH-51/images/SH-51_5-1a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_5-1a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_5-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_5-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 5.5,
+          "image_sha256": "62386738ba1840d6574166cc727b9a69ab509bc01f1ed9bc7abaa9864299f882",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        },
+        {
+          "id": "5-2a",
+          "narration": "당신이 이 편지를 읽고 무슨 말을 하실지 듣고 싶어 이렇게 씁니다.",
+          "scene": "시선을 내려 다시 이어 쓰는 편지",
+          "reference_ids": [
+            "MOTHER",
+            "LETTER",
+            "ROOM"
+          ],
+          "image": "episodes/SH-51/images/SH-51_5-2a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_5-2a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_5-2a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_5-2a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 7,
+          "image_sha256": "eb7bc7b0158febbb4a78b981ff7a824d394beff4da81d3297153cb1e6611135f",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "narration": "내 뱃속의 아이가 태어나면\n그 아이에게 누구를 아버지라 부르라고 할까요?",
+      "claim_ids": [
+        "C06",
+        "C08",
+        "E01"
+      ],
+      "shots": [
+        {
+          "id": "6-1a",
+          "narration": "내 뱃속의 아이가 태어나면\n그 아이에게 누구를 아버지라 부르라고 할까요?",
+          "scene": "저고리 아래 배에 얹은 손",
+          "reference_ids": [
+            "MOTHER",
+            "ROOM"
+          ],
+          "image": "episodes/SH-51/images/SH-51_6-1a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_6-1a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_6-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_6-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 7,
+          "image_sha256": "72296bc5f18fdc55edd557f7228e99c99e586626c939bc0333b46f2a47b8a6b9",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "narration": "하고 싶은 말은 끝이 없는데 다 쓰지 못하고 이만 적어요.\n이 편지 찬찬히 읽으시고 내 꿈에 와서 이야기해 주세요.\n나는 꿈에 당신을 볼 수 있다고 믿어요.",
+      "claim_ids": [
+        "C07",
+        "C08",
+        "E01"
+      ],
+      "shots": [
+        {
+          "id": "7-1a",
+          "narration": "하고 싶은 말은 끝이 없는데 다 쓰지 못하고 이만 적어요.",
+          "scene": "편지 끝에서 멈춘 붓",
+          "reference_ids": [
+            "MOTHER",
+            "LETTER",
+            "ROOM"
+          ],
+          "image": "episodes/SH-51/images/SH-51_7-1a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_7-1a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_7-1a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_7-1a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 6.5,
+          "image_sha256": "97925d766abf7877109a5f4924355df44ca19278734a523fac7bc3449d971346",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        },
+        {
+          "id": "7-2a",
+          "narration": "이 편지 찬찬히 읽으시고 내 꿈에 와서 이야기해 주세요.",
+          "scene": "편지 너머 빈 문간으로 옮겨가는 초점",
+          "reference_ids": [
+            "LETTER",
+            "ROOM",
+            "HOUSE"
+          ],
+          "image": "episodes/SH-51/images/SH-51_7-2a_v02.png",
+          "planned_image": "episodes/SH-51/images/SH-51_7-2a_v02.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_7-2a_v02_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_7-2a_v02_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 6.5,
+          "image_sha256": "ff2772eb5c8c0da6dfefbf16cf6a0c4064d02b5ea6d04b3477a31973b08abeae",
+          "image_version": "v02",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        },
+        {
+          "id": "7-3a",
+          "narration": "나는 꿈에 당신을 볼 수 있다고 믿어요.",
+          "scene": "편지로 돌아와 낭송을 닫는 여백",
+          "reference_ids": [
+            "LETTER",
+            "ROOM"
+          ],
+          "image": "episodes/SH-51/images/SH-51_7-3a_v01.png",
+          "planned_image": "episodes/SH-51/images/SH-51_7-3a_v01.png",
+          "image_prompt": "episodes/SH-51/prompts/SH-51_7-3a_v01_image.txt",
+          "motion_prompt": "episodes/SH-51/prompts/SH-51_7-3a_v01_motion.txt",
+          "flow_model": "Veo 3.1 Lite",
+          "review_status": "pass",
+          "estimated_duration_seconds": 4.5,
+          "image_sha256": "edcc6e08475cf5e002066ccea2392f2e9b64951ec23a3e978ee764c5f5d81ede",
+          "image_version": "v01",
+          "approval_note": "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+        }
+      ]
+    }
+  ],
+  "review_file": "episodes/SH-51/qa/review.json",
+  "notion_page_id": "42aaeb6c-a5a9-81e2-ba7f-cc093ce69928",
+  "workflow_stage": "handoff"
+}

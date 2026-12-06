@@ -1,0 +1,43 @@
+{
+  "history": {
+    "status": "pass",
+    "fingerprint": "bd02e68d7d8171446bbbd2b7ec9e6dcce6c5a4c5d7042a43e8640a71b5debc92",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-12-06",
+    "evidence": [
+      "episodes/SH-51/qa/history-review-v2.md"
+    ]
+  },
+  "image": {
+    "status": "pass",
+    "fingerprint": "bd02e68d7d8171446bbbd2b7ec9e6dcce6c5a4c5d7042a43e8640a71b5debc92",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-12-06",
+    "evidence": [
+      "episodes/SH-51/qa/image-review-v01.md",
+      "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+    ]
+  },
+  "consistency": {
+    "status": "pass",
+    "fingerprint": "bd02e68d7d8171446bbbd2b7ec9e6dcce6c5a4c5d7042a43e8640a71b5debc92",
+    "reviewer": "Codex 점검 + 사용자 승인",
+    "reviewed_at": "2026-12-06",
+    "evidence": [
+      "episodes/SH-51/qa/image-review-v01.md",
+      "2026-12-06 사용자 ‘승인할게’ (장면 이미지 13장 모아 보기)"
+    ]
+  },
+  "handoff": {
+    "status": "pass",
+    "fingerprint": "bd02e68d7d8171446bbbd2b7ec9e6dcce6c5a4c5d7042a43e8640a71b5debc92",
+    "reviewer": "Codex",
+    "reviewed_at": "2026-12-07",
+    "evidence": [
+      "episodes/SH-51/storyboard.csv",
+      "episodes/SH-51/HANDOFF.md",
+      "episodes/SH-51/publish/youtube-upload_v01.md",
+      "대본과 13숏 순서, 이미지·모션 파일 및 해시, 기준 이미지 해시, 편집 자막과 재구성 범위 직접 대조"
+    ]
+  }
+}

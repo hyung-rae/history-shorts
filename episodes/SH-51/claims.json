@@ -1,0 +1,100 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_089_0010",
+      "type": "국사편찬위원회 사료로 본 한국사",
+      "locator": "「이응태 부인의 한글 편지」 현대어 풀이·원문(내면, 여백, 수신 표기)·해설"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "classification": "recorded_fact",
+      "text": "1998년 안동 정상동 이응태 묘에서 아내의 한글 편지가 발견됐다.",
+      "source_ids": [
+        "S01"
+      ],
+      "note": "해설 첫 단락의 발견 날짜·위치·연구팀",
+      "review_status": "pass"
+    },
+    {
+      "id": "C02",
+      "classification": "recorded_fact",
+      "text": "편지 수신 표기는 원이 아버지이며, 글쓴이는 함께 늙기로 한 약속과 남겨진 자신과 아이를 언급한다.",
+      "source_ids": [
+        "S01"
+      ],
+      "note": "수신 표기 및 내면 첫 단락",
+      "review_status": "pass"
+    },
+    {
+      "id": "C03",
+      "classification": "recorded_fact",
+      "text": "글쓴이는 함께 누워 나눈 사랑에 관한 말을 회상한다.",
+      "source_ids": [
+        "S01"
+      ],
+      "note": "내면의 함께 눕고 서로 아끼는 대목",
+      "review_status": "pass"
+    },
+    {
+      "id": "C04",
+      "classification": "recorded_fact",
+      "text": "글쓴이는 남편을 여읜 슬픔과 아이를 데리고 살아갈 막막함을 적었다.",
+      "source_ids": [
+        "S01"
+      ],
+      "note": "내면의 사별과 아이를 데리고 살아갈 일을 걱정하는 대목",
+      "review_status": "pass"
+    },
+    {
+      "id": "C05",
+      "classification": "recorded_fact",
+      "text": "글쓴이는 남편이 편지를 읽고 꿈에 와서 이야기해 주기를 바랐다.",
+      "source_ids": [
+        "S01"
+      ],
+      "note": "내면의 꿈과 편지를 쓴 까닭을 적은 대목",
+      "review_status": "pass"
+    },
+    {
+      "id": "C06",
+      "classification": "recorded_fact",
+      "text": "글쓴이는 뱃속의 아이가 태어나면 누구를 아버지라 부를지 묻는다.",
+      "source_ids": [
+        "S01"
+      ],
+      "note": "내면의 임신과 태어날 아이를 언급하는 대목",
+      "review_status": "pass"
+    },
+    {
+      "id": "C07",
+      "classification": "recorded_fact",
+      "text": "편지는 말을 다 쓰지 못했다는 고백과 꿈에서 남편을 볼 수 있으리라는 믿음으로 이어진다.",
+      "source_ids": [
+        "S01"
+      ],
+      "note": "내면 위쪽 여백·오른쪽 여백과 현대어 풀이의 마지막 단락",
+      "review_status": "pass"
+    },
+    {
+      "id": "C08",
+      "classification": "scholarly_inference",
+      "text": "편지는 1586년(선조 19)에 쓴 것으로 추정한다.",
+      "source_ids": [
+        "S01"
+      ],
+      "note": "해설 둘째 단락 및 병술년 유월 초하룻날 집에서 썼다는 서기",
+      "review_status": "pass"
+    },
+    {
+      "id": "E01",
+      "classification": "editorial",
+      "text": "낭송은 편지 일부를 현대어로 풀어 옮긴다. 방의 배치, 인물 외모와 몸짓, 기억과 꿈을 암시하는 빈 문간은 영상 연출이다.",
+      "source_ids": [],
+      "note": "Notion 확정 v2의 영상 구성",
+      "review_status": "pass"
+    }
+  ]
+}

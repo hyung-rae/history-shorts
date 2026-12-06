@@ -1,0 +1,12 @@
+{
+  "guide_version": "channel-v1.1",
+  "project_id": "SH-51",
+  "title": "원이 아버지에게",
+  "reference_status": "pass",
+  "period_and_location": "1586년경 선조대 안동의 사대부 집. 시작 자막에서 1998년 발견 사실 제시.",
+  "era_reference": "library/eras/joseon-16c.md",
+  "visual_style": "절제된 영화적 실사 CGI, 질감 있는 목재와 한지, 부드러운 방향광과 접촉 그림자.",
+  "lighting_arc": "등잔빛의 편지 → 따뜻한 마루와 부부 회상 → 차가워진 방·달빛 → 절제된 이른 빛의 빈 문간과 편지.",
+  "editorial_caption_placement": "1-1a 및 7-3a 상단에 편집으로 자막 배치. 마지막 자막을 읽을 시간은 편집에서 끝 프레임을 약 3초 유지.",
+  "reconstruction": "인물 얼굴·복식 색·실내 형태는 편 고유 재구성. 기록이 있는 한지의 가로형 비율을 반영하며 화면 속 먹획은 판독하기 어렵게 처리. 시신·발굴 현장·실제 유물 사진·꿈의 인물 재현을 화면 구성에서 제외."
+}

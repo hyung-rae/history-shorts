@@ -40,3 +40,30 @@ YouTube: [@역사참견시점](https://youtube.com/channel/UC0MRTya2b3rdw8fb60_3
 - 작업 규칙과 폴더 구조: [AGENTS.md](AGENTS.md)
 - 제작 단계·명령: [docs/제작_운영가이드.md](docs/제작_운영가이드.md)
 - 편별 작업: `episodes/<ID>/` (생성 이미지는 저장소에 올리지 않는다)
+
+## 제작 파이프라인 — AI 에이전트 + 사람 승인
+
+한 편의 제작을 다섯 단계로 나누고, 단계마다 에이전트가 작업한 뒤 사람이 승인해야 다음 단계로 넘어간다.
+
+| 단계 | 에이전트가 하는 일 | 넘어가는 조건 |
+|---|---|---|
+| 1 대본 | 사료 조사, 대본 초안, 문장별 근거 연결 | 사용자 확정 + 사료 검수 |
+| 2 프롬프트 | 장면 구성, 장면 이미지 프롬프트 | 장면 구성 사용자 확인 + draft 검사 |
+| 3 이미지 | 기준 인물·장면 이미지 생성과 점검 | 기준 이미지·장면 승인 + 이미지·일관성 검수 |
+| 4 인계 | 영상화 프롬프트, 유튜브 업로드 정보, 인계 패키지 | handoff 검사 통과 |
+| 5 게시 | 최종 업로드 대본 회수 (영상 제작·업로드는 사람이 외부 도구로) | final 검사 통과 |
+
+**에이전트 구성**
+- 공통 규칙은 [AGENTS.md](AGENTS.md) 한 곳에만 둔다. 스킬 원본은 `.agents/skills/`이고 `.claude/skills`는 그 링크라서, Claude Code와 Codex가 같은 스킬과 같은 검사를 쓴다.
+- 고정 역할은 둘뿐이다. 이미지 생성은 Codex가 하고, 영상·업로드는 사람이 한다. 나머지 작업은 어느 에이전트가 해도 결과가 같도록 문서와 검사로 맞춘다.
+- 스킬 9개: `history-producer`(조율) · `history-research`(사료 조사) · `history-hook-script`(훅·내레이션 대본) · `history-script-lessons`(대본 수정 학습) · `history-image-assets`(기준·장면 이미지) · `history-image-qa`(이미지 검수) · `history-video-prompts`(영상화 프롬프트) · `history-upload-info`(업로드 정보) · `history-notion-publish`(제작 상태 기록)
+
+**검증 없는 완료를 막는 장치**
+- **검수 지문(fingerprint)**: [`scripts/quality_gate.py`](scripts/quality_gate.py)는 대본·근거·채널 기준·장면표·기준 이미지·컷 프롬프트·이미지를 묶어 지문을 만든다. 검수한 뒤 이 중 한 글자라도 바뀌면 handoff 검사가 실패하므로 다시 검수해야 한다.
+- **훅**: [`scripts/history_hook.py`](scripts/history_hook.py)를 Claude Code(`.claude/settings.json`)와 Codex(`.codex/hooks.json`)가 함께 호출한다. 세션 시작·종료 때 편별 공정 상태를 요약해 보여 주고, Notion 제작 상태를 인계완료·최종본 반영·업로드완료로 바꾸려 하면 해당 검사를 통과했는지 먼저 확인한다.
+- **근거 구분**: 대본 문장마다 claim ID를 연결하고, 사료로 확인한 사실·연구 추정·편집 해석·설화를 나눠 표시한다.
+- 검사와 훅에는 테스트가 있다: `python3 -m unittest discover -s tests`
+
+**쌓이는 학습**
+- 대본을 확정하면 초안과 확정본의 차이를 [대본 수정 학습](docs/production/대본_수정_학습.md)에 남긴다. 두 편 이상 반복된 패턴만 스타일 규칙으로 올린다. 이미지 재생성 원인은 [이미지 수정 학습](docs/production/이미지_수정_학습.md)에 같은 방식으로 남긴다.
+- 게시한 뒤에는 YouTube 지표로 첫 문장 유형과 시청 지속의 관계를 분석해 대본 규칙에 반영한다 ([research/analytics](research/analytics/)).

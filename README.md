@@ -63,17 +63,7 @@ YouTube: [@역사참견시점](https://youtube.com/channel/UC0MRTya2b3rdw8fb60_3
 | 4 인계 | 영상화 프롬프트, 유튜브 업로드 정보, 인계 패키지 | handoff 검사 통과 |
 | 5 게시 | 최종 업로드 대본 회수 (영상 제작·업로드는 사람이 외부 도구로) | final 검사 통과 |
 
-```mermaid
-flowchart LR
-    S1[1 대본] -->|사용자 확정<br>사료 검수| S2[2 프롬프트]
-    S2 -->|장면 구성 확인<br>draft 검사| S3[3 이미지]
-    S3 -->|이미지 승인<br>일관성 검수| S4[4 인계]
-    S4 -->|handoff 검사| EXT([외부: 영상·음성·업로드])
-    EXT -->|최종 대본 회수| S5[5 게시]
-    S5 -->|final 검사| DONE([완료])
-    S5 -.->|초안과 확정본의 차이| L[(수정 학습)]
-    L -.->|두 편 이상 반복된 패턴| S1
-```
+<img src="docs/pipeline.svg" alt="제작 파이프라인: 대본 → 프롬프트 → 이미지 → 인계 → 외부 제작 → 게시, 단계마다 통과 조건이 있고 수정 학습이 대본으로 되돌아온다" width="520">
 
 **에이전트 구성**
 - 공통 규칙은 [AGENTS.md](AGENTS.md) 한 곳에만 둔다. 스킬 원본은 `.agents/skills/`이고 `.claude/skills`는 그 링크라서, Claude Code와 Codex가 같은 스킬과 같은 검사를 쓴다.
